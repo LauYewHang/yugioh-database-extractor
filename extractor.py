@@ -6,6 +6,12 @@ from reference.card_reference import *
 from reference.request_reference import *
 from reference.Card import *
 
+# create a User-Agent header, for increasing rate limit
+# reference:    https://www.mediawiki.org/wiki/Wikimedia_APIs/Rate_limits
+#               https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_User-Agent_Policy
+LIBRARY_VERSION = 1.0
+LIBRARY_HEADERS = {"User-Agent" : f"YGO-Database-Extractor-Bot/{LIBRARY_VERSION} (https://github.com/LauYewHang/yugioh-database-extractor;yewhang2004@gmail.com)"}
+
 # default size for image split
 DEFAULT_IMAGE_SPLIT_AMOUNT = 1000
 # default path to save the folders, files
@@ -21,6 +27,23 @@ YUGIOH_DATABASE_SEARCH_URL = "https://www.db.yugioh-card.com/yugiohdb/card_searc
 
 # YGO Pro Deck api for images
 YGO_PRO_DECK_API = "https://db.ygoprodeck.com/api/v7/cardinfo.php"
+
+# yugipedia.com for extracting password of cards
+YUGIPEDIA_API = "https://yugipedia.com/api.php"
+# yugipedia is powered by mediawiki, the format of retrieving content can be found at,
+# reference: https://www.mediawiki.org/wiki/API:Get_the_contents_of_a_page
+# titles are the list of card to search for
+YUGIPEDIA_PARAMETER = {
+    "action" : "query",
+    "prop" : "revisions",
+    "titles" : "",
+    "format" : "json",
+    "rvprop" : "content",
+    "rvslots" : "*"
+}
+# syntax restriction of wiki markup, if card name contain this, replaced with '_'
+# reference: https://en.wikipedia.org/wiki/Wikipedia:Naming_conventions_(technical_restrictions)#Clashes_with_wiki_markup.2FHTML_syntax
+YUGIPEDIA_FORBIDDEN_SYNTAX = ['#', '<', '>', '|', '[', ']', '{', '}']
 
 # exponential waiting varible
 # in case of sending multiple requests results in the request being blocked,
@@ -225,11 +248,15 @@ def request_search_card(
         if item is not None:
             requestParameterList += item
 
+    yugiohDbRequestTime = time.time()
     request = requests.request(
         method = "GET",
         url = YUGIOH_DATABASE_SEARCH_URL,
+        headers = LIBRARY_HEADERS,
         params = requestParameterList
     )
+    yugiohDbFetchTime = time.time()
+    print(f"Fetched from YuGiOh database in: ({yugiohDbFetchTime - yugiohDbRequestTime}, {yugiohDbRequestTime}, {yugiohDbFetchTime})")
     
     return request
 
@@ -342,13 +369,123 @@ def request_browse_specific_card(
     if (type(language) is Language):
         requestParameterDict["request_locale"] = language.value
 
+    yugiohDbRequestTime = time.time()
     request = requests.request(
         method = "GET",
         url = YUGIOH_DATABASE_URL + card_url,
+        headers = LIBRARY_HEADERS,
         params = requestParameterDict
     )
+    yugiohDbFetchTime = time.time()
+    print(f"Fetched from YuGiOh database in: ({yugiohDbFetchTime - yugiohDbRequestTime}, {yugiohDbRequestTime}, {yugiohDbFetchTime})")
 
     return request
+
+# function to extract password from yugipedia, since some cards have the same name as a card pack,
+# when we encounter a list index out of range issue, we call this function again with added "_(card)" at the end, to specify we are looking for card information
+# to prevent rate limit issue, we extract the card password by list of card name (extract once ever yugioh db pages)
+def extract_card_password(
+        card_name_list: List[str], 
+        log_file: str = "yugipedialog.txt", 
+        yugipediaSearchNameDict: dict | None = None, # dictionary because we need to record original card name and yugipedia format name, format is {yugipediaName : cardName}
+        iteration = 0
+    ) -> dict:
+    # regular expression to substitute these symbols to '_' for yugipedia card searching
+    yugipediaLog = open(log_file, mode = "a+", encoding = "utf-8")
+    yugipediaFormat = re.compile(r"#|<|>|\||\[|\]|{|}")
+    # format the yugipediaSearchName if it is None (the first time searching, not knowing if card name crashes with pack name)
+    if (yugipediaSearchNameDict is None):
+        yugipediaSearchNameDict = dict()
+        for cardName in card_name_list:
+            yugipediaSearchNameDict[yugipediaFormat.sub('', cardName)] = cardName
+
+    cardPasswordDict = {}
+    # the mediawiki api use '|' to seperate a list of values that belong to the same arguments
+    # e.g. titles=Blue-Eyes White Dragon|Absolute Powerforce|Maliss Q Red Ransom
+    # thus, we combine them into a string
+    cardQueryString = '|'.join(list(yugipediaSearchNameDict.keys()))
+    # create the search query
+    yugipediaSearchParameter = dict(YUGIPEDIA_PARAMETER)
+    # replace the default titles to the newly created card query string
+    yugipediaSearchParameter["titles"] = cardQueryString
+
+    try:
+        yugipediaRequestTime = time.time()
+        yugipediaRequest = requests.get(YUGIPEDIA_API, headers = LIBRARY_HEADERS, params = yugipediaSearchParameter)
+        yugipediaFetchTime = time.time()
+        print(f"Fetched from Yugipedia in: ({yugipediaFetchTime - yugipediaRequestTime}, {yugipediaRequestTime}, {yugipediaFetchTime})")
+        yugipediaRequestJSON = yugipediaRequest.json()
+        # we are fetching the data with the api (in this case, the wikitext) instead of fetching the raw html,
+        # we are fetching a JSON response, the structure would be something like:
+        # ["query"]
+        #       ["pages"]
+        #           [pageID] (use .keys() at ["pages"] to retrieve the list of pageID)
+        #               ["title"] used to cross check with the respective card information, the returned JSON can have order being rearrange
+        #               ["revisions"] the value of this is a list, not dict
+        #                   [0] the information is stored at the first element of array
+        #                       ["slots"]
+        #                           ["main"]
+        #                               ["*"]
+        # store the list of page ID returned, based on the given card name
+        pageIdList = yugipediaRequestJSON["query"]["pages"].keys()
+        # iterate through different page ID to get the * content
+        for pageId in pageIdList:
+            cardTitle = yugipediaRequestJSON["query"]["pages"][pageId]["title"]
+            wikiText = str(yugipediaRequestJSON["query"]["pages"][pageId]["revisions"][0]["slots"]["main"]["*"])
+            wikiTextList = wikiText.splitlines()
+            # create the dictionary of "cardName" : "password"
+            # yugipediaSearchNameDict[cardTitle] because we created a "yugipediaName" : "cardName" dict previously, and it help us identify which password is for which card
+            # use -1 to identify if this card has a password or None after the iteration,
+            # if it still remains -1, that means the card name crashes with a pack name, and we will try adding "_(card)" extension to find the card with the yugipedia api
+            cardPasswordDict[yugipediaSearchNameDict[cardTitle]] = -1
+            # check for if password is in the text
+            for text in wikiTextList:
+                if ("| password" in text):
+                    # the text with password will have a format like: "| password              = 89631139", so we filter out with the "= "
+                    cardPasswordDict[yugipediaSearchNameDict[cardTitle]] = int(text.split("= ")[1])
+                    break
+                # if limitation_text in text, that means the card is a prize card, and have no password
+                elif ("| limitation_text" in text):
+                    cardPasswordDict[yugipediaSearchNameDict[cardTitle]] = None
+                    break
+
+        # check if any card has a password of -1 (potentially the card name crashes with a card pack)
+        retrack = False
+        for key in cardPasswordDict.keys():
+            if (cardPasswordDict[key] == -1):
+                # remove the original key to rename it, then pass this yugipediaSearchNameDict to run extract_card_password again
+                # reference: https://stackoverflow.com/a/11277439/21952784
+                delCardName = yugipediaSearchNameDict[key]
+                del yugipediaSearchNameDict[key]
+                # note that when we searched we usually replace the ' ' in query with '_'
+                # but the wiki api doesn't automatically account ' ' and '_' are interchangeable,
+                # so we add " (card)" instead of "_(card)"
+                yugipediaSearchNameDict[key + " (card)"] = delCardName
+                retrack = True
+
+        if (retrack and iteration < 1):
+            yugipediaLog.close()
+            return extract_card_password(card_name_list, yugipediaSearchNameDict = yugipediaSearchNameDict, iteration = 1)
+        elif (not retrack):
+            yugipediaLog.close()
+            return cardPasswordDict
+        # in the case that "_(card)" has been added but still consist of error
+        elif (retrack and iteration >= 1):
+            yugipediaLog.write(f"Yugipedia extraction with retrack and iteration >= 1:\n{card_name_list}\n{yugipediaSearchNameDict}\n{cardPasswordDict}")
+            yugipediaLog.write("########################################\n")
+            yugipediaLog.close()
+            return cardPasswordDict
+
+    except Exception as e:
+        print(f"Exception occured for Yugipedia extraction:\n{str(card_name_list)}\t\t{str(yugipediaSearchNameDict)}\n{e}\n")
+        yugipediaLog.write(f"Exception occured for: {str(card_name_list)}\t\t{str(yugipediaSearchNameDict)}\n{e}\n")
+        yugipediaLog.write("########################################\n")
+        yugipediaLog.close()
+        # return a placeholder password to continue the program
+        placeholderPasswordDict = {}
+        for name in card_name_list:
+            placeholderPasswordDict[name] = -1
+        return placeholderPasswordDict
 
 # retrieve the information of the specific card, from the response
 def extract_specific_card_information(
@@ -428,8 +565,12 @@ def extract_specific_card_information(
                 else:
                     break
         if cardName is not None:
+            # remove the '\t' amd '\' from the retrieved name string
             cardName = reFormat.sub('', re.escape(cardName))
             break
+
+    # placeholder card password, will retrive later in batch, after finish retrieving one page of card information from official database
+    cardPassword: int | None = None
 
     # check the number of item obtained for valueInformationList
     # 1: spell / trap card
@@ -504,6 +645,19 @@ def extract_specific_card_information(
             # replace the <br> from the html text to escape character '\n'
             cardText = cardText.replace("<br>", '\n')
             break
+
+    # get the forbidden & limited status of the card (if any)
+    cardForbiddenLimitedStatus: ForbiddenLimitedStatus | None = None
+    forbiddenText = cardInformationText.split("forbidden_limited_ber ")
+    # if the split is successful, then it means the card has a forbidden & limited status
+    # an unsuccessfull split means the forbiddenText has an array length of 1
+    if (len(forbiddenText) > 1):
+        forbiddenText = forbiddenText[1]
+        # split the text, the text has the form of: limited_type_x">
+        # we only want the limited_type_x, and then x
+        forbiddenText = forbiddenText.split("\">")[0] # split the ">
+        forbiddenText = forbiddenText.split(FORBIDDEN_LIMITED_DIV_CLASS)[1] # get the number x
+        cardForbiddenLimitedStatus = ForbiddenLimitedStatus[forbiddenText]
 
     releaseDate: datetime.date | None = None
     releaseDateString: str = ""
@@ -697,6 +851,8 @@ def extract_specific_card_information(
         # if it is a spell / trap, the array element would be:
         # [Icon, (Spell || Trap)]
         card = NonMonsterCard(
+            password = cardPassword,
+            forbidden_limited_status = cardForbiddenLimitedStatus,
             name = cardName,
             card_text = cardText,
             release_date = releaseDate,
@@ -737,6 +893,8 @@ def extract_specific_card_information(
                     break
             
             card = LinkMonsterCard(
+                password = cardPassword,
+                forbidden_limited_status = cardForbiddenLimitedStatus,
                 name = cardName,
                 card_text = cardText,
                 release_date = releaseDate,
@@ -753,6 +911,8 @@ def extract_specific_card_information(
         else:
             # else, it is a non-link monster
             card = NonLinkMonsterCard(
+                password = cardPassword,
+                forbidden_limited_status = cardForbiddenLimitedStatus,
                 name = cardName,
                 card_text = cardText,
                 release_date = releaseDate,
@@ -793,6 +953,8 @@ def extract_specific_card_information(
                 break
 
         card = PendulumMonsterCard(
+            password = cardPassword,
+            forbidden_limited_status = cardForbiddenLimitedStatus,
             name = cardName,
             card_text = cardText,
             release_date = releaseDate,
@@ -812,26 +974,80 @@ def extract_specific_card_information(
 
     return card
 
-# parsing the card information into dict
-def parse_card_information(card: Card, bin: bool = False) -> dict:
+# parsing the card information into dict; or to be used to convert single card from integer representation to non-integer representation and vice versa
+def parse_card_information(card: Card | dict, integer_representation: bool = False) -> dict:
     # convert object to dictionary for parsing as JSON
     # reference: https://stackoverflow.com/a/10252138/21952784
-    card_dict = card.__dict__
-    # convert value to string type for storing
-    for key in card_dict.keys():
-        # check if the value is an Enum
-        if (isinstance(card_dict[key], Enum)):
-            # take the string representation
-            card_dict[key] = card_dict[key].name
-        # check if the value is datetime
-        if (type(card_dict[key]) is datetime.date):
-            # convert date to string format
-            card_dict[key] = str(card_dict[key])
+    if (isinstance(card, Card)):
+        card_dict = card.__dict__
+    elif (isinstance(card, dict)):
+        card_dict = card
 
-    # if don't want binary conversion (for monster card type and link arrow direction)
-    # TODO: add code to output JSON file that doesn't have monster card type and link arrow direction as binary representation by default
-    if not bin:
-        pass
+    # if require integer representation, save the value as integer value
+    if (integer_representation):
+        for key in card_dict.keys():
+            # check if the value is an Enum, except ForbiddenLimitedStatus, cause forbidden limited enum uses number as key instead of value
+            if (isinstance(card_dict[key], Enum) and not isinstance(card_dict[key], ForbiddenLimitedStatus)):
+                # take the string representation
+                card_dict[key] = card_dict[key].value
+            elif (isinstance(card_dict[key], ForbiddenLimitedStatus)):
+                card_dict[key] = int(card_dict[key].name)
+            # check if the value is datetime, datetime store as epoch time
+            elif (type(card_dict[key]) is datetime.date):
+                # convert date to epoch
+                # https://stackoverflow.com/a/1937636/21952784 - date to datetime
+                # reference: https://stackoverflow.com/a/11743262/21952784 - datetime to epoch
+                card_dict[key] = int(datetime.datetime.combine(card_dict[key], datetime.datetime.min.time()).timestamp())
+    
+    # else, convert the values to string
+    else:
+        for key in card_dict:
+            if (isinstance(card_dict[key], Enum) and not isinstance(card_dict[key], ForbiddenLimitedStatus)):
+                card_dict[key] = card_dict[key].name
+            elif (isinstance(card_dict[key], ForbiddenLimitedStatus)):
+                card_dict[key] = card_dict[key].value
+            elif (type(card_dict[key]) is datetime.date):
+                card_dict[key] = str(card_dict[key])
+            
+            # check for monster type and link arrow
+            # the idea of converting from integer representation to list of values is,
+            # assume: ["left", "right", "front", "back"] corresponds to [1, 2, 4, 8]
+            # for int value, each value is equal to: 2**index
+            # then ["left", "front"] can be represented by: 1 + 4 = 5 = 0b0101
+            # we try deduct from the largest value first, since if the largest value help make up for the int value,
+            # it will be able to deduct, otherwise no
+            # e.g. 5 - 8 -> -3
+            # a negative value means the the enum doesn't help building the int value
+            # however, 5 - 4 -> 1
+            # when the value is deductable, we know the enum add up to this int
+            # we always start from the largest first, since starting from the smallest create ambiguaty,
+            # e.g.  5 - 1 = 4
+            #       4 - 2 = 2
+            # we will mistaken the value is made from "left" & "right" instead of the real "left" & "front"
+            # convert the monster card type int to list of string
+            elif (key == "monster_card_type"):
+                monsterCardTypeList = []
+                monsterCardTypeInt = card_dict[key]
+                for value in range(len(MONSTER_CARD_TYPES), 0, -1):
+                    if (monsterCardTypeInt - (2 ** (value - 1)) >= 0):
+                        monsterCardTypeList.append(MonsterCardTypes[MONSTER_CARD_TYPES[value - 1]].name)
+                        monsterCardTypeInt -= (2 ** (value - 1))
+                card_dict[key] = monsterCardTypeList
+            elif (key == "link_arrow"):
+                linkArrowList = []
+                linkArrowInt = card_dict[key]
+                for value in range(len(availableLinkIndex), 0, -1):
+                    # for the link arrow, we cannot directly use:
+                    # 2 ** (value - 1)
+                    # like monster types
+                    # since link arrow representation is: [1, 2, 3, 4, 6, 7, 8, 9]
+                    # 5 is missing from the list, so we need to take the availableLinkIndex[value - 1]
+                    # in binary representation, 0b111101111
+                    # the position to represent 5 will always be empty (0)
+                    if (linkArrowInt - (2 ** (availableLinkIndex[value - 1])) >= 0):
+                        linkArrowList.append(LinkArrows[LINK_ARROW_DIRECTION[value - 1]].name)
+                        linkArrowInt -= (2 ** (availableLinkIndex[value - 1]))
+                card_dict[key] = linkArrowList
 
     return card_dict
 
@@ -840,11 +1056,14 @@ def write_card_information(
         card_dict: dict,
         folder_path: str | None = None,
         file_name: str | None = None,
-        bin: bool = False
+        int_representation: bool = False
     ):
 
     if (folder_path is None):
-        folder_path = "individual_card/"
+        if (int_representation):
+            folder_path = "individual_card_int/"
+        else:
+            folder_path = "individual_card/"
 
     if (file_name is None):
         file_name = f"{card_dict['filename']}.json"
@@ -860,11 +1079,17 @@ def write_card_information(
 
 # retrieve all the cards from the database and write to files
 def retrieve_all_cards(
-        folder_path: str | None = "individual_card/",
+        folder_path: str | None = None,
         from_page: int = 1,
         results_per_page: ResultsPerPage = ResultsPerPage["10"],
-        bin: bool = False
+        integer_representation: bool = False
     ):
+
+    if (folder_path is None):
+        if (integer_representation):
+            folder_path = "individual_card_int/"
+        else:
+            folder_path = "individual_card/"
 
     try:
         # record the current and total page
@@ -889,17 +1114,31 @@ def retrieve_all_cards(
             print("#" * 40)
             print(f"Page: {currentPage} of {totalPage}")
             print("#" * 40)
+            # cardNameList to store the card name and pass to extract card password function
+            cardNameList = []
+            # cardDictDict to store the card dictionary in batch and write it into JSON files later on (after extracting password)
+            cardDictDict = {}
+            # for each page, have a new cardPasswordDict to store the card name and password
+            cardPasswordDict = None
             cardUrlList = request_card_url_list(response)
             for url in cardUrlList:
-                print(f"Retrieving card: {retrievingCard} of {totalCard}", end = "\t\t\t")
+                print(f"Retrieving card: {retrievingCard} of {totalCard}")
                 card = extract_specific_card_information(url)
-                cardDict = parse_card_information(card)
-                write_card_information(cardDict, folder_path = folder_path)
+                cardDict = parse_card_information(card, integer_representation = integer_representation)
+                cardNameList.append(cardDict["name"])
+                cardDictDict[cardDict["name"]] = cardDict
+                retrievingCard += 1
+
+            # after retrieving a page of card information, extract card password in batch
+            cardPasswordDict = extract_card_password(cardNameList)
+            # iterate through the card password dict to assign the password to the card dict
+            for key in cardPasswordDict:
+                cardDictDict[key]["password"] = cardPasswordDict[key]
+                write_card_information(cardDictDict[key], folder_path = folder_path)
                 # log into the file to record card retrieved
                 file = open(os.path.join(folder_path, "log.txt"), mode = "a", encoding = "utf-8")
-                file.write(f"log: #{retrievingCard}\t\t\t{cardDict['name']}\n")
+                file.write(f"log: #{retrievingCard}\t\t\t{cardDictDict[key]['name']}\n")
                 file.close()
-                retrievingCard += 1
                 print("done")
 
             response = request_search_card(page = page + 1, result_per_page = results_per_page)
@@ -911,10 +1150,13 @@ def retrieve_all_cards(
         file = open(os.path.join(folder_path, "log.txt"), mode = "a", encoding = "utf-8")
         file.write(f"log: exception occured - {e}\n##############################\n")
         file.close()
-        retrieve_all_cards(from_page = currentPage, results_per_page = results_per_page)
+        retrieve_all_cards(folder_path = folder_path, from_page = currentPage, results_per_page = results_per_page, integer_representation = integer_representation)
 
 # convert the card JSON list into a single JSON file
-def convert_single_json(folder_path: str):
+def convert_single_json(folder_path: str, output_file: str = None):
+    if (output_file is None):
+        output_file = "card_information.json"
+
     jsonFiles = [file for file in os.listdir(folder_path) if file.endswith(".json")]
     jsonFiles.sort()
     cardInformationList = []
@@ -924,7 +1166,7 @@ def convert_single_json(folder_path: str):
         jsonFile.close()
 
     newJSONstring = json.dumps(cardInformationList, indent = 4)
-    newFile = open("card_information.json", mode = "w", encoding = "utf-8")
+    newFile = open(output_file, mode = "w", encoding = "utf-8")
     newFile.write(newJSONstring)
     newFile.close()
 
@@ -967,11 +1209,15 @@ def retrieve_images(
         cardFile.close()
         cardDict = json.loads(cardJSON)
 
+        ygoProDeckRequestTime = time.time()
         ygoProDeckRequest = requests.request(
             url = YGO_PRO_DECK_API,
             method = "GET",
+            headers = LIBRARY_HEADERS,
             params = {"name" : cardDict["name"]}
         )
+        ygoProDeckFetchTime = time.time()
+        print(f"Fetched from YuGiOh database in: ({ygoProDeckFetchTime - ygoProDeckRequestTime}, {ygoProDeckRequestTime}, {ygoProDeckFetchTime})")
 
         requestJSON = ygoProDeckRequest.json()
         # check to download full image and cropped image
@@ -981,7 +1227,10 @@ def retrieve_images(
             if (full and not os.path.exists(os.path.join(save_to_folder, "full", f"{cardDict['filename']}.jpg"))):
                 # get the full image link
                 fullImageLink = requestJSON["data"][0]["card_images"][0]["image_url"]
-                imageResponse = requests.get(fullImageLink)
+                fullImageRequestTime = time.time()
+                imageResponse = requests.get(fullImageLink, headers = LIBRARY_HEADERS)
+                fullImageFetchTime = time.time()
+                print(f"Fetched from YuGiOh database in: ({fullImageFetchTime - fullImageRequestTime}, {fullImageRequestTime}, {fullImageFetchTime})")
                 # write to the file with binary
                 # refference: https://stackoverflow.com/a/63978199/21952784 (write image to file with requests)
                 # refference: https://stackoverflow.com/a/2665873/21952784 (what is "wb")
@@ -999,7 +1248,10 @@ def retrieve_images(
         try:
             if (cropped and not os.path.exists(os.path.join(save_to_folder, "cropped", f"{cardDict['filename']}.jpg"))):
                 croppedImageLink = requestJSON["data"][0]["card_images"][0]["image_url_cropped"]
-                imageResponse = requests.get(croppedImageLink)
+                croppedImageRequestTime = time.time()
+                imageResponse = requests.get(croppedImageLink, headers = LIBRARY_HEADERS)
+                croppedImageFetchTime = time.time()
+                print(f"Fetched from YuGiOh database in: ({croppedImageFetchTime - croppedImageRequestTime}, {croppedImageRequestTime}, {croppedImageFetchTime})")
                 croppedImage = open(f"{os.path.join(save_to_folder, 'cropped', cardDict['filename'])}.jpg", mode = "wb")
                 croppedImage.write(imageResponse.content)
                 croppedImage.close()
@@ -1110,11 +1362,12 @@ def split_card_images(
                 writeImageFile.write(imageFile)
                 writeImageFile.close()
 
-# convert existing JSON from bin to non-bin or vise versa
-def convert_bin_format(
-        folder_path: str = "individual_card_bin/",
+# TODO: finish this
+# convert existing JSON from integer representation to non-integer representation or vise versa
+def convert_int_format(
+        folder_path: str = "individual_card_int/",
         new_folder_path: str = "individual_card/",
-        bin_to_nonbin: bool = True
+        int_to_nonint: bool = True
     ):
 
     # TODO: implement bin_to_nonbin (non binary representation to binary representation)
@@ -1131,53 +1384,12 @@ def convert_bin_format(
         # parse card JSON to dictionary
         cardDict: dict = json.loads(fileString)
 
-        monsterCardTypeList = []
-        linkArrowList = []
-        for key in cardDict.keys():
-            # the idea of converting from binary representation to list of values is,
-            # assume: ["left", "right", "front", "back"] corresponds to [1, 2, 4, 8]
-            # for int value, each value is equal to: 2**index
-            # then ["left", "front"] can be represented by: 1 + 4 = 5 = 0b0101
-            # we try deduct from the largest value first, since if the largest value help make up for the int value,
-            # it will be able to deduct, otherwise no
-            # e.g. 5 - 8 -> -3
-            # a negative value means the the enum doesn't help building the int value
-            # however, 5 - 4 -> 1
-            # when the value is deductable, we know the enum add up to this int
-            # we always start from the largest first, since starting from the smallest create ambiguaty,
-            # e.g.  5 - 1 = 4
-            #       4 - 2 = 2
-            # we will mistaken the value is made from "left" & "right" instead of the real "left" & "front"
-            # convert the monster card type int to list of string
-            if (key == "monster_card_type"):
-                monsterCardTypeInt = cardDict[key]
-                for value in range(len(MONSTER_CARD_TYPES), 0, -1):
-                    if (monsterCardTypeInt - (2 ** (value - 1)) >= 0):
-                        monsterCardTypeList.append(MonsterCardTypes[MONSTER_CARD_TYPES[value - 1]].name)
-                        monsterCardTypeInt -= (2 ** (value - 1))
-                cardDict[key] = monsterCardTypeList
-                continue
-            
-            # convert the link arrow int to list of string
-            if (key == "link_arrow"):
-                linkArrowInt = cardDict[key]
-                for value in range(len(availableLinkIndex), 0, -1):
-                    # for the link arrow, we cannot directly use:
-                    # 2 ** (value - 1)
-                    # like monster types
-                    # since link arrow representation is: [1, 2, 3, 4, 6, 7, 8, 9]
-                    # 5 is missing from the list, so we need to take the availableLinkIndex[value - 1]
-                    # in binary representation, 0b111101111
-                    # the position to represent 5 will always be empty (0)
-                    if (linkArrowInt - (2 ** (availableLinkIndex[value - 1])) >= 0):
-                        linkArrowList.append(LinkArrows[LINK_ARROW_DIRECTION[value - 1]].name)
-                        linkArrowInt -= (2 ** (availableLinkIndex[value - 1]))
-                cardDict[key] = linkArrowList
-                continue
-
-            # early break if both list is not empty
-            if (monsterCardTypeList != [] and linkArrowList != []):
-                break
+        # if we want to convert integer representation to string
+        if (int_to_nonint):
+            cardDict = parse_card_information(cardDict, integer_representation = False)
+        # else, we convert from string to integer representation
+        else:
+            cardDict = parse_card_information(cardDict, integer_representation = True)
 
         # write to file
         if (not os.path.exists(new_folder_path)):
@@ -1189,6 +1401,5 @@ def convert_bin_format(
         writeFile.close()
                 
 if __name__ == "__main__":
-    retrieve_all_cards()
-    retrieve_images()
-    None
+    retrieve_all_cards(integer_representation = True)
+    # retrieve_images()
