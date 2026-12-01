@@ -167,6 +167,12 @@ SPELL_TRAP_ICONS_VALUE = [
     20
 ]
 
+# the div class string constant used for representing forbidden & limited status (at the website)
+# e.g.  "limited_type_1" -> forbidden
+#       "limited_type_2" -> limited
+#       "limited_type_3" -> semi-limited
+FORBIDDEN_LIMITED_DIV_CLASS = "limited_type_"
+
 ###########################################################################
 # create enum for each filter
 CardTypes = Enum("CardTypes", CARD_TYPES)
@@ -216,3 +222,10 @@ LinkArrows = Enum("LinkArrows", lcLA)
 
 # spell or trap enum
 SpellTrapTypes = Enum("SpellTrapTypes", ["Spell", "Trap"])
+
+# forbidden & limited enum
+# according to the div class of "forbidden_limited_ber"
+# use string int as the key and string as the value,
+# sinc the yugioh database has limited_type_1 as forbidden, limited_type_2 as limited,
+# so you extract the number as key, and later save it to JSON with the enum value
+ForbiddenLimitedStatus = Enum("ForbiddenLimitedStatus", [("1", "Forbidden"), ("2", "Limited"), ("3", "Semi-limited")])

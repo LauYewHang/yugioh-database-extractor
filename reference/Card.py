@@ -6,12 +6,16 @@ from reference.card_reference import *
 class Card:
     def __init__(
         self,
+        password: int | None, # the unique number to identify each card
+        forbidden_limited_status: ForbiddenLimitedStatus | None, # if none, represents card can be played at 3
         name: str,
         card_text: str,
         release_date: datetime.date | None,
         available_set: list,
         related_card: list
     ):
+        self.password = password
+        self.forbidden_limited_status = forbidden_limited_status
         self.name = name
         self.filename = self.name_to_filename()
         self.card_text = card_text
@@ -50,6 +54,8 @@ class MonsterCard(Card):
     def __init__(
         self,
         # inherited
+        password: int | None,
+        forbidden_limited_status: ForbiddenLimitedStatus | None,
         name: str,
         card_text: str,
         release_date: datetime.date | None,
@@ -63,6 +69,8 @@ class MonsterCard(Card):
         monster_card_type: int # the bit combination that represents the monster card types
     ):
         super().__init__(
+            password = password,
+            forbidden_limited_status = forbidden_limited_status,
             name = name,
             card_text = card_text,
             release_date = release_date,
@@ -79,6 +87,8 @@ class NonLinkMonsterCard(MonsterCard):
     def __init__(
         self,
         # inherited
+        password: int | None,
+        forbidden_limited_status: ForbiddenLimitedStatus | None,
         name: str,
         card_text: str,
         release_date: datetime.date | None,
@@ -94,6 +104,8 @@ class NonLinkMonsterCard(MonsterCard):
         level_rank_rating: int
     ):
         super().__init__(
+            password = password,
+            forbidden_limited_status = forbidden_limited_status,
             name = name,
             card_text = card_text,
             release_date = release_date,
@@ -112,6 +124,8 @@ class LinkMonsterCard(MonsterCard):
     def __init__(
         self,
         # inherited
+        password: int | None,
+        forbidden_limited_status: ForbiddenLimitedStatus | None,
         name: str,
         card_text: str,
         release_date: datetime.date | None,
@@ -128,6 +142,8 @@ class LinkMonsterCard(MonsterCard):
         link_arrow: int # the bit combination that represents the link arrows direction
     ):
         super().__init__(
+            password = password,
+            forbidden_limited_status = forbidden_limited_status,
             name = name,
             card_text = card_text,
             release_date = release_date,
@@ -146,6 +162,8 @@ class PendulumMonsterCard(NonLinkMonsterCard):
     def __init__(
         self,
         # inherited
+        password: int | None,
+        forbidden_limited_status: ForbiddenLimitedStatus | None,
         name: str,
         card_text: str,
         release_date: datetime.date | None,
@@ -163,6 +181,8 @@ class PendulumMonsterCard(NonLinkMonsterCard):
         pendulum_scale: int
     ):
         super().__init__(
+            password = password,
+            forbidden_limited_status = forbidden_limited_status,
             name = name,
             card_text = card_text,
             release_date = release_date,
@@ -184,6 +204,8 @@ class NonMonsterCard(Card):
     def __init__(
         self,
         # inherited
+        password: int | None,
+        forbidden_limited_status: ForbiddenLimitedStatus | None,
         name: str,
         card_text: str,
         release_date: datetime.date | None,
@@ -194,6 +216,8 @@ class NonMonsterCard(Card):
         icon: SpellTrapIcons
     ):
         super().__init__(
+            password = password,
+            forbidden_limited_status = forbidden_limited_status,
             name = name,
             card_text = card_text,
             release_date = release_date,
