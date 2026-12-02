@@ -587,6 +587,10 @@ def extract_specific_card_information(
         if cardName is not None:
             # remove the '\t' amd '\' from the retrieved name string
             cardName = reFormat.sub('', re.escape(cardName))
+            # for english version, some cards have "updated from..." tag in their name
+            # remove the tag for better identification
+            if "Updated from:" in cardName:
+                cardName = cardName.split(" (Updated from:")[0]
             break
 
     # placeholder card password, will retrive later in batch, after finish retrieving one page of card information from official database
