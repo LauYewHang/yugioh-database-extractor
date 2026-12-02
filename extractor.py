@@ -395,6 +395,8 @@ def extract_card_password(
     yugipediaFormat = re.compile(r"#|<|>|\||\[|\]|{|}")
     # format the yugipediaSearchName if it is None (the first time searching, not knowing if card name crashes with pack name)
     if (yugipediaSearchNameDict is None):
+        # yugipediaSearchNameDict, "yugipedia search name" : "real card name"
+        # so that later when the password dict is returned, they can match the password to the card
         yugipediaSearchNameDict = dict()
         for cardName in card_name_list:
             yugipediaSearchNameDict[yugipediaFormat.sub('', cardName)] = cardName
@@ -444,6 +446,7 @@ def extract_card_password(
                 if ("missing" in yugipediaRequestJSON["query"]["pages"][pageId]):
                     cardPasswordDict[yugipediaSearchNameDict[cardTitle]] = -1
                     yugipediaLog.write(f"Key error for card: {cardTitle}\t\t{yugipediaSearchNameDict[cardTitle]}\n")
+                    yugipediaLog.write(f"Key error type: 'missing'\t\t{e}\n")
                     yugipediaLog.write("########################################\n")
                     continue
                 else:
@@ -451,6 +454,19 @@ def extract_card_password(
                     yugipediaLog.write(f"Unexpected Key error for card: {cardTitle}\t\t{yugipediaSearchNameDict[cardTitle]}\t\t(cannot detect 'missing' or 'revisions')\n")
                     yugipediaLog.write("########################################\n")
                     continue
+
+            # some card has different name saved (space or letter different) from official database and yugipedia
+            # e.g. "Soldier Gaia The Fierce Knight" and "Soldier Gaia the Fierce Knight"
+            # so if the text starts with "#REDIRECT", we set the card password to -2 temporary and ask for retrack later
+            if wikiText.startswith("#REDIRECT"):
+                delCardName = yugipediaSearchNameDict[key]
+                del yugipediaSearchNameDict[key]
+                # the format is: "#REDIRECT [[Soldier Gaia the Fierce Knight]]""
+                newSearchName = wikiText.split("#REDIRECT ")[1]
+                newSearchName = newSearchName[2:-2] # remove the [[ and ]]
+                yugipediaSearchNameDict[newSearchName] = delCardName
+                cardPasswordDict[yugipediaSearchNameDict[cardTitle]] = -2
+                continue
             
             wikiTextList = wikiText.splitlines()
             # create the dictionary of "cardName" : "password"
@@ -463,16 +479,30 @@ def extract_card_password(
                 if ("| password" in text):
                     try:
                         # the text with password will have a format like: "| password              = 89631139", so we filter out with the "= "
-                        cardPasswordDict[yugipediaSearchNameDict[cardTitle]] = int(text.split("= ")[1])
+                        passwordText = text.split("= ")[1]
+                        # some card password from yugipedia has extra information that is directly behind the password text,
+                        # e.g. "39399168<!--This was found out by videogame password machines, where you put in a card number to get a card.-->"
+                        # thus, add an extra layer to try and split the text by "<!"
+                        passwordText = text.split("<!")[0]
+                        # some card that does not have a password (e.g. obelisk), has explicitly their password as "none"
+                        # usually cards that don't have a password is a prize card and cannot be used in official duel,
+                        # and thus in the yugipedia api they dont have password within their wikitext, but have limitation_text
+                        # so to account situation where playable card dont have a password, set their password as None
+                        # using "none" in instead of equality check since the text may have escape character after none
+                        if ("none" in str(passwordText).lower()):
+                            cardPassword = yugipediaSearchNameDict[cardTitle]
+                        else:
+                            cardPassword = int(passwordText)
+                        cardPasswordDict[yugipediaSearchNameDict[cardTitle]] = cardPassword
                     except ValueError as e:
                         # potential value error for some card, store to debug later
-                        cardPasswordDict[yugipediaSearchNameDict[cardTitle]] = -2
+                        cardPasswordDict[yugipediaSearchNameDict[cardTitle]] = -99
                         yugipediaLog.write(f"Yugipedia extraction with ValueError {e} for:\n{cardTitle}\n{yugipediaSearchNameDict[cardTitle]}\n")
                         yugipediaLog.write("########################################\n")
                     break
                 # if limitation_text in text, that means the card is a prize card, and have no password
                 elif ("| limitation_text" in text):
-                    cardPasswordDict[yugipediaSearchNameDict[cardTitle]] = None
+                    cardPasswordDict[yugipediaSearchNameDict[cardTitle]] = yugipediaSearchNameDict[cardTitle]
                     break
 
         # check if any card has a password of -1 (potentially the card name crashes with a card pack)
@@ -487,6 +517,8 @@ def extract_card_password(
                 # but the wiki api doesn't automatically account ' ' and '_' are interchangeable,
                 # so we add " (card)" instead of "_(card)"
                 yugipediaSearchNameDict[key + " (card)"] = delCardName
+                retrack = True
+            elif (cardPasswordDict[key] == -2):
                 retrack = True
 
         if (retrack and iteration < 1):
@@ -816,6 +848,8 @@ def extract_specific_card_information(
                         else:
                             # remove escape character
                             relatedCardList[-1] = reFormat.sub('', re.escape(relatedCardList[-1]))
+                            # remove the "(Updated from: ...) tag", if exists
+                            relatedCardList[-1] = relatedCardList[-1].split(" (Updated from:")[0]
                             break
 
                 # early break if it reaches the current_end (current maximum related card that can be retrieved)
@@ -1433,67 +1467,77 @@ def convert_int_format(
         # if we want to convert integer representation to string
         if (int_to_nonint):
             for key in CARD_CONVERTABLE_ATTRIBUTES.keys():
-                # remember forbidden limited enum has number as key, and string and value
-                if (key != "forbidden_limited_status" and type(cardDict[key]) is int):
-                    cardDict[key] = CARD_CONVERTABLE_ATTRIBUTES[key][cardDict[key]].value
-                # for release date, we are switching from epoch to date string
-                elif (key == "release_date" and type(cardDict) is str):
-                    releaseDateValueList = cardDict[key].split('-')
-                    cardDict[key] = datetime.date(int(releaseDateValueList[0]), int(releaseDateValueList[1]), int(releaseDateValueList[2]))
-                elif (key == "related_card" and type(cardDict[key]) is list):
-                    for index in range(len(cardDict[key])):
-                        cardDict[key][index] = cardPasswordDict[cardDict[key][index]]
-                elif (key == "monster_card_type" and type(cardDict[key]) is int):
-                    monsterCardTypeList = []
-                    monsterCardTypeInt = cardDict[key]
-                    for value in range(len(MONSTER_CARD_TYPES), 0, -1):
-                        if (monsterCardTypeInt - (2 ** (value - 1)) >= 0):
-                            monsterCardTypeList.append(MonsterCardTypes[MONSTER_CARD_TYPES[value - 1]].name)
-                            monsterCardTypeInt -= (2 ** (value - 1))
-                    cardDict[key] = monsterCardTypeList
-                elif (key == "link_arrow" and type(cardDict[key]) is int):
-                    linkArrowList = []
-                    linkArrowInt = cardDict[key]
-                    for value in range(len(availableLinkIndex), 0, -1):
-                        if (linkArrowInt - (2 ** (availableLinkIndex[value - 1])) >= 0):
-                            linkArrowList.append(LinkArrows[LINK_ARROW_DIRECTION[value - 1]].name)
-                            linkArrowInt -= (2 ** (availableLinkIndex[value - 1]))
-                    cardDict[key] = linkArrowList
+                try:
+                    # remember forbidden limited enum has number as key, and string and value
+                    if (key != "forbidden_limited_status" and type(cardDict[key]) is int):
+                        cardDict[key] = CARD_CONVERTABLE_ATTRIBUTES[key][cardDict[key]].value
+                    # for release date, we are switching from epoch to date string
+                    elif (key == "release_date" and type(cardDict) is str):
+                        releaseDateValueList = cardDict[key].split('-')
+                        cardDict[key] = datetime.date(int(releaseDateValueList[0]), int(releaseDateValueList[1]), int(releaseDateValueList[2]))
+                    elif (key == "related_card" and type(cardDict[key]) is list):
+                        for index in range(len(cardDict[key])):
+                            cardDict[key][index] = cardPasswordDict[cardDict[key][index]]
+                    elif (key == "monster_card_type" and type(cardDict[key]) is int):
+                        monsterCardTypeList = []
+                        monsterCardTypeInt = cardDict[key]
+                        for value in range(len(MONSTER_CARD_TYPES), 0, -1):
+                            if (monsterCardTypeInt - (2 ** (value - 1)) >= 0):
+                                monsterCardTypeList.append(MonsterCardTypes[MONSTER_CARD_TYPES[value - 1]].name)
+                                monsterCardTypeInt -= (2 ** (value - 1))
+                        cardDict[key] = monsterCardTypeList
+                    elif (key == "link_arrow" and type(cardDict[key]) is int):
+                        linkArrowList = []
+                        linkArrowInt = cardDict[key]
+                        for value in range(len(availableLinkIndex), 0, -1):
+                            if (linkArrowInt - (2 ** (availableLinkIndex[value - 1])) >= 0):
+                                linkArrowList.append(LinkArrows[LINK_ARROW_DIRECTION[value - 1]].name)
+                                linkArrowInt -= (2 ** (availableLinkIndex[value - 1]))
+                        cardDict[key] = linkArrowList
+                # some cards may dont have a certain type of attribute,
+                # e.g. a spell card dont have link arrow
+                # so, if a key error exists, just continue to the next key
+                except KeyError:
+                    continue
+
         # else, we convert from string to integer representation,
         # or we convert partial integer representation to full integer representation
         else:
             # iterate through the CARD_CONVERTABLE_ATTRIBUTES to see what are the possible convertion
             for key in CARD_CONVERTABLE_ATTRIBUTES.keys():
-                # if the type of the value is string
-                # (check type to prevent value error when converting partial integer representation JSON)
-                # except forbidden & limited status because the number is stored as the key in this enum
-                if (key != "forbidden_limited_status" and type(cardDict[key]) is str):
-                    # convert the string value to the enum value
-                    cardDict[key] = CARD_CONVERTABLE_ATTRIBUTES[key][cardDict[key]].value
-                # for forbidden & limited status, check if the string is equal to the key's value,
-                # then assign the key, as int to the attribute
-                elif (key == "forbidden_limited_status" and type(cardDict[key]) is str):
-                    for forbiddenLimitedKey in ForbiddenLimitedStatus.__members__.keys():
-                        if (cardDict[key] == ForbiddenLimitedStatus[forbiddenLimitedKey].value):
-                            cardDict = forbiddenLimitedKey
-                # for release date, change epoch value to YYYY/MM/DD string
-                elif (key == "release_date" and type(cardDict[key]) is str):
-                    cardDict[key] = str(datetime.datetime.fromtimestamp(cardDict[key]).date())
-                # for related card, change the list of string into list of password
-                elif (key == "related_card" and type(cardDict[key]) is list):
-                    for index in range(len(cardDict[key])):
-                        cardDict[key][index] = cardPasswordDict[cardDict[key][index]]
-                # for link arrow direction and monster card type, calculate the integer representation from the given list
-                elif ((key == "monster_card_type" or key == "link_arrow") and type(cardDict[key]) is list):
-                    # I am aware that I probably wrote some code that do this before on top,
-                    # but when I am writing this particular function, it is 3:08 p.m. and I have been awake since 11 p.m.
-                    # and I am hungryly waiting my chicken rice to be delivered, while staying awake with two cans of redbull
-                    # so I am just going to rewrite it myself here instead of creating a function and do good programming practice yadayada
-                    # iterate through the list to get the integer value representation
-                    integerRepresentation = 0
-                    for string in cardDict[key]:
-                        integerRepresentation += CARD_CONVERTABLE_ATTRIBUTES[key][string].value
-                    cardDict[key] = integerRepresentation
+                try:
+                    # if the type of the value is string
+                    # (check type to prevent value error when converting partial integer representation JSON)
+                    # except forbidden & limited status because the number is stored as the key in this enum
+                    if (key != "forbidden_limited_status" and type(cardDict[key]) is str):
+                        # convert the string value to the enum value
+                        cardDict[key] = CARD_CONVERTABLE_ATTRIBUTES[key][cardDict[key]].value
+                    # for forbidden & limited status, check if the string is equal to the key's value,
+                    # then assign the key, as int to the attribute
+                    elif (key == "forbidden_limited_status" and type(cardDict[key]) is str):
+                        for forbiddenLimitedKey in ForbiddenLimitedStatus.__members__.keys():
+                            if (cardDict[key] == ForbiddenLimitedStatus[forbiddenLimitedKey].value):
+                                cardDict = forbiddenLimitedKey
+                    # for release date, change epoch value to YYYY/MM/DD string
+                    elif (key == "release_date" and type(cardDict[key]) is str):
+                        cardDict[key] = str(datetime.datetime.fromtimestamp(cardDict[key]).date())
+                    # for related card, change the list of string into list of password
+                    elif (key == "related_card" and type(cardDict[key]) is list):
+                        for index in range(len(cardDict[key])):
+                            cardDict[key][index] = cardPasswordDict[cardDict[key][index]]
+                    # for link arrow direction and monster card type, calculate the integer representation from the given list
+                    elif ((key == "monster_card_type" or key == "link_arrow") and type(cardDict[key]) is list):
+                        # I am aware that I probably wrote some code that do this before on top,
+                        # but when I am writing this particular function, it is 3:08 p.m. and I have been awake since 11 p.m.
+                        # and I am hungryly waiting my chicken rice to be delivered, while staying awake with two cans of redbull
+                        # so I am just going to rewrite it myself here instead of creating a function and do good programming practice yadayada
+                        # iterate through the list to get the integer value representation
+                        integerRepresentation = 0
+                        for string in cardDict[key]:
+                            integerRepresentation += CARD_CONVERTABLE_ATTRIBUTES[key][string].value
+                        cardDict[key] = integerRepresentation
+                except KeyError:
+                    continue
         
         # write to file
         if (not os.path.exists(new_folder_path)):
@@ -1506,4 +1550,5 @@ def convert_int_format(
                 
 if __name__ == "__main__":
     retrieve_all_cards(integer_representation = True)
+    convert_int_format(new_folder_path="individual_card_int", int_to_nonint=False)
     # retrieve_images()

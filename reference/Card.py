@@ -6,7 +6,7 @@ from reference.card_reference import *
 class Card:
     def __init__(
         self,
-        password: int | None, # the unique number to identify each card
+        password: int | str, # the unique number to identify each card, if the card does not have an integer password, use their full card name instead
         forbidden_limited_status: ForbiddenLimitedStatus | None, # if none, represents card can be played at 3
         name: str,
         card_text: str,
@@ -54,7 +54,7 @@ class MonsterCard(Card):
     def __init__(
         self,
         # inherited
-        password: int | None,
+        password: int | str,
         forbidden_limited_status: ForbiddenLimitedStatus | None,
         name: str,
         card_text: str,
@@ -87,7 +87,7 @@ class NonLinkMonsterCard(MonsterCard):
     def __init__(
         self,
         # inherited
-        password: int | None,
+        password: int | str,
         forbidden_limited_status: ForbiddenLimitedStatus | None,
         name: str,
         card_text: str,
@@ -124,7 +124,7 @@ class LinkMonsterCard(MonsterCard):
     def __init__(
         self,
         # inherited
-        password: int | None,
+        password: int | str,
         forbidden_limited_status: ForbiddenLimitedStatus | None,
         name: str,
         card_text: str,
@@ -162,7 +162,7 @@ class PendulumMonsterCard(NonLinkMonsterCard):
     def __init__(
         self,
         # inherited
-        password: int | None,
+        password: int | str,
         forbidden_limited_status: ForbiddenLimitedStatus | None,
         name: str,
         card_text: str,
@@ -204,7 +204,7 @@ class NonMonsterCard(Card):
     def __init__(
         self,
         # inherited
-        password: int | None,
+        password: int | str,
         forbidden_limited_status: ForbiddenLimitedStatus | None,
         name: str,
         card_text: str,
@@ -238,7 +238,7 @@ class NonMonsterCard(Card):
 CARD_CONVERTABLE_ATTRIBUTES = {
     "forbidden_limited_status" : ForbiddenLimitedStatus, # remember forbidden and limited status has number as key and string as value
     "release_date" : "epoch", # special case, release date convert to int epoch representation, not enum
-    "related_card" : "password", # special case, list of related cards can be converted into their password representation
+    "related_card" : "password", # special case, list of related cards can be converted into their password representation (if the related card does not have a password e.g. Obelisk, then it is substitute by their real name)
     "spell_trap_type" : SpellTrapTypes,
     "icon" : SpellTrapIcons,
     "attribute" : MonsterAttributes,
