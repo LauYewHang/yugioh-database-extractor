@@ -461,8 +461,14 @@ def extract_card_password(
             # check for if password is in the text
             for text in wikiTextList:
                 if ("| password" in text):
-                    # the text with password will have a format like: "| password              = 89631139", so we filter out with the "= "
-                    cardPasswordDict[yugipediaSearchNameDict[cardTitle]] = int(text.split("= ")[1])
+                    try:
+                        # the text with password will have a format like: "| password              = 89631139", so we filter out with the "= "
+                        cardPasswordDict[yugipediaSearchNameDict[cardTitle]] = int(text.split("= ")[1])
+                    except ValueError as e:
+                        # potential value error for some card, store to debug later
+                        cardPasswordDict[yugipediaSearchNameDict[cardTitle]] = -2
+                        yugipediaLog.write(f"Yugipedia extraction with ValueError {e} for:\n{cardTitle}\n{yugipediaSearchNameDict[cardTitle]}\n")
+                        yugipediaLog.write("########################################\n")
                     break
                 # if limitation_text in text, that means the card is a prize card, and have no password
                 elif ("| limitation_text" in text):
