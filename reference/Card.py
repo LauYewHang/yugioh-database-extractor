@@ -226,3 +226,24 @@ class NonMonsterCard(Card):
         )
         self.spell_trap_type = spell_trap_type
         self.icon = icon
+
+# supporting information
+# i.e. if an attribute value can be convert from integer representation to string and vice versa
+# e.g.  "release_date" : "2007-11-23" -> 1195776000 (epoch in seconds)
+#       "attribute" : "LIGHT" -> 11
+# a dictionary, in the format of "class attribute name" : "original enum"
+# the enum's values are always unique, e.g. MONSTER_ATTRIBUTES has "DARK", "LIGHT", their values are 12, 11 respectively
+# python dict is insertion ordered, so we can reverse search the key name by value (assume that there is no duplicate)
+# reference: https://stackoverflow.com/a/39980744/21952784
+CARD_CONVERTABLE_ATTRIBUTES = {
+    "forbidden_limited_status" : ForbiddenLimitedStatus, # remember forbidden and limited status has number as key and string as value
+    "release_date" : "epoch", # special case, release date convert to int epoch representation, not enum
+    "related_card" : "password", # special case, list of related cards can be converted into their password representation
+    "spell_trap_type" : SpellTrapTypes,
+    "icon" : SpellTrapIcons,
+    "attribute" : MonsterAttributes,
+    "monster_type" : MonsterTypes,
+    "monster_card_type" : MonsterCardTypes, # special case, convert from list of string to integer representation (binary format, with the value in the enum)
+    "level_rank_type" : LevelRankTypes,
+    "link_arrow" : LinkArrows # special case, convert from list of string to integer representation, just like monster card type
+}
