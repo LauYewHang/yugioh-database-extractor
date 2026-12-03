@@ -2,6 +2,7 @@ __pycache__
 
 # unecessary log.txt that logged individual card retrieve history
 *log.txt
+!docs/log.txt
 
 # miscellaneous for commit related stuff
 # or supporting files useful in development
