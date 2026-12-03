@@ -1344,17 +1344,33 @@ def retrieve_images(
         cardFile.close()
         cardDict = json.loads(cardJSON)
 
-        ygoProDeckRequestTime = time.time()
-        ygoProDeckRequest = requests.request(
-            url = YGO_PRO_DECK_API,
-            method = "GET",
-            headers = LIBRARY_HEADERS,
-            params = {"name" : cardDict["name"]}
-        )
-        ygoProDeckFetchTime = time.time()
-        print(f"Fetched from YuGiOh database in: ({ygoProDeckFetchTime - ygoProDeckRequestTime}, {ygoProDeckRequestTime}, {ygoProDeckFetchTime})")
+        # check of the image already exists before proceed to fetch from the server
+        if (
+            full and not os.path.exists(os.path.join(save_to_folder, "full", f"{cardDict['filename']}.jpg"))
+            or
+            cropped and not os.path.exists(os.path.join(save_to_folder, "full", f"{cardDict['filename']}.jpg"))
+        ):
+            ygoProDeckRequestTime = time.time()
+            ygoProDeckRequest = requests.request(
+                url = YGO_PRO_DECK_API,
+                method = "GET",
+                headers = LIBRARY_HEADERS,
+                params = {"name" : cardDict["name"]}
+            )
+            ygoProDeckFetchTime = time.time()
+            print(f"Fetched from YuGiOh database in: ({ygoProDeckFetchTime - ygoProDeckRequestTime}, {ygoProDeckRequestTime}, {ygoProDeckFetchTime})")
 
-        requestJSON = ygoProDeckRequest.json()
+            requestJSON = ygoProDeckRequest.json()
+        # if the image already exists, then skip the fetching and go to next iteration
+        else:
+            downloadedImage += 1
+            if (full):
+                print(f"Full image already exists for: {cardDict['name']}")
+            if (cropped):
+                print(f"Cropped image already exists for: {cardDict['name']}")
+            print(f"Progress: Exists {downloadedImage} of {totalCard}\n")
+            continue
+
         # check to download full image and cropped image
         try:
             # check if the image has already exists or not,
@@ -1398,7 +1414,7 @@ def retrieve_images(
             croppedLogFile.write(f"##############################\n")
 
         downloadedImage += 1
-        print(f"Progress: downloaded {downloadedImage} of {totalCard}\n")
+        print(f"Progress: Exists {downloadedImage} of {totalCard}\n")
         # sleep to prevent reaching rate limit
         time.sleep(1 / (YGO_PRO_DECK_RATE / (imageTypeAmount + 1)))
 
@@ -1644,4 +1660,6 @@ if __name__ == "__main__":
     # retrieve_all_cards(integer_representation = True)
     # convert_int_format(folder_path="individual_card", new_folder_path="individual_card_int", int_to_nonint=False)
     # retrieve_images()
-    convert_card_name_list(folder_path = "individual_card", with_password = True)
+    # convert_card_name_list(folder_path = "individual_card", with_password = True)
+    retrieve_images(card_json_folder="card_information/individual_card/")
+    pass
