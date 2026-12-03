@@ -1253,6 +1253,11 @@ def retrieve_all_cards(
         file.close()
         retrieve_all_cards(folder_path = folder_path, from_page = currentPage, results_per_page = results_per_page, integer_representation = integer_representation)
 
+    # if integer representation is required, call the convert_int_format
+    # (since the first iteration we cannot directly replace related cards to password list)
+    if (integer_representation):
+        convert_int_format(folder_path = folder_path, new_folder_path = folder_path, int_to_nonint = False)
+
 # convert the card JSON list into a single JSON file
 def convert_single_json(folder_path: str, output_file: str = None):
     if (output_file is None):
@@ -1392,7 +1397,7 @@ def retrieve_images(
                 print(f"Downloaded full image of: {cardDict['name']}")
         except Exception as e:
             fullLogFile.write(f"##############################\n")
-            fullLogFile.write(f"Exception occured for full image of: {cardDict['name']}\t\t{e}\n")
+            fullLogFile.write(f"Exception occured for full image of: {cardDict['name']}\n{e}\n")
             fullLogFile.write(f"##############################\n")
 
         # TODO: manually process the images that cannot be retrieved from YGO Pro deck
@@ -1410,7 +1415,7 @@ def retrieve_images(
                 print(f"Downloaded cropped image of: {cardDict['name']}")
         except Exception as e:
             croppedLogFile.write(f"##############################\n")
-            croppedLogFile.write(f"Exception occured for cropped image of: {cardDict['name']}\t\t{e}\n")
+            croppedLogFile.write(f"Exception occured for cropped image of: {cardDict['name']}\n{e}\n")
             croppedLogFile.write(f"##############################\n")
 
         downloadedImage += 1
@@ -1657,9 +1662,5 @@ def convert_int_format(
         print(f"Created file: {cardDict['name']}")
                 
 if __name__ == "__main__":
-    # retrieve_all_cards(integer_representation = True)
-    # convert_int_format(folder_path="individual_card", new_folder_path="individual_card_int", int_to_nonint=False)
-    # retrieve_images()
-    # convert_card_name_list(folder_path = "individual_card", with_password = True)
-    retrieve_images(card_json_folder="card_information/individual_card/")
-    pass
+    retrieve_all_cards()
+    retrieve_images(cropped = False)
