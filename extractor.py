@@ -1,6 +1,6 @@
 import json, requests, re, html, datetime, math, os, time
 from typing import List, TypedDict
-from enum import Enum
+from enum import Enum, EnumType
 
 from reference.card_reference import *
 from reference.request_reference import *
@@ -1074,7 +1074,7 @@ def extract_specific_card_information(
     return card
 
 # parsing the card information into dict, able to output dict with integer representation or string format
-def parse_card_information(card: Card | dict, integer_representation: bool = False) -> dict:
+def parse_card_information(card: Card, integer_representation: bool = False) -> dict:
     # convert object to dictionary for parsing as JSON
     # reference: https://stackoverflow.com/a/10252138/21952784
     if (isinstance(card, Card)):
@@ -1505,17 +1505,11 @@ def convert_int_format(
         if (int_to_nonint):
             for key in CARD_CONVERTABLE_ATTRIBUTES.keys():
                 try:
-                    # remember forbidden limited enum has number as key, and string and value
-                    if (key != "forbidden_limited_status" and type(cardDict[key]) is int):
-                        cardDict[key] = CARD_CONVERTABLE_ATTRIBUTES[key][cardDict[key]].value
-                    # for release date, we are switching from epoch to date string
-                    elif (key == "release_date" and type(cardDict) is str):
-                        releaseDateValueList = cardDict[key].split('-')
-                        cardDict[key] = datetime.date(int(releaseDateValueList[0]), int(releaseDateValueList[1]), int(releaseDateValueList[2]))
-                    elif (key == "related_card" and type(cardDict[key]) is list):
-                        for index in range(len(cardDict[key])):
-                            cardDict[key][index] = cardPasswordDict[cardDict[key][index]]
-                    elif (key == "monster_card_type" and type(cardDict[key]) is int):
+                    # prioritize "monster_card_type" and "link_arrow" over the other attribute,
+                    # since they also have Enum, but to calculate the list of string, we need to find what do their number represents,
+                    # (what combination of monster card type / link arrow produce this number)
+                    # instead of directly convert value to enum key name
+                    if (key == "monster_card_type" and type(cardDict[key]) is int):
                         monsterCardTypeList = []
                         monsterCardTypeInt = cardDict[key]
                         for value in range(len(MONSTER_CARD_TYPES), 0, -1):
@@ -1531,6 +1525,26 @@ def convert_int_format(
                                 linkArrowList.append(LinkArrows[LINK_ARROW_DIRECTION[value - 1]].name)
                                 linkArrowInt -= (2 ** (availableLinkIndex[value - 1]))
                         cardDict[key] = linkArrowList
+                    # for general enum type, the key name is string and value is int,
+                    # so to convert from int to non-int, we iterate the enum keys and find the key's value that is equal to the cardDict's key value
+                    # then, we assign the key name as the cardDict key's value
+                    # add a condition to check CARD_CONVERTABLE_ATTRIBUTES[key] is Enum, since some of them are string such as "epoch" and "password", thus cannot be converted with Enum conversion
+                    elif (key != "forbidden_limited_status" and isinstance(CARD_CONVERTABLE_ATTRIBUTES[key], EnumType) and type(cardDict[key]) is int):
+                        for enumKey in CARD_CONVERTABLE_ATTRIBUTES[key].__members__.keys():
+                            if (cardDict[key] == CARD_CONVERTABLE_ATTRIBUTES[key][enumKey].value):
+                                cardDict[key] = enumKey
+                                continue
+                    # remember forbidden limited enum has number as key, and string and value
+                    elif (key == "forbidden_limited_status" and type(cardDict[key]) is int):
+                        # the forbidden_limited_status is stored as int in JSON,
+                        # but for the enum, since the number is the key, we need the number to actually be str type
+                        cardDict[key] = CARD_CONVERTABLE_ATTRIBUTES[key][str(cardDict[key])].value
+                    # for release date, we are switching from epoch to date string
+                    elif (key == "release_date" and type(cardDict[key]) is int):
+                        cardDict[key] = str(datetime.datetime.fromtimestamp(cardDict[key]).date())
+                    elif (key == "related_card" and type(cardDict[key]) is list):
+                        for index in range(len(cardDict[key])):
+                            cardDict[key][index] = cardPasswordDict[cardDict[key][index]]
                 # some cards may dont have a certain type of attribute,
                 # e.g. a spell card dont have link arrow
                 # so, if a key error exists, just continue to the next key
@@ -1543,27 +1557,10 @@ def convert_int_format(
             # iterate through the CARD_CONVERTABLE_ATTRIBUTES to see what are the possible convertion
             for key in CARD_CONVERTABLE_ATTRIBUTES.keys():
                 try:
-                    # if the type of the value is string
-                    # (check type to prevent value error when converting partial integer representation JSON)
-                    # except forbidden & limited status because the number is stored as the key in this enum
-                    if (key != "forbidden_limited_status" and type(cardDict[key]) is str):
-                        # convert the string value to the enum value
-                        cardDict[key] = CARD_CONVERTABLE_ATTRIBUTES[key][cardDict[key]].value
-                    # for forbidden & limited status, check if the string is equal to the key's value,
-                    # then assign the key, as int to the attribute
-                    elif (key == "forbidden_limited_status" and type(cardDict[key]) is str):
-                        for forbiddenLimitedKey in ForbiddenLimitedStatus.__members__.keys():
-                            if (cardDict[key] == ForbiddenLimitedStatus[forbiddenLimitedKey].value):
-                                cardDict = forbiddenLimitedKey
-                    # for release date, change epoch value to YYYY/MM/DD string
-                    elif (key == "release_date" and type(cardDict[key]) is str):
-                        cardDict[key] = str(datetime.datetime.fromtimestamp(cardDict[key]).date())
-                    # for related card, change the list of string into list of password
-                    elif (key == "related_card" and type(cardDict[key]) is list):
-                        for index in range(len(cardDict[key])):
-                            cardDict[key][index] = cardPasswordDict[cardDict[key][index]]
+                    # start with checking monster_card_type and link_arrow first, since they can be Enum too,
+                    # but their conversion is different than other enum (they find the total value of all the added enum value in the list)
                     # for link arrow direction and monster card type, calculate the integer representation from the given list
-                    elif ((key == "monster_card_type" or key == "link_arrow") and type(cardDict[key]) is list):
+                    if ((key == "monster_card_type" or key == "link_arrow") and type(cardDict[key]) is list):
                         # I am aware that I probably wrote some code that do this before on top,
                         # but when I am writing this particular function, it is 3:08 p.m. and I have been awake since 11 p.m.
                         # and I am hungryly waiting my chicken rice to be delivered, while staying awake with two cans of redbull
@@ -1573,6 +1570,29 @@ def convert_int_format(
                         for string in cardDict[key]:
                             integerRepresentation += CARD_CONVERTABLE_ATTRIBUTES[key][string].value
                         cardDict[key] = integerRepresentation
+                    # if the type of the value is string
+                    # (check type to prevent value error when converting partial integer representation JSON)
+                    # except forbidden & limited status because the number is stored as the key in this enum
+                    elif (key != "forbidden_limited_status" and isinstance(CARD_CONVERTABLE_ATTRIBUTES[key], EnumType) and type(cardDict[key]) is str):
+                        # convert the string value to the enum value
+                        cardDict[key] = CARD_CONVERTABLE_ATTRIBUTES[key][cardDict[key]].value
+                    # for forbidden & limited status, check if the string is equal to the key's value,
+                    # then assign the key, as int to the attribute
+                    elif (key == "forbidden_limited_status" and type(cardDict[key]) is str):
+                        for forbiddenLimitedKey in ForbiddenLimitedStatus.__members__.keys():
+                            if (cardDict[key] == ForbiddenLimitedStatus[forbiddenLimitedKey].value):
+                                # convert to integer since enum key is originally string
+                                cardDict[key] = int(forbiddenLimitedKey)
+                                break
+                    # for release date, change epoch value to YYYY/MM/DD string
+                    elif (key == "release_date" and type(cardDict[key]) is str):
+                        releaseDateValueList = cardDict[key].split('-')
+                        releaseDate = datetime.date(int(releaseDateValueList[0]), int(releaseDateValueList[1]), int(releaseDateValueList[2]))
+                        cardDict[key] = int(datetime.datetime.combine(releaseDate, datetime.datetime.min.time()).timestamp())
+                    # for related card, change the list of string into list of password
+                    elif (key == "related_card" and type(cardDict[key]) is list):
+                        for index in range(len(cardDict[key])):
+                            cardDict[key][index] = cardPasswordDict[cardDict[key][index]]
                 except KeyError:
                     continue
         
@@ -1584,8 +1604,9 @@ def convert_int_format(
         writeFile = open(os.path.join(new_folder_path, f"{cardDict['filename']}.json"), mode = "w", encoding = "utf-8")
         writeFile.write(jsonSrting)
         writeFile.close()
+        print(f"Created file: {cardDict['name']}")
                 
 if __name__ == "__main__":
-    retrieve_all_cards(integer_representation = True)
-    convert_int_format(new_folder_path="individual_card_int", int_to_nonint=False)
+    # retrieve_all_cards(integer_representation = True)
+    convert_int_format(folder_path="individual_card", new_folder_path="individual_card_int", int_to_nonint=False)
     # retrieve_images()
