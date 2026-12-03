@@ -1271,6 +1271,40 @@ def convert_single_json(folder_path: str, output_file: str = None):
     newFile.write(newJSONstring)
     newFile.close()
 
+# get the list of "card name" : "password" from the list of JSON files
+def convert_card_name_list(folder_path: str, output_file: str = None, with_password: bool = False):
+    jsonFiles = os.listdir(folder_path)
+
+    if (with_password):
+        cardDict = {}
+        if (output_file is None):
+            output_file = "card_names_password.json"
+    else:
+        cardList = []
+        if (output_file is None):
+            output_file = "card_names.json"
+
+    for fileName in jsonFiles:
+        jsonFile = open(os.path.join(folder_path, fileName), mode = "r", encoding = "utf-8")
+        jsonString = json.loads(jsonFile.read())
+        jsonFile.close()
+
+        if (with_password):
+            cardDict[jsonString["name"]] = jsonString["password"]
+        else:
+            cardList.append(jsonString["name"])
+
+    if (with_password):
+        outputJSONString = json.dumps(cardDict, indent = 4)
+    else:
+        outputJSONString = json.dumps(cardList, indent = 4)
+
+    # write the card dict or list to the output file
+    file = open(output_file, mode = "w", encoding = "utf-8")
+    file.write(outputJSONString)
+    file.close()
+    print(f"Created file: {output_file}")
+
 # TODO: make the retrieve image doesn't require preexisting individual card JSON files
 # retrieve images
 def retrieve_images(
@@ -1608,5 +1642,6 @@ def convert_int_format(
                 
 if __name__ == "__main__":
     # retrieve_all_cards(integer_representation = True)
-    convert_int_format(folder_path="individual_card", new_folder_path="individual_card_int", int_to_nonint=False)
+    # convert_int_format(folder_path="individual_card", new_folder_path="individual_card_int", int_to_nonint=False)
     # retrieve_images()
+    convert_card_name_list(folder_path = "individual_card", with_password = True)
