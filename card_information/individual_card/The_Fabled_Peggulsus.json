@@ -1,12 +1,14 @@
 {
+    "password": 90616316,
+    "forbidden_limited_status": null,
     "name": "The Fabled Peggulsus",
     "filename": "The_Fabled_Peggulsus",
     "card_text": "When this card is discarded to the GY: You can Special Summon it in face-down Defense Position. When this card is flipped face-up: You can reveal 1 \"Fabled\" monster in your hand; send 1 \"Fabled\" monster from your Deck to the GY.",
     "release_date": "2011-01-28",
     "available_set": [
-        "DUEL TERMINAL 4",
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
         "HIDDEN ARSENAL CHAPTER 1",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Fabled Andwraith",

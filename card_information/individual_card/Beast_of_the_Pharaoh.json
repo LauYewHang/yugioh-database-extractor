@@ -1,12 +1,14 @@
 {
+    "password": 83903521,
+    "forbidden_limited_status": null,
     "name": "Beast of the Pharaoh",
     "filename": "Beast_of_the_Pharaoh",
     "card_text": "If this card is sent to the GY for a Synchro Summon: You can target 1 Level 4 or lower Zombie monster in your GY; Special Summon that target.",
     "release_date": "2008-09-02",
     "available_set": [
         "THE DUELIST GENESIS",
-        "OTS TOURNAMENT PACK 3",
-        "STRUCTURE DECK: ZOMBIE HORDE"
+        "STRUCTURE DECK: ZOMBIE HORDE",
+        "OTS TOURNAMENT PACK 3"
     ],
     "related_card": [],
     "attribute": "EARTH",

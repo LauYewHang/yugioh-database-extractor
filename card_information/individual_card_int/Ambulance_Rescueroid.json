@@ -1,0 +1,34 @@
+{
+    "password": 98927491,
+    "forbidden_limited_status": null,
+    "name": "Ambulance Rescueroid",
+    "filename": "Ambulance_Rescueroid",
+    "card_text": "\"Rescueroid\" + \"Ambulanceroid\"\nThis monster cannot be Special Summoned except by Fusion Summon. Once per turn, when a monster on your side of the field is destroyed by battle and sent to the Graveyard, you can Special Summon that monster in Defense Position.",
+    "release_date": 1155657600,
+    "available_set": [
+        "SPEED DUEL GX: MIDTERM PARADOX",
+        "POWER OF THE DUELIST"
+    ],
+    "related_card": [
+        36378213,
+        73333463,
+        54702678,
+        9069157,
+        70628672,
+        984114,
+        44139064,
+        71340250,
+        24311595,
+        98049038,
+        17745969,
+        97705809,
+        50684552
+    ],
+    "attribute": 14,
+    "attack": 2300,
+    "defense": 1800,
+    "monster_type": 7,
+    "monster_card_type": 10,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

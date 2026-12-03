@@ -1,18 +1,20 @@
 {
+    "password": 23434538,
+    "forbidden_limited_status": "Forbidden",
     "name": "Maxx \"C\"",
     "filename": "Maxx__C_",
     "card_text": "(Quick Effect): You can send this card from your hand to the GY; this turn, each time your opponent Special Summons a monster(s), immediately draw 1 card. You can only use this effect of \"Maxx \"C\"\" once per turn.",
     "release_date": "2011-02-08",
     "available_set": [
+        "QUARTER CENTURY STAMPEDE",
+        "STORM OF RAGNAROK",
+        "SPEED DUEL: BATTLE CITY FINALS",
         "LEGENDARY COLLECTION 5D's MEGA PACK",
         "COLLECTIBLE TIN 2012 WAVE 2",
-        "MACHINE REACTOR STRUCTURE DECK",
-        "PREMIUM GOLD: INFINITE GOLD",
-        "SPEED DUEL: BATTLE CITY FINALS",
         "ASTRAL PACK FOUR",
-        "STORM OF RAGNAROK",
+        "MACHINE REACTOR STRUCTURE DECK",
         "RARITY COLLECTION 5",
-        "QUARTER CENTURY STAMPEDE"
+        "PREMIUM GOLD: INFINITE GOLD"
     ],
     "related_card": [],
     "attribute": "EARTH",

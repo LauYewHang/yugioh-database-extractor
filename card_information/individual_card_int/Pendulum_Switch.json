@@ -1,0 +1,20 @@
+{
+    "password": 42378577,
+    "forbidden_limited_status": null,
+    "name": "Pendulum Switch",
+    "filename": "Pendulum_Switch",
+    "card_text": "You can target 1 card in your Pendulum Zone; Special Summon it. You can target 1 Pendulum Monster in your Monster Zone; place that Pendulum Monster in your Pendulum Zone. You can only use 1 \"Pendulum Switch\" effect per turn, and only once that turn.",
+    "release_date": 1493395200,
+    "available_set": [
+        "LEGENDARY DRAGON DECKS",
+        "TACTICAL MASTERS",
+        "MAXIMUM CRISIS Sneak Peek",
+        "MAXIMUM CRISIS"
+    ],
+    "related_card": [
+        37469904,
+        66150724
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

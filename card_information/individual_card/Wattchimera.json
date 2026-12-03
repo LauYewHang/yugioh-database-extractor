@@ -1,11 +1,13 @@
 {
+    "password": 2772236,
+    "forbidden_limited_status": null,
     "name": "Wattchimera",
     "filename": "Wattchimera",
     "card_text": "1 \"Watt\" Tuner + 1+ non-Tuner Thunder monsters\nThis card can attack directly. If this card inflicts battle damage to your opponent by a direct attack: Place 1 random card from your opponent's hand on top of their Deck.",
     "release_date": "2010-08-17",
     "available_set": [
-        "OTS TOURNAMENT PACK 23",
-        "DUELIST REVOLUTION"
+        "DUELIST REVOLUTION",
+        "OTS TOURNAMENT PACK 23"
     ],
     "related_card": [
         "Wattaildragon",
@@ -25,7 +27,7 @@
         "Wattjustment",
         "Wattkeeper",
         "Wattkey",
-        "Wattkid (Updated from: Oscillo Hero #2)",
+        "Wattkid",
         "Wattkinetic Puppeteer",
         "Wattkingdom",
         "Wattkiwi",

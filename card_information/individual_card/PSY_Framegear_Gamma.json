@@ -1,13 +1,15 @@
 {
+    "password": 38814750,
+    "forbidden_limited_status": "Limited",
     "name": "PSY-Framegear Gamma",
     "filename": "PSY_Framegear_Gamma",
     "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned by card effect. Once per Chain, when your opponent activates a monster effect while you control no monsters (Quick Effect): You can Special Summon both this card from your hand and 1 \"PSY-Frame Driver\" from your hand, Deck, or GY, and if you do, negate that activation, and if you do that, destroy that monster. During the End Phase, banish the face-up monsters Special Summoned by this effect.",
     "release_date": "2015-10-02",
     "available_set": [
-        "TOON CHAOS",
-        "MAXIMUM GOLD: EL DORADO",
-        "RARITY COLLECTION 5",
         "HIGH-SPEED RIDERS",
+        "MAXIMUM GOLD: EL DORADO",
+        "TOON CHAOS",
+        "RARITY COLLECTION 5",
         "EXTREME FORCE SPECIAL EDITION"
     ],
     "related_card": [

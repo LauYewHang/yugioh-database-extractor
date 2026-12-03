@@ -1,14 +1,16 @@
 {
+    "password": 99267150,
+    "forbidden_limited_status": null,
     "name": "Five-Headed Dragon",
     "filename": "Five_Headed_Dragon",
     "card_text": "5 Dragon monsters\nMust be Fusion Summoned. Cannot be destroyed by battle with a DARK, EARTH, WATER, FIRE, or WIND monster.",
     "release_date": "2006-10-25",
     "available_set": [
-        "STRUCTURE DECK DINOSAUR'S RAGE SPECIAL EDITION",
         "BATTLES OF LEGEND: HERO'S REVENGE",
         "MILLENNIUM PACK",
-        "PREMIUM GOLD: RETURN OF THE BLING",
         "LEGENDARY COLLECTION 3 YUGI'S WORLD",
+        "PREMIUM GOLD: RETURN OF THE BLING",
+        "STRUCTURE DECK DINOSAUR'S RAGE SPECIAL EDITION",
         "GOLD SERIES 4 PYRAMIDS EDITION"
     ],
     "related_card": [],

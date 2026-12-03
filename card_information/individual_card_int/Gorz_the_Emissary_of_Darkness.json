@@ -1,0 +1,29 @@
+{
+    "password": 44330098,
+    "forbidden_limited_status": null,
+    "name": "Gorz the Emissary of Darkness",
+    "filename": "Gorz_the_Emissary_of_Darkness",
+    "card_text": "When you take damage from a card in your opponent's possession: You can Special Summon this card from your hand. You must control no cards to activate and to resolve this effect. When this card is Special Summoned by its effect: Activate the appropriate effect, based on the type of damage;\n\u25cfBattle damage: Special Summon 1 \"Emissary of Darkness Token\" (Fairy/LIGHT/Level 7/ATK ?/DEF ?). Its ATK/DEF are each equal to the amount of battle damage you took.\n\u25cfEffect damage: Inflict damage to your opponent equal to the damage you took.",
+    "release_date": 1227196800,
+    "available_set": [
+        "BATTLE PACK EPIC DAWN",
+        "DUELIST LEAGUE 13",
+        "PREMIUM GOLD: RETURN OF THE BLING",
+        "Yu-Gi-Oh! R volume 3 Promotional Card",
+        "DARK LEGENDS",
+        "RETRO PACK 2",
+        "QUARTER CENTURY BONANZA",
+        "GOLD SERIES HAUNTED MINE",
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
+        "OTS TOURNAMENT PACK 19"
+    ],
+    "related_card": [],
+    "attribute": 12,
+    "attack": 2700,
+    "defense": 2500,
+    "monster_type": 3,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 7
+}

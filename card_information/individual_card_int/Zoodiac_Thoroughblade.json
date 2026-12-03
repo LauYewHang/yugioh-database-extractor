@@ -1,0 +1,36 @@
+{
+    "password": 77150143,
+    "forbidden_limited_status": null,
+    "name": "Zoodiac Thoroughblade",
+    "filename": "Zoodiac_Thoroughblade",
+    "card_text": "If this card is Normal or Special Summoned: You can discard 1 \"Zoodiac\" card, and if you do, draw 1 card. An Xyz Monster whose original Type is Beast-Warrior and has this card as Xyz Material gains this effect.\n\u25cfIf this card attacks a Defense Position monster, inflict piercing battle damage to your opponent.",
+    "release_date": 1486656000,
+    "available_set": [
+        "2017 MEGA-TINS MEGA PACK",
+        "RAGING TEMPEST"
+    ],
+    "related_card": [
+        675319,
+        46060017,
+        74393852,
+        85115440,
+        4367330,
+        41375811,
+        73881652,
+        48905153,
+        98918572,
+        14970113,
+        20155904,
+        4145852,
+        78872731,
+        11510448,
+        31755044
+    ],
+    "attribute": 15,
+    "attack": 1600,
+    "defense": 0,
+    "monster_type": 12,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

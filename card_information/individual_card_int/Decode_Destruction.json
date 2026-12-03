@@ -1,0 +1,17 @@
+{
+    "password": 33062423,
+    "forbidden_limited_status": null,
+    "name": "Decode Destruction",
+    "filename": "Decode_Destruction",
+    "card_text": "Target 1 \"Decode Talker\" you control; apply the following effects this turn, depending on the number of monsters it currently points to.\n\u25cf1+: That monster gains 500 ATK for each monster it currently points to.\n\u25cf2+: Monsters destroyed by battle with that monster are banished after damage calculation.\n\u25cf3: After damage calculation, if that monster destroys your opponent's monster by battle: Destroy all cards your opponent controls.\nYou can only activate 1 \"Decode Destruction\" per turn.",
+    "release_date": 1554220800,
+    "available_set": [
+        "DUEL POWER"
+    ],
+    "related_card": [
+        1861629,
+        30822527
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

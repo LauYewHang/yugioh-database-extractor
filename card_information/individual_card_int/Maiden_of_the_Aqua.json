@@ -1,0 +1,38 @@
+{
+    "password": 17214465,
+    "forbidden_limited_status": null,
+    "name": "Maiden of the Aqua",
+    "filename": "Maiden_of_the_Aqua",
+    "card_text": "While there is no face-up Field Spell, the field is treated as \"Umi\".",
+    "release_date": 1058457600,
+    "available_set": [
+        "DARK BEGINNING 2",
+        "SPEED DUEL: STREETS OF BATTLE CITY",
+        "PHARAONIC GUARDIAN"
+    ],
+    "related_card": [
+        295517,
+        1280391,
+        41570943,
+        22819092,
+        43889633,
+        95602345,
+        34103656,
+        64603351,
+        78579058,
+        26534688,
+        37092104,
+        2819435,
+        58203736,
+        63481713,
+        22702055,
+        90098000
+    ],
+    "attribute": 13,
+    "attack": 700,
+    "defense": 2000,
+    "monster_type": 14,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

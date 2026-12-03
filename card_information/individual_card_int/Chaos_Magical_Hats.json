@@ -1,0 +1,26 @@
+{
+    "password": 2372506,
+    "forbidden_limited_status": null,
+    "name": "Chaos Magical Hats",
+    "filename": "Chaos_Magical_Hats",
+    "card_text": "When your opponent activates a monster effect, or a Normal Spell/Trap Card: Choose 3 Spells/Traps with different names from your Deck and 1 monster in your Main Monster Zone that mentions \"Light and Darkness Ritual\". Special Summon the Spells/Traps as Normal Monsters (Spellcaster/DARK/Level 8/ATK 0/DEF 0) in face-down Defense Position (their names become \"Chaos Magical Hats\" even while face-down), Set the chosen monster if it is face-up, and shuffle them on the field. Then your opponent's activated effect becomes \"Destroy 1 monster your opponent controls in face-down Defense Position\".",
+    "release_date": 1783008000,
+    "available_set": [
+        "CHAOS ORIGINS"
+    ],
+    "related_card": [
+        98684220,
+        70405001,
+        97818130,
+        50073633,
+        75983808,
+        97462632,
+        33599853,
+        44001993,
+        24749710,
+        24088928,
+        77456448
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

@@ -1,0 +1,29 @@
+{
+    "password": 79447365,
+    "forbidden_limited_status": null,
+    "name": "Toon Mask",
+    "filename": "Toon_Mask",
+    "card_text": "If you control \"Toon World\": Target 1 face-up monster your opponent controls; Special Summon 1 Toon monster from your hand or Deck, whose Level is less than or equal to the Level/Rank of that monster, ignoring its Summoning conditions.",
+    "release_date": 1437062400,
+    "available_set": [
+        "DRAGONS OF LEGEND: THE COMPLETE SERIES",
+        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM",
+        "DRAGONS OF LEGEND 2"
+    ],
+    "related_card": [
+        72921536,
+        71808988,
+        34314989,
+        8915275,
+        45536531,
+        34298391,
+        7293697,
+        91500017,
+        21296502,
+        43175858,
+        89997728,
+        15259703
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

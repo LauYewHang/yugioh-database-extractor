@@ -1,12 +1,14 @@
 {
+    "password": 43331750,
+    "forbidden_limited_status": null,
     "name": "Fusion Duplication",
     "filename": "Fusion_Duplication",
     "card_text": "Target 1 \"Fusion\" or \"Polymerization\" Normal or Quick-Play Spell in either GY; banish that Spell, then apply that Spell's effect when that card is activated. You can only activate 1 \"Fusion Duplication\" per turn.",
     "release_date": "2023-05-05",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
         "CYBERSTORM ACCESS",
-        "THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)"
+        "THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [
         "A.I. Love Fusion",

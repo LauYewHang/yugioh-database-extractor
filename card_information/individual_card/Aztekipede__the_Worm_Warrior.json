@@ -1,11 +1,13 @@
 {
+    "password": 75081613,
+    "forbidden_limited_status": null,
     "name": "Aztekipede, the Worm Warrior",
     "filename": "Aztekipede__the_Worm_Warrior",
     "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned by banishing 1 Insect-Type monster from your Graveyard, and cannot be Special Summoned by other ways. If this card inflicts battle damage to your opponent: Send the top card of their Deck to the Graveyard.",
     "release_date": "2008-02-13",
     "available_set": [
-        "BATTLE PACK 3 MONSTER LEAGUE",
-        "PHANTOM DARKNESS"
+        "PHANTOM DARKNESS",
+        "BATTLE PACK 3 MONSTER LEAGUE"
     ],
     "related_card": [
         "Worm Call",

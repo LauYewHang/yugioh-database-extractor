@@ -1,12 +1,14 @@
 {
+    "password": 45801022,
+    "forbidden_limited_status": null,
     "name": "Wattlemur",
     "filename": "Wattlemur",
     "card_text": "If this card in its owner's possession is destroyed by your opponent's card (either by battle or by card effect): Your opponent cannot conduct their Battle Phase during their next turn.",
     "release_date": "2010-08-17",
     "available_set": [
-        "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS",
         "DUELIST REVOLUTION",
-        "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2"
+        "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2",
+        "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS"
     ],
     "related_card": [
         "Wattcancel",

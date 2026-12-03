@@ -1,12 +1,14 @@
 {
+    "password": 97439806,
+    "forbidden_limited_status": null,
     "name": "Fabled Kushano",
     "filename": "Fabled_Kushano",
     "card_text": "If this card is in your GY: You can discard 1 \"Fabled\" monster to the GY, except \"Fabled Kushano\"; add this card to your hand.",
     "release_date": "2010-05-25",
     "available_set": [
-        "HIDDEN ARSENAL 2",
+        "DUEL TERMINAL 2",
         "HIDDEN ARSENAL CHAPTER 1",
-        "DUEL TERMINAL 2"
+        "HIDDEN ARSENAL 2"
     ],
     "related_card": [
         "Fabled Andwraith",

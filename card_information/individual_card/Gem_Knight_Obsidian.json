@@ -1,12 +1,14 @@
 {
+    "password": 19163116,
+    "forbidden_limited_status": null,
     "name": "Gem-Knight Obsidian",
     "filename": "Gem_Knight_Obsidian",
     "card_text": "If this card is sent from the hand to your Graveyard: You can target 1 Level 4 or lower Normal Monster in your Graveyard; Special Summon that target.",
     "release_date": "2012-05-25",
     "available_set": [
-        "ASTRAL PACK EIGHT",
         "DUEL TERMINAL 6B",
-        "HIDDEN ARSENAL 6 OMEGA XYZ"
+        "HIDDEN ARSENAL 6 OMEGA XYZ",
+        "ASTRAL PACK EIGHT"
     ],
     "related_card": [
         "Absorb Fusion",

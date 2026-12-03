@@ -1,11 +1,13 @@
 {
+    "password": 37354507,
+    "forbidden_limited_status": null,
     "name": "Ninja Grandmaster Saizo",
     "filename": "Ninja_Grandmaster_Saizo",
     "card_text": "2 \"Ninja\" monsters\nDuring your Main Phase: You can Set 1 \"Ninjitsu Art\" Spell/Trap directly from your Deck. You can only use this effect of \"Ninja Grandmaster Saizo\" once per turn. While this card points to a monster(s), this card cannot be targeted for an attack, also your opponent cannot target it with card effects.",
     "release_date": "2018-08-17",
     "available_set": [
-        "SHADOWS IN VALHALLA",
-        "OTS TOURNAMENT PACK 20"
+        "OTS TOURNAMENT PACK 20",
+        "SHADOWS IN VALHALLA"
     ],
     "related_card": [
         "Air Armor Ninja",

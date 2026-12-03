@@ -1,0 +1,29 @@
+{
+    "password": 54171327,
+    "forbidden_limited_status": null,
+    "name": "Angelechy Disturbance",
+    "filename": "Angelechy_Disturbance",
+    "card_text": "Give control of 1 \"Angelechy\" monster you control to your opponent (until the End Phase), then if your opponent controls a face-up card(s) in its adjacent Monster Zones and/or Spell & Trap Zones, their effects are negated. You can banish this card from your GY; add 1 \"Angelechy\" Spell/Trap from your Deck to your hand, except \"Angelechy Disturbance\". You can only use each effect of \"Angelechy Disturbance\" once per turn.",
+    "release_date": 1783008000,
+    "available_set": [
+        "MAGNIFICENT MAESTROS",
+        "CHAOS ORIGINS"
+    ],
+    "related_card": [
+        28904860,
+        59062857,
+        50284408,
+        55393975,
+        12845564,
+        81797573,
+        80565021,
+        86457955,
+        17782288,
+        86673403,
+        42410161,
+        13068112,
+        48340269
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

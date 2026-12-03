@@ -1,0 +1,35 @@
+{
+    "password": 35998832,
+    "forbidden_limited_status": null,
+    "name": "Zohah, the Ogdoadic Boundless",
+    "filename": "Zohah__the_Ogdoadic_Boundless",
+    "card_text": "If this card is sent from the field to the GY, or Special Summoned from the GY: You can activate this effect; your opponent draws 1 card, and if they do, you add 1 \"Ogdoadic\" monster from your Deck to your hand, except \"Zohah, the Ogdoadic Boundless\", then, each player sends 1 card from their hand to the GY. If this card is in your GY: You can send 1 card from your hand to the GY; add this card to your hand. You can only use each effect of \"Zohah, the Ogdoadic Boundless\" once per turn.",
+    "release_date": 1620316800,
+    "available_set": [
+        "ANCIENT\u3000GUARDIANS"
+    ],
+    "related_card": [
+        98787535,
+        61160289,
+        34172284,
+        9400127,
+        62383431,
+        62405028,
+        46518210,
+        36010310,
+        97565997,
+        23837054,
+        78789356,
+        96433300,
+        60448701,
+        96203584,
+        24050692
+    ],
+    "attribute": 12,
+    "attack": 1500,
+    "defense": 1700,
+    "monster_type": 20,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

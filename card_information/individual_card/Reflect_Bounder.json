@@ -1,17 +1,19 @@
 {
+    "password": 2851070,
+    "forbidden_limited_status": null,
     "name": "Reflect Bounder",
     "filename": "Reflect_Bounder",
     "card_text": "Before damage calculation, if this card is being attacked by an opponent's monster, and was in Attack Position at the start of the Damage Step: Inflict damage to your opponent equal to the attacking monster's ATK. If you do, after damage calculation: Destroy this card.",
     "release_date": "2003-12-01",
     "available_set": [
+        "DARK CRISIS",
+        "TURBO PACK BOOSTER TWO",
+        "CYBER DRAGON REVOLUTION STRUCTURE DECK",
         "DARK REVELATION Volume 1",
         "DARK CRISIS (LC01 25th Anniversary Edition)",
-        "CYBER DRAGON REVOLUTION STRUCTURE DECK",
         "DARK CRISIS (Reprint)",
-        "CHAMPION PACK GAME ONE",
         "SPEED DUEL: STREETS OF BATTLE CITY",
-        "TURBO PACK BOOSTER TWO",
-        "DARK CRISIS"
+        "CHAMPION PACK GAME ONE"
     ],
     "related_card": [],
     "attribute": "LIGHT",

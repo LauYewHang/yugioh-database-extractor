@@ -1,0 +1,41 @@
+{
+    "password": 49655592,
+    "forbidden_limited_status": null,
+    "name": "F.A. Whip Crosser",
+    "filename": "F_A__Whip_Crosser",
+    "card_text": "Gains ATK equal to its Level x 300. Your opponent must pay 300 LP to activate the effect of a monster whose original Level/Rank is lower than this card's Level. Each time a \"F.A.\" Spell/Trap Card or effect is activated: You can increase this card's Level by 1. If this card is Level 7 or higher, your opponent cannot discard or send cards from their hand to the GY to activate a card effect.",
+    "release_date": 1508428800,
+    "available_set": [
+        "2018 MEGA-TINS MEGA PACK",
+        "CIRCUIT BREAK"
+    ],
+    "related_card": [
+        39271553,
+        39838559,
+        1061200,
+        6764709,
+        33158448,
+        5641251,
+        66322203,
+        93449450,
+        75676192,
+        2144946,
+        32036866,
+        38532954,
+        37414347,
+        67045745,
+        38459905,
+        75059201,
+        69553552,
+        12931061,
+        49936169,
+        48636108
+    ],
+    "attribute": 16,
+    "attack": 0,
+    "defense": 1000,
+    "monster_type": 7,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

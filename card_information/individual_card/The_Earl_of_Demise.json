@@ -1,12 +1,14 @@
 {
+    "password": 66989694,
+    "forbidden_limited_status": null,
     "name": "The Earl of Demise",
     "filename": "The_Earl_of_Demise",
     "card_text": "This gentlemanly creature is extremely wicked, feared by man and fiend alike.",
     "release_date": "2003-03-01",
     "available_set": [
+        "LABYRINTH OF NIGHTMARE",
         "SPEED DUEL STARTER DECKS: TWISTED NIGHTMARES",
-        "DARK BEGINNING 1",
-        "LABYRINTH OF NIGHTMARE"
+        "DARK BEGINNING 1"
     ],
     "related_card": [],
     "attribute": "DARK",

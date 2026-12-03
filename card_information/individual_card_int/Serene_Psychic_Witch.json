@@ -1,0 +1,21 @@
+{
+    "password": 98358303,
+    "forbidden_limited_status": null,
+    "name": "Serene Psychic Witch",
+    "filename": "Serene_Psychic_Witch",
+    "card_text": "When this card on the field is destroyed and sent to the Graveyard: You can banish 1 Psychic-Type monster with 2000 or less ATK from your Deck. During the next Standby Phase, if this card stays in the Graveyard: Special Summon the monster banished by this card's effect.",
+    "release_date": 1304956800,
+    "available_set": [
+        "HIGH-SPEED RIDERS",
+        "EXTREME VICTORY",
+        "ASTRAL PACK THREE"
+    ],
+    "related_card": [],
+    "attribute": 15,
+    "attack": 1400,
+    "defense": 1200,
+    "monster_type": 21,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

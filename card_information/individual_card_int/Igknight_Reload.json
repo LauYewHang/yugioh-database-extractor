@@ -1,0 +1,32 @@
+{
+    "password": 76751255,
+    "forbidden_limited_status": null,
+    "name": "Igknight Reload",
+    "filename": "Igknight_Reload",
+    "card_text": "Reveal any number of Pendulum Monsters from your hand and shuffle them into the Deck, then draw cards equal to the number of cards you shuffled into the Deck +1. For the rest of this turn after this card resolves, you cannot draw cards by card effects. You can only activate 1 \"Igknight Reload\" per turn.",
+    "release_date": 1446739200,
+    "available_set": [
+        "DIMENSION OF CHAOS",
+        "2016 MEGA-TINS MEGA PACK",
+        "OTS TOURNAMENT PACK 3",
+        "ANCIENT\u3000GUARDIANS"
+    ],
+    "related_card": [
+        65872270,
+        67273917,
+        59785059,
+        61639289,
+        96802306,
+        23296404,
+        50407691,
+        24019092,
+        24131534,
+        97024987,
+        93662626,
+        38848158,
+        56347375,
+        79555535
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

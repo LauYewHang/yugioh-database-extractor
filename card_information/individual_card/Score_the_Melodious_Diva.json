@@ -1,12 +1,14 @@
 {
+    "password": 41767843,
+    "forbidden_limited_status": null,
     "name": "Score the Melodious Diva",
     "filename": "Score_the_Melodious_Diva",
     "card_text": "During damage calculation (in either player's turn), if a \"Melodious\" monster you control battles an opponent's monster: You can send this card from your hand to the Graveyard; change that opponent's monster's ATK and DEF to 0, until the end of this turn.",
     "release_date": "2016-01-15",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
         "STAR PACK BATTLE ROYAL",
-        "BREAKERS OF SHADOW"
+        "BREAKERS OF SHADOW",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "1st Movement Solo",

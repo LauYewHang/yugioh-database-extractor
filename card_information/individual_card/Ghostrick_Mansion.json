@@ -1,11 +1,13 @@
 {
+    "password": 99795159,
+    "forbidden_limited_status": null,
     "name": "Ghostrick Mansion",
     "filename": "Ghostrick_Mansion",
     "card_text": "Monsters cannot attack face-down Defense Position monsters, but can attack directly if all monsters their opponent controls are face-down Defense Position. All effect damage, and battle damage inflicted by monsters other than \"Ghostrick\" monsters, is halved.",
     "release_date": "2013-11-08",
     "available_set": [
-        "2014 MEGA-TINS MEGA PACK",
-        "SHADOW SPECTERS"
+        "SHADOW SPECTERS",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Ghostrick Alucard",

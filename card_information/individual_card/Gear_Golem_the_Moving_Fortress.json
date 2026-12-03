@@ -1,13 +1,15 @@
 {
+    "password": 30190809,
+    "forbidden_limited_status": null,
     "name": "Gear Golem the Moving Fortress",
     "filename": "Gear_Golem_the_Moving_Fortress",
     "card_text": "Once per turn, during your Main Phase 1: You can pay 800 LP; this card can attack your opponent directly this turn.",
     "release_date": "2004-06-01",
     "available_set": [
+        "ANCIENT SANCTUARY",
         "DARK REVELATION Volume 2",
-        "STRUCTURE DECK MACHINE RE-VOLT",
         "SPEED DUEL: STREETS OF BATTLE CITY",
-        "ANCIENT SANCTUARY"
+        "STRUCTURE DECK MACHINE RE-VOLT"
     ],
     "related_card": [],
     "attribute": "EARTH",

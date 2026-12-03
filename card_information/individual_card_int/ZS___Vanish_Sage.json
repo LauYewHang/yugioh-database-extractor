@@ -1,0 +1,41 @@
+{
+    "password": 51865604,
+    "forbidden_limited_status": null,
+    "name": "ZS - Vanish Sage",
+    "filename": "ZS___Vanish_Sage",
+    "card_text": "If you control a \"Utopia\" monster: You can draw 1 card. If a monster(s) you control is banished during the Battle Phase (except during the Damage Step): You can banish this card from the field, then target 1 of those banished monsters; Special Summon that target, and if you do, banish 1 monster your opponent controls that has 3000 or less ATK. You can only use 1 \"ZS - Vanish Sage\" effect per turn, and only once that turn.",
+    "release_date": 1400169600,
+    "available_set": [
+        "PRIMAL ORIGIN"
+    ],
+    "related_card": [
+        12908094,
+        84013237,
+        21521304,
+        62517849,
+        93777634,
+        84124261,
+        76504386,
+        23187256,
+        95134948,
+        56840427,
+        66970002,
+        87911394,
+        86532744,
+        56832966,
+        36224040,
+        75402014,
+        68679595,
+        95664204,
+        62623659,
+        4017398,
+        31123642
+    ],
+    "attribute": 11,
+    "attack": 500,
+    "defense": 100,
+    "monster_type": 15,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 1
+}

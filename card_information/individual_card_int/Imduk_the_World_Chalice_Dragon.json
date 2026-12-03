@@ -1,0 +1,35 @@
+{
+    "password": 31226177,
+    "forbidden_limited_status": null,
+    "name": "Imduk the World Chalice Dragon",
+    "filename": "Imduk_the_World_Chalice_Dragon",
+    "card_text": "1 Normal Monster, except a Token\nDuring your Main Phase, you can Normal Summon 1 \"World Chalice\" monster in addition to your Normal Summon/Set. (You can only gain this effect once per turn.) At the start of the Damage Step, if this card battles an opponent's monster this card points to: You can destroy that opponent's monster. If this card is sent from the field to the GY: You can Special Summon 1 \"World Chalice\" monster from your hand.",
+    "release_date": 1501776000,
+    "available_set": [
+        "CODE OF THE DUELIST",
+        "2018 MEGA-TINS MEGA PACK",
+        "BATTLES OF LEGEND: RELENTLESS REVENGE"
+    ],
+    "related_card": [
+        4709881,
+        58400390,
+        22916281,
+        95511642,
+        94677445,
+        77610772,
+        21893603,
+        30194529,
+        84899094,
+        95793022,
+        57288708,
+        61654098,
+        97648103
+    ],
+    "attribute": 16,
+    "attack": 800,
+    "defense": null,
+    "monster_type": 1,
+    "monster_card_type": 8194,
+    "link_rating": 1,
+    "link_arrow": 256
+}

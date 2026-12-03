@@ -1,13 +1,15 @@
 {
+    "password": 12298909,
+    "forbidden_limited_status": null,
     "name": "Prime Material Dragon",
     "filename": "Prime_Material_Dragon",
     "card_text": "Any effect that would inflict damage to a player increases their LP by the same amount, instead. When a card or effect is activated that would destroy a monster(s) on the field (Quick Effect): You can send 1 card from your hand to the GY; negate the activation, and if you do, destroy it.",
     "release_date": "2008-02-13",
     "available_set": [
-        "DRAGONS COLLIDE STRUCTURE DECK",
-        "PREMIUM GOLD",
         "SPEED DUEL: BATTLE CITY FINALS",
         "PHANTOM DARKNESS",
+        "PREMIUM GOLD",
+        "DRAGONS COLLIDE STRUCTURE DECK",
         "GOLD SERIES 2009"
     ],
     "related_card": [],

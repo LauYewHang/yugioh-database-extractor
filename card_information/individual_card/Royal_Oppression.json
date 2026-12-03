@@ -1,15 +1,17 @@
 {
+    "password": 93016201,
+    "forbidden_limited_status": "Forbidden",
     "name": "Royal Oppression",
     "filename": "Royal_Oppression",
     "card_text": "Either player can pay 800 Life Points to negate the Special Summon of a monster(s), and/or an effect that Special Summons a monster(s), and destroy those cards.",
     "release_date": "2003-06-06",
     "available_set": [
+        "QUARTER CENTURY STAMPEDE",
+        "GOLD SERIES 4 PYRAMIDS EDITION",
+        "DARK BEGINNING 2",
         "LEGACY OF DARKNESS",
         "CHAMPION PACK GAME EIGHT",
-        "DARK BEGINNING 2",
-        "DUEL TERMINAL 4",
-        "GOLD SERIES 4 PYRAMIDS EDITION",
-        "QUARTER CENTURY STAMPEDE"
+        "DUEL TERMINAL 4"
     ],
     "related_card": [],
     "spell_trap_type": "Trap",

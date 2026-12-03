@@ -1,20 +1,22 @@
 {
+    "password": 25652259,
+    "forbidden_limited_status": null,
     "name": "Queen's Knight",
     "filename": "Queen_s_Knight",
     "card_text": "This knight catches her opponents off guard, dominating them with swift yet graceful attacks.",
     "release_date": "2005-11-05",
     "available_set": [
-        "SPEED DUEL: ARENA OF LOST SOULS",
-        "KING'S COURT",
         "YUGI'S LEGENDARY DECKS",
         "ELEMENTAL ENERGY",
         "SPEED DUEL: BATTLE CITY FINALS",
-        "DUELIST PACK - BATTLE CITY -",
-        "SPEED DUEL TOURNAMENT PACK 3",
-        "STRUCTURE DECK : YUGI MUTO",
         "DARK REVELATION Volume 4",
         "2-PLAYER STARTER SET",
         "DUELIST PACK - YUGI -",
+        "KING'S COURT",
+        "SPEED DUEL TOURNAMENT PACK 3",
+        "DUELIST PACK - BATTLE CITY -",
+        "SPEED DUEL: ARENA OF LOST SOULS",
+        "STRUCTURE DECK : YUGI MUTO",
         "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
     ],
     "related_card": [

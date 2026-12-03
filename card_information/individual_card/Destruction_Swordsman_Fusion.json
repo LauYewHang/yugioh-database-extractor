@@ -1,13 +1,15 @@
 {
+    "password": 41940225,
+    "forbidden_limited_status": null,
     "name": "Destruction Swordsman Fusion",
     "filename": "Destruction_Swordsman_Fusion",
     "card_text": "Fusion Summon 1 Fusion Monster that mentions \"Buster Blader\" as material from your Extra Deck, using monsters from your hand or either field as Fusion Material. If this card is in your GY: You can send 1 card from your hand to the GY; add this card to your hand. You can only use each effect of \"Destruction Swordsman Fusion\" once per turn.",
     "release_date": "2016-01-15",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "SPEED DUEL: STREETS OF BATTLE CITY",
         "Speed Duel: Battle City Box",
-        "BREAKERS OF SHADOW"
+        "BREAKERS OF SHADOW",
+        "SPEED DUEL: STREETS OF BATTLE CITY",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Alba-Lenatus the Abyss Dragon",

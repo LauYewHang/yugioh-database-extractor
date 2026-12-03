@@ -1,0 +1,16 @@
+{
+    "password": 57585212,
+    "forbidden_limited_status": 1,
+    "name": "Self-Destruct Button",
+    "filename": "Self_Destruct_Button",
+    "card_text": "You can only activate this card while your Life Points are lower than your opponent's Life Points and the difference is 7000 points or more. Both players' Life Points become 0.",
+    "release_date": 1078070400,
+    "available_set": [
+        "INVASION OF CHAOS (LC01 25th Anniversary Edition)",
+        "INVASION OF CHAOS",
+        "DARK REVELATION Volume 2"
+    ],
+    "related_card": [],
+    "spell_trap_type": 2,
+    "icon": 20
+}

@@ -1,11 +1,13 @@
 {
+    "password": 53782828,
+    "forbidden_limited_status": null,
     "name": "S-Force Retroactive",
     "filename": "S_Force_Retroactive",
     "card_text": "If a monster you control would be used as Link Material for an \"S-Force\" monster, this card in your hand can also be used as material. During the Main Phase (Quick Effect): You can return this card to the hand, and if you do, Special Summon 1 Level 2 or higher \"S-Force\" monster from your hand. If an \"S-Force\" monster you control would banish a card(s) from your hand to activate its effect, you can banish this card from your GY instead. You can only use each effect of \"S-Force Retroactive\" once per turn.",
     "release_date": "2022-02-11",
     "available_set": [
-        "BATTLE OF CHAOS",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "BATTLE OF CHAOS"
     ],
     "related_card": [
         "S-Force Bridgehead",

@@ -1,16 +1,18 @@
 {
+    "password": 25259669,
+    "forbidden_limited_status": null,
     "name": "Goblindbergh",
     "filename": "Goblindbergh",
     "card_text": "When this card is Normal Summoned: You can Special Summon 1 Level 4 or lower monster from your hand, also, after that, change this card to Defense Position.",
     "release_date": "2011-08-16",
     "available_set": [
-        "STARTER DECK XYZ SYMPHONY",
+        "BATTLE PACK EPIC DAWN",
         "GENERATION FORCE",
+        "STARTER DECK XYZ SYMPHONY",
+        "STRUCTURE DECK: POWERCODE LINK",
         "SUPER STARTER V FOR VICTORY",
         "MASTER OF PENDULUM STRUCTURE DECK",
-        "STRUCTURE DECK: POWERCODE LINK",
-        "STAR PACK 2013",
-        "BATTLE PACK EPIC DAWN"
+        "STAR PACK 2013"
     ],
     "related_card": [
         "Goblin Biker Big Gabonga",

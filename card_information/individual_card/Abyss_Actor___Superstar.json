@@ -1,11 +1,13 @@
 {
+    "password": 25629622,
+    "forbidden_limited_status": null,
     "name": "Abyss Actor - Superstar",
     "filename": "Abyss_Actor___Superstar",
     "card_text": "When Normal or Special Summoned, your opponent's Spell/Trap Cards and effects cannot be activated. Once per turn: You can Set 1 \"Abyss Script\" Spell directly from your Deck, but it is sent to the GY during the End Phase.",
     "release_date": "2016-11-18",
     "available_set": [
-        "DESTINY SOLDIERS",
-        "LEGENDARY DUELISTS: WHITE DRAGON ABYSS"
+        "LEGENDARY DUELISTS: WHITE DRAGON ABYSS",
+        "DESTINY SOLDIERS"
     ],
     "related_card": [
         "Abyss Actor - Comic Relief",

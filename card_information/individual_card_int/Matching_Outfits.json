@@ -1,0 +1,14 @@
+{
+    "password": 94446564,
+    "forbidden_limited_status": null,
+    "name": "Matching Outfits",
+    "filename": "Matching_Outfits",
+    "card_text": "Both players reveal the top card of their Deck, and if they are the same type of card (Monster, Spell, or Trap), both players add them to their hands. Otherwise, banish them.",
+    "release_date": 1580400000,
+    "available_set": [
+        "IGNITION ASSAULT"
+    ],
+    "related_card": [],
+    "spell_trap_type": 2,
+    "icon": 20
+}

@@ -1,0 +1,23 @@
+{
+    "password": 64271667,
+    "forbidden_limited_status": null,
+    "name": "Meteor Dragon",
+    "filename": "Meteor_Dragon",
+    "card_text": "This dragon appeared from the sky and crashed to the earth.",
+    "release_date": 1167062400,
+    "available_set": [
+        "SPEED DUEL STARTER DECK: DUELISTS OF TOMORROW",
+        "PREMIUM COLLECTION TIN",
+        "Promotional Cards 2"
+    ],
+    "related_card": [
+        90660762
+    ],
+    "attribute": 15,
+    "attack": 1800,
+    "defense": 2000,
+    "monster_type": 1,
+    "monster_card_type": 1,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

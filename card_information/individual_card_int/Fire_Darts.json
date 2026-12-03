@@ -1,0 +1,15 @@
+{
+    "password": 43061293,
+    "forbidden_limited_status": null,
+    "name": "Fire Darts",
+    "filename": "Fire_Darts",
+    "card_text": "You can only activate this card when you have no cards in your hand. Roll a six-sided die 3 times, and inflict damage to your opponent's Life Points equal to the total result of the die rolls x 100 points.",
+    "release_date": 1123257600,
+    "available_set": [
+        "CYBERNETIC REVOLUTION",
+        "DARK REVELATION Volume 4"
+    ],
+    "related_card": [],
+    "spell_trap_type": 2,
+    "icon": 20
+}

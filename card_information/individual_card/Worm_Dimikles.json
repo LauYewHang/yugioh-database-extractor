@@ -1,11 +1,13 @@
 {
+    "password": 88438982,
+    "forbidden_limited_status": null,
     "name": "Worm Dimikles",
     "filename": "Worm_Dimikles",
     "card_text": "FLIP: This card gains 300 ATK and DEF.",
     "release_date": "2009-11-10",
     "available_set": [
-        "DUEL TERMINAL 1",
-        "HIDDEN ARSENAL"
+        "HIDDEN ARSENAL",
+        "DUEL TERMINAL 1"
     ],
     "related_card": [
         "Worm Call",

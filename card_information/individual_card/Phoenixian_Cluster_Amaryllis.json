@@ -1,11 +1,13 @@
 {
+    "password": 23558733,
+    "forbidden_limited_status": "Forbidden",
     "name": "Phoenixian Cluster Amaryllis",
     "filename": "Phoenixian_Cluster_Amaryllis",
     "card_text": "This card cannot be Special Summoned except with its own effect or with \"Phoenixian Seed\". If this card attacks, it is destroyed after damage calculation. If this card you control is destroyed and sent to the GY, inflict 800 damage to your opponent. During your End Phase, you can remove from play 1 Plant monster from your GY to Special Summon this card from your GY in Defense Position.",
     "release_date": "2009-05-12",
     "available_set": [
-        "RAGING BATTLE",
-        "QUARTER CENTURY STAMPEDE"
+        "QUARTER CENTURY STAMPEDE",
+        "RAGING BATTLE"
     ],
     "related_card": [
         "Phoenixian Seed"

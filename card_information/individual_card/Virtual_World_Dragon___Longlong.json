@@ -1,11 +1,13 @@
 {
+    "password": 61641818,
+    "forbidden_limited_status": null,
     "name": "Virtual World Dragon - Longlong",
     "filename": "Virtual_World_Dragon___Longlong",
     "card_text": "2+ Level 3 monsters with the same Type and Attribute\nYour opponent cannot target this card with card effects while it has Xyz Material. When your opponent activates the effect of a monster with an Attribute that is not on their field, while they control a face-up monster (Quick Effect): You can detach 2 materials from this card; negate the activation. You can only use this effect of \"Virtual World Dragon - Longlong\" once per turn.",
     "release_date": "2020-11-06",
     "available_set": [
-        "PHANTOM RAGE",
-        "2021 TIN OF ANCIENT BATTLES"
+        "2021 TIN OF ANCIENT BATTLES",
+        "PHANTOM RAGE"
     ],
     "related_card": [
         "Virtual World City - Kauwloon",

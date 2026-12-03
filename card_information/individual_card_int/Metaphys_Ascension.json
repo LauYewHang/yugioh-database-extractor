@@ -1,0 +1,26 @@
+{
+    "password": 54199839,
+    "forbidden_limited_status": null,
+    "name": "Metaphys Ascension",
+    "filename": "Metaphys_Ascension",
+    "card_text": "Discard 1 \"Metaphys\" card; draw 1 card, then you can banish 1 \"Metaphys\" monster from your Deck. If this card is banished: You can add 1 \"Metaphys\" card from your Deck to your hand, except \"Metaphys Ascension\". You can only use 1 \"Metaphys Ascension\" effect per turn, and only once that turn.",
+    "release_date": 1532620800,
+    "available_set": [
+        "CYBERNETIC HORIZON"
+    ],
+    "related_card": [
+        66719533,
+        89189982,
+        45960523,
+        12196873,
+        52714670,
+        45148985,
+        20720928,
+        36898537,
+        72355272,
+        19476824,
+        18743376
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

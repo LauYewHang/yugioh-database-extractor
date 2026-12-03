@@ -1,0 +1,43 @@
+{
+    "password": 75347539,
+    "forbidden_limited_status": null,
+    "name": "Valkyrion the Magna Warrior",
+    "filename": "Valkyrion_the_Magna_Warrior",
+    "card_text": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by Tributing 1 \"Alpha The Magnet Warrior\", \"Beta The Magnet Warrior\", and \"Gamma The Magnet Warrior\" from your hand and/or field. You can Tribute this card, then target 1 \"Alpha The Magnet Warrior\", \"Beta The Magnet Warrior\", and \"Gamma The Magnet Warrior\" in your GY; Special Summon them.",
+    "release_date": 1050336000,
+    "available_set": [
+        "Yu-Gi-Oh! Worldwide Edition - Stairway to the Destined Duel - Bundles",
+        "YUGI'S LEGENDARY DECKS",
+        "Speed Duel: Battle City Box",
+        "RETRO PACK 2",
+        "STRUCTURE DECK : YUGI MUTO",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
+    ],
+    "related_card": [
+        42023223,
+        99785935,
+        42901635,
+        79418928,
+        39256679,
+        44839512,
+        47247792,
+        12262393,
+        52566270,
+        15502037,
+        11549357,
+        4628897,
+        65514302,
+        77133792,
+        54734082,
+        87814728,
+        51826619,
+        4740489
+    ],
+    "attribute": 15,
+    "attack": 3500,
+    "defense": 3850,
+    "monster_type": 6,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

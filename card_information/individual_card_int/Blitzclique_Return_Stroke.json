@@ -1,0 +1,25 @@
+{
+    "password": 23526128,
+    "forbidden_limited_status": null,
+    "name": "Blitzclique Return Stroke",
+    "filename": "Blitzclique_Return_Stroke",
+    "card_text": "\"Blitzclique\" monsters you control cannot be destroyed by your opponent's card effects. You can only use each of the following effects of \"Blitzclique Return Stroke\" once per turn. When your opponent activates a Spell Card or effect: You can return 1 \"Blitzclique\" monster you control to the hand; negate that effect, and if you do, destroy that card. You can banish this card from your GY, then target 1 \"Blitzclique\" monster in your field or GY; return it to the hand.",
+    "release_date": 1783008000,
+    "available_set": [
+        "CHAOS ORIGINS"
+    ],
+    "related_card": [
+        64049762,
+        433377,
+        59921227,
+        30945251,
+        58916810,
+        11895663,
+        84401954,
+        37654623,
+        22912101,
+        85523502
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

@@ -1,17 +1,19 @@
 {
+    "password": 34267821,
+    "forbidden_limited_status": null,
     "name": "Artifact Lancea",
     "filename": "Artifact_Lancea",
     "card_text": "You can Set this card from your hand to your Spell & Trap Zone as a Spell. During your opponent's turn, if this Set card in the Spell & Trap Zone is destroyed and sent to your GY: Special Summon it. During your opponent's turn (Quick Effect): You can Tribute this card from your hand or face-up field; neither player can banish cards for the rest of this turn.",
     "release_date": "2014-08-15",
     "available_set": [
-        "DUELIST ALLIANCE",
         "BATTLES OF LEGEND: HERO'S REVENGE",
+        "OTS TOURNAMENT PACK 4",
         "2015 MEGA-TINS MEGA PACK",
-        "Gold Series: Maximum Gold",
-        "25TH ANNIVERSARY RARITY COLLECTION",
-        "BATTLES OF LEGEND: MONSTER MAYHEM",
         "Duel Devastator",
-        "OTS TOURNAMENT PACK 4"
+        "25TH ANNIVERSARY RARITY COLLECTION",
+        "DUELIST ALLIANCE",
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "Gold Series: Maximum Gold"
     ],
     "related_card": [
         "Artifact Achilleshield",

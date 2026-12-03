@@ -1,11 +1,13 @@
 {
+    "password": 12143771,
+    "forbidden_limited_status": null,
     "name": "People Running About",
     "filename": "People_Running_About",
     "card_text": "Although they always suffer in silence, they swear an oath to inevitably revolt.",
     "release_date": "2003-10-10",
     "available_set": [
-        "DARK REVELATION Volume 1",
-        "MAGICIAN'S FORCE"
+        "MAGICIAN'S FORCE",
+        "DARK REVELATION Volume 1"
     ],
     "related_card": [
         "Huge Revolution"

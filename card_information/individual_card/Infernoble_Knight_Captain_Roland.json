@@ -1,11 +1,13 @@
 {
+    "password": 40251688,
+    "forbidden_limited_status": null,
     "name": "Infernoble Knight Captain Roland",
     "filename": "Infernoble_Knight_Captain_Roland",
     "card_text": "1 Tuner + 1+ non-Tuner monsters\nIf this card is Synchro Summoned: You can activate this effect; during the End Phase of this turn, send 1 Equip Spell from your Deck to the GY, then add 1 Warrior monster from your Deck to your hand. During the Main Phase, if this card is in your GY (Quick Effect): You can target 1 Warrior monster you control; equip this card to that monster you control as an Equip Spell that gives it 500 ATK. You can only use each effect of \"Infernoble Knight Captain Roland\" once per turn.",
     "release_date": "2020-08-07",
     "available_set": [
-        "2021 TIN OF ANCIENT BATTLES",
         "RISE OF THE DUELIST",
+        "2021 TIN OF ANCIENT BATTLES",
         "OTS TOURNAMENT PACK 15"
     ],
     "related_card": [

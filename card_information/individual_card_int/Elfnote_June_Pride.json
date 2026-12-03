@@ -1,0 +1,35 @@
+{
+    "password": 5559570,
+    "forbidden_limited_status": null,
+    "name": "Elfnote June Pride",
+    "filename": "Elfnote_June_Pride",
+    "card_text": "1 Tuner + 1 non-Tuner Spellcaster monster\nWhile this card is in the center Main Monster Zone, neither player can declare attacks, except with monsters in their center Main Monster Zones. During the Main Phase, if this card is in the center Main Monster Zone (Quick Effect): You can return this card to the Extra Deck, and if you do, Special Summon up to 1 \"Elfnote\" monster each from your hand, Deck, and GY. You can only use this effect of \"Elfnote June Pride\" once per turn.",
+    "release_date": 1783008000,
+    "available_set": [
+        "CHAOS ORIGINS"
+    ],
+    "related_card": [
+        37279096,
+        85976588,
+        13597785,
+        12375297,
+        56651978,
+        42302563,
+        59581480,
+        90880453,
+        50590801,
+        58809685,
+        24092792,
+        64491754,
+        10266279,
+        5914858,
+        36709484
+    ],
+    "attribute": 11,
+    "attack": 3100,
+    "defense": 1800,
+    "monster_type": 18,
+    "monster_card_type": 18,
+    "level_rank_type": 1,
+    "level_rank_rating": 10
+}

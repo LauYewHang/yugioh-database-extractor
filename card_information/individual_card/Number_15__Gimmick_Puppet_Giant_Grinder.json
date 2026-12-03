@@ -1,11 +1,13 @@
 {
+    "password": 88120966,
+    "forbidden_limited_status": null,
     "name": "Number 15: Gimmick Puppet Giant Grinder",
     "filename": "Number_15__Gimmick_Puppet_Giant_Grinder",
     "card_text": "2 Level 8 monsters\nUp to twice per turn, during your Main Phase 1: You can detach 1 material from this card, then target 1 Special Summoned monster your opponent controls; destroy it, then if it was an Xyz Monster, inflict damage to your opponent equal to its original ATK.",
     "release_date": "2013-07-12",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
         "NUMBER HUNTERS",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
         "Gold Series: Maximum Gold"
     ],
     "related_card": [

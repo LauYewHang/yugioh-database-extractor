@@ -1,0 +1,40 @@
+{
+    "password": 13935001,
+    "forbidden_limited_status": null,
+    "name": "Lunalight Serenade Dance",
+    "filename": "Lunalight_Serenade_Dance",
+    "card_text": "When a Fusion Monster(s) is Fusion Summoned to your field (except during the Damage Step): You can target 1 of those monsters; apply these effects in sequence.\n\u25cfSpecial Summon 1 \"Lunalight Token\" (Beast-Warrior/DARK/Level 4/ATK 2000/DEF 2000) to your opponent's field.\n\u25cfThat target gains 500 ATK for each monster your opponent controls (even if this card leaves the field).\nDuring your Main Phase: You can banish this card from your GY; send 1 card from your hand to the GY, and if you do, Special Summon 1 \"Lunalight\" monster from your Deck. You can only use this effect of \"Lunalight Serenade Dance\" once per turn.",
+    "release_date": 1547136000,
+    "available_set": [
+        "LEGENDARY ARC-V DECKS",
+        "LEGENDARY DUELISTS: SEASON 2",
+        "LEGENDARY DUELISTS: SISTERS OF THE ROSE"
+    ],
+    "related_card": [
+        48444114,
+        11317977,
+        11439455,
+        51777272,
+        94919024,
+        14152693,
+        87931906,
+        8379983,
+        35618217,
+        24550676,
+        54701958,
+        2344618,
+        97165977,
+        81196066,
+        48427163,
+        11193246,
+        88753594,
+        11876803,
+        35763582,
+        83190280,
+        84812868,
+        47705572,
+        50546208
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

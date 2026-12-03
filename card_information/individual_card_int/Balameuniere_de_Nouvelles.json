@@ -1,0 +1,37 @@
+{
+    "password": 52495649,
+    "forbidden_limited_status": null,
+    "name": "Balameuniere de Nouvelles",
+    "filename": "Balameuniere_de_Nouvelles",
+    "card_text": "You can Ritual Summon this card with a \"Recipe\" card. If this card is Special Summoned: You can add 1 \"Nouvelles\" or \"Recipe\" card from your Deck to your hand. You can target 1 Attack Position monster your opponent controls; Tribute it, and if you do, Special Summon 1 Level 6 \"Nouvelles\" Ritual Monster from your hand or Deck. This is a Quick Effect if this card was Special Summoned by the effect of a \"Nouvelles\" monster. You can only use each effect of \"Balameuniere de Nouvelles\" once per turn.",
+    "release_date": 1685635200,
+    "available_set": [
+        "WILD SURVIVORS"
+    ],
+    "related_card": [
+        28306253,
+        88890658,
+        26223582,
+        29251488,
+        87955518,
+        14283055,
+        53618197,
+        15001940,
+        80811661,
+        61944066,
+        15388353,
+        89016236,
+        46485778,
+        40551410,
+        87778106,
+        14166715,
+        41773061
+    ],
+    "attribute": 12,
+    "attack": 2000,
+    "defense": 1850,
+    "monster_type": 12,
+    "monster_card_type": 6,
+    "level_rank_type": 1,
+    "level_rank_rating": 5
+}

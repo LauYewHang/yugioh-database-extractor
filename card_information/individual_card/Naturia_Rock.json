@@ -1,12 +1,14 @@
 {
+    "password": 54161401,
+    "forbidden_limited_status": null,
     "name": "Naturia Rock",
     "filename": "Naturia_Rock",
     "card_text": "Once per Chain, when a Trap Card is activated (Quick Effect): You can send the top card of your Deck to the GY; Special Summon this card from your hand.",
     "release_date": "2010-05-25",
     "available_set": [
-        "HIDDEN ARSENAL 2",
+        "DUEL TERMINAL 2",
         "HIDDEN ARSENAL CHAPTER 1",
-        "DUEL TERMINAL 2"
+        "HIDDEN ARSENAL 2"
     ],
     "related_card": [
         "Barkion's Bark",

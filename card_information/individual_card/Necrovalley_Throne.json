@@ -1,11 +1,13 @@
 {
+    "password": 37561138,
+    "forbidden_limited_status": null,
     "name": "Necrovalley Throne",
     "filename": "Necrovalley_Throne",
     "card_text": "Activate 1 of these effects.\n\u25cfAdd 1 \"Gravekeeper's\" monster from your Deck to your hand.\n\u25cfImmediately after this effect resolves, Normal Summon 1 \"Gravekeeper's\" monster.\nYou can only activate 1 \"Necrovalley Throne\" per turn.",
     "release_date": "2018-10-19",
     "available_set": [
-        "SOUL FUSION",
-        "Gold Series: Maximum Gold"
+        "Gold Series: Maximum Gold",
+        "SOUL FUSION"
     ],
     "related_card": [
         "Gravekeeper's Ambusher",

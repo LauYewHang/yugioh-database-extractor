@@ -1,0 +1,24 @@
+{
+    "password": 45871897,
+    "forbidden_limited_status": null,
+    "name": "Lost Guardian",
+    "filename": "Lost_Guardian",
+    "card_text": "The original DEF of this card equals the number of your banished Rock-Type monsters x 700.",
+    "release_date": 1117555200,
+    "available_set": [
+        "DARK REVELATION Volume 3",
+        "TURBO PACK BOOSTER EIGHT",
+        "THE LOST MILLENNIUM"
+    ],
+    "related_card": [
+        85489096,
+        11496832
+    ],
+    "attribute": 15,
+    "attack": 100,
+    "defense": "?",
+    "monster_type": 6,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

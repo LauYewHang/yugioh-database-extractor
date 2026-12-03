@@ -1,12 +1,14 @@
 {
+    "password": 73779005,
+    "forbidden_limited_status": null,
     "name": "Dragoons of Draconia",
     "filename": "Dragoons_of_Draconia",
     "card_text": "Armed with muskets and iron spears, these mounted land troops of the Draconia Empire are feared by the Reptier Kingdom and other bordering nations.",
     "release_date": "2015-01-10",
     "available_set": [
-        "SECRETS OF ETERNITY Sneak Peek",
+        "DEMO DECK 2016 (UK)",
         "SECRETS OF ETERNITY",
-        "DEMO DECK 2016 (UK)"
+        "SECRETS OF ETERNITY Sneak Peek"
     ],
     "related_card": [],
     "attribute": "FIRE",

@@ -1,11 +1,13 @@
 {
+    "password": 9275482,
+    "forbidden_limited_status": null,
     "name": "UFOLight",
     "filename": "UFOLight",
     "card_text": "Your opponent cannot target this card on the field with card effects, except during the Battle Phase. If this card battles a monster, neither can be destroyed by that battle. During the End Phase: You can draw 1 card, then you must banish any number of cards from your hand (min. 1), and if you do, this card gains 500 ATK for each. You can only use this effect of \"UFOLight\" once per turn.",
     "release_date": "2023-10-20",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "AGE OF OVERLORD"
+        "AGE OF OVERLORD",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [],
     "attribute": "FIRE",

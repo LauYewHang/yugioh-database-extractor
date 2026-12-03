@@ -1,0 +1,37 @@
+{
+    "password": 40680521,
+    "forbidden_limited_status": null,
+    "name": "Mamonaka the Vaylantz United",
+    "filename": "Mamonaka_the_Vaylantz_United",
+    "card_text": "3 \"Vaylantz\" monsters\nDuring the Main Phase (Quick Effect): You can target 1 Effect Monster in your opponent's Main Monster Zone; place that opponent's monster face-up as a Continuous Spell in their Spell & Trap Zone in its same column. (If the zone is occupied, destroy the occupying card, and if it is a Monster Card, your opponent loses LP equal to its ATK). You can only use this effect of \"Mamonaka the Vaylantz United\" once per turn. If this Special Summoned card you control is destroyed by your opponent's card effect: You can place this card in your Pendulum Zone.",
+    "release_date": 1661443200,
+    "available_set": [
+        "TACTICAL MASTERS"
+    ],
+    "related_card": [
+        50687050,
+        88919365,
+        41525660,
+        15130912,
+        49131917,
+        14418464,
+        13291886,
+        76075139,
+        87897777,
+        41802073,
+        60095092,
+        13179234,
+        84281045,
+        75952542,
+        49568943
+    ],
+    "attribute": 13,
+    "attack": 2800,
+    "defense": 2800,
+    "monster_type": 18,
+    "monster_card_type": 4106,
+    "level_rank_type": 1,
+    "level_rank_rating": 10,
+    "pendulum_effect": "You can activate 1 of these effects;\n\u25cfSpecial Summon this card to your Main Monster Zone in its same column.\n\u25cfMove 1 monster in your Main Monster Zone to an adjacent (horizontal) Monster Zone.\nYou can only use this effect of \"Mamonaka the Vaylantz United\" once per turn.",
+    "pendulum_scale": 10
+}

@@ -1,11 +1,13 @@
 {
+    "password": 20773176,
+    "forbidden_limited_status": null,
     "name": "Zefraxa, Flame Beast of the Nekroz",
     "filename": "Zefraxa__Flame_Beast_of_the_Nekroz",
     "card_text": "While this card is in your hand or Graveyard, if a face-up \"Nekroz\" or \"Zefra\" card(s), except \"Zefraxa, Flame Beast of the Nekroz\", is destroyed by battle or card effect while in your Monster Zone or Pendulum Zone: You can Special Summon this card. You can only use this effect of \"Zefraxa, Flame Beast of the Nekroz\" once per turn.",
     "release_date": "2015-05-15",
     "available_set": [
-        "CROSSED SOULS ADVANCE EDITION",
-        "CROSSED SOULS"
+        "CROSSED SOULS",
+        "CROSSED SOULS ADVANCE EDITION"
     ],
     "related_card": [
         "Ariel, Priestess of the Nekroz",

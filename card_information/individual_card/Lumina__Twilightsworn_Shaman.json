@@ -1,13 +1,15 @@
 {
+    "password": 56166150,
+    "forbidden_limited_status": null,
     "name": "Lumina, Twilightsworn Shaman",
     "filename": "Lumina__Twilightsworn_Shaman",
     "card_text": "Once per turn: You can banish 1 \"Lightsworn\" monster from your hand or GY, then target 1 of your banished \"Lightsworn\" monsters, except \"Lumina, Twilightsworn Shaman\"; Special Summon it. Once per turn, if your other \"Lightsworn\" monster's effect is activated: Send the top 3 cards of your Deck to the GY.",
     "release_date": "2017-08-04",
     "available_set": [
-        "2018 MEGA-TINS MEGA PACK",
-        "CODE OF THE DUELIST",
         "MAZE OF THE MASTER",
-        "The Lost Art Promotion 7"
+        "The Lost Art Promotion 7",
+        "CODE OF THE DUELIST",
+        "2018 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Aurkus, Lightsworn Druid",

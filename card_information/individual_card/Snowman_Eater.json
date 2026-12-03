@@ -1,14 +1,16 @@
 {
+    "password": 91133740,
+    "forbidden_limited_status": null,
     "name": "Snowman Eater",
     "filename": "Snowman_Eater",
     "card_text": "If this card is flipped face-up: Target 1 face-up monster on the field; destroy that target.",
     "release_date": "2009-05-12",
     "available_set": [
-        "REALM OF THE SEA EMPEROR STRUCTURE DECK",
+        "BATTLE PACK EPIC DAWN",
         "TURBO PACK BOOSTER FIVE",
-        "RAGING BATTLE",
+        "REALM OF THE SEA EMPEROR STRUCTURE DECK",
         "YU-GI-OH! ADVENT CALENDAR 2018",
-        "BATTLE PACK EPIC DAWN"
+        "RAGING BATTLE"
     ],
     "related_card": [],
     "attribute": "WATER",

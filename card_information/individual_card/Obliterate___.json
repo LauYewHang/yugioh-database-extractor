@@ -1,11 +1,13 @@
 {
+    "password": 64043465,
+    "forbidden_limited_status": null,
     "name": "Obliterate!!!",
     "filename": "Obliterate___",
     "card_text": "You can target 1 monster on the field; send 1 \"Forbidden One\" monster or \"Exodia\" card from your hand or Deck to the GY, and if you do, return that target to the hand. If this card is sent from the Spell & Trap Zone to the GY: You can target 1 \"Forbidden One\" monster or \"Exodia\" card in your GY; add it to your hand. You can only use 1 \"Obliterate!!!\" effect per turn, and only once that turn.",
     "release_date": "2016-10-07",
     "available_set": [
-        "LEGENDARY DECKS II",
-        "2025 MEGA-PACK TIN"
+        "2025 MEGA-PACK TIN",
+        "LEGENDARY DECKS II"
     ],
     "related_card": [
         "Contract with Exodia",

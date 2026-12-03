@@ -1,11 +1,13 @@
 {
+    "password": 44901281,
+    "forbidden_limited_status": null,
     "name": "Saber Hole",
     "filename": "Saber_Hole",
     "card_text": "When a monster(s) would be Summoned, while you control an \"X-Saber\" monster: Negate the Summon, and if you do, destroy that monster(s).",
     "release_date": "2010-02-16",
     "available_set": [
-        "LEGENDARY MODERN DECKS 2026",
-        "ABSOLUTE POWERFORCE"
+        "ABSOLUTE POWERFORCE",
+        "LEGENDARY MODERN DECKS 2026"
     ],
     "related_card": [
         "Commander Gottoms, Swordmaster",

@@ -1,13 +1,15 @@
 {
+    "password": 99523325,
+    "forbidden_limited_status": null,
     "name": "Gravekeeper's Stele",
     "filename": "Gravekeeper_s_Stele",
     "card_text": "Target 2 \"Gravekeeper's\" monsters in your GY; add those targets to your hand. This effect cannot be negated by the effect of \"Necrovalley\".",
     "release_date": "2010-02-16",
     "available_set": [
-        "ABSOLUTE POWERFORCE",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "SPEED DUEL STARTER DECK: DESTINY MASTERS",
-        "SPEED DUEL TOURNAMENT PACK 01"
+        "SPEED DUEL TOURNAMENT PACK 01",
+        "ABSOLUTE POWERFORCE",
+        "SPEED DUEL STARTER DECK: DESTINY MASTERS"
     ],
     "related_card": [
         "Charm of Shabti",

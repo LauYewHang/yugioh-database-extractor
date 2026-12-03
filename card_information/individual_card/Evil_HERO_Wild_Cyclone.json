@@ -1,13 +1,15 @@
 {
+    "password": 13293158,
+    "forbidden_limited_status": null,
     "name": "Evil HERO Wild Cyclone",
     "filename": "Evil_HERO_Wild_Cyclone",
     "card_text": "\"Elemental HERO Avian\" + \"Elemental HERO Wildheart\"\nMust be Special Summoned with \"Dark Fusion\". If this card attacks, your opponent cannot activate any Spell/Trap Cards until the end of the Damage Step. If this card inflicts battle damage to your opponent: Destroy all Set Spells/Traps your opponent controls.",
     "release_date": "2008-01-26",
     "available_set": [
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "SPEED DUEL GX: DUELISTS OF SHADOWS",
         "LEGENDARY DUELISTS: SEASON 3",
-        "DUELIST PACK - JADEN YUKI 3 -",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK"
+        "DUELIST PACK - JADEN YUKI 3 -"
     ],
     "related_card": [
         "Apparition",

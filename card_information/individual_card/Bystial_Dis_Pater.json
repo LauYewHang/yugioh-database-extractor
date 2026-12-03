@@ -1,12 +1,14 @@
 {
+    "password": 27572350,
+    "forbidden_limited_status": null,
     "name": "Bystial Dis Pater",
     "filename": "Bystial_Dis_Pater",
     "card_text": "1 Tuner + 1+ non-Tuner Dragon monsters\nYou can target 1 banished LIGHT or DARK monster; Special Summon it to your field. When your opponent activates a monster effect (Quick Effect): You can target 1 banished card; shuffle it into the Deck, then if you shuffled it into your Deck, destroy that monster, or if you shuffled it into your opponent's Deck, negate that activated effect. You can only use each effect of \"Bystial Dis Pater\" once per turn.",
     "release_date": "2023-05-05",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
         "CYBERSTORM ACCESS",
-        "RARITY COLLECTION 5"
+        "RARITY COLLECTION 5",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [
         "Branded Beast",

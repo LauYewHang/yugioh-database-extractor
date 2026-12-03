@@ -1,14 +1,16 @@
 {
+    "password": 86120751,
+    "forbidden_limited_status": null,
     "name": "Aleister the Invoker",
     "filename": "Aleister_the_Invoker",
     "card_text": "(Quick Effect): You can send this card from your hand to the GY, then target 1 Fusion Monster you control; it gains 1000 ATK/DEF until the end of this turn. If this card is Normal Summoned or flipped face-up: You can add 1 \"Invocation\" from your Deck to your hand.",
     "release_date": "2017-02-24",
     "available_set": [
-        "Gold Series: Maximum Gold",
+        "QUARTER CENTURY STAMPEDE",
+        "SHADOWS IN VALHALLA",
         "OTS ULTIMATE TOURNAMENT PACK 1",
         "FUSION ENFORCERS",
-        "SHADOWS IN VALHALLA",
-        "QUARTER CENTURY STAMPEDE"
+        "Gold Series: Maximum Gold"
     ],
     "related_card": [
         "Aiwass, Divine Spirit of the Law",

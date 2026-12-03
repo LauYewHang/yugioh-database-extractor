@@ -1,13 +1,15 @@
 {
+    "password": 53485634,
+    "forbidden_limited_status": null,
     "name": "Red-Eyes Retro Dragon",
     "filename": "Red_Eyes_Retro_Dragon",
     "card_text": "If a Level 7 or lower \"Red-Eyes\" monster(s) you control is destroyed by your opponent's attack or card effect and sent to your GY, while this card is in your hand: You can Special Summon this card in Defense Position, and if you do, Special Summon as many of those destroyed monsters as possible in the same position they were in when destroyed. You can Tribute this card; you can Normal Summon 1 \"Red-Eyes\" monster during your Main Phase this turn in addition to your Normal Summon/Set. (You can only gain this effect once per turn.)",
     "release_date": "2016-01-15",
     "available_set": [
-        "LEGENDARY DUELISTS: SEASON 1",
         "BREAKERS OF SHADOW",
-        "LEGENDARY DECKS II",
-        "LEGENDARY DUELISTS"
+        "LEGENDARY DUELISTS: SEASON 1",
+        "LEGENDARY DUELISTS",
+        "LEGENDARY DECKS II"
     ],
     "related_card": [
         "Archfiend Black Skull Dragon",
@@ -15,7 +17,7 @@
         "Cards of the Red Stone",
         "Dark Dragon Ritual",
         "Gearfried the Red-Eyes Iron Knight",
-        "Malefic Red-Eyes Black Dragon (Updated from: Malefic Red-Eyes B. Dragon)",
+        "Malefic Red-Eyes Black Dragon",
         "Meteor Black Comet Dragon",
         "Meteor Dragon Red-Eyes Impact",
         "Paladin of Dark Dragon",

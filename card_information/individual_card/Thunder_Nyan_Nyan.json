@@ -1,11 +1,13 @@
 {
+    "password": 70797118,
+    "forbidden_limited_status": null,
     "name": "Thunder Nyan Nyan",
     "filename": "Thunder_Nyan_Nyan",
     "card_text": "If there is a non-LIGHT monster on your side of the field, destroy this face-up card.",
     "release_date": "2003-06-06",
     "available_set": [
-        "TOURNAMENT PACK 6",
         "LEGACY OF DARKNESS",
+        "TOURNAMENT PACK 6",
         "DARK BEGINNING 2"
     ],
     "related_card": [],

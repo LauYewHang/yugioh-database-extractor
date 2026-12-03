@@ -1,13 +1,15 @@
 {
+    "password": 75745607,
+    "forbidden_limited_status": null,
     "name": "Hino-Kagu-Tsuchi",
     "filename": "Hino_Kagu_Tsuchi",
     "card_text": "Cannot be Special Summoned. During the End Phase of the turn this card is Normal Summoned or flipped face-up: Return it to the hand. If this card inflicts battle damage to your opponent: They discard their entire hand during the Draw Phase of the next turn, before the turn player draws.",
     "release_date": "2003-06-06",
     "available_set": [
+        "SPEED DUEL: BATTLE CITY FINALS",
         "LEGACY OF DARKNESS",
-        "RETRO PACK 2",
         "DARK BEGINNING 2",
-        "SPEED DUEL: BATTLE CITY FINALS"
+        "RETRO PACK 2"
     ],
     "related_card": [],
     "attribute": "FIRE",

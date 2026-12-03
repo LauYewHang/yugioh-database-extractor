@@ -1,12 +1,14 @@
 {
+    "password": 82260502,
+    "forbidden_limited_status": null,
     "name": "Hieracosphinx",
     "filename": "Hieracosphinx",
     "card_text": "Your opponent cannot select a face-down Defense Position monster as an attack target.",
     "release_date": "2005-06-01",
     "available_set": [
-        "STRUCTURE DECK INVINCIBLE FORTRESS",
         "DARK REVELATION Volume 3",
-        "THE LOST MILLENNIUM"
+        "THE LOST MILLENNIUM",
+        "STRUCTURE DECK INVINCIBLE FORTRESS"
     ],
     "related_card": [
         "Exxod, Master of The Guard"

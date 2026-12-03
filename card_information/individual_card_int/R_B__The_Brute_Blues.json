@@ -1,0 +1,33 @@
+{
+    "password": 32216688,
+    "forbidden_limited_status": null,
+    "name": "R.B. The Brute Blues",
+    "filename": "R_B__The_Brute_Blues",
+    "card_text": "2+ Machine monsters\nGains the following effects while this card points to an \"R.B.\" monster.\n\u25cfGains ATK equal to the total original ATK of \"R.B.\" monsters it points to.\n\u25cfCan make a second attack during each Battle Phase.\n\u25cfCannot be destroyed by battle or card effects.\nDuring your Main Phase: You can add 1 \"R.B.\" card from your Deck to your hand. You can only use this effect of \"R.B. The Brute Blues\" once per turn.",
+    "release_date": 1751558400,
+    "available_set": [
+        "DUELIST'S ADVANCE"
+    ],
+    "related_card": [
+        78710386,
+        33438265,
+        6043161,
+        44573911,
+        17188206,
+        81794107,
+        43450363,
+        79859067,
+        16066654,
+        80071619,
+        5109321,
+        6821579,
+        79436874
+    ],
+    "attribute": 16,
+    "attack": 1500,
+    "defense": null,
+    "monster_type": 7,
+    "monster_card_type": 8194,
+    "link_rating": 3,
+    "link_arrow": 14
+}

@@ -1,11 +1,13 @@
 {
+    "password": 20727787,
+    "forbidden_limited_status": null,
     "name": "Disarmament",
     "filename": "Disarmament",
     "card_text": "Destroy all Equip Cards on the field.",
     "release_date": "2003-10-10",
     "available_set": [
-        "DARK REVELATION Volume 1",
-        "MAGICIAN'S FORCE"
+        "MAGICIAN'S FORCE",
+        "DARK REVELATION Volume 1"
     ],
     "related_card": [],
     "spell_trap_type": "Trap",

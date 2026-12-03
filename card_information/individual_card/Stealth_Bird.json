@@ -1,15 +1,17 @@
 {
+    "password": 3510565,
+    "forbidden_limited_status": null,
     "name": "Stealth Bird",
     "filename": "Stealth_Bird",
     "card_text": "Once per turn: You can change this card to face-down Defense Position. When this card is Flip Summoned: Inflict 1000 damage to your opponent.",
     "release_date": "2004-03-01",
     "available_set": [
-        "CHAMPION PACK GAME ONE",
-        "DARK REVELATION Volume 2",
-        "BATTLE PACK EPIC DAWN",
-        "INVASION OF CHAOS",
         "INVASION OF CHAOS (LC01 25th Anniversary Edition)",
-        "GOLD SERIES"
+        "BATTLE PACK EPIC DAWN",
+        "GOLD SERIES",
+        "INVASION OF CHAOS",
+        "DARK REVELATION Volume 2",
+        "CHAMPION PACK GAME ONE"
     ],
     "related_card": [],
     "attribute": "DARK",

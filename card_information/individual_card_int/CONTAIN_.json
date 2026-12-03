@@ -1,0 +1,33 @@
+{
+    "password": 62777823,
+    "forbidden_limited_status": null,
+    "name": "CONTAIN!",
+    "filename": "CONTAIN_",
+    "card_text": "(This card is always treated as a \"Rescue-ACE\" card.)\nIf you control a \"Rescue-ACE\" monster: Target 1 Effect Monster your opponent controls; this turn, that Effect Monster cannot attack, also its effects are negated. If you control \"Rescue-ACE Hydrant\" at resolution of this effect, that monster also cannot be used as material for a Fusion, Synchro, Xyz, or Link Summon this turn.",
+    "release_date": 1674144000,
+    "available_set": [
+        "MAZE OF MILLENNIA",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
+        "AMAZING DEFENDERS"
+    ],
+    "related_card": [
+        26372118,
+        61292243,
+        99162522,
+        71948047,
+        99984170,
+        65734501,
+        2725599,
+        64612053,
+        90000652,
+        63899465,
+        37617348,
+        38339996,
+        91222209,
+        41443249,
+        47425162,
+        37495766
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

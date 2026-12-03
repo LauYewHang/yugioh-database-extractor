@@ -1,12 +1,14 @@
 {
+    "password": 80186010,
+    "forbidden_limited_status": null,
     "name": "Destroyersaurus",
     "filename": "Destroyersaurus",
     "card_text": "You can discard this card to the GY; add 1 \"Jurassic World\" from your Deck to your hand.",
     "release_date": "2007-05-16",
     "available_set": [
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
         "SPEED DUEL GX: MIDTERM DESTRUCTION",
-        "FORCE OF THE BREAKER"
+        "FORCE OF THE BREAKER",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK"
     ],
     "related_card": [
         "Jurassic World"

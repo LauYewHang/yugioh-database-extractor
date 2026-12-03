@@ -1,12 +1,14 @@
 {
+    "password": 21495657,
+    "forbidden_limited_status": null,
     "name": "Zefraxi, Treasure of the Yang Zing",
     "filename": "Zefraxi__Treasure_of_the_Yang_Zing",
     "card_text": "If this card is Pendulum Summoned, or Special Summoned from the Main Deck: You can target 1 \"Yang Zing\" or \"Zefra\" monster you control, except \"Zefraxi, Treasure of the Yang Zing\"; that face-up monster is treated as a Tuner this turn, also place this card on the bottom of the Deck when it leaves the field. You can only use this effect of \"Zefraxi, Treasure of the Yang Zing\" once per turn.",
     "release_date": "2015-05-15",
     "available_set": [
-        "PENDULUM EVOLUTION",
         "CROSSED SOULS",
-        "MAXIMUM GOLD: EL DORADO"
+        "MAXIMUM GOLD: EL DORADO",
+        "PENDULUM EVOLUTION"
     ],
     "related_card": [
         "Baxia, Brightness of the Yang Zing",

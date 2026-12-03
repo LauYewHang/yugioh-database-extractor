@@ -1,0 +1,36 @@
+{
+    "password": 57543573,
+    "forbidden_limited_status": null,
+    "name": "Worm Illidan",
+    "filename": "Worm_Illidan",
+    "card_text": "Each time a card is Set on your side of the field, place 1 Worm Counter on this card. You can remove 2 Worm Counters from this card to select 1 card your opponent controls, and destroy it.",
+    "release_date": 1264694400,
+    "available_set": [
+        "DUEL TERMINAL 1",
+        "STORM OF RAGNAROK"
+    ],
+    "related_card": [
+        28506708,
+        51043243,
+        14936691,
+        58760121,
+        85754829,
+        10026986,
+        28465301,
+        54860010,
+        81254059,
+        3204467,
+        30299166,
+        76683171,
+        2088870,
+        11722335,
+        74506079
+    ],
+    "attribute": 11,
+    "attack": 2000,
+    "defense": 1800,
+    "monster_type": 20,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 5
+}

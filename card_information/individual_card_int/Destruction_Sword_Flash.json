@@ -1,0 +1,29 @@
+{
+    "password": 15155568,
+    "forbidden_limited_status": null,
+    "name": "Destruction Sword Flash",
+    "filename": "Destruction_Sword_Flash",
+    "card_text": "If you control a Fusion Monster that lists \"Buster Blader\" as Material: Banish all monsters your opponent controls. When a card or effect is activated that targets a \"Buster Blader\" monster(s) you control (except during the Damage Step): You can banish this card from your Graveyard; negate that effect, and if you do, destroy that card.",
+    "release_date": 1449676800,
+    "available_set": [
+        "CLASH OF REBELLIONS SPECIAL EDITION (US)",
+        "DIMENSION OF CHAOS SPECIAL EDITION (UK)",
+        "BREAKERS OF SHADOW",
+        "2016 MEGA-TINS MEGA PACK"
+    ],
+    "related_card": [
+        78193831,
+        3428069,
+        86240887,
+        11790356,
+        49823708,
+        32104431,
+        78348934,
+        33280639,
+        47158777,
+        61190918,
+        2602411
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

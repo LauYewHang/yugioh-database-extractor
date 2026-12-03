@@ -1,13 +1,15 @@
 {
+    "password": 14983497,
+    "forbidden_limited_status": null,
     "name": "Mist Valley Baby Roc",
     "filename": "Mist_Valley_Baby_Roc",
     "card_text": "When this card is sent from the hand to the GY: You can Special Summon it.",
     "release_date": "2010-05-25",
     "available_set": [
         "DUEL TERMINAL 2",
-        "HIDDEN ARSENAL 2",
         "HIDDEN ARSENAL CHAPTER 1",
-        "GHOSTS FROM THE PAST"
+        "GHOSTS FROM THE PAST",
+        "HIDDEN ARSENAL 2"
     ],
     "related_card": [
         "Mist Condor",

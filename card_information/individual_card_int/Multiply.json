@@ -1,0 +1,22 @@
+{
+    "password": 40703222,
+    "forbidden_limited_status": null,
+    "name": "Multiply",
+    "filename": "Multiply",
+    "card_text": "Tribute 1 face-up \"Kuriboh\"; Special Summon as many \"Kuriboh Tokens\" (Fiend/DARK/Level 1/ATK 300/DEF 200) as possible, in Defense Position. They cannot be Tributed for a Tribute Summon.",
+    "release_date": 1236009600,
+    "available_set": [
+        "CRIMSON CRISIS",
+        "ADVENT CALENDAR 2019",
+        "YUGI'S LEGENDARY DECKS",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
+    ],
+    "related_card": [
+        89086566,
+        71036835,
+        40640057,
+        88232397
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

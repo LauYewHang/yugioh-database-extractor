@@ -1,0 +1,42 @@
+{
+    "password": 5489987,
+    "forbidden_limited_status": null,
+    "name": "Flower Cardian Cherry Blossom with Curtain",
+    "filename": "Flower_Cardian_Cherry_Blossom_with_Curtain",
+    "card_text": "Cannot be Normal Summoned/Set. Must first be Special Summoned by its own effect. You can reveal this card in your hand; draw 1 card, and if you do, show it, then Special Summon this card if the drawn card is a \"Flower Cardian\" monster. Otherwise, send it and this card to the Graveyard. During either player's Damage Step, when your \"Flower Cardian\" monster battles an opponent's monster: You can discard this card; your battling monster gains 1000 ATK until the end of this turn.",
+    "release_date": 1486656000,
+    "available_set": [
+        "RAGING TEMPEST"
+    ],
+    "related_card": [
+        3966653,
+        30382214,
+        94388754,
+        87460579,
+        42291297,
+        21772453,
+        33541430,
+        80630522,
+        16802689,
+        57261568,
+        81752019,
+        16024176,
+        54135423,
+        89818984,
+        17141718,
+        43413875,
+        78785392,
+        30786387,
+        26781870,
+        73271204,
+        16780318,
+        66171432
+    ],
+    "attribute": 12,
+    "attack": 2000,
+    "defense": 2000,
+    "monster_type": 15,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

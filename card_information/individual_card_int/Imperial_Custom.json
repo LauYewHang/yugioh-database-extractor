@@ -1,0 +1,17 @@
+{
+    "password": 9995766,
+    "forbidden_limited_status": null,
+    "name": "Imperial Custom",
+    "filename": "Imperial_Custom",
+    "card_text": "Face-up Continuous Traps cannot be destroyed by battle or card effect, except \"Imperial Custom\". You can only control 1 \"Imperial Custom\".",
+    "release_date": 1251734400,
+    "available_set": [
+        "ANCIENT PROPHECY",
+        "VALIANT SMASHERS",
+        "MAZE OF MUERTOS",
+        "STRUCTURE DECK: SACRED BEASTS"
+    ],
+    "related_card": [],
+    "spell_trap_type": 2,
+    "icon": 24
+}

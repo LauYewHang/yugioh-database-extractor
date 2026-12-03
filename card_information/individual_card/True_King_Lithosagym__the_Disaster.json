@@ -1,14 +1,16 @@
 {
+    "password": 30539496,
+    "forbidden_limited_status": null,
     "name": "True King Lithosagym, the Disaster",
     "filename": "True_King_Lithosagym__the_Disaster",
     "card_text": "If this card is in your hand: You can destroy 2 other monsters in your hand and/or face-up field, including an EARTH monster, and if you do, Special Summon this card, and if you do that, and both destroyed monsters were EARTH, you can also look at your opponent's Extra Deck and banish up to 3 monsters from it with different names. If this card is destroyed by card effect: You can Special Summon 1 non-EARTH Wyrm monster from your GY. You can only use each effect of \"True King Lithosagym, the Disaster\" once per turn.",
     "release_date": "2017-02-10",
     "available_set": [
-        "TOON CHAOS",
-        "RAGING TEMPEST",
         "WILD SURVIVORS",
+        "QUARTER CENTURY STAMPEDE",
+        "TOON CHAOS",
         "2017 MEGA-TINS MEGA PACK",
-        "QUARTER CENTURY STAMPEDE"
+        "RAGING TEMPEST"
     ],
     "related_card": [
         "Dinomight Knight, the True Dracofighter",

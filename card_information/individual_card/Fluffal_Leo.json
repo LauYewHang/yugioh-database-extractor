@@ -1,12 +1,14 @@
 {
+    "password": 66457138,
+    "forbidden_limited_status": null,
     "name": "Fluffal Leo",
     "filename": "Fluffal_Leo",
     "card_text": "When this card declares an attack: It gains 500 ATK until the end of the Battle Phase.",
     "release_date": "2014-11-07",
     "available_set": [
         "STAR PACK BATTLE ROYAL",
-        "2015 MEGA-TINS MEGA PACK",
-        "THE NEW CHALLENGERS"
+        "THE NEW CHALLENGERS",
+        "2015 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Dangerous Frightfur Nightmary",

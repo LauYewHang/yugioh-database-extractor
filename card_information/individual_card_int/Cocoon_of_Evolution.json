@@ -1,0 +1,27 @@
+{
+    "password": 40240595,
+    "forbidden_limited_status": null,
+    "name": "Cocoon of Evolution",
+    "filename": "Cocoon_of_Evolution",
+    "card_text": "You can target 1 \"Petit Moth\" you control; equip this card from your hand to that target. While equipped by this effect, the original ATK/DEF of that \"Petit Moth\" becomes the ATK/DEF of \"Cocoon of Evolution\".",
+    "release_date": 1025020800,
+    "available_set": [
+        "METAL RAIDERS",
+        "SPEED DUEL STARTER DECKS: ULTIMATE PREDATORS",
+        "DARK BEGINNING 1",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
+    ],
+    "related_card": [
+        14141448,
+        87756343,
+        48579379,
+        58192742
+    ],
+    "attribute": 15,
+    "attack": 0,
+    "defense": 2000,
+    "monster_type": 10,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

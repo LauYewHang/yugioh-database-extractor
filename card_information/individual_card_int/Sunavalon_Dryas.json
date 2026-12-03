@@ -1,0 +1,33 @@
+{
+    "password": 93896655,
+    "forbidden_limited_status": 2,
+    "name": "Sunavalon Dryas",
+    "filename": "Sunavalon_Dryas",
+    "card_text": "1 Level 4 or lower Plant monster\nIf this card is Link Summoned in the Extra Monster Zone using \"Sunseed Genius Loci\" as material: You can add 1 \"Sunvine\" Spell/Trap from your Deck to your hand. This card cannot be targeted for attacks, but does not prevent your opponent from attacking you directly. Once per turn, if you take battle or effect damage: You can gain that much LP, and if you do, Special Summon 1 \"Sunvine\" monster from your Extra Deck.",
+    "release_date": 1618502400,
+    "available_set": [
+        "GHOSTS FROM THE PAST"
+    ],
+    "related_card": [
+        39880350,
+        92770064,
+        44478599,
+        27520594,
+        30013902,
+        66407907,
+        70473293,
+        28168762,
+        65563871,
+        53618293,
+        27946124,
+        53286626,
+        91557476
+    ],
+    "attribute": 15,
+    "attack": 0,
+    "defense": null,
+    "monster_type": 13,
+    "monster_card_type": 8194,
+    "link_rating": 1,
+    "link_arrow": 4
+}

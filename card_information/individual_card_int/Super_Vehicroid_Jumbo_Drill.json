@@ -1,0 +1,38 @@
+{
+    "password": 36256625,
+    "forbidden_limited_status": null,
+    "name": "Super Vehicroid Jumbo Drill",
+    "filename": "Super_Vehicroid_Jumbo_Drill",
+    "card_text": "\"Steamroid\" + \"Drillroid\" + \"Submarineroid\"\nA Fusion Summon of this card can only be conducted with the above Fusion Material Monsters. During battle between this attacking card and a Defense Position monster whose DEF is lower than the ATK of this card, inflict the difference as Battle Damage to your opponent.",
+    "release_date": 1155657600,
+    "available_set": [
+        "SPEED DUEL GX: MIDTERM PARADOX",
+        "POWER OF THE DUELIST"
+    ],
+    "related_card": [
+        36378213,
+        73333463,
+        54702678,
+        9069157,
+        71218746,
+        70628672,
+        984114,
+        44139064,
+        71340250,
+        24311595,
+        98049038,
+        44729197,
+        99861526,
+        17745969,
+        97705809,
+        23299957,
+        50684552
+    ],
+    "attribute": 15,
+    "attack": 3000,
+    "defense": 2000,
+    "monster_type": 7,
+    "monster_card_type": 10,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

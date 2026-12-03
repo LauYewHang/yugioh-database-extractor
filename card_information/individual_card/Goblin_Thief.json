@@ -1,11 +1,13 @@
 {
+    "password": 45311864,
+    "forbidden_limited_status": null,
     "name": "Goblin Thief",
     "filename": "Goblin_Thief",
     "card_text": "Inflict 500 points of damage to your opponent's Life Points and increase your Life Points by 500 points.",
     "release_date": "2004-06-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
-        "ANCIENT SANCTUARY"
+        "ANCIENT SANCTUARY",
+        "DARK REVELATION Volume 2"
     ],
     "related_card": [
         "Goblin Biker Big Gabonga",

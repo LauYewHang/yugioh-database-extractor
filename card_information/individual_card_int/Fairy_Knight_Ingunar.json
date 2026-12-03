@@ -1,0 +1,19 @@
+{
+    "password": 19684740,
+    "forbidden_limited_status": null,
+    "name": "Fairy Knight Ingunar",
+    "filename": "Fairy_Knight_Ingunar",
+    "card_text": "3 Level 6 monsters\nOnce per turn: You can detach 2 Xyz Materials from this card; return all other cards on the field to the hand. Your opponent cannot activate cards or effects in response to this effect's activation.",
+    "release_date": 1390492800,
+    "available_set": [
+        "LEGACY OF THE VALIANT"
+    ],
+    "related_card": [],
+    "attribute": 15,
+    "attack": 2200,
+    "defense": 3000,
+    "monster_type": 13,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 6
+}

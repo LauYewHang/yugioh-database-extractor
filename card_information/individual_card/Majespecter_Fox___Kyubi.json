@@ -1,11 +1,13 @@
 {
+    "password": 94784213,
+    "forbidden_limited_status": null,
     "name": "Majespecter Fox - Kyubi",
     "filename": "Majespecter_Fox___Kyubi",
     "card_text": "When this card is Normal or Special Summoned: You can add 1 \"Majespecter\" Trap Card from your Deck to your hand. You can only use this effect of \"Majespecter Fox - Kyubi\" once per turn. Cannot be targeted or destroyed by your opponent's card effects.",
     "release_date": "2015-11-06",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "DIMENSION OF CHAOS"
+        "DIMENSION OF CHAOS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Majespecter Cat - Nekomata",

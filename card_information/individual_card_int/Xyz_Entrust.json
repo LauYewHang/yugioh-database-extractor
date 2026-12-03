@@ -1,0 +1,28 @@
+{
+    "password": 81978611,
+    "forbidden_limited_status": null,
+    "name": "Xyz Entrust",
+    "filename": "Xyz_Entrust",
+    "card_text": "Add 1 \"Armored Xyz\" card from your Deck or GY to your hand, then you can make up to 2 face-up monsters you control become all Level 3 or all Level 5, until the end of this turn. During your Main Phase, except the turn this card was sent to the GY: You can banish this card from your GY, then target 1 Xyz Monster Card treated as an Equip Card in your Spell & Trap Zone; Special Summon it. You can only activate 1 \"Xyz Entrust\" per turn.",
+    "release_date": 1697731200,
+    "available_set": [
+        "AGE OF OVERLORD",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
+    ],
+    "related_card": [
+        27480536,
+        73046708,
+        69852487,
+        35989913,
+        67630394,
+        39733924,
+        88917691,
+        87890143,
+        90315086,
+        68663427,
+        31398842,
+        43150717
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

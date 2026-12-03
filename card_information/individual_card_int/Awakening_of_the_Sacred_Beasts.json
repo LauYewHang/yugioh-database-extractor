@@ -1,0 +1,31 @@
+{
+    "password": 53701259,
+    "forbidden_limited_status": null,
+    "name": "Awakening of the Sacred Beasts",
+    "filename": "Awakening_of_the_Sacred_Beasts",
+    "card_text": "This card gains these effects based on the number of \"Uria, Lord of Searing Flames\", \"Hamon, Lord of Striking Thunder\", and/or \"Raviel, Lord of Phantasms\" with different names you control.\n\u25cf1+: Each time your opponent Normal or Special Summons a monster(s): Gain LP equal to the ATK of that monster(s).\n\u25cf2+: Negate the activated effects of monsters your opponent controls.\n\u25cf3: Any monsters sent to your opponent's GY are banished instead.\nOnce per your turn, if you control a Level 10 monster: You can add 1 Continuous Trap from your GY to your hand.",
+    "release_date": 1594310400,
+    "available_set": [
+        "SPEED DUEL GX: DUELISTS OF SHADOWS",
+        "STRUCTURE DECK: SACRED BEASTS"
+    ],
+    "related_card": [
+        50251045,
+        81034083,
+        65861210,
+        32491822,
+        23856331,
+        96345184,
+        59138498,
+        80312545,
+        69890967,
+        50147815,
+        38776201,
+        3441553,
+        1259915,
+        22734799,
+        6007213
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

@@ -1,18 +1,20 @@
 {
+    "password": 5405694,
+    "forbidden_limited_status": null,
     "name": "Black Luster Soldier",
     "filename": "Black_Luster_Soldier",
     "card_text": "You can Ritual Summon this card with \"Black Luster Ritual\".",
     "release_date": "2003-06-27",
     "available_set": [
-        "DUEL TERMINAL 7A",
         "YUGI'S LEGENDARY DECKS",
-        "STARTER DECK YUGI Evolution",
+        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM",
         "Yu-Gi-Oh! WORLD CHAMPIONSHIP 2003",
-        "DUELIST PACK - BATTLE CITY -",
-        "SPEED DUEL TOURNAMENT PACK 3",
+        "STARTER DECK YUGI Evolution",
         "DUELIST PACK - YUGI -",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
-        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM"
+        "SPEED DUEL TOURNAMENT PACK 3",
+        "DUELIST PACK - BATTLE CITY -",
+        "DUEL TERMINAL 7A",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
     ],
     "related_card": [
         "Arisen Gaia the Fierce Knight",

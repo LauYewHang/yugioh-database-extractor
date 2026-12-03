@@ -1,11 +1,13 @@
 {
+    "password": 73483491,
+    "forbidden_limited_status": null,
     "name": "Vindikite R-Genex",
     "filename": "Vindikite_R_Genex",
     "card_text": "1 \"Genex\" Tuner + 1 or more non-Tuner WIND monsters\nYour opponent cannot select this card as an attack target. If this card destroys an opponent's monster by battle, you can add 1 \"Genex\" monster from your Deck to your hand.",
     "release_date": "2010-09-25",
     "available_set": [
-        "DUEL TERMINAL 3",
-        "HIDDEN ARSENAL 3"
+        "HIDDEN ARSENAL 3",
+        "DUEL TERMINAL 3"
     ],
     "related_card": [
         "Arms of Genex Return Zero",

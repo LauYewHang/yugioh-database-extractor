@@ -1,0 +1,25 @@
+{
+    "password": 9547962,
+    "forbidden_limited_status": null,
+    "name": "Euler's Circuit",
+    "filename": "Euler_s_Circuit",
+    "card_text": "Your opponent's monsters cannot attack if you control 3 or more \"Tindangle\" monsters. Once per turn, during your Standby Phase: You can target 1 \"Tindangle\" monster you control; give control of it to your opponent. You can banish this card from your GY and discard 1 \"Tindangle\" card; add 1 \"Euler's Circuit\" from your Deck to your hand. You can only use this effect of \"Euler's Circuit\" once per turn.",
+    "release_date": 1517500800,
+    "available_set": [
+        "EXTREME FORCE"
+    ],
+    "related_card": [
+        75119040,
+        68860936,
+        94365540,
+        99157310,
+        12678601,
+        31759689,
+        94142993,
+        24158464,
+        67744384,
+        11375683
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

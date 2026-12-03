@@ -1,0 +1,37 @@
+{
+    "password": 23171610,
+    "forbidden_limited_status": null,
+    "name": "Limiter Removal",
+    "filename": "Limiter_Removal",
+    "card_text": "Double the ATK of all Machine monsters you currently control, until the end of this turn. During the End Phase of this turn, destroy those monsters.",
+    "release_date": 1035043200,
+    "available_set": [
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
+        "STRUCTURE DECK MACHINE RE-VOLT",
+        "GEARGIA RAMPAGE STRUCTURE DECK",
+        "PHARAOH'S SERVANT",
+        "MACHINE REACTOR STRUCTURE DECK",
+        "CHAMPION PACK GAME ONE",
+        "LEGENDARY DRAGON DECKS",
+        "LEGENDARY DUELISTS: ANCIENT MILLENNIUM",
+        "CYBER DRAGON REVOLUTION STRUCTURE DECK",
+        "DUELIST LEAGUE 16",
+        "STRUCTURE DECK : SETO KAIBA",
+        "DARK BEGINNING 1",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
+        "DUEL TERMINAL 4",
+        "OTS TOURNAMENT PACK 11",
+        "STRUCTURE DECK: MECHANIZED MADNESS",
+        "HOBBY LEAGUE 6",
+        "AMAZING DEFENDERS",
+        "PHARAOH'S SERVANT (LC01 25th Anniversary Edition)",
+        "DUELIST PACK - ZANE TRUESDALE -",
+        "STRUCTURE DECK: CYBER STRIKE",
+        "RETRO PACK 2"
+    ],
+    "related_card": [
+        30275298
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

@@ -1,13 +1,15 @@
 {
+    "password": 63945693,
+    "forbidden_limited_status": null,
     "name": "Rainbow Bridge",
     "filename": "Rainbow_Bridge",
     "card_text": "Add 1 \"Crystal\" Spell/Trap from your Deck to your hand.",
     "release_date": "2018-02-23",
     "available_set": [
-        "STRUCTURE DECK: LEGEND OF THE CRYSTAL BEASTS",
-        "LEGENDARY DUELISTS: SEASON 1",
         "LEGENDARY DUELISTS: ANCIENT MILLENNIUM",
-        "BATTLES OF LEGEND: CRYSTAL REVENGE"
+        "STRUCTURE DECK: LEGEND OF THE CRYSTAL BEASTS",
+        "BATTLES OF LEGEND: CRYSTAL REVENGE",
+        "LEGENDARY DUELISTS: SEASON 1"
     ],
     "related_card": [
         "Awakening of the Crystal Ultimates",

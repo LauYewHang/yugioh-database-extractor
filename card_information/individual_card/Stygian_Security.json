@@ -1,11 +1,13 @@
 {
+    "password": 50732780,
+    "forbidden_limited_status": null,
     "name": "Stygian Security",
     "filename": "Stygian_Security",
     "card_text": "If this card is destroyed by battle and sent to the Graveyard: Special Summon 1 Level 1 Fiend-Type monster from your Deck.",
     "release_date": "2010-02-23",
     "available_set": [
-        "PENDULUM DOMINATION STRUCTURE DECK",
-        "Yu-Gi-Oh! 5D's WORLD CHAMPIONSHIP 2010 \uff0d Reverse of Arcadia \uff0d Bundles"
+        "Yu-Gi-Oh! 5D's WORLD CHAMPIONSHIP 2010 \uff0d Reverse of Arcadia \uff0d Bundles",
+        "PENDULUM DOMINATION STRUCTURE DECK"
     ],
     "related_card": [],
     "attribute": "DARK",

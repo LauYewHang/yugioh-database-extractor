@@ -1,0 +1,27 @@
+{
+    "password": 8602351,
+    "forbidden_limited_status": null,
+    "name": "Reptilianne Echidna",
+    "filename": "Reptilianne_Echidna",
+    "card_text": "2 monsters, including a Reptile monster\nIf this card is Link Summoned: You can target 1 face-up monster your opponent controls; change its ATK to 0. During your Main Phase, if your opponent controls a monster(s) with 0 ATK: You can add Reptile monsters with different names from your Deck to your hand, up to the number of monsters your opponent controls with 0 ATK, also, you cannot Special Summon monsters from the Extra Deck for the rest of this turn, except Reptile monsters. You can only use each effect of \"Reptilianne Echidna\" once per turn.",
+    "release_date": 1584633600,
+    "available_set": [
+        "DUEL OVERLOAD"
+    ],
+    "related_card": [
+        89594399,
+        43002864,
+        60634565,
+        90576781,
+        81615450,
+        21179143,
+        19451302
+    ],
+    "attribute": 12,
+    "attack": 200,
+    "defense": null,
+    "monster_type": 20,
+    "monster_card_type": 8194,
+    "link_rating": 2,
+    "link_arrow": 24
+}

@@ -1,19 +1,21 @@
 {
+    "password": 26082117,
+    "forbidden_limited_status": null,
     "name": "Gagaga Magician",
     "filename": "Gagaga_Magician",
     "card_text": "Cannot be used as Synchro Material. You can only control 1 \"Gagaga Magician\". Once per turn: You can declare a Level from 1 to 8; this card becomes that Level until the end of this turn.",
     "release_date": "2011-08-16",
     "available_set": [
         "Yu-Gi-Oh! Championship Prize Cards 2025",
-        "PREMIUM GOLD",
-        "GENERATION FORCE",
-        "SUPER STARTER V FOR VICTORY",
-        "DUELIST LEAGUE 15",
-        "STAR PACK 2013",
-        "2-PLAYER STARTER SET",
+        "QUARTER CENTURY STAMPEDE",
         "BATTLE PACK EPIC DAWN",
+        "GENERATION FORCE",
+        "PREMIUM GOLD",
+        "2-PLAYER STARTER SET",
+        "DUELIST LEAGUE 15",
         "ZEXAL COLLECTION TIN",
-        "QUARTER CENTURY STAMPEDE"
+        "SUPER STARTER V FOR VICTORY",
+        "STAR PACK 2013"
     ],
     "related_card": [
         "Dodododwarf Gogogoglove",

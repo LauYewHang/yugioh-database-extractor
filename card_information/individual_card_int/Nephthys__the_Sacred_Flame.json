@@ -1,0 +1,36 @@
+{
+    "password": 87054946,
+    "forbidden_limited_status": null,
+    "name": "Nephthys, the Sacred Flame",
+    "filename": "Nephthys__the_Sacred_Flame",
+    "card_text": "2+ monsters, including a Ritual Monster\nWhile this card is in the Extra Monster Zone, monsters your opponent controls cannot target \"Nephthys\" monsters in the Main Monster Zones for attacks. This card gains effects based on the number of Ritual Monsters used for its Link Summon.\n\u25cf1+: Cannot be destroyed by battle.\n\u25cf2+: Cannot be destroyed by card effects, also it gains 1200 ATK.\n\u25cf3: Neither player can target this card with card effects, also it gains another 1200 ATK.",
+    "release_date": 1542297600,
+    "available_set": [
+        "HIDDEN SUMMONERS"
+    ],
+    "related_card": [
+        82832464,
+        24175232,
+        24226942,
+        25397880,
+        8454126,
+        38107923,
+        51782995,
+        88176533,
+        98999181,
+        98446407,
+        50847759,
+        52904476,
+        72355272,
+        50669347,
+        23459650,
+        61441708
+    ],
+    "attribute": 14,
+    "attack": 2400,
+    "defense": null,
+    "monster_type": 16,
+    "monster_card_type": 8194,
+    "link_rating": 3,
+    "link_arrow": 14
+}

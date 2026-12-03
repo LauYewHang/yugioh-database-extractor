@@ -1,13 +1,15 @@
 {
+    "password": 31557782,
+    "forbidden_limited_status": null,
     "name": "Ancient Gear",
     "filename": "Ancient_Gear",
     "card_text": "If you control an \"Ancient Gear\", you can Special Summon this card (from your hand) in Attack Position.",
     "release_date": "2006-02-18",
     "available_set": [
         "SPEED DUEL GX: DUEL ACADEMY BOX",
-        "STRUCTURE DECK MACHINE RE-VOLT",
+        "DARK REVELATION Volume 4",
         "SHADOW OF INFINITY",
-        "DARK REVELATION Volume 4"
+        "STRUCTURE DECK MACHINE RE-VOLT"
     ],
     "related_card": [
         "Ancient Gear Advance",

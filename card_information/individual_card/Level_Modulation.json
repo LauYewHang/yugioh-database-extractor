@@ -1,12 +1,14 @@
 {
+    "password": 61850482,
+    "forbidden_limited_status": null,
     "name": "Level Modulation",
     "filename": "Level_Modulation",
     "card_text": "Your opponent draws 2 cards. Special Summon 1 \"LV\" monster from your Graveyard, ignoring the Summoning conditions. The monster that was Special Summoned by this effect cannot attack, nor activate or apply its effect this turn.",
     "release_date": "2005-11-05",
     "available_set": [
-        "ELEMENTAL ENERGY",
         "DUELIST PACK - CHAZZ PRINCETON -",
-        "DARK REVELATION Volume 4"
+        "DARK REVELATION Volume 4",
+        "ELEMENTAL ENERGY"
     ],
     "related_card": [
         "Allure Queen LV3",

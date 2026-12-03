@@ -1,12 +1,14 @@
 {
+    "password": 10719350,
+    "forbidden_limited_status": null,
     "name": "Fire Formation - Tensu",
     "filename": "Fire_Formation___Tensu",
     "card_text": "During your Main Phase, you can Normal Summon 1 Beast-Warrior monster in addition to your Normal Summon/Set. (You can only gain this effect once per turn.) All Beast-Warrior monsters you control gain 100 ATK.",
     "release_date": "2013-01-25",
     "available_set": [
-        "ASTRAL PACK FOUR",
+        "FISTS OF THE GADGETS",
         "COSMO BLAZER",
-        "FISTS OF THE GADGETS"
+        "ASTRAL PACK FOUR"
     ],
     "related_card": [
         "Brotherhood of the Fire Fist - Bear",

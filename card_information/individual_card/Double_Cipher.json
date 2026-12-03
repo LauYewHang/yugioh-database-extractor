@@ -1,12 +1,14 @@
 {
+    "password": 63992027,
+    "forbidden_limited_status": null,
     "name": "Double Cipher",
     "filename": "Double_Cipher",
     "card_text": "If your opponent controls a monster with the highest ATK on the field (even if tied): Target 1 \"Galaxy-Eyes\" or \"Cipher\" Xyz Monster you control that has Xyz Material; detach all Xyz Materials from that Xyz Monster, and if you do, Special Summon 1 monster from your Extra Deck with the same name as that Xyz Monster.",
     "release_date": "2016-11-04",
     "available_set": [
-        "INVASION: VENGEANCE",
         "2017 MEGA-TINS MEGA PACK",
-        "DUELIST PACK - DIMENSIONAL GUARDIANS -"
+        "DUELIST PACK - DIMENSIONAL GUARDIANS -",
+        "INVASION: VENGEANCE"
     ],
     "related_card": [
         "Cipher Biplane",
@@ -14,7 +16,7 @@
         "Cipher Etranger",
         "Cipher Interference",
         "Cipher Mirror Knight",
-        "Cipher Soldier (Updated from: Kinetic Soldier)",
+        "Cipher Soldier",
         "Cipher Spectrum",
         "Cipher Twin Raptor",
         "Cipher Wing",

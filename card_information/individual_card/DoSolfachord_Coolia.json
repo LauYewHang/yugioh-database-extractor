@@ -1,11 +1,13 @@
 {
+    "password": 80776622,
+    "forbidden_limited_status": null,
     "name": "DoSolfachord Coolia",
     "filename": "DoSolfachord_Coolia",
     "card_text": "You can Special Summon this card (from your hand) by Tributing 2 Pendulum Monsters. You can only use each of the following effects of \"DoSolfachord Coolia\" once per turn. You can target 1 face-up card your opponent controls, or up to 2 cards if you have an odd Pendulum Scale in your Pendulum Zone; negate its effects until the end of your opponent's turn. When an effect of a monster on the field is activated, with an equal or lower ATK than the highest Pendulum Scale in your Pendulum Zone x 300 (Quick Effect): You can destroy that monster.",
     "release_date": "2021-05-07",
     "available_set": [
-        "ANCIENT\u3000GUARDIANS",
-        "RARITY COLLECTION 5"
+        "RARITY COLLECTION 5",
+        "ANCIENT\u3000GUARDIANS"
     ],
     "related_card": [
         "DoSolfachord Cutia",

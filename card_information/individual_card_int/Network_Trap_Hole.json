@@ -1,0 +1,31 @@
+{
+    "password": 84640866,
+    "forbidden_limited_status": null,
+    "name": "Network Trap Hole",
+    "filename": "Network_Trap_Hole",
+    "card_text": "When your opponent Special Summons a monster(s) from the Main Deck or GY: Banish it face-down.",
+    "release_date": 1525363200,
+    "available_set": [
+        "FLAMES OF DESTRUCTION",
+        "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
+        "OTS TOURNAMENT PACK 21"
+    ],
+    "related_card": [
+        12755462,
+        75294187,
+        75416738,
+        55428242,
+        952523,
+        45803070,
+        88078306,
+        82738277,
+        91812341,
+        28201945,
+        49027020,
+        6511113,
+        73639099,
+        28868394
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

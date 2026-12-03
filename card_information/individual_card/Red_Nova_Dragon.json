@@ -1,14 +1,16 @@
 {
+    "password": 97489701,
+    "forbidden_limited_status": null,
     "name": "Red Nova Dragon",
     "filename": "Red_Nova_Dragon",
     "card_text": "2 Tuners + \"Red Dragon Archfiend\"\nGains 500 ATK for each Tuner in your GY. Cannot be destroyed by an opponent's card effects. When an opponent's monster declares an attack: You can target the attacking monster; banish this card, and if you do, negate that attack. Once per turn, during the End Phase, if this card was banished by its effect this turn: Special Summon this banished card.",
     "release_date": "2010-11-02",
     "available_set": [
-        "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "COLLECTIBLE TIN 2010 WAVE 2",
-        "STRUCTURE DECK: THE CRIMSON KING",
-        "STARSTRIKE BLAST",
         "HIGH-SPEED RIDERS",
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "STRUCTURE DECK: THE CRIMSON KING",
+        "COLLECTIBLE TIN 2010 WAVE 2",
+        "STARSTRIKE BLAST",
         "BLAZING DOMINION"
     ],
     "related_card": [

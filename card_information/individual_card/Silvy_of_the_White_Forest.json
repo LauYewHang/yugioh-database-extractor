@@ -1,12 +1,14 @@
 {
+    "password": 98385955,
+    "forbidden_limited_status": null,
     "name": "Silvy of the White Forest",
     "filename": "Silvy_of_the_White_Forest",
     "card_text": "If this card is Normal or Special Summoned: You can add 1 \"White Forest\" Spell/Trap from your Deck to your hand. If this card is in your GY (Quick Effect): You can target 1 \"White Forest\" Synchro Monster you control or in your GY; return it to the Extra Deck, and if you do, Special Summon this card, but negate its effects. You can only use each effect of \"Silvy of the White Forest\" once per turn.",
     "release_date": "2024-07-19",
     "available_set": [
+        "OTS TOURNAMENT PACK 28",
         "THE INFINITE FORBIDDEN",
-        "2025 MEGA-PACK TIN",
-        "OTS TOURNAMENT PACK 28"
+        "2025 MEGA-PACK TIN"
     ],
     "related_card": [
         "Astellar of the White Forest",

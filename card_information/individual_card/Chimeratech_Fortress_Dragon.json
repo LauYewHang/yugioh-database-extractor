@@ -1,17 +1,19 @@
 {
+    "password": 79229522,
+    "forbidden_limited_status": null,
     "name": "Chimeratech Fortress Dragon",
     "filename": "Chimeratech_Fortress_Dragon",
     "card_text": "\"Cyber Dragon\" + 1+ Machine monsters\nCannot be used as Fusion Material. Must first be Special Summoned (from your Extra Deck) by sending the above cards from either field to the GY. The original ATK of this card becomes 1000 x the number of materials used for its Special Summon.",
     "release_date": "2010-08-31",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "PREMIUM GOLD: INFINITE GOLD",
         "DUELIST SAGA",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
+        "COLLECTIBLE TIN 2010 WAVE 1",
         "BATTLE PACK TOURNAMENT",
         "SHONEN JUMP Promotional Card - March 2009 -",
-        "LEGENDARY DRAGON DECKS",
         "GHOSTS FROM THE PAST: THE 2ND HAUNTING",
-        "COLLECTIBLE TIN 2010 WAVE 1"
+        "LEGENDARY DRAGON DECKS",
+        "PREMIUM GOLD: INFINITE GOLD"
     ],
     "related_card": [
         "Armored Cybern",

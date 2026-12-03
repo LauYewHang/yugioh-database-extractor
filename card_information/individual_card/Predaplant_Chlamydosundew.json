@@ -1,12 +1,14 @@
 {
+    "password": 89181134,
+    "forbidden_limited_status": null,
     "name": "Predaplant Chlamydosundew",
     "filename": "Predaplant_Chlamydosundew",
     "card_text": "Monsters with a Predator Counter that you use as Fusion Materials are treated as DARK. During your Main Phase: You can Fusion Summon 1 DARK Fusion Monster from your Extra Deck, using this card on the field and monsters from your hand, field, and/or monsters with a Predator Counter your opponent controls as Fusion Material. You can only use this effect of \"Predaplant Chlamydosundew\" once per turn.",
     "release_date": "2017-02-24",
     "available_set": [
-        "LEGENDARY DUELISTS: SEASON 3",
         "LEGENDARY DUELISTS: IMMORTAL DESTINY",
-        "FUSION ENFORCERS"
+        "FUSION ENFORCERS",
+        "LEGENDARY DUELISTS: SEASON 3"
     ],
     "related_card": [
         "Greedy Venom Fusion Dragon",

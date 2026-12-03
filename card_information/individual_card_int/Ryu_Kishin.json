@@ -1,0 +1,22 @@
+{
+    "password": 15303296,
+    "forbidden_limited_status": null,
+    "name": "Ryu-Kishin",
+    "filename": "Ryu_Kishin",
+    "card_text": "A very elusive creature that looks like a harmless statue until it attacks.",
+    "release_date": 1017331200,
+    "available_set": [
+        "STARTER DECK KAIBA",
+        "25TH ANNIVERSARY ULTIMATE KAIBA SET"
+    ],
+    "related_card": [
+        6840573
+    ],
+    "attribute": 12,
+    "attack": 1000,
+    "defense": 500,
+    "monster_type": 3,
+    "monster_card_type": 1,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

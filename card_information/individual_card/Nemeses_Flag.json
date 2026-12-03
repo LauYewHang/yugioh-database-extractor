@@ -1,11 +1,13 @@
 {
+    "password": 19211362,
+    "forbidden_limited_status": null,
     "name": "Nemeses Flag",
     "filename": "Nemeses_Flag",
     "card_text": "You can target 1 of your banished monsters, except \"Nemeses Flag\"; Special Summon this card from your hand, and if you do, shuffle that target into the Deck. During your Main Phase: You can add 1 \"Nemeses\" monster from your Deck to your hand, except \"Nemeses Flag\". You can only use each effect of \"Nemeses Flag\" once per turn.",
     "release_date": "2020-05-01",
     "available_set": [
-        "QUARTER CENTURY BONANZA",
-        "ETERNITY CODE"
+        "ETERNITY CODE",
+        "QUARTER CENTURY BONANZA"
     ],
     "related_card": [
         "Archnemeses Eschatos",

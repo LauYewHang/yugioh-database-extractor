@@ -1,11 +1,13 @@
 {
+    "password": 28348537,
+    "forbidden_limited_status": null,
     "name": "Blizzard Princess",
     "filename": "Blizzard_Princess",
     "card_text": "You can Tribute Summon this card in face-up Attack Position by Tributing 1 Spellcaster-Type monster. After this card was Normal Summoned, your opponent cannot activate Spell/Trap Cards for the rest of that turn.",
     "release_date": "2011-08-18",
     "available_set": [
-        "COLLECTIBLE TIN 2012 WAVE 1",
-        "Yu-Gi-Oh! GX volume 7 Promotional Card"
+        "Yu-Gi-Oh! GX volume 7 Promotional Card",
+        "COLLECTIBLE TIN 2012 WAVE 1"
     ],
     "related_card": [],
     "attribute": "WATER",

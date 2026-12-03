@@ -1,0 +1,40 @@
+{
+    "password": 72142276,
+    "forbidden_limited_status": null,
+    "name": "Molten Conduction Field",
+    "filename": "Molten_Conduction_Field",
+    "card_text": "Send 2 \"Laval\" monsters from your Deck to the GY.",
+    "release_date": 1348761600,
+    "available_set": [
+        "HIDDEN ARSENAL 7 KNIGHT OF STARS",
+        "DUEL TERMINAL 7A",
+        "GHOSTS FROM THE PAST"
+    ],
+    "related_card": [
+        30303854,
+        11834972,
+        88958576,
+        38492752,
+        45439263,
+        31632536,
+        15169262,
+        14047624,
+        8041569,
+        123709,
+        46404281,
+        89893715,
+        89609515,
+        20374351,
+        12986807,
+        2407147,
+        52786469,
+        34086406,
+        75991898,
+        8611007,
+        12018201,
+        3989465,
+        67797569
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

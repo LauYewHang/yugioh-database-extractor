@@ -1,14 +1,16 @@
 {
+    "password": 47372349,
+    "forbidden_limited_status": null,
     "name": "Acrobat Monkey",
     "filename": "Acrobat_Monkey",
     "card_text": "An autonomous monkey type robot which was developed with cutting-edge technology. It moves very acrobatically.",
     "release_date": "2003-12-01",
     "available_set": [
-        "DARK REVELATION Volume 1",
-        "DARK CRISIS (LC01 25th Anniversary Edition)",
-        "DARK CRISIS (Reprint)",
         "DARK CRISIS",
-        "STARTER DECK SYRUS TRUESDALE"
+        "DARK REVELATION Volume 1",
+        "STARTER DECK SYRUS TRUESDALE",
+        "DARK CRISIS (LC01 25th Anniversary Edition)",
+        "DARK CRISIS (Reprint)"
     ],
     "related_card": [],
     "attribute": "EARTH",

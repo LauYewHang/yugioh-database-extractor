@@ -1,12 +1,14 @@
 {
+    "password": 93490856,
+    "forbidden_limited_status": null,
     "name": "Swordsoul Strategist Longyuan",
     "filename": "Swordsoul_Strategist_Longyuan",
     "card_text": "You can discard 1 other \"Swordsoul\" card or 1 other Wyrm monster; Special Summon this card from your hand, then you can Special Summon 1 \"Swordsoul Token\" (Wyrm/Tuner/WATER/Level 4/ATK 0/DEF 0). While that Token is in the Monster Zone, the player who Summoned it cannot Special Summon from the Extra Deck, except Synchro Monsters. If this card is sent to the GY as Synchro Material: You can inflict 1200 damage to your opponent. You can only use each effect of \"Swordsoul Strategist Longyuan\" once per turn.",
     "release_date": "2021-11-05",
     "available_set": [
+        "MAZE OF THE MASTER",
         "BURST OF DESTINY",
-        "MAGNIFICENT MAVENS",
-        "MAZE OF THE MASTER"
+        "MAGNIFICENT MAVENS"
     ],
     "related_card": [
         "Incredible Ecclesia, the Virtuous",

@@ -1,14 +1,16 @@
 {
+    "password": 48940337,
+    "forbidden_limited_status": null,
     "name": "Lancephorhynchus",
     "filename": "Lancephorhynchus",
     "card_text": "This primordial species survived extinction by evolving an offensive lance that can pierce anything, although its diet still consists mainly of fish.",
     "release_date": "2014-11-01",
     "available_set": [
+        "Advanced Demo Deck Extra Pack",
         "THE NEW CHALLENGERS SUPER EDITION",
-        "THE NEW CHALLENGERS Sneak Peek",
         "DEMO DECK 2016 (UK)",
         "THE NEW CHALLENGERS",
-        "Advanced Demo Deck Extra Pack"
+        "THE NEW CHALLENGERS Sneak Peek"
     ],
     "related_card": [],
     "attribute": "WIND",

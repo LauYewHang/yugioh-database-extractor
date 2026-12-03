@@ -1,12 +1,14 @@
 {
+    "password": 84926738,
+    "forbidden_limited_status": null,
     "name": "The Immortal of Thunder",
     "filename": "The_Immortal_of_Thunder",
     "card_text": "FLIP: Increase your Life Points by 3000 points. When this card is sent from the field to the Graveyard, you lose 5000 Life Points.",
     "release_date": "2002-06-26",
     "available_set": [
         "METAL RAIDERS",
-        "METAL RAIDERS (LC01 25th Anniversary Edition)",
-        "DARK BEGINNING 2"
+        "DARK BEGINNING 2",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
     ],
     "related_card": [],
     "attribute": "LIGHT",

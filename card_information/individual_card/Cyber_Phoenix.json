@@ -1,20 +1,22 @@
 {
+    "password": 3370104,
+    "forbidden_limited_status": null,
     "name": "Cyber Phoenix",
     "filename": "Cyber_Phoenix",
     "card_text": "While this card is in Attack Position, negate any Spell/Trap effects that target 1 Machine monster you control (and no other cards). When this card is destroyed by battle and sent to the GY: You can draw 1 card.",
     "release_date": "2006-05-17",
     "available_set": [
-        "SPEED DUEL GX: DUEL ACADEMY BOX",
-        "CYBER DRAGON REVOLUTION STRUCTURE DECK",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "STRUCTURE DECK: CYBER STRIKE",
-        "DUELIST PACK - ZANE TRUESDALE -",
-        "DARK REVELATION Volume 4",
-        "LEGENDARY DRAGON DECKS",
-        "ENEMY OF JUSTICE",
-        "ASTRAL PACK TWO",
+        "QUARTER CENTURY STAMPEDE",
         "BATTLE PACK 3 MONSTER LEAGUE",
-        "QUARTER CENTURY STAMPEDE"
+        "CYBER DRAGON REVOLUTION STRUCTURE DECK",
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "DARK REVELATION Volume 4",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "ASTRAL PACK TWO",
+        "ENEMY OF JUSTICE",
+        "STRUCTURE DECK: CYBER STRIKE",
+        "LEGENDARY DRAGON DECKS",
+        "DUELIST PACK - ZANE TRUESDALE -"
     ],
     "related_card": [
         "Attachment Cybern",

@@ -1,14 +1,16 @@
 {
+    "password": 34193084,
+    "forbidden_limited_status": null,
     "name": "Fear from the Dark",
     "filename": "Fear_from_the_Dark",
     "card_text": "When this card is sent from your hand or Deck to your Graveyard by an opponent's card effect: Special Summon this card.",
     "release_date": "2003-12-01",
     "available_set": [
+        "DARK CRISIS",
         "DARK REVELATION Volume 1",
         "DARK CRISIS (LC01 25th Anniversary Edition)",
-        "DARK CRISIS (Reprint)",
         "GOLD SERIES HAUNTED MINE",
-        "DARK CRISIS",
+        "DARK CRISIS (Reprint)",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK"
     ],
     "related_card": [],

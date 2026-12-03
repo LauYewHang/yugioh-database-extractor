@@ -1,0 +1,35 @@
+{
+    "password": 76821171,
+    "forbidden_limited_status": null,
+    "name": "Duralume, Vaalmonican Heathen Hallow",
+    "filename": "Duralume__Vaalmonican_Heathen_Hallow",
+    "card_text": "1 Effect Monster\nCannot be Link Summoned unless you have 3 or more Resonance Counters on Fairy Monster Card(s) in your Pendulum Zone. You can only Special Summon \"Duralume, Vaalmonican Heathen Hallow\" once per turn. If this card is Link Summoned: You can target monsters your opponent controls, up to the number of Resonance Counters in your Pendulum Zone; destroy them. You can remove 3 Resonance Counters from your Pendulum Zone; this card can make up to 3 attacks during each Battle Phase this turn.",
+    "release_date": 1700150400,
+    "available_set": [
+        "VALIANT SMASHERS"
+    ],
+    "related_card": [
+        3048768,
+        30432463,
+        23093373,
+        31971040,
+        98167225,
+        65496951,
+        14972952,
+        4582942,
+        78598237,
+        38491852,
+        5605529,
+        42193638,
+        39210885,
+        1340142,
+        2815176
+    ],
+    "attribute": 12,
+    "attack": 2500,
+    "defense": null,
+    "monster_type": 17,
+    "monster_card_type": 8194,
+    "link_rating": 1,
+    "link_arrow": 2
+}

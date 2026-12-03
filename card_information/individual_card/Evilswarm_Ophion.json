@@ -1,13 +1,15 @@
 {
+    "password": 91279700,
+    "forbidden_limited_status": null,
     "name": "Evilswarm Ophion",
     "filename": "Evilswarm_Ophion",
     "card_text": "2 Level 4 \"lswarm\" monsters\nWhile this card has Xyz Material, Level 5 or higher monsters cannot be Special Summoned. Once per turn: You can detach 1 Xyz Material from this card; add 1 \"Infestation\" Spell/Trap Card from your Deck to your hand.",
     "release_date": "2013-02-01",
     "available_set": [
-        "DUEL TERMINAL 7B",
-        "DUELIST SAGA",
         "HIDDEN ARSENAL 7 KNIGHT OF STARS",
-        "QUARTER CENTURY STAMPEDE"
+        "QUARTER CENTURY STAMPEDE",
+        "DUEL TERMINAL 7B",
+        "DUELIST SAGA"
     ],
     "related_card": [
         "Evilswarm Azzathoth",

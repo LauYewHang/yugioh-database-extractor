@@ -1,11 +1,13 @@
 {
+    "password": 66457407,
+    "forbidden_limited_status": null,
     "name": "Copy Plant",
     "filename": "Copy_Plant",
     "card_text": "Once per turn: You can target 1 other Plant-Type monster on the field that has a Level; this card's Level becomes that monster's current Level, until the end of this turn.",
     "release_date": "2008-11-18",
     "available_set": [
-        "ASTRAL PACK FIVE",
-        "CROSSROADS OF CHAOS"
+        "CROSSROADS OF CHAOS",
+        "ASTRAL PACK FIVE"
     ],
     "related_card": [],
     "attribute": "WIND",

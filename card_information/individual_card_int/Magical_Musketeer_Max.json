@@ -1,0 +1,34 @@
+{
+    "password": 71791814,
+    "forbidden_limited_status": null,
+    "name": "Magical Musketeer Max",
+    "filename": "Magical_Musketeer_Max",
+    "card_text": "1 Level 8 or lower \"Magical Musket\" monster\nIf this card is Link Summoned: You can activate 1 of these effects;\n\u25cfAdd \"Magical Musket\" Spells/Traps with different names from your Deck to your hand, up to the number of monsters your opponent controls.\n\u25cfSpecial Summon \"Magical Musket\" monsters with different names from your Deck, up to the number of Spells/Traps your opponent controls.\nYou can only use this effect of \"Magical Musketeer Max\" once per turn. During either player's turn, you can activate \"Magical Musket\" Spell/Trap Cards from your hand.",
+    "release_date": 1562860800,
+    "available_set": [
+        "BATTLES OF LEGEND: HERO'S REVENGE"
+    ],
+    "related_card": [
+        47810543,
+        93356623,
+        66149377,
+        20745268,
+        92534075,
+        29628180,
+        67901914,
+        30907810,
+        68024506,
+        32841045,
+        68246154,
+        5230799,
+        31629407,
+        94418111
+    ],
+    "attribute": 11,
+    "attack": 1000,
+    "defense": null,
+    "monster_type": 3,
+    "monster_card_type": 8194,
+    "link_rating": 1,
+    "link_arrow": 4
+}

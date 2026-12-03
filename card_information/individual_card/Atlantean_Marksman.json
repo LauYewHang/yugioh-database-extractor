@@ -1,13 +1,15 @@
 {
+    "password": 706925,
+    "forbidden_limited_status": null,
     "name": "Atlantean Marksman",
     "filename": "Atlantean_Marksman",
     "card_text": "When this card inflicts battle damage to your opponent: You can Special Summon 1 Level 4 or lower \"Atlantean\" Sea Serpent monster from your Deck, except \"Atlantean Marksman\". If this card is sent to the GY to activate a WATER monster's effect: Target 1 Set card your opponent controls; destroy that target.",
     "release_date": "2012-10-16",
     "available_set": [
         "MAZE OF THE MASTER",
+        "QUARTER CENTURY STAMPEDE",
         "REALM OF THE SEA EMPEROR STRUCTURE DECK",
-        "ASTRAL PACK THREE",
-        "QUARTER CENTURY STAMPEDE"
+        "ASTRAL PACK THREE"
     ],
     "related_card": [
         "Abyss-sting Triaina",

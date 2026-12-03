@@ -1,11 +1,13 @@
 {
+    "password": 53573406,
+    "forbidden_limited_status": null,
     "name": "Masked Chameleon",
     "filename": "Masked_Chameleon",
     "card_text": "Cannot be Normal Summoned if you control a Level 5 or higher monster. When this card is Normal Summoned: You can target 1 monster with 0 DEF in your Graveyard; Special Summon that target in face-up Defense Position. Its effects are negated. You cannot Special Summon any other monsters, except from the Extra Deck, during the turn you activate this effect.",
     "release_date": "2013-08-09",
     "available_set": [
-        "2014 MEGA-TINS MEGA PACK",
-        "JUDGMENT OF THE LIGHT"
+        "JUDGMENT OF THE LIGHT",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [],
     "attribute": "EARTH",

@@ -1,0 +1,25 @@
+{
+    "password": 50554729,
+    "forbidden_limited_status": null,
+    "name": "Amorphage Infection",
+    "filename": "Amorphage_Infection",
+    "card_text": "All \"Amorphage\" monsters on the field gain 100 ATK and DEF for each \"Amorphage\" card on the field. If a monster(s) in your hand or you control is Tributed, or destroyed by battle or card effect: You can add 1 \"Amorphage\" card from your Deck to your hand. You can only use this effect of \"Amorphage Infection\" once per turn.",
+    "release_date": 1462464000,
+    "available_set": [
+        "SHINING VICTORIES"
+    ],
+    "related_card": [
+        33300669,
+        34522216,
+        69072185,
+        7305060,
+        70917315,
+        47598941,
+        6283472,
+        32687071,
+        79794767,
+        23160024
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

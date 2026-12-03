@@ -1,13 +1,15 @@
 {
+    "password": 8978197,
+    "forbidden_limited_status": null,
     "name": "The King of D.",
     "filename": "The_King_of_D_",
     "card_text": "This card's name becomes \"Lord of D.\" while on the field. When this card is Normal Summoned: You can discard 1 Spell/Trap; add 1 \"The Flute of Summoning Dragon\", \"The Melody of Awakening Dragon\", or \"Dragon Revival Rhapsody\" from your Deck to your hand.",
     "release_date": "2018-03-09",
     "available_set": [
+        "SPEED DUEL: BATTLE CITY FINALS",
         "LEGENDARY COLLECTION KAIBA",
-        "LEGENDARY COLLECTION KAIBA MEGA PACK",
         "2025 MEGA-PACK TIN",
-        "SPEED DUEL: BATTLE CITY FINALS"
+        "LEGENDARY COLLECTION KAIBA MEGA PACK"
     ],
     "related_card": [
         "Dragon Revival Rhapsody",

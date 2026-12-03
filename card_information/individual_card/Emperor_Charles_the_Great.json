@@ -1,11 +1,13 @@
 {
+    "password": 97864322,
+    "forbidden_limited_status": null,
     "name": "Emperor Charles the Great",
     "filename": "Emperor_Charles_the_Great",
     "card_text": "1 Level 9 \"Infernoble Knight Emperor Charles\" equipped with an Equip Card(s)\nIf this card is Link Summoned: You can target 1 \"Infernoble Knight Emperor Charles\" in your GY; this card's name becomes that target's original name, and it gains that target's original effects, then equip that target to this card as an Equip Spell that gives it 500 ATK. Once per turn, when a Spell/Trap Card or effect is activated (Quick Effect): You can send 1 Equip Spell from your hand or face-up field to the GY; negate the activation, and if you do, destroy that card.",
     "release_date": "2023-07-28",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "DUELIST NEXUS"
+        "DUELIST NEXUS",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [
         "Angelica, Princess of Noble Arms",

@@ -1,13 +1,15 @@
 {
+    "password": 66540884,
+    "forbidden_limited_status": null,
     "name": "Archfiend Heiress",
     "filename": "Archfiend_Heiress",
     "card_text": "If this card is sent to the GY by card effect, or by being destroyed by battle: You can add 1 \"Archfiend\" card from your Deck to your hand, except \"Archfiend Heiress\". You can only use this effect of \"Archfiend Heiress\" once per turn.",
     "release_date": "2013-08-09",
     "available_set": [
-        "MAZE OF MUERTOS",
-        "OTS TOURNAMENT PACK 30",
         "JUDGMENT OF THE LIGHT",
-        "2014 MEGA-TINS MEGA PACK"
+        "2014 MEGA-TINS MEGA PACK",
+        "MAZE OF MUERTOS",
+        "OTS TOURNAMENT PACK 30"
     ],
     "related_card": [
         "A Deal with Dark Ruler",

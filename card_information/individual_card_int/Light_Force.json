@@ -1,0 +1,31 @@
+{
+    "password": 30913809,
+    "forbidden_limited_status": null,
+    "name": "Light Force",
+    "filename": "Light_Force",
+    "card_text": "Once per turn, during your Standby Phase, if \"Light Barrier\" is not in your Field Zone: Toss a coin. If tails, the following effects are negated until your next Standby Phase.\n\u25cfFairy monsters you control gain 300 ATK/DEF.\n\u25cfYou can discard 1 card; add 2 \"Arcana Force\" monsters with different names from your Deck to your hand, also you cannot Special Summon for the rest of this turn, except \"Arcana Force\" monsters. You can only use this effect of \"Light Force\" once per turn.",
+    "release_date": 1737648000,
+    "available_set": [
+        "SUPREME DARKNESS"
+    ],
+    "related_card": [
+        62892347,
+        12686296,
+        69831560,
+        5861892,
+        8396952,
+        35781051,
+        61175706,
+        3376703,
+        97574404,
+        34568403,
+        60953118,
+        39761418,
+        59712426,
+        97452817,
+        23846921,
+        73206827
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

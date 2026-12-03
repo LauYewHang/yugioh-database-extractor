@@ -1,14 +1,16 @@
 {
+    "password": 4732017,
+    "forbidden_limited_status": null,
     "name": "Molten Zombie",
     "filename": "Molten_Zombie",
     "card_text": "When this card is Special Summoned from the Graveyard: Draw 1 card.",
     "release_date": "2004-03-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
-        "STRUCTURE DECK BLAZE OF DESTRUCTION",
-        "INVASION OF CHAOS",
+        "INVASION OF CHAOS (LC01 25th Anniversary Edition)",
         "ONSLAUGHT OF THE FIRE KINGS STRUCTURE DECK",
-        "INVASION OF CHAOS (LC01 25th Anniversary Edition)"
+        "INVASION OF CHAOS",
+        "DARK REVELATION Volume 2",
+        "STRUCTURE DECK BLAZE OF DESTRUCTION"
     ],
     "related_card": [],
     "attribute": "FIRE",

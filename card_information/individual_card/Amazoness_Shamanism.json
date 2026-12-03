@@ -1,14 +1,16 @@
 {
+    "password": 6459419,
+    "forbidden_limited_status": null,
     "name": "Amazoness Shamanism",
     "filename": "Amazoness_Shamanism",
     "card_text": "Destroy all \"Amazoness\" monsters you control, then, you can Special Summon Level 4 or lower \"Amazoness\" monsters from your GY in face-up Defense Position, up to the number of monsters destroyed by this effect.",
     "release_date": "2010-08-17",
     "available_set": [
-        "OTS TOURNAMENT PACK 20",
-        "DUELIST REVOLUTION"
+        "DUELIST REVOLUTION",
+        "OTS TOURNAMENT PACK 20"
     ],
     "related_card": [
-        "Amazoness Archer (Updated from: Amazon Archer)",
+        "Amazoness Archer",
         "Amazoness Archers",
         "Amazoness Augusta",
         "Amazoness Baby Tiger",

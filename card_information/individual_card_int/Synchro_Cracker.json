@@ -1,0 +1,16 @@
+{
+    "password": 41097056,
+    "forbidden_limited_status": null,
+    "name": "Synchro Cracker",
+    "filename": "Synchro_Cracker",
+    "card_text": "Target 1 Synchro Monster you control; return it to the Extra Deck, and if you do, destroy all face-up monsters your opponent controls with ATK less than or equal to that Synchro Monster's original ATK.",
+    "release_date": 1443715200,
+    "available_set": [
+        "HIGH-SPEED RIDERS"
+    ],
+    "related_card": [
+        97474300
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

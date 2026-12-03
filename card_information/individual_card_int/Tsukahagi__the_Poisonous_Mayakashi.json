@@ -1,0 +1,39 @@
+{
+    "password": 5325155,
+    "forbidden_limited_status": null,
+    "name": "Tsukahagi, the Poisonous Mayakashi",
+    "filename": "Tsukahagi__the_Poisonous_Mayakashi",
+    "card_text": "You can only control 1 \"Tsukahagi, the Poisonous Mayakashi\". If a \"Mayakashi\" monster(s) in your possession, except \"Tsukahagi, the Poisonous Mayakashi\", is destroyed by battle or an opponent's card effect, while this card is in the GY: You can Special Summon this card. You cannot Special Summon monsters from the Extra Deck the turn you activate this effect, except \"Mayakashi\" monsters.",
+    "release_date": 1542297600,
+    "available_set": [
+        "HIDDEN SUMMONERS"
+    ],
+    "related_card": [
+        42542842,
+        39475024,
+        62219643,
+        83266006,
+        41729254,
+        41867019,
+        39753577,
+        2364438,
+        51225407,
+        30607616,
+        78936551,
+        4103668,
+        77092311,
+        77714963,
+        3486020,
+        72700231,
+        2645637,
+        66870733,
+        36114945
+    ],
+    "attribute": 15,
+    "attack": 0,
+    "defense": 2000,
+    "monster_type": 2,
+    "monster_card_type": 1026,
+    "level_rank_type": 1,
+    "level_rank_rating": 2
+}

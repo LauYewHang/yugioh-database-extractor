@@ -1,0 +1,39 @@
+{
+    "password": 87814728,
+    "forbidden_limited_status": null,
+    "name": "Magnet Warrior Sigma Minus",
+    "filename": "Magnet_Warrior_Sigma_Minus",
+    "card_text": "Once per turn, when an attack is declared involving 2 EARTH monsters: You can negate that attack. You can only use each of the following effects of \"Magnet Warrior Sigma Minus\" once per turn. You can reveal this card in your hand; Fusion Summon 1 Fusion Monster from your Extra Deck, using Rock monsters from your hand or field, including this card in your hand. If this card is Normal or Special Summoned: You can send 1 Level 8 \"Magna Warrior\" monster from your Deck to the GY.",
+    "release_date": 1770307200,
+    "available_set": [
+        "BURST PROTOCOL"
+    ],
+    "related_card": [
+        42023223,
+        99785935,
+        42901635,
+        79418928,
+        39256679,
+        44839512,
+        47247792,
+        12262393,
+        52566270,
+        15502037,
+        11549357,
+        65514302,
+        77133792,
+        54734082,
+        86289475,
+        51826619,
+        4740489,
+        24431911,
+        75347539
+    ],
+    "attribute": 15,
+    "attack": 1500,
+    "defense": 1800,
+    "monster_type": 6,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

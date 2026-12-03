@@ -1,17 +1,19 @@
 {
+    "password": 63703130,
+    "forbidden_limited_status": null,
     "name": "O - Oversoul",
     "filename": "O___Oversoul",
     "card_text": "Target 1 \"Elemental HERO\" Normal Monster in your GY; Special Summon that target.",
     "release_date": "2006-05-17",
     "available_set": [
-        "ENEMY OF JUSTICE",
-        "HERO STRIKE STRUCTURE DECK",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "LEGENDARY DUELISTS: SEASON 3",
         "RA YELLOW MEGA PACK",
         "SPEED DUEL GX: MIDTERM DESTRUCTION",
         "DARK REVELATION Volume 4",
-        "DUELIST PACK - JADEN YUKI 2 -"
+        "DUELIST PACK - JADEN YUKI 2 -",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "ENEMY OF JUSTICE",
+        "LEGENDARY DUELISTS: SEASON 3",
+        "HERO STRIKE STRUCTURE DECK"
     ],
     "related_card": [
         "Contrast HERO Chaos",

@@ -1,12 +1,14 @@
 {
+    "password": 62950604,
+    "forbidden_limited_status": null,
     "name": "Silent Psychic Wizard",
     "filename": "Silent_Psychic_Wizard",
     "card_text": "When this card is Normal Summoned: You can target 1 Psychic-Type monster in your Graveyard; banish that target. If this card is sent from the field to the Graveyard: Special Summon that monster banished by this effect.",
     "release_date": "2011-05-10",
     "available_set": [
+        "HIGH-SPEED RIDERS",
         "EXTREME VICTORY",
-        "BATTLE PACK 3 MONSTER LEAGUE",
-        "HIGH-SPEED RIDERS"
+        "BATTLE PACK 3 MONSTER LEAGUE"
     ],
     "related_card": [],
     "attribute": "EARTH",

@@ -1,13 +1,15 @@
 {
+    "password": 21648584,
+    "forbidden_limited_status": null,
     "name": "Raidraptor - Readiness",
     "filename": "Raidraptor___Readiness",
     "card_text": "This turn, \"Raidraptor\" monsters you control cannot be destroyed by battle. If you have a \"Raidraptor\" monster in your Graveyard: You can banish this card from your Graveyard; you take no damage this turn.",
     "release_date": "2015-01-16",
     "available_set": [
+        "WING RAIDERS",
         "2015 MEGA-TINS MEGA PACK",
         "SECRETS OF ETERNITY",
-        "STAR PACK ARC-V",
-        "WING RAIDERS"
+        "STAR PACK ARC-V"
     ],
     "related_card": [
         "Phantom Knights' Rank-Up-Magic Force",

@@ -1,11 +1,13 @@
 {
+    "password": 51827737,
+    "forbidden_limited_status": null,
     "name": "Genex Recycled",
     "filename": "Genex_Recycled",
     "card_text": "Once per turn, you can select 1 \"Genex\" monster in your Graveyard. Until the End Phase, this card's name is treated as the selected monster's name.",
     "release_date": "2010-05-25",
     "available_set": [
-        "HIDDEN ARSENAL 2",
-        "DUEL TERMINAL 2"
+        "DUEL TERMINAL 2",
+        "HIDDEN ARSENAL 2"
     ],
     "related_card": [
         "Arms of Genex Return Zero",

@@ -1,0 +1,38 @@
+{
+    "password": 91073013,
+    "forbidden_limited_status": null,
+    "name": "Vanquish Soul Caesar Valius",
+    "filename": "Vanquish_Soul_Caesar_Valius",
+    "card_text": "During the Main Phase (Quick Effect): You can target 1 non-Dragon \"Vanquish Soul\" monster you control; return it to the hand, and if you do, Special Summon this card from your hand. (Quick Effect): You can activate 1 of these effects, by revealing monster(s) in your hand with the listed Attribute(s);\n\u25cfEARTH: This face-up card is unaffected by your opponent's activated effects this turn.\n\u25cfEARTH, FIRE, & DARK: Destroy 1 other card on the field.\nYou can only use each effect of \"Vanquish Soul Caesar Valius\" once per turn, and cannot activate more than 1 in the same Chain.",
+    "release_date": 1685635200,
+    "available_set": [
+        "LIMITED PACK WORLD CHAMPIONSHIP 2026",
+        "QUARTER CENTURY STAMPEDE",
+        "WILD SURVIVORS"
+    ],
+    "related_card": [
+        28168628,
+        54562327,
+        27345070,
+        80738884,
+        29280200,
+        91951471,
+        92895501,
+        93156774,
+        9091064,
+        66401502,
+        55688914,
+        29302858,
+        77894049,
+        60883493,
+        53330789,
+        35550352
+    ],
+    "attribute": 15,
+    "attack": 3000,
+    "defense": 1500,
+    "monster_type": 1,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

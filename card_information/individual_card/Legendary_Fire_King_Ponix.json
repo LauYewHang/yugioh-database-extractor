@@ -1,12 +1,14 @@
 {
+    "password": 90681088,
+    "forbidden_limited_status": null,
     "name": "Legendary Fire King Ponix",
     "filename": "Legendary_Fire_King_Ponix",
     "card_text": "If your monster(s) that was originally FIRE is destroyed by battle or card effect: You can Special Summon this card from your hand. If this card is Normal or Special Summoned: You can add 1 \"Fire King\" Spell/Trap from your Deck to your hand. During the next Standby Phase after this card was destroyed and sent to the GY: Add this card from the GY to your hand. You can only use each effect of \"Legendary Fire King Ponix\" once per turn.",
     "release_date": "2023-12-08",
     "available_set": [
         "LIMITED PACK WORLD CHAMPIONSHIP 2025",
-        "2025 MEGA-PACK TIN",
-        "STRUCTURE DECK: FIRE KINGS"
+        "STRUCTURE DECK: FIRE KINGS",
+        "2025 MEGA-PACK TIN"
     ],
     "related_card": [
         "Circle of the Fire Kings",

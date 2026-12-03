@@ -1,0 +1,42 @@
+{
+    "password": 94388754,
+    "forbidden_limited_status": null,
+    "name": "Flower Cardian Clover with Boar",
+    "filename": "Flower_Cardian_Clover_with_Boar",
+    "card_text": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by Tributing 1 \"Flower Cardian\" monster, except \"Flower Cardian Clover with Boar\". If this card is Special Summoned: Draw 1 card, and if you do, show it, then, if it is a \"Flower Cardian\" monster, you can destroy 1 monster your opponent controls. Otherwise, send it to the Graveyard.",
+    "release_date": 1478188800,
+    "available_set": [
+        "INVASION: VENGEANCE"
+    ],
+    "related_card": [
+        3966653,
+        30382214,
+        5489987,
+        87460579,
+        42291297,
+        21772453,
+        33541430,
+        80630522,
+        16802689,
+        57261568,
+        81752019,
+        16024176,
+        54135423,
+        89818984,
+        17141718,
+        43413875,
+        78785392,
+        30786387,
+        26781870,
+        73271204,
+        16780318,
+        66171432
+    ],
+    "attribute": 12,
+    "attack": 1000,
+    "defense": 1000,
+    "monster_type": 15,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 7
+}

@@ -1,0 +1,31 @@
+{
+    "password": 27519978,
+    "forbidden_limited_status": 1,
+    "name": "Charmer Quartet in Bloom",
+    "filename": "Charmer_Quartet_in_Bloom",
+    "card_text": "2+ monsters\nGains 300 ATK for each different Attribute on the field. Once, while this card is face-up on the field, during the Main Phase (Quick Effect): You can target 2 monsters in your GY with the same Attribute but different Types, or with the same Type but different Attributes; Special Summon both, also until the end of the next turn, this card and the Special Summoned monsters cannot be used as material for a Fusion, Synchro, Xyz, or Link Summon. You can only use this effect of \"Charmer Quartet in Bloom\" once per turn.",
+    "release_date": 1777651200,
+    "available_set": [
+        "BLAZING DOMINION Core Booster Premiere!",
+        "BLAZING DOMINION"
+    ],
+    "related_card": [
+        62803464,
+        62256492,
+        48016074,
+        15746348,
+        76615300,
+        45508030,
+        11911336,
+        91530236,
+        25704359,
+        86395581
+    ],
+    "attribute": 11,
+    "attack": 1850,
+    "defense": null,
+    "monster_type": 18,
+    "monster_card_type": 8194,
+    "link_rating": 4,
+    "link_arrow": 90
+}

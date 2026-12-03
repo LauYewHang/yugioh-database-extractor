@@ -1,11 +1,13 @@
 {
+    "password": 71863024,
+    "forbidden_limited_status": null,
     "name": "Performapal Radish Horse",
     "filename": "Performapal_Radish_Horse",
     "card_text": "If your opponent controls a Special Summoned monster, and controls at least as many monsters as you, you can Special Summon this card (from your hand). Once per turn: You can target 1 face-up monster on each player's field; until the end of this turn, that opponent's monster loses ATK equal to this card's ATK, and if it does, that monster you control gains ATK equal to this card's ATK.",
     "release_date": "2016-08-05",
     "available_set": [
-        "THE DARK ILLUSION",
-        "2017 MEGA-TINS MEGA PACK"
+        "2017 MEGA-TINS MEGA PACK",
+        "THE DARK ILLUSION"
     ],
     "related_card": [
         "Bubble Barrier",

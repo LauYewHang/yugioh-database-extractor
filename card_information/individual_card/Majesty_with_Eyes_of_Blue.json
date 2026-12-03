@@ -1,11 +1,13 @@
 {
+    "password": 2783661,
+    "forbidden_limited_status": null,
     "name": "Majesty with Eyes of Blue",
     "filename": "Majesty_with_Eyes_of_Blue",
     "card_text": "Send 1 \"Blue-Eyes\" monster from your hand or Deck to the GY, then target 1 face-up monster on the field; it cannot attack while it is face-up on the field. You can only activate 1 \"Majesty with Eyes of Blue\" per turn.",
     "release_date": "2016-10-21",
     "available_set": [
-        "LEGENDARY DUELISTS: SEASON 2",
         "DEMO PROGRESSION SET 2026",
+        "LEGENDARY DUELISTS: SEASON 2",
         "STRUCTURE DECK : SETO KAIBA",
         "LEGENDARY COLLECTION KAIBA MEGA PACK"
     ],

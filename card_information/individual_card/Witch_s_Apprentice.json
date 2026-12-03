@@ -1,12 +1,14 @@
 {
+    "password": 80741828,
+    "forbidden_limited_status": null,
     "name": "Witch's Apprentice",
     "filename": "Witch_s_Apprentice",
     "card_text": "As long as this card remains face-up on the field, increase the ATK of all DARK monsters by 500 points and decrease the ATK of all LIGHT monsters by 400 points.",
     "release_date": "2002-06-26",
     "available_set": [
         "METAL RAIDERS",
-        "METAL RAIDERS (LC01 25th Anniversary Edition)",
-        "DARK BEGINNING 2"
+        "DARK BEGINNING 2",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
     ],
     "related_card": [],
     "attribute": "DARK",

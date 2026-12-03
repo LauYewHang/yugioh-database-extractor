@@ -1,4 +1,6 @@
 {
+    "password": 80744121,
+    "forbidden_limited_status": null,
     "name": "Destiny HERO - Fear Monger",
     "filename": "Destiny_HERO___Fear_Monger",
     "card_text": "During your Standby Phase, if this card is in your GY because it was destroyed by battle and sent there since your last Standby Phase: Target 1 \"Destiny HERO\" monster in your GY, except \"Destiny HERO - Fear Monger\"; Special Summon that target.",
@@ -6,9 +8,9 @@
     "available_set": [
         "SPEED DUEL GX: DUEL ACADEMY BOX",
         "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "CHAMPION PACK GAME SIX",
         "DUELIST PACK - ASTER PHOENIX -",
-        "POWER OF THE DUELIST",
-        "CHAMPION PACK GAME SIX"
+        "POWER OF THE DUELIST"
     ],
     "related_card": [
         "Apparition",

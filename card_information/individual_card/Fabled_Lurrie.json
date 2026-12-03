@@ -1,14 +1,16 @@
 {
+    "password": 97651498,
+    "forbidden_limited_status": null,
     "name": "Fabled Lurrie",
     "filename": "Fabled_Lurrie",
     "card_text": "If this card is discarded to the GY: Special Summon it.",
     "release_date": "2010-05-25",
     "available_set": [
-        "HIDDEN ARSENAL 2",
-        "QUARTER CENTURY BONANZA",
         "BATTLES OF LEGEND: MONSTER MAYHEM",
-        "DUEL TERMINAL 2",
-        "HIDDEN ARSENAL CHAPTER 1"
+        "HIDDEN ARSENAL 2",
+        "HIDDEN ARSENAL CHAPTER 1",
+        "QUARTER CENTURY BONANZA",
+        "DUEL TERMINAL 2"
     ],
     "related_card": [
         "Fabled Andwraith",

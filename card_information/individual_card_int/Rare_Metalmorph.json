@@ -1,0 +1,29 @@
+{
+    "password": 12503902,
+    "forbidden_limited_status": null,
+    "name": "Rare Metalmorph",
+    "filename": "Rare_Metalmorph",
+    "card_text": "Activate this card by targeting 1 Machine monster on the field; while this card is face-up on the field, that Machine monster gains 500 ATK, also negate the first Spell effect that targets that monster. When that monster leaves the field, destroy this card.",
+    "release_date": 1101830400,
+    "available_set": [
+        "BATTLE PACK 3 MONSTER LEAGUE",
+        "OTS TOURNAMENT PACK 27",
+        "Speed Duel: Battle City Box",
+        "STRUCTURE DECK MACHINE RE-VOLT",
+        "DARK REVELATION Volume 3",
+        "GEARGIA RAMPAGE STRUCTURE DECK",
+        "MACHINA MAYHEM STRUCTURE DECK",
+        "RISE OF DESTINY"
+    ],
+    "related_card": [
+        94661166,
+        29157292,
+        27268998,
+        80870883,
+        83711531,
+        15216188,
+        53753697
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

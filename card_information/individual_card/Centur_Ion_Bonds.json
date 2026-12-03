@@ -1,11 +1,13 @@
 {
+    "password": 4160316,
+    "forbidden_limited_status": null,
     "name": "Centur-Ion Bonds",
     "filename": "Centur_Ion_Bonds",
     "card_text": "Place 1 \"Centur-Ion\" monster from your hand or GY in your Spell & Trap Zone as a face-up Continuous Trap. If a \"Centur-Ion\" Synchro Monster(s) is Special Summoned to your field, while this card is in your GY (except during the Damage Step): You can banish this card, then target 1 \"Centur-Ion\" monster in your GY; place it in your Spell & Trap Zone as a face-up Continuous Trap. You can only use each effect of \"Centur-Ion Bonds\" once per turn.",
     "release_date": "2023-11-17",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "VALIANT SMASHERS"
+        "VALIANT SMASHERS",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [
         "Centur-Ion Atrii",

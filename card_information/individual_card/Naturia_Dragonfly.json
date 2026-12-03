@@ -1,12 +1,14 @@
 {
+    "password": 70083723,
+    "forbidden_limited_status": null,
     "name": "Naturia Dragonfly",
     "filename": "Naturia_Dragonfly",
     "card_text": "Cannot be destroyed by battle with a monster that has 2000 or more ATK. Gains 200 ATK for each \"Naturia\" monster in your GY.",
     "release_date": "2010-09-25",
     "available_set": [
-        "DUEL TERMINAL 3",
+        "HIDDEN ARSENAL CHAPTER 1",
         "HIDDEN ARSENAL 3",
-        "HIDDEN ARSENAL CHAPTER 1"
+        "DUEL TERMINAL 3"
     ],
     "related_card": [
         "Barkion's Bark",

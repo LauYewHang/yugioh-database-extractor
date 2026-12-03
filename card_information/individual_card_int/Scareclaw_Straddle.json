@@ -1,0 +1,35 @@
+{
+    "password": 41619242,
+    "forbidden_limited_status": null,
+    "name": "Scareclaw Straddle",
+    "filename": "Scareclaw_Straddle",
+    "card_text": "You can activate 1 of the following effects.\n\u25cfTarget 1 \"Scareclaw\" monster or 1 \"Visas Starfrost\" in your Monster Zone, and 1 face-up monster your opponent controls; your monster gains ATK/DEF equal to your opponent's monster's ATK or DEF (whichever is higher).\n\u25cfWhen a card or effect is activated that targets a \"Scareclaw\" monster or \"Visas Starfrost\" you control: Negate that effect.\nYou can only activate 1 \"Scareclaw Straddle\" per turn.",
+    "release_date": 1659628800,
+    "available_set": [
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "POWER OF THE ELEMENTS"
+    ],
+    "related_card": [
+        58019984,
+        56063182,
+        46877100,
+        5941982,
+        83558891,
+        83488497,
+        19882096,
+        32152870,
+        7236721,
+        78534861,
+        53776969,
+        82361809,
+        79552283,
+        59120809,
+        95245571,
+        7436169,
+        821049,
+        14391625,
+        56099748
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

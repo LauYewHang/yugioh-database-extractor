@@ -1,11 +1,13 @@
 {
+    "password": 31897444,
+    "forbidden_limited_status": null,
     "name": "Defender of the Labyrinth",
     "filename": "Defender_of_the_Labyrinth",
     "card_text": "2 Normal Monsters\nNon-Effect Monsters you control gain 500 ATK, also all Effect Monsters your opponent controls lose 500 ATK. If this card in its owner's possession is destroyed by your opponent's card: You can target 1 non-Effect Monster in your GY; Special Summon it. You can only use this effect of \"Defender of the Labyrinth\" once per turn.",
     "release_date": "2019-07-27",
     "available_set": [
-        "2020 TIN OF LOST MEMORIES",
-        "RISING RAMPAGE"
+        "RISING RAMPAGE",
+        "2020 TIN OF LOST MEMORIES"
     ],
     "related_card": [],
     "attribute": "EARTH",

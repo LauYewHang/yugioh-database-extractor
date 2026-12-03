@@ -1,0 +1,38 @@
+{
+    "password": 18551923,
+    "forbidden_limited_status": null,
+    "name": "Medusa, Watcher of the Evil Eye",
+    "filename": "Medusa__Watcher_of_the_Evil_Eye",
+    "card_text": "When this card is Normal Summoned: You can target 1 \"Evil Eye\" card in your GY, except \"Medusa, Watcher of the Evil Eye\"; add it to your hand. If this card is equipped with \"Evil Eye of Selene\" (Quick Effect): You can target 1 monster in your opponent's GY; banish it. You can only use this effect of \"Medusa, Watcher of the Evil Eye\" once per turn. Once per turn, during the next Standby Phase after this effect was activated: Banish 1 card in your GY.",
+    "release_date": 1553184000,
+    "available_set": [
+        "THE INFINITY CHASERS",
+        "2020 TIN OF LOST MEMORIES"
+    ],
+    "related_card": [
+        81344637,
+        65351555,
+        45955628,
+        17616743,
+        43011492,
+        6494106,
+        70122149,
+        42899204,
+        28957126,
+        44133040,
+        7610394,
+        79400597,
+        79383919,
+        8775395,
+        29357687,
+        82466274,
+        17739335
+    ],
+    "attribute": 12,
+    "attack": 1400,
+    "defense": 1600,
+    "monster_type": 3,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

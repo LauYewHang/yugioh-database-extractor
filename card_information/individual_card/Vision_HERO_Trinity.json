@@ -1,13 +1,15 @@
 {
+    "password": 46759931,
+    "forbidden_limited_status": null,
     "name": "Vision HERO Trinity",
     "filename": "Vision_HERO_Trinity",
     "card_text": "3 \"HERO\" monsters\nAfter this card is Fusion Summoned, for the rest of this turn, this card's ATK becomes double its original ATK. This Fusion Summoned card can make up to 3 attacks during each Battle Phase. Cannot attack directly.",
     "release_date": "2011-08-16",
     "available_set": [
-        "SHADOWS IN VALHALLA",
-        "GENERATION FORCE",
         "BATTLES OF LEGEND: HERO'S REVENGE",
-        "BATTLES OF LEGEND - CHAPTER 1"
+        "GENERATION FORCE",
+        "BATTLES OF LEGEND - CHAPTER 1",
+        "SHADOWS IN VALHALLA"
     ],
     "related_card": [
         "Apparition",

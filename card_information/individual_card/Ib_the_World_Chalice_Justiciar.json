@@ -1,13 +1,15 @@
 {
+    "password": 94677445,
+    "forbidden_limited_status": null,
     "name": "Ib the World Chalice Justiciar",
     "filename": "Ib_the_World_Chalice_Justiciar",
     "card_text": "1 Tuner + 1+ non-Tuners\nFor this card's Synchro Summon, you can treat 1 \"World Chalice\" Normal Monster you control as a Tuner. You can only use each of the following effects of \"Ib the World Chalice Justiciar\" once per turn.\n\u25cfIf this card is Synchro Summoned: You can add 1 \"World Legacy\" card from your Deck to your hand.\n\u25cfIf this Synchro Summoned card is sent from the field to the GY: You can Special Summon 1 \"World Chalice\" monster from your Deck or GY, except \"Ib the World Chalice Justiciar\".",
     "release_date": "2019-05-03",
     "available_set": [
         "DARK NEOSTORM",
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
         "MAGNIFICENT MONSTERS",
-        "BATTLES OF LEGEND: TERMINAL REVENGE",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "BATTLES OF LEGEND: TERMINAL REVENGE"
     ],
     "related_card": [
         "Auram the World Chalice Blademaster",

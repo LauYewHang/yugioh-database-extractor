@@ -1,0 +1,32 @@
+{
+    "password": 26781870,
+    "forbidden_limited_status": null,
+    "name": "Fraud Freeze",
+    "filename": "Fraud_Freeze",
+    "card_text": "Once per turn, when your opponent Special Summons a monster(s) from the hand (except during the Damage Step): You can return to the hand all monsters your opponent controls that were Special Summoned from the hand. If neither player controls a \"Flower Cardian\" Synchro Monster, send this card to the Graveyard.",
+    "release_date": 1478188800,
+    "available_set": [
+        "INVASION: VENGEANCE"
+    ],
+    "related_card": [
+        3966653,
+        30382214,
+        5489987,
+        94388754,
+        87460579,
+        42291297,
+        21772453,
+        33541430,
+        80630522,
+        16802689,
+        57261568,
+        81752019,
+        16024176,
+        54135423,
+        89818984,
+        17141718,
+        43413875
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

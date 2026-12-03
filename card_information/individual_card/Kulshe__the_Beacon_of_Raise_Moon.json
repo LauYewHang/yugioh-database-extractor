@@ -1,0 +1,26 @@
+{
+    "password": 10611873,
+    "forbidden_limited_status": null,
+    "name": "Kulshe, the Beacon of Raise Moon",
+    "filename": "Kulshe__the_Beacon_of_Raise_Moon",
+    "card_text": "When you draw this card: You can reveal it; Special Summon this card. If you do: You can target 1 Spell/Trap your opponent controls; place it on the bottom of the Deck. You can discard this card; draw 1 card. You cannot add cards from the Main Deck to your hand the turn you activate this effect, except by drawing them. You can only use this effect of \"Kulshe, the Beacon of Raise Moon\" once per turn.",
+    "release_date": "2026-12-04",
+    "available_set": [
+        "GLORIOUS VICTORS"
+    ],
+    "related_card": [
+        "Cielo, the Night Sky of Raise Moon - No More Bets!",
+        "Raise Moon - The City that Never Sleeps",
+        "Stars of Raise Moon",
+        "The Bright Lights of Raise Moon"
+    ],
+    "attribute": "FIRE",
+    "attack": 2800,
+    "defense": 700,
+    "monster_type": "Dragon",
+    "monster_card_type": [
+        "Effect"
+    ],
+    "level_rank_type": "Level",
+    "level_rank_rating": 7
+}

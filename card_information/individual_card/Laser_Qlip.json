@@ -1,11 +1,13 @@
 {
+    "password": 43034264,
+    "forbidden_limited_status": null,
     "name": "Laser Qlip",
     "filename": "Laser_Qlip",
     "card_text": "During your Main Phase, you can Normal Summon 1 \"Qli\" monster in addition to your Normal Summon/Set. (You can only gain this effect once per turn.) Normal Summons of \"Qli\" monsters cannot be negated.",
     "release_date": "2014-11-07",
     "available_set": [
-        "2015 MEGA-TINS MEGA PACK",
-        "THE NEW CHALLENGERS"
+        "THE NEW CHALLENGERS",
+        "2015 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Apoqliphort Skybase",

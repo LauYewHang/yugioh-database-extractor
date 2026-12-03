@@ -1,0 +1,25 @@
+{
+    "password": 80887952,
+    "forbidden_limited_status": null,
+    "name": "Helios Duo Megistus",
+    "filename": "Helios_Duo_Megistus",
+    "card_text": "You can Special Summon this card (from your hand) by Tributing 1 \"Helios - The Primordial Sun\". This card's ATK/DEF become the number of banished monsters x 200. During the End Phase, if this card is in the GY because it was destroyed by battle and sent there this turn: You can Special Summon this card, and it gains 300 ATK/DEF.",
+    "release_date": 1142265600,
+    "available_set": [
+        "SPEED DUEL GX: DUELISTS OF SHADOWS",
+        "Yu-Gi-Oh! ULTIMATE MASTERS - World Championship Tournament 2006 - Bundles",
+        "CHAMPION PACK GAME SIX",
+        "ENEMY OF JUSTICE Sneak Peek"
+    ],
+    "related_card": [
+        54493213,
+        17286057
+    ],
+    "attribute": 11,
+    "attack": "?",
+    "defense": "?",
+    "monster_type": 4,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

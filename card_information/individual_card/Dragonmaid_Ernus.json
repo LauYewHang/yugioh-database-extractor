@@ -1,11 +1,13 @@
 {
+    "password": 76782778,
+    "forbidden_limited_status": null,
     "name": "Dragonmaid Ernus",
     "filename": "Dragonmaid_Ernus",
     "card_text": "Cannot be destroyed by card effects while you control a Fusion Monster. You can only use each of the following effects of \"Dragonmaid Ernus\" once per turn.\n\u25cf(Quick Effect): You can discard this card; Special Summon 1 Level 4 or lower \"Dragonmaid\" monster from your hand.\n\u25cfAt the end of the Battle Phase: You can return this card to the hand, and if you do, Special Summon 1 Level 2 \"Dragonmaid\" monster from your hand.",
     "release_date": "2019-11-22",
     "available_set": [
-        "MYSTIC FIGHTERS",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "MYSTIC FIGHTERS"
     ],
     "related_card": [
         "Chamber Dragonmaid",

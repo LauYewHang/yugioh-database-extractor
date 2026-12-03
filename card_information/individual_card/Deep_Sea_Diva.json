@@ -1,17 +1,19 @@
 {
+    "password": 78868119,
+    "forbidden_limited_status": null,
     "name": "Deep Sea Diva",
     "filename": "Deep_Sea_Diva",
     "card_text": "When this card is Normal Summoned: You can Special Summon 1 Level 3 or lower Sea Serpent monster from your Deck.",
     "release_date": "2009-05-12",
     "available_set": [
-        "REALM OF THE SEA EMPEROR STRUCTURE DECK",
-        "QUARTER CENTURY BONANZA",
-        "OTS ULTIMATE TOURNAMENT PACK 1",
-        "OTS TOURNAMENT PACK 13",
-        "RAGING BATTLE",
         "DUELIST SAGA",
+        "MAXIMUM GOLD: EL DORADO",
+        "REALM OF THE SEA EMPEROR STRUCTURE DECK",
+        "OTS ULTIMATE TOURNAMENT PACK 1",
+        "QUARTER CENTURY BONANZA",
+        "OTS TOURNAMENT PACK 13",
         "TURBO PACK BOOSTER FOUR",
-        "MAXIMUM GOLD: EL DORADO"
+        "RAGING BATTLE"
     ],
     "related_card": [
         "Deep Sea Repetiteur"

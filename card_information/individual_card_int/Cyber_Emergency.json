@@ -1,0 +1,39 @@
+{
+    "password": 60600126,
+    "forbidden_limited_status": null,
+    "name": "Cyber Emergency",
+    "filename": "Cyber_Emergency",
+    "card_text": "Add 1 LIGHT Machine monster that cannot be Normal Summoned/Set, or 1 \"Cyber Dragon\" monster, from your Deck to your hand. If the activation of this card in its owner's possession was negated by your opponent's card effect and sent to your GY: You can discard 1 card; add this card to your hand. You can only activate 1 \"Cyber Emergency\" per turn.",
+    "release_date": 1530201600,
+    "available_set": [
+        "DUEL OVERLOAD",
+        "BATTLES OF LEGEND: RELENTLESS REVENGE",
+        "BATTLES OF LEGEND - CHAPTER 1",
+        "STRUCTURE DECK: CYBER STRIKE",
+        "GENESIS IMPACT"
+    ],
+    "related_card": [
+        79875526,
+        70095154,
+        23893227,
+        59281922,
+        56364287,
+        10443957,
+        1142880,
+        58069384,
+        46724542,
+        29975188,
+        5373478,
+        66664203,
+        32768230,
+        5370235,
+        56100345,
+        63031396,
+        82428674,
+        2507443,
+        26439287,
+        83629030
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

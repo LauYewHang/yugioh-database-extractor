@@ -1,11 +1,13 @@
 {
+    "password": 4333086,
+    "forbidden_limited_status": null,
     "name": "Shiranui Style Swallow's Slash",
     "filename": "Shiranui_Style_Swallow_s_Slash",
     "card_text": "Tribute 1 Zombie-Type monster, then target 2 cards on the field; destroy them, then banish 1 \"Shiranui\" monster from your Deck. You can only activate 1 \"Shiranui Style Swallow's Slash\" per turn.",
     "release_date": "2016-01-15",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "BREAKERS OF SHADOW"
+        "BREAKERS OF SHADOW",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Ghost Meets Girl - A Masterful Mayakashi Shiranui Saga",

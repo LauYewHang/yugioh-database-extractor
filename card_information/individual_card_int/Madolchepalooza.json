@@ -1,0 +1,43 @@
+{
+    "password": 23681456,
+    "forbidden_limited_status": null,
+    "name": "Madolchepalooza",
+    "filename": "Madolchepalooza",
+    "card_text": "Special Summon any number of \"Madolche\" monsters from your hand, but shuffle them into the Deck during the End Phase.",
+    "release_date": 1352390400,
+    "available_set": [
+        "ABYSS RISING"
+    ],
+    "related_card": [
+        34680482,
+        49374988,
+        48252330,
+        14001430,
+        26570480,
+        75363626,
+        89521713,
+        51650038,
+        96150936,
+        91350799,
+        12940613,
+        11868731,
+        26016357,
+        52404456,
+        12980373,
+        38745241,
+        79759367,
+        77848740,
+        68159562,
+        74641045,
+        44311445,
+        49689480,
+        37164373,
+        71348837,
+        75833426,
+        20343502,
+        60470713,
+        48439321
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

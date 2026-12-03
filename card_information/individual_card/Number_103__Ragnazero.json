@@ -1,12 +1,14 @@
 {
+    "password": 94380860,
+    "forbidden_limited_status": null,
     "name": "Number 103: Ragnazero",
     "filename": "Number_103__Ragnazero",
     "card_text": "2 Level 4 monsters\nOnce per turn (Quick Effect): You can detach 1 material from this card, then target 1 Attack Position monster your opponent controls, whose current ATK is different from its original ATK; destroy it, and if you do, draw 1 card.",
     "release_date": "2014-05-16",
     "available_set": [
-        "ASTRAL PACK SEVEN",
         "PRIMAL ORIGIN",
-        "CROSSOVER BREAKERS"
+        "CROSSOVER BREAKERS",
+        "ASTRAL PACK SEVEN"
     ],
     "related_card": [
         "Abyss Shark",

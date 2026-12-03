@@ -1,0 +1,16 @@
+{
+    "password": 72446038,
+    "forbidden_limited_status": null,
+    "name": "Synthesis Spell",
+    "filename": "Synthesis_Spell",
+    "card_text": "This card is used to Ritual Summon \"Lycanthrope\". You must also Tribute monsters whose total Levels equal 6 or more from the field or your hand.",
+    "release_date": 1172592000,
+    "available_set": [
+        "STRIKE OF NEOS"
+    ],
+    "related_card": [
+        84385264
+    ],
+    "spell_trap_type": 1,
+    "icon": 26
+}

@@ -1,0 +1,36 @@
+{
+    "password": 1688285,
+    "forbidden_limited_status": null,
+    "name": "Traptrix Pinguicula",
+    "filename": "Traptrix_Pinguicula",
+    "card_text": "2 Level 4 monsters\nWhile this card has material, it is unaffected by Trap effects and the activated effects of other monsters with the same Type as this card's material. You can only use each of the following effects of \"Traptrix Pinguicula\" once per turn. You can detach 1 material from this card; add 1 \"Traptrix\" monster from your Deck to your hand. If a monster(s) owned by your opponent is sent to the GY, or banished, by a card effect (except during the Damage Step): You can attach 1 of those monsters to this card as material.",
+    "release_date": 1677168000,
+    "available_set": [
+        "STRUCTURE DECK: BEWARE OF TRAPTRIX"
+    ],
+    "related_card": [
+        12801833,
+        59071624,
+        75416738,
+        55428242,
+        48183890,
+        952523,
+        45803070,
+        88078306,
+        74577599,
+        82738277,
+        91812341,
+        28201945,
+        49027020,
+        6511113,
+        73639099,
+        28868394
+    ],
+    "attribute": 15,
+    "attack": 2500,
+    "defense": 300,
+    "monster_type": 13,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 4
+}

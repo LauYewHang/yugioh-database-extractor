@@ -1,0 +1,36 @@
+{
+    "password": 71625222,
+    "forbidden_limited_status": null,
+    "name": "Time Wizard",
+    "filename": "Time_Wizard",
+    "card_text": "Once per turn: You can toss a coin and call it. If you call it right, destroy all monsters your opponent controls. If you call it wrong, destroy as many monsters you control as possible, and if you do, take damage equal to half the total ATK those destroyed monsters had while face-up on the field.",
+    "release_date": 1025020800,
+    "available_set": [
+        "SPEED DUEL STARTER DECK: DUELISTS OF TOMORROW",
+        "SPEED DUEL TOURNAMENT PACK 01",
+        "SPEED DUEL: STREETS OF BATTLE CITY",
+        "LEGENDARY DECKS II",
+        "METAL RAIDERS",
+        "DARK BEGINNING 2",
+        "DARK LEGENDS",
+        "RETRO PACK",
+        "STARTER DECK JOEY",
+        "MAZE OF MUERTOS",
+        "DUELIST PACK - BATTLE CITY -",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)",
+        "DUEL TERMINAL 3"
+    ],
+    "related_card": [
+        92377303,
+        41462083,
+        26273196
+    ],
+    "attribute": 11,
+    "attack": 500,
+    "defense": 400,
+    "monster_type": 18,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 2
+}

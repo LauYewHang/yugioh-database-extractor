@@ -1,12 +1,14 @@
 {
+    "password": 27004302,
+    "forbidden_limited_status": null,
     "name": "Gem-Armadillo",
     "filename": "Gem_Armadillo",
     "card_text": "When this card is Normal Summoned: You can add 1 \"Gem-Knight\" monster from your Deck to your hand.",
     "release_date": "2011-05-29",
     "available_set": [
         "DUEL TERMINAL 5A",
-        "HIDDEN ARSENAL 5 STEELSWARM INVASION",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "HIDDEN ARSENAL 5 STEELSWARM INVASION"
     ],
     "related_card": [
         "Brilliant Rose",

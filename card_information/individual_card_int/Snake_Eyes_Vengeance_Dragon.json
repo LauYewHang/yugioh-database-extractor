@@ -1,0 +1,28 @@
+{
+    "password": 79415624,
+    "forbidden_limited_status": null,
+    "name": "Snake-Eyes Vengeance Dragon",
+    "filename": "Snake_Eyes_Vengeance_Dragon",
+    "card_text": "1 Tuner + 1+ non-Tuner monsters\nDuring the Main Phase (Quick Effect): You can target 1 face-up monster on the field or in either GY; place it face-up in its owner's Spell & Trap Zone as a Continuous Spell, also this card cannot use this effect next turn. During the Battle Phase (Quick Effect): You can target 1 monster and 1 Continuous Spell on the field; destroy them. You can only use each effect of \"Snake-Eyes Vengeance Dragon\" once per turn.",
+    "release_date": 1746115200,
+    "available_set": [
+        "ALLIANCE INSIGHT"
+    ],
+    "related_card": [
+        53639887,
+        89023486,
+        9674034,
+        12058741,
+        45663742,
+        58071334,
+        90241276,
+        74906081
+    ],
+    "attribute": 14,
+    "attack": 3000,
+    "defense": 2500,
+    "monster_type": 1,
+    "monster_card_type": 18,
+    "level_rank_type": 1,
+    "level_rank_rating": 12
+}

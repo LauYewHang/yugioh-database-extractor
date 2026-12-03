@@ -1,0 +1,25 @@
+{
+    "password": 83308376,
+    "forbidden_limited_status": null,
+    "name": "Swordsoul Punishment",
+    "filename": "Swordsoul_Punishment",
+    "card_text": "If you control a Synchro Monster: Target 1 card on the field or in either GY; banish it. If your opponent controls a Ritual, Fusion, Synchro, Xyz, or Link Monster: You can banish 1 Synchro Monster from your GY; add this card from the GY to your hand. You can only use each effect of \"Swordsoul Punishment\" once per turn.",
+    "release_date": 1683216000,
+    "available_set": [
+        "CYBERSTORM ACCESS",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
+    ],
+    "related_card": [
+        55273560,
+        78836195,
+        56465981,
+        69248256,
+        20001443,
+        56495147,
+        93850690,
+        93490856,
+        99137266
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

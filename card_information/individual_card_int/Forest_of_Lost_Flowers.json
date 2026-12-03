@@ -1,0 +1,30 @@
+{
+    "password": 91228233,
+    "forbidden_limited_status": null,
+    "name": "Forest of Lost Flowers",
+    "filename": "Forest_of_Lost_Flowers",
+    "card_text": "Monsters you control equipped with \"Starlit Papillon\" are unaffected by your opponent's activated effects. Once per turn, when your \"Adventurer Token\" destroys a monster by battle: You can draw 1 card. Once per turn, during your Main Phase, if the previous effect was activated this turn: You can add 1 Field Spell that mentions \"Adventurer Token\" from your Deck or GY to your hand, except \"Forest of Lost Flowers\".",
+    "release_date": 1643299200,
+    "available_set": [
+        "BATTLES OF LEGEND: MONSTROUS REVENGE",
+        "THE GRAND CREATORS"
+    ],
+    "related_card": [
+        64018647,
+        54092240,
+        34690953,
+        38745520,
+        65952776,
+        39568067,
+        42198835,
+        66078354,
+        3285551,
+        92341815,
+        27623932,
+        2563463,
+        30680659,
+        64230128
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

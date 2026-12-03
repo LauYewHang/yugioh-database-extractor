@@ -1,11 +1,13 @@
 {
+    "password": 59057953,
+    "forbidden_limited_status": null,
     "name": "Abyss Actors Back Stage",
     "filename": "Abyss_Actors_Back_Stage",
     "card_text": "If you have 2 \"Abyss Actor\" cards in your Pendulum Zones: Add 2 \"Abyss Actor\" Pendulum Monsters with different names from your Deck to your Extra Deck face-up. You can only activate 1 \"Abyss Actors Back Stage\" per turn.",
     "release_date": "2016-11-18",
     "available_set": [
-        "DESTINY SOLDIERS",
-        "LEGENDARY DUELISTS: WHITE DRAGON ABYSS"
+        "LEGENDARY DUELISTS: WHITE DRAGON ABYSS",
+        "DESTINY SOLDIERS"
     ],
     "related_card": [
         "Abyss Actor - Comic Relief",

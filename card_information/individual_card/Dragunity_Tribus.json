@@ -1,13 +1,15 @@
 {
+    "password": 81962318,
+    "forbidden_limited_status": null,
     "name": "Dragunity Tribus",
     "filename": "Dragunity_Tribus",
     "card_text": "When this card is Normal or Special Summoned: You can send 1 Level 3 or lower Dragon monster from your Deck to the GY.",
     "release_date": "2010-09-25",
     "available_set": [
-        "DUEL TERMINAL 3",
-        "HIDDEN ARSENAL 3",
         "HIDDEN ARSENAL CHAPTER 1",
-        "DRAGUNITY LEGION STRUCTURE DECK"
+        "HIDDEN ARSENAL 3",
+        "DRAGUNITY LEGION STRUCTURE DECK",
+        "DUEL TERMINAL 3"
     ],
     "related_card": [
         "Dragon Mastery",

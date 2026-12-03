@@ -1,0 +1,33 @@
+{
+    "password": 67515699,
+    "forbidden_limited_status": null,
+    "name": "K9-66X \"Jacks\"",
+    "filename": "K9_66X__Jacks_",
+    "card_text": "2 Level 5 monsters\nIf this card is Xyz Summoned, or if your opponent activates a monster effect in the hand or GY: You can detach 1 material from this card, then target 1 monster on the field; destroy it. You can only use this effect of \"K9-66X \"Jacks\"\" once per turn. A \"K9\" Xyz Monster that has this card as material gains this effect.\n\u25cfDuring any turn in which your opponent has activated a monster effect in the hand or GY, any battle damage this card inflicts to your opponent is doubled.",
+    "release_date": 1758816000,
+    "available_set": [
+        "DOOM OF DIMENSIONS"
+    ],
+    "related_card": [
+        80181649,
+        47960073,
+        27420823,
+        92248362,
+        28642461,
+        55031170,
+        26585784,
+        27308231,
+        31286915,
+        90303227,
+        53792930,
+        54919528,
+        91025875
+    ],
+    "attribute": 12,
+    "attack": 2600,
+    "defense": 2500,
+    "monster_type": 3,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 5
+}

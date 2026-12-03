@@ -1,12 +1,14 @@
 {
+    "password": 31887806,
+    "forbidden_limited_status": null,
     "name": "Tobari the Sky Ninja",
     "filename": "Tobari_the_Sky_Ninja",
     "card_text": "This card cannot be destroyed by battle or card effect the turn it was Special Summoned or flipped face-up. You can only use each of the following effects of \"Tobari the Sky Ninja\" once per turn. You can send this card from your hand to the GY; Special Summon 1 \"Ninja\" monster from your hand in face-up or face-down Defense Position. During your opponent's Main or Battle Phase (Quick Effect): You can Fusion Summon 1 \"Ninja\" Fusion Monster from your Extra Deck, using monsters from your hand or field as material.",
     "release_date": "2022-10-21",
     "available_set": [
-        "DARKWING BLAST",
         "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
-        "OTS TOURNAMENT PACK 21"
+        "OTS TOURNAMENT PACK 21",
+        "DARKWING BLAST"
     ],
     "related_card": [
         "Air Armor Ninja",

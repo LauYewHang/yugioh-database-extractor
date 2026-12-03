@@ -1,0 +1,35 @@
+{
+    "password": 23377425,
+    "forbidden_limited_status": null,
+    "name": "S-Force Bridgehead",
+    "filename": "S_Force_Bridgehead",
+    "card_text": "When this card is activated: You can add 1 \"S-Force\" monster from your Deck to your hand. When an opponent's monster declares an attack on your \"S-Force\" monster in its same column: You can activate this effect; that monster you control cannot be destroyed by that battle. You can only use this effect of \"S-Force Bridgehead\" once per turn. You can only activate 1 \"S-Force Bridgehead\" per turn.",
+    "release_date": 1612454400,
+    "available_set": [
+        "BLAZING VORTEX",
+        "BATTLES OF LEGEND: GLORIOUS GALLERY"
+    ],
+    "related_card": [
+        55049722,
+        65479980,
+        91864689,
+        21368442,
+        35334193,
+        27383719,
+        4611341,
+        67216732,
+        20515672,
+        99199231,
+        95974848,
+        58363151,
+        58589739,
+        22180094,
+        53782828,
+        69761020,
+        19951423,
+        82977464,
+        11642993
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

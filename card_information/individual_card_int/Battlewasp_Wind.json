@@ -1,0 +1,30 @@
+{
+    "password": 67441879,
+    "forbidden_limited_status": null,
+    "name": "Battlewasp Wind",
+    "filename": "Battlewasp_Wind",
+    "card_text": "Twice per turn, if a \"Battlewasp\" monster(s) is Normal or Special Summoned to your field (except during the Damage Step): You can target 1 of them; add 1 \"Battlewasp\" monster with less ATK than that monster from your Deck to your hand. Once per turn: You can target 1 Insect monster you control with a Level; this turn, you can treat it as a Tuner if used as Synchro Material. You can only activate 1 \"Battlewasp Wind\" per turn.",
+    "release_date": 1728576000,
+    "available_set": [
+        "RAGE OF THE ABYSS"
+    ],
+    "related_card": [
+        90161770,
+        27565379,
+        26443791,
+        91283212,
+        35057188,
+        53950487,
+        80949182,
+        25221249,
+        65899613,
+        56146300,
+        71456737,
+        28388927,
+        54772065,
+        89226534,
+        52838896
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

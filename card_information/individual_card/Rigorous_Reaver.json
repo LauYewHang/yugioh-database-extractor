@@ -1,12 +1,14 @@
 {
+    "password": 39180960,
+    "forbidden_limited_status": null,
     "name": "Rigorous Reaver",
     "filename": "Rigorous_Reaver",
     "card_text": "FLIP: Each player discards 1 card.\nIf this card is destroyed by battle: The monster that destroyed it loses 500 ATK and DEF.",
     "release_date": "2008-05-12",
     "available_set": [
+        "GOLD SERIES 2009",
         "CHAMPION PACK GAME SIX",
         "DUEL TERMINAL 4",
-        "GOLD SERIES 2009",
         "BATTLE PACK 3 MONSTER LEAGUE"
     ],
     "related_card": [],

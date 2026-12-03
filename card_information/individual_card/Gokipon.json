@@ -1,13 +1,15 @@
 {
+    "password": 14472500,
+    "forbidden_limited_status": null,
     "name": "Gokipon",
     "filename": "Gokipon",
     "card_text": "When this card is destroyed by battle and sent to the GY: You can add 1 Insect monster with 1500 or less ATK from your Deck to your hand.",
     "release_date": "2006-02-18",
     "available_set": [
-        "TURBO PACK BOOSTER SEVEN",
-        "SPEED DUEL STARTER DECKS: ULTIMATE PREDATORS",
         "DARK REVELATION Volume 4",
-        "SHADOW OF INFINITY"
+        "SHADOW OF INFINITY",
+        "SPEED DUEL STARTER DECKS: ULTIMATE PREDATORS",
+        "TURBO PACK BOOSTER SEVEN"
     ],
     "related_card": [],
     "attribute": "EARTH",

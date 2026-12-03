@@ -1,0 +1,40 @@
+{
+    "password": 93084621,
+    "forbidden_limited_status": null,
+    "name": "Unchained Soul of Anguish",
+    "filename": "Unchained_Soul_of_Anguish",
+    "card_text": "2+ monsters, including an \"Unchained Soul\" monster\nYou can target 1 face-up monster your opponent controls; immediately after this effect resolves, Link Summon 1 DARK Link Monster, except \"Unchained Soul of Anguish\", by using only that opponent's monster and this card you control. If this card on the field is destroyed by battle or card effect: You can target 1 Fiend monster in your GY, except \"Unchained Soul of Anguish\"; add it to your hand. You can only use each effect of \"Unchained Soul of Anguish\" once per turn.",
+    "release_date": 1571932800,
+    "available_set": [
+        "CHAOS IMPACT",
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "2020 TIN OF LOST MEMORIES"
+    ],
+    "related_card": [
+        80801743,
+        1966438,
+        27412542,
+        53417695,
+        67803035,
+        94014327,
+        93898740,
+        31531914,
+        24269961,
+        21419436,
+        89019964,
+        67680512,
+        41165831,
+        88554436,
+        26236560,
+        53624265,
+        31588572,
+        54807656
+    ],
+    "attribute": 12,
+    "attack": 2400,
+    "defense": null,
+    "monster_type": 3,
+    "monster_card_type": 8194,
+    "link_rating": 3,
+    "link_arrow": 266
+}

@@ -1,14 +1,16 @@
 {
+    "password": 80666118,
+    "forbidden_limited_status": null,
     "name": "Scarlight Red Dragon Archfiend",
     "filename": "Scarlight_Red_Dragon_Archfiend",
     "card_text": "1 Tuner + 1+ non-Tuner monsters\nThis card's name becomes \"Red Dragon Archfiend\" while on the field or in the GY. Once per turn: You can destroy as many other Special Summoned Effect Monsters on the field as possible with ATK less than or equal to this card's, then inflict 500 damage to your opponent for each monster destroyed.",
     "release_date": "2015-11-06",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
         "DUELIST PACK - DIMENSIONAL GUARDIANS -",
-        "DIMENSION OF CHAOS",
         "Duel Devastator",
-        "STRUCTURE DECK: THE CRIMSON KING"
+        "DIMENSION OF CHAOS",
+        "STRUCTURE DECK: THE CRIMSON KING",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Absolute Powerforce",

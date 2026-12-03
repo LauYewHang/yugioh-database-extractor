@@ -1,11 +1,13 @@
 {
+    "password": 51194046,
+    "forbidden_limited_status": null,
     "name": "Qliphort Monolith",
     "filename": "Qliphort_Monolith",
     "card_text": "Unhandled exception at 0x1i-666 in qliphort.exe: Access violation writing location 0x00-000\nContinue, ignoring this error? \uff1cY\uff0fN\uff1e...[ ]\nXlmgzxg drgs gsv Hzxivw Givv rh uliyrwwvm. Gsv hxlfitv szh yvvm fmovzhsvw.",
     "release_date": "2015-01-16",
     "available_set": [
-        "PENDULUM EVOLUTION",
-        "SECRETS OF ETERNITY"
+        "SECRETS OF ETERNITY",
+        "PENDULUM EVOLUTION"
     ],
     "related_card": [
         "Apoqliphort Skybase",

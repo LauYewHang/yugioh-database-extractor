@@ -1,0 +1,22 @@
+{
+    "password": 64501875,
+    "forbidden_limited_status": null,
+    "name": "Hibikime",
+    "filename": "Hibikime",
+    "card_text": "Confuses enemy monsters with a noise that is harsh to the ears.",
+    "release_date": 1025020800,
+    "available_set": [
+        "METAL RAIDERS",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
+    ],
+    "related_card": [
+        15237615
+    ],
+    "attribute": 15,
+    "attack": 1450,
+    "defense": 1000,
+    "monster_type": 15,
+    "monster_card_type": 1,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

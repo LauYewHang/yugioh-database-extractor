@@ -1,0 +1,36 @@
+{
+    "password": 2725599,
+    "forbidden_limited_status": null,
+    "name": "Rescue-ACE Arbitrator",
+    "filename": "Rescue_ACE_Arbitrator",
+    "card_text": "2+ FIRE monsters\nYou can only Special Summon \"Rescue-ACE Arbitrator(s)\" once per turn. If this card is Link Summoned: You can add 1 \"Rescue-ACE Hydrant\" or \"Rescue-ACE HQ\" from your Deck or GY to your hand. If you activate a \"Rescue-ACE\" Quick-Play Spell Card or a \"Rescue-ACE\" Normal Trap Card (except during the Damage Step): You can target 1 card your opponent controls; destroy it. You can only use this effect of \"Rescue-ACE Arbitrator\" twice per turn.",
+    "release_date": 1770307200,
+    "available_set": [
+        "BURST PROTOCOL"
+    ],
+    "related_card": [
+        26372118,
+        62777823,
+        61292243,
+        99162522,
+        71948047,
+        99984170,
+        65734501,
+        64612053,
+        90000652,
+        63899465,
+        37617348,
+        38339996,
+        91222209,
+        41443249,
+        47425162,
+        37495766
+    ],
+    "attribute": 14,
+    "attack": 3000,
+    "defense": null,
+    "monster_type": 7,
+    "monster_card_type": 8194,
+    "link_rating": 4,
+    "link_arrow": 90
+}

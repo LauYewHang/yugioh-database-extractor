@@ -1,14 +1,16 @@
 {
+    "password": 65570596,
+    "forbidden_limited_status": null,
     "name": "Red Archery Girl",
     "filename": "Red_Archery_Girl",
     "card_text": "A mermaid archer that hides in a protective shell, waiting for the right moment to strike.",
     "release_date": "2002-09-16",
     "available_set": [
+        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM",
+        "SPELL RULER",
         "STARTER DECK PEGASUS",
         "DARK BEGINNING 1",
-        "SPELL RULER (LC01 25th Anniversary Edition)",
-        "SPELL RULER",
-        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM"
+        "SPELL RULER (LC01 25th Anniversary Edition)"
     ],
     "related_card": [],
     "attribute": "WATER",

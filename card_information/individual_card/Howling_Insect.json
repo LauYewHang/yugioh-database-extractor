@@ -1,13 +1,15 @@
 {
+    "password": 93107608,
+    "forbidden_limited_status": null,
     "name": "Howling Insect",
     "filename": "Howling_Insect",
     "card_text": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 Insect monster with 1500 or less ATK from your Deck.",
     "release_date": "2004-10-01",
     "available_set": [
-        "SOUL OF THE DUELIST",
-        "SPEED DUEL: STREETS OF BATTLE CITY",
         "DARK REVELATION Volume 3",
-        "DUELIST LEAGUE 13"
+        "DUELIST LEAGUE 13",
+        "SPEED DUEL: STREETS OF BATTLE CITY",
+        "SOUL OF THE DUELIST"
     ],
     "related_card": [],
     "attribute": "EARTH",

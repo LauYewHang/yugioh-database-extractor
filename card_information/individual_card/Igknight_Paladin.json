@@ -1,11 +1,13 @@
 {
+    "password": 24019092,
+    "forbidden_limited_status": null,
     "name": "Igknight Paladin",
     "filename": "Igknight_Paladin",
     "card_text": "This Igknight has a reputation as a thinker with a cool head. But the truth is that his emotions just take longer to heat up.",
     "release_date": "2015-08-07",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "CLASH OF REBELLIONS"
+        "CLASH OF REBELLIONS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Igknight Burst",

@@ -1,0 +1,17 @@
+{
+    "password": 81601517,
+    "forbidden_limited_status": null,
+    "name": "Gemini Counter",
+    "filename": "Gemini_Counter",
+    "card_text": "Change 1 face-up Gemini monster you control to face-down Defense Position and negate the activation of an opponent's Spell Card, and destroy it.",
+    "release_date": 1258387200,
+    "available_set": [
+        "STARDUST OVERDRIVE"
+    ],
+    "related_card": [
+        11522479,
+        72305034
+    ],
+    "spell_trap_type": 2,
+    "icon": 21
+}

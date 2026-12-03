@@ -1,0 +1,36 @@
+{
+    "password": 23147658,
+    "forbidden_limited_status": null,
+    "name": "Weathering Soldier",
+    "filename": "Weathering_Soldier",
+    "card_text": "If this card is destroyed by battle or sent to the GY by a card effect: You can add 1 \"Fossil Fusion\", or 1 card that mentions \"Fossil Fusion\" except \"Weathering Soldier\", from your Deck to your hand. You can only use this effect of \"Weathering Soldier\" once per turn. Once per turn, during your End Phase: This card loses 600 ATK.",
+    "release_date": 1595520000,
+    "available_set": [
+        "SPEED DUEL GX: MIDTERM DESTRUCTION",
+        "BATTLES OF LEGEND - CHAPTER 1",
+        "BATTLES OF LEGEND: ARMAGEDDON"
+    ],
+    "related_card": [
+        84778110,
+        12015000,
+        21225115,
+        59419719,
+        10040267,
+        57157964,
+        83656563,
+        86520461,
+        96897184,
+        59531356,
+        44297127,
+        10163855,
+        12292422,
+        85808813
+    ],
+    "attribute": 15,
+    "attack": 2000,
+    "defense": 1200,
+    "monster_type": 6,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

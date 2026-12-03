@@ -1,19 +1,21 @@
 {
+    "password": 93969023,
+    "forbidden_limited_status": null,
     "name": "Black Metal Dragon",
     "filename": "Black_Metal_Dragon",
     "card_text": "You can target 1 \"Red-Eyes\" monster you control; equip this monster from your hand or field to that target. It gains 600 ATK. If this card is sent from the field to the GY: You can add 1 \"Red-Eyes\" card from your Deck to your hand.",
     "release_date": "2015-08-07",
     "available_set": [
-        "LEGENDARY DUELISTS: SEASON 1",
+        "QUARTER CENTURY STAMPEDE",
         "OTS TOURNAMENT PACK 6",
+        "LEGENDARY DUELISTS: SEASON 1",
         "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "LEGENDARY DECKS II",
         "CLASH OF REBELLIONS",
-        "QUARTER CENTURY STAMPEDE"
+        "LEGENDARY DECKS II"
     ],
     "related_card": [
         "Gearfried the Red-Eyes Iron Knight",
-        "Malefic Red-Eyes Black Dragon (Updated from: Malefic Red-Eyes B. Dragon)",
+        "Malefic Red-Eyes Black Dragon",
         "Meteor Dragon Red-Eyes Impact",
         "Red-Eyes Alternative Black Dragon",
         "Red-Eyes Archfiend of Lightning",

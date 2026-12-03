@@ -1,0 +1,35 @@
+{
+    "password": 1340142,
+    "forbidden_limited_status": null,
+    "name": "Varar, Vaalmonican Concord",
+    "filename": "Varar__Vaalmonican_Concord",
+    "card_text": "2 monsters, including a \"Vaalmonica\" Link Monster\nUnaffected by card effects, except \"Vaalmonica\" cards, while you have 6 or more Resonance Counters on your field. Gains 1 additional attack during each Battle Phase, for each Level 4 \"Vaalmonica\" monster you control. Once per turn, when your opponent would Special Summon a monster(s), if you have 3+ Resonance Counters on your field (Quick Effect): You can negate the Special Summon, and if you do, destroy that monster(s), then remove 3 Resonance Counters from your field.",
+    "release_date": 1721318400,
+    "available_set": [
+        "THE INFINITE FORBIDDEN"
+    ],
+    "related_card": [
+        3048768,
+        30432463,
+        76821171,
+        23093373,
+        31971040,
+        98167225,
+        65496951,
+        14972952,
+        4582942,
+        78598237,
+        38491852,
+        5605529,
+        42193638,
+        39210885,
+        2815176
+    ],
+    "attribute": 13,
+    "attack": 3000,
+    "defense": null,
+    "monster_type": 18,
+    "monster_card_type": 8194,
+    "link_rating": 2,
+    "link_arrow": 10
+}

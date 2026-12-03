@@ -1,13 +1,15 @@
 {
+    "password": 94689206,
+    "forbidden_limited_status": "Forbidden",
     "name": "Block Dragon",
     "filename": "Block_Dragon",
     "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand or GY) by banishing 3 EARTH monsters from your hand and/or GY. Rock monsters you control cannot be destroyed, except by battle. If this card is sent from the field to the GY: You can add up to 3 Rock monsters from your Deck to your hand, whose total Levels equal 8. You can only use this effect of \"Block Dragon\" once per turn.",
     "release_date": "2016-08-05",
     "available_set": [
-        "THE DARK ILLUSION",
-        "SECRET SLAYERS",
         "2017 MEGA-TINS MEGA PACK",
-        "QUARTER CENTURY STAMPEDE"
+        "QUARTER CENTURY STAMPEDE",
+        "THE DARK ILLUSION",
+        "SECRET SLAYERS"
     ],
     "related_card": [],
     "attribute": "EARTH",

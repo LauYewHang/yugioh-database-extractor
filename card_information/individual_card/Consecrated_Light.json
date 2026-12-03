@@ -1,12 +1,14 @@
 {
+    "password": 2980764,
+    "forbidden_limited_status": null,
     "name": "Consecrated Light",
     "filename": "Consecrated_Light",
     "card_text": "Neither player can Normal or Special Summon DARK monsters or declare an attack with a DARK monster. This card cannot be destroyed by battle with a DARK monster, also you take no battle damage from that battle.",
     "release_date": "2010-02-16",
     "available_set": [
         "LOST SANCTUARY STRUCTURE DECK",
-        "ASTRAL PACK FOUR",
-        "ABSOLUTE POWERFORCE"
+        "ABSOLUTE POWERFORCE",
+        "ASTRAL PACK FOUR"
     ],
     "related_card": [],
     "attribute": "LIGHT",

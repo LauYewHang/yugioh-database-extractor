@@ -1,16 +1,18 @@
 {
+    "password": 76913983,
+    "forbidden_limited_status": null,
     "name": "Blackwing Armed Wing",
     "filename": "Blackwing_Armed_Wing",
     "card_text": "1 \"Blackwing\" Tuner + 1+ non-Tuner monsters\nIf this card attacks a Defense Position monster, it gains 500 ATK during the Damage Step only, also inflict piercing battle damage to your opponent.",
     "release_date": "2009-05-12",
     "available_set": [
-        "LEGENDARY COLLECTION 5D's MEGA PACK",
         "Legendary 5D's Decks",
-        "PREMIUM GOLD",
-        "GOLD SERIES 3",
+        "DUELIST PACK - CROW -",
         "OTS TOURNAMENT PACK 20",
-        "RAGING BATTLE",
-        "DUELIST PACK - CROW -"
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "GOLD SERIES 3",
+        "PREMIUM GOLD",
+        "RAGING BATTLE"
     ],
     "related_card": [
         "Against the Wind",

@@ -1,0 +1,39 @@
+{
+    "password": 90980792,
+    "forbidden_limited_status": null,
+    "name": "Dark Jeroid",
+    "filename": "Dark_Jeroid",
+    "card_text": "If this card is Summoned: Target 1 face-up monster on the field; it loses 800 ATK.",
+    "release_date": 1058457600,
+    "available_set": [
+        "PHARAONIC GUARDIAN",
+        "SPEED DUEL: BATTLE CITY FINALS",
+        "DARK REVELATION Volume 1",
+        "SPEED DUEL STARTER DECKS: TWISTED NIGHTMARES",
+        "STRUCTURE DECK - MARIK -",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "RETRO PACK 2"
+    ],
+    "related_card": [
+        36378213,
+        73333463,
+        54702678,
+        9069157,
+        70628672,
+        984114,
+        44139064,
+        71340250,
+        24311595,
+        98049038,
+        17745969,
+        97705809,
+        50684552
+    ],
+    "attribute": 12,
+    "attack": 1200,
+    "defense": 1500,
+    "monster_type": 3,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

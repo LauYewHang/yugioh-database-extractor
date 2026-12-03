@@ -1,0 +1,25 @@
+{
+    "password": 61019812,
+    "forbidden_limited_status": null,
+    "name": "Red Duston",
+    "filename": "Red_Duston",
+    "card_text": "Cannot be used as a Fusion, Synchro, or Xyz Material for a Summon. While this card is face-up on the field, it cannot be Tributed. When this card on the field is destroyed: The controller takes 500 damage. You can only control 1 face-up \"Red Duston\".",
+    "release_date": 1359043200,
+    "available_set": [
+        "COSMO BLAZER"
+    ],
+    "related_card": [
+        96857854,
+        25700114,
+        40343749,
+        24845628,
+        95403418
+    ],
+    "attribute": 14,
+    "attack": 0,
+    "defense": 1000,
+    "monster_type": 3,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 1
+}

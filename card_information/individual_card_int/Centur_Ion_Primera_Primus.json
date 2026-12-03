@@ -1,0 +1,36 @@
+{
+    "password": 8841431,
+    "forbidden_limited_status": null,
+    "name": "Centur-Ion Primera Primus",
+    "filename": "Centur_Ion_Primera_Primus",
+    "card_text": "1 Tuner + 1+ non-Tuner monsters\nCannot be destroyed by battle, unless it was Special Summoned from the Extra Deck. You can only use each of the following effects of \"Centur-Ion Primera Primus\" once per turn. If this card is Synchro Summoned: You can add 1 \"Emblema\" card from your Deck or GY to your hand, then you can destroy 2 cards (1 on each field). If a face-up \"Centur-Ion\" card(s) you control leaves the field by an opponent's card effect, while this card is in your GY (except during the Damage Step): You can Special Summon this card.",
+    "release_date": 1728576000,
+    "available_set": [
+        "2025 MEGA-PACK TIN",
+        "RAGE OF THE ABYSS"
+    ],
+    "related_card": [
+        96030710,
+        71858682,
+        4160316,
+        81696879,
+        78888899,
+        97698279,
+        15982593,
+        40155014,
+        15005145,
+        42493140,
+        77543769,
+        77765207,
+        61950680,
+        41371602,
+        92907248
+    ],
+    "attribute": 11,
+    "attack": 2600,
+    "defense": 2600,
+    "monster_type": 18,
+    "monster_card_type": 1042,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

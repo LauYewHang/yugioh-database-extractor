@@ -1,0 +1,27 @@
+{
+    "password": 41773061,
+    "forbidden_limited_status": null,
+    "name": "Voici la Carte (Today's Menu)",
+    "filename": "Voici_la_Carte__Today_s_Menu_",
+    "card_text": "Reveal 2 \"Nouvelles\" monsters with different names from your Deck, your opponent chooses 1 for you to add to your hand, and you shuffle the other into your Deck, then you can add 1 of these cards from your Deck or GY to your hand based on the Monster Type added to your hand by this effect.\n\u25cfBeast-Warrior: \"Recette de Poisson (Fish Recipe)\"\n\u25cfWarrior: \"Recette de Viande (Meat Recipe)\"\nYou can only activate 1 \"Voici la Carte (Today's Menu)\" per turn.",
+    "release_date": 1685635200,
+    "available_set": [
+        "WILD SURVIVORS"
+    ],
+    "related_card": [
+        88890658,
+        52495649,
+        26223582,
+        29251488,
+        53618197,
+        15001940,
+        61944066,
+        15388353,
+        89016236,
+        46485778,
+        87778106,
+        14166715
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

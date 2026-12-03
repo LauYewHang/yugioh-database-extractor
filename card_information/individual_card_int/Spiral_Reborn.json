@@ -1,0 +1,19 @@
+{
+    "password": 56461575,
+    "forbidden_limited_status": null,
+    "name": "Spiral Reborn",
+    "filename": "Spiral_Reborn",
+    "card_text": "Target 1 Level 7 or lower Dragon monster in your GY; Special Summon it. If you Special Summoned a \"Gaia the Dragon Champion\" by this effect, your opponent cannot target it with card effects, and it cannot be destroyed by their card effects. You can only activate 1 \"Spiral Reborn\" per turn.",
+    "release_date": 1596729600,
+    "available_set": [
+        "RISE OF THE DUELIST"
+    ],
+    "related_card": [
+        61525276,
+        66889139,
+        15989522,
+        2519690
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

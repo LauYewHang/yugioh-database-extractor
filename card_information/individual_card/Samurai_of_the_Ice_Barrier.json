@@ -1,13 +1,15 @@
 {
+    "password": 64926005,
+    "forbidden_limited_status": null,
     "name": "Samurai of the Ice Barrier",
     "filename": "Samurai_of_the_Ice_Barrier",
     "card_text": "If this face-up Attack Position card is changed to face-up Defense Position: Destroy this card, and if you do, draw 1 card.",
     "release_date": "2010-09-25",
     "available_set": [
-        "DUEL TERMINAL 3",
-        "HIDDEN ARSENAL 3",
         "HIDDEN ARSENAL CHAPTER 1",
-        "BATTLE PACK 2 WAR OF THE GIANTS"
+        "HIDDEN ARSENAL 3",
+        "BATTLE PACK 2 WAR OF THE GIANTS",
+        "DUEL TERMINAL 3"
     ],
     "related_card": [
         "Caravan of the Ice Barrier",

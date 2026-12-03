@@ -1,13 +1,15 @@
 {
+    "password": 1571945,
+    "forbidden_limited_status": null,
     "name": "White Ninja",
     "filename": "White_Ninja",
     "card_text": "FLIP: Target 1 Defense Position monster on the field; destroy that target.",
     "release_date": "2005-06-01",
     "available_set": [
-        "2-PLAYER STARTER SET",
         "DARK REVELATION Volume 3",
+        "DUELIST LEAGUE 13",
         "THE LOST MILLENNIUM",
-        "DUELIST LEAGUE 13"
+        "2-PLAYER STARTER SET"
     ],
     "related_card": [
         "Air Armor Ninja",

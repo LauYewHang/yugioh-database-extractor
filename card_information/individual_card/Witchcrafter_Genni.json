@@ -1,12 +1,14 @@
 {
+    "password": 64756282,
+    "forbidden_limited_status": null,
     "name": "Witchcrafter Genni",
     "filename": "Witchcrafter_Genni",
     "card_text": "During the Main Phase (Quick Effect): You can Tribute this card and discard 1 Spell; Special Summon 1 \"Witchcrafter\" monster from your Deck, except \"Witchcrafter Genni\". You can banish this card and 1 \"Witchcrafter\" Spell from your GY; this effect becomes that Spell's effect when that card is activated. You can only use each effect of \"Witchcrafter Genni\" once per turn.",
     "release_date": "2020-01-31",
     "available_set": [
-        "MAGNIFICENT MAVENS",
         "IGNITION ASSAULT",
-        "2021 TIN OF ANCIENT BATTLES"
+        "2021 TIN OF ANCIENT BATTLES",
+        "MAGNIFICENT MAVENS"
     ],
     "related_card": [
         "Genni, the Maid of Endymion",

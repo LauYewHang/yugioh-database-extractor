@@ -1,13 +1,15 @@
 {
+    "password": 51371017,
+    "forbidden_limited_status": null,
     "name": "Princess of Tsurugi",
     "filename": "Princess_of_Tsurugi",
     "card_text": "FLIP: Inflict 500 points of damage to your opponent's Life Points for each Spell and Trap Card on your opponent's side of the field.",
     "release_date": "2002-06-26",
     "available_set": [
-        "STARTER DECK 2006",
-        "STARTER DECK JOEY",
         "METAL RAIDERS",
         "DARK BEGINNING 2",
+        "STARTER DECK 2006",
+        "STARTER DECK JOEY",
         "METAL RAIDERS (LC01 25th Anniversary Edition)"
     ],
     "related_card": [],

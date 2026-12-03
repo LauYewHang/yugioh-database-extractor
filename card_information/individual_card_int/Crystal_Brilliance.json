@@ -1,0 +1,34 @@
+{
+    "password": 47149093,
+    "forbidden_limited_status": null,
+    "name": "Crystal Brilliance",
+    "filename": "Crystal_Brilliance",
+    "card_text": "You can only control 1 \"Crystal Brilliance\". Each \"Crystal Beast\" monster you control gains ATK equal to its original DEF. If a \"Crystal Beast\" card(s) is placed in your Spell & Trap Zone, even during the Damage Step: You can send this face-up card to the GY; Special Summon 1 \"Crystal Beast\" monster from your hand or GY, also any damage you take this turn is halved.",
+    "release_date": 1664467200,
+    "available_set": [
+        "STRUCTURE DECK: LEGEND OF THE CRYSTAL BEASTS"
+    ],
+    "related_card": [
+        18847598,
+        19963185,
+        45236142,
+        46358784,
+        83575471,
+        71620241,
+        72843899,
+        69937550,
+        32933942,
+        21698716,
+        68215963,
+        36795102,
+        32710364,
+        7093411,
+        95600067,
+        87475570,
+        3574681,
+        63945693,
+        10938846
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

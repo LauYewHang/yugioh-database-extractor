@@ -1,13 +1,15 @@
 {
+    "password": 1371589,
+    "forbidden_limited_status": null,
     "name": "Vampiric Koala",
     "filename": "Vampiric_Koala",
     "card_text": "If this card inflicts battle damage to your opponent by battle with a monster: Gain LP equal to the battle damage inflicted.",
     "release_date": "2012-01-24",
     "available_set": [
-        "SPEED DUEL GX: DUELISTS OF SHADOWS",
         "DARK SAVIORS",
-        "BATTLE PACK 3 MONSTER LEAGUE",
-        "ORDER OF CHAOS"
+        "SPEED DUEL GX: DUELISTS OF SHADOWS",
+        "ORDER OF CHAOS",
+        "BATTLE PACK 3 MONSTER LEAGUE"
     ],
     "related_card": [
         "Eucalyptus Mole"

@@ -1,0 +1,38 @@
+{
+    "password": 1322368,
+    "forbidden_limited_status": null,
+    "name": "SPYRAL Double Helix",
+    "filename": "SPYRAL_Double_Helix",
+    "card_text": "2 \"SPYRAL\" monsters\nThis card's name becomes \"SPYRAL Super Agent\" while on the field or in the GY. You can declare 1 card type (Monster, Spell, or Trap); reveal the top card of your opponent's Deck, and if you do, and its type matches the declared type, take 1 \"SPYRAL\" monster from your Deck or GY, and either add it to your hand or Special Summon it to your zone this card points to. You can only use this effect of \"SPYRAL Double Helix\" once per turn.",
+    "release_date": 1508428800,
+    "available_set": [
+        "BATTLES OF LEGEND - CHAPTER 1",
+        "CIRCUIT BREAK"
+    ],
+    "related_card": [
+        64753157,
+        94096018,
+        88124568,
+        30979619,
+        4474060,
+        73828446,
+        37433748,
+        53989821,
+        91258852,
+        27642961,
+        39373426,
+        9212051,
+        78080961,
+        54631665,
+        35699,
+        41091257,
+        20584712
+    ],
+    "attribute": 15,
+    "attack": 1900,
+    "defense": null,
+    "monster_type": 15,
+    "monster_card_type": 8194,
+    "link_rating": 2,
+    "link_arrow": 20
+}

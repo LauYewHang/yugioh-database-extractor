@@ -1,12 +1,14 @@
 {
+    "password": 69455834,
+    "forbidden_limited_status": null,
     "name": "King of Yamimakai",
     "filename": "King_of_Yamimakai",
     "card_text": "Wields the power of darkness to destroy its enemies.",
     "release_date": "2002-06-26",
     "available_set": [
         "METAL RAIDERS",
-        "METAL RAIDERS (LC01 25th Anniversary Edition)",
-        "DARK BEGINNING 2"
+        "DARK BEGINNING 2",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
     ],
     "related_card": [],
     "attribute": "DARK",

@@ -1,0 +1,31 @@
+{
+    "password": 27096833,
+    "forbidden_limited_status": null,
+    "name": "Borreload Liberator Dragon",
+    "filename": "Borreload_Liberator_Dragon",
+    "card_text": "3+ Effect Monsters\nYou can only Special Summon \"Borreload Liberator Dragon(s)\" once per turn. Once per turn, during the Battle Phase (Quick Effect): You can place 1 monster your opponent controls in a zone this card points to and take control of it. Your opponent cannot activate cards or effects in response to this effect's activation. Once per Chain, if this card is in your GY (Quick Effect): You can target 1 monster you control; destroy it, and if you do, Special Summon this card.",
+    "release_date": 1794499200,
+    "available_set": [
+        "MAGNIFICENT MAESTROS"
+    ],
+    "related_card": [
+        36092504,
+        62753201,
+        87607094,
+        30131474,
+        6247535,
+        7987191,
+        66452432,
+        90011273,
+        20419926,
+        73341839,
+        77189532
+    ],
+    "attribute": 12,
+    "attack": 3000,
+    "defense": null,
+    "monster_type": 1,
+    "monster_card_type": 8194,
+    "link_rating": 4,
+    "link_arrow": 90
+}

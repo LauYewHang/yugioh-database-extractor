@@ -1,12 +1,14 @@
 {
+    "password": 55277252,
+    "forbidden_limited_status": null,
     "name": "The Fabled Nozoochee",
     "filename": "The_Fabled_Nozoochee",
     "card_text": "During your Main Phase: You can discard 1 \"Fabled\" monster, and if you do, Special Summon this card from your hand. When this card is Special Summoned this way: You can Special Summon 1 Level 2 or lower \"Fabled\" monster from your hand.",
     "release_date": "2011-01-28",
     "available_set": [
-        "DUEL TERMINAL 4",
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
         "HIDDEN ARSENAL CHAPTER 1",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Fabled Andwraith",

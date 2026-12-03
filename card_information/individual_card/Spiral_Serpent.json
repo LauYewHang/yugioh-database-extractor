@@ -1,11 +1,13 @@
 {
+    "password": 32626733,
+    "forbidden_limited_status": null,
     "name": "Spiral Serpent",
     "filename": "Spiral_Serpent",
     "card_text": "When huge whirlpools lay cities asunder, it is the hunger of this sea serpent at work. No one has ever escaped its dreaded Spiral Wave to accurately describe the terror they experienced.",
     "release_date": "2007-02-28",
     "available_set": [
-        "STRIKE OF NEOS",
-        "5D's STARTER DECK 2008"
+        "5D's STARTER DECK 2008",
+        "STRIKE OF NEOS"
     ],
     "related_card": [],
     "attribute": "WATER",

@@ -1,12 +1,14 @@
 {
+    "password": 46647144,
+    "forbidden_limited_status": null,
     "name": "World Legacy - \"World Lance\"",
     "filename": "World_Legacy____World_Lance_",
     "card_text": "Monsters your opponent controls cannot attack \"World Legacy\" monsters you control, except this one. You can only use each of the following effects of \"World Legacy - \"World Lance\"\" once per turn.\n\u25cfDuring damage calculation, if a Link Monster battles a monster (Quick Effect): You can discard this card; the opponent's battling monster loses 3000 ATK.\n\u25cfIf a monster(s) is Special Summoned from the Extra Deck: Special Summon 1 \"World Legacy Token\" (Machine/DARK/Level 1/ATK 0/DEF 0) to both players' fields in Defense Position.",
     "release_date": "2018-05-04",
     "available_set": [
+        "FLAMES OF DESTRUCTION",
         "GENESIS IMPACT",
-        "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
-        "FLAMES OF DESTRUCTION"
+        "2019 GOLD SARCOPHAGUS TIN MEGA PACK"
     ],
     "related_card": [
         "Auram the World Chalice Blademaster",

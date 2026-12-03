@@ -1,0 +1,28 @@
+{
+    "password": 92379223,
+    "forbidden_limited_status": null,
+    "name": "El Dorado Adelantado",
+    "filename": "El_Dorado_Adelantado",
+    "card_text": "If you control an \"Eldlich\" monster: Activate 1 of these effects;\n\u25cfShuffle 3 of your banished \"Eldlixir\" Spells/Traps with different names into your Deck, and if you do, destroy all cards on the field.\n\u25cfShuffle 3 of your banished \"Golden Land\" Spells/Traps with different names into your Deck, and if you do, halve your opponent's LP, then you gain LP equal to their LP.\nYou can only activate 1 \"El Dorado Adelantado\" per turn.",
+    "release_date": 1585756800,
+    "available_set": [
+        "MAXIMUM GOLD: EL DORADO",
+        "SECRET SLAYERS"
+    ],
+    "related_card": [
+        20590515,
+        95440946,
+        74889525,
+        68829754,
+        20612097,
+        22669793,
+        94224458,
+        43143567,
+        56984514,
+        67007102,
+        93191801,
+        95034141
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

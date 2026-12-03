@@ -1,13 +1,15 @@
 {
+    "password": 94801854,
+    "forbidden_limited_status": null,
     "name": "Shiranui Solitaire",
     "filename": "Shiranui_Solitaire",
     "card_text": "You can Tribute 1 Zombie monster; Special Summon 1 Zombie Tuner with 0 DEF from your Deck. If this card is banished: You can target 1 of your banished \"Shiranui\" monsters, except \"Shiranui Solitaire\", or up to 2 instead if \"Shiranui Style Synthesis\" is on the field; Special Summon them. You can only use each effect of \"Shiranui Solitaire\" once per turn.",
     "release_date": "2016-08-05",
     "available_set": [
-        "THE DARK ILLUSION",
-        "MAGNIFICENT MAVENS",
+        "2017 MEGA-TINS MEGA PACK",
         "STRUCTURE DECK: ZOMBIE HORDE",
-        "2017 MEGA-TINS MEGA PACK"
+        "THE DARK ILLUSION",
+        "MAGNIFICENT MAVENS"
     ],
     "related_card": [
         "Ghost Meets Girl - A Masterful Mayakashi Shiranui Saga",

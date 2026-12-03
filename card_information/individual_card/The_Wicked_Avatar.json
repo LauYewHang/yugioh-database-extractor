@@ -1,11 +1,13 @@
 {
+    "password": 21208154,
+    "forbidden_limited_status": null,
     "name": "The Wicked Avatar",
     "filename": "The_Wicked_Avatar",
     "card_text": "Cannot be Special Summoned. Must be Normal Summoned/Set by Tributing 3 monsters. If this card is Normal Summoned: Your opponent cannot activate Spell/Trap Cards until the end of their 2nd turn after this effect's activation. This card's ATK/DEF are equal to the highest ATK on the field +100, except \"The Wicked Avatar\".",
     "release_date": "2010-11-02",
     "available_set": [
-        "SHONEN JUMP Promotional Card - November 2007 -",
         "KING'S COURT",
+        "SHONEN JUMP Promotional Card - November 2007 -",
         "COLLECTIBLE TIN 2010 WAVE 2"
     ],
     "related_card": [

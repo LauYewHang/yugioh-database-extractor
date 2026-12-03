@@ -1,12 +1,14 @@
 {
+    "password": 75733063,
+    "forbidden_limited_status": null,
     "name": "Meklord Army of Skiel",
     "filename": "Meklord_Army_of_Skiel",
     "card_text": "Gains 200 ATK for each \"Meklord\" monster on the field, except this card. When this card is destroyed by battle and sent to the GY: You can Special Summon 1 \"Meklord Army\" monster from your Deck.",
     "release_date": "2011-05-10",
     "available_set": [
+        "LEGENDARY DUELISTS: RAGE OF RA",
         "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "EXTREME VICTORY",
-        "LEGENDARY DUELISTS: RAGE OF RA"
+        "EXTREME VICTORY"
     ],
     "related_card": [
         "Boon of the Meklord Emperor",

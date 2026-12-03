@@ -1,15 +1,17 @@
 {
+    "password": 57624336,
+    "forbidden_limited_status": null,
     "name": "Archfiend Eccentrick",
     "filename": "Archfiend_Eccentrick",
     "card_text": "You can Tribute this card, then target 1 monster on the field; destroy it. You can only use this effect of \"Archfiend Eccentrick\" once per turn.",
     "release_date": "2015-08-07",
     "available_set": [
-        "PREMIUM GOLD: INFINITE GOLD",
-        "PENDULUM EVOLUTION",
-        "CLASH OF REBELLIONS",
-        "STARTER DECK YUYA",
+        "QUARTER CENTURY STAMPEDE",
         "OTS TOURNAMENT PACK 22",
-        "QUARTER CENTURY STAMPEDE"
+        "STARTER DECK YUYA",
+        "CLASH OF REBELLIONS",
+        "PENDULUM EVOLUTION",
+        "PREMIUM GOLD: INFINITE GOLD"
     ],
     "related_card": [
         "Archfiend Black Skull Dragon",

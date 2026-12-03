@@ -1,0 +1,35 @@
+{
+    "password": 71456737,
+    "forbidden_limited_status": null,
+    "name": "Battlewasp - Sachi the Ceremonial Bow",
+    "filename": "Battlewasp___Sachi_the_Ceremonial_Bow",
+    "card_text": "1 Insect Tuner + 1+ non-Tuner monsters\nIf this card is Synchro Summoned: You can treat it as a Tuner. Once per turn: You can return 1 Continuous Spell you control to the hand; you can Normal Summon 1 \"Battlewasp\" monster during your Main Phase this turn, in addition to your Normal Summon/Set. (You can only gain this effect once per turn.) If this card is sent to the GY as Synchro Material: You can inflict 100 damage to your opponent for each of your banished \"Battlewasp\" monsters. You can only use this effect of \"Battlewasp - Sachi the Ceremonial Bow\" once per turn.",
+    "release_date": 1728576000,
+    "available_set": [
+        "RAGE OF THE ABYSS"
+    ],
+    "related_card": [
+        90161770,
+        27565379,
+        26443791,
+        91283212,
+        35057188,
+        53950487,
+        80949182,
+        25221249,
+        65899613,
+        56146300,
+        28388927,
+        54772065,
+        67441879,
+        89226534,
+        52838896
+    ],
+    "attribute": 16,
+    "attack": 2400,
+    "defense": 1200,
+    "monster_type": 10,
+    "monster_card_type": 18,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

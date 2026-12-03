@@ -1,14 +1,16 @@
 {
+    "password": 28912357,
+    "forbidden_limited_status": null,
     "name": "Gear Gigant X",
     "filename": "Gear_Gigant_X",
     "card_text": "2 Level 4 Machine monsters\nOnce per turn: You can detach 1 material from this card; add 1 Level 4 or lower Machine monster from your Deck or GY to your hand. When this face-up card leaves the field: You can target 1 Level 3 or lower \"Geargia\" monster in your GY; Special Summon that target.",
     "release_date": "2012-08-28",
     "available_set": [
-        "Gold Series: Maximum Gold",
+        "QUARTER CENTURY STAMPEDE",
         "COLLECTIBLE TIN 2013 WAVE 2",
-        "GEARGIA RAMPAGE STRUCTURE DECK",
         "RETURN OF THE DUELIST",
-        "QUARTER CENTURY STAMPEDE"
+        "GEARGIA RAMPAGE STRUCTURE DECK",
+        "Gold Series: Maximum Gold"
     ],
     "related_card": [
         "Geargia Change",

@@ -1,14 +1,16 @@
 {
+    "password": 36687247,
+    "forbidden_limited_status": null,
     "name": "T.G. Rush Rhino",
     "filename": "T_G__Rush_Rhino",
     "card_text": "If this card attacks, it gains 400 ATK during the Damage Step only. Once per turn, during the End Phase, if this card is in the GY because it was destroyed on the field and sent there this turn: You can add 1 \"T.G.\" monster from your Deck to your hand, except \"T.G. Rush Rhino\".",
     "release_date": "2011-05-10",
     "available_set": [
-        "LEGENDARY COLLECTION 5D's MEGA PACK",
         "DUEL TERMINAL 6B",
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
         "OTS TOURNAMENT PACK 9",
-        "EXTREME VICTORY",
-        "BATTLE PACK TOURNAMENT"
+        "BATTLE PACK TOURNAMENT",
+        "EXTREME VICTORY"
     ],
     "related_card": [
         "Shooting Star Dragon T.G. EX",

@@ -1,0 +1,33 @@
+{
+    "password": 72305034,
+    "forbidden_limited_status": null,
+    "name": "Geminize Lord Golknight",
+    "filename": "Geminize_Lord_Golknight",
+    "card_text": "This card is treated as a Normal Monster while face-up on the field or in the GY. While this card is a Normal Monster on the field, you can Normal Summon it to have it become an Effect Monster with these effects.\n\u25cfIf this card is Normal or Special Summoned: You can add 1 Spell/Trap from your Deck to your hand that has \"Gemini monster\" in its text. You can only use this effect of \"Geminize Lord Golknight\" once per turn.\n\u25cfThis card becomes a Machine monster, also it gains 500 ATK.",
+    "release_date": 1636041600,
+    "available_set": [
+        "BURST OF DESTINY"
+    ],
+    "related_card": [
+        25669282,
+        65959844,
+        90965652,
+        27979109,
+        80758812,
+        18096222,
+        81601517,
+        33846209,
+        67045174,
+        57441100,
+        26120084,
+        95750695,
+        73567374
+    ],
+    "attribute": 15,
+    "attack": 1500,
+    "defense": 500,
+    "monster_type": 15,
+    "monster_card_type": 514,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

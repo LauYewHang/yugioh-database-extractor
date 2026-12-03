@@ -1,12 +1,14 @@
 {
+    "password": 80723580,
+    "forbidden_limited_status": null,
     "name": "Giant Trap Hole",
     "filename": "Giant_Trap_Hole",
     "card_text": "When 2 or more monsters are Special Summoned at the same time: Destroy all monsters on the field.",
     "release_date": "2008-11-18",
     "available_set": [
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "DUELIST LEAGUE 16",
-        "CROSSROADS OF CHAOS"
+        "CROSSROADS OF CHAOS",
+        "DUELIST LEAGUE 16"
     ],
     "related_card": [
         "Goblin Pothole Squad",

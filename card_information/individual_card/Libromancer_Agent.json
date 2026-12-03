@@ -1,11 +1,13 @@
 {
+    "password": 19516687,
+    "forbidden_limited_status": null,
     "name": "Libromancer Agent",
     "filename": "Libromancer_Agent",
     "card_text": "You can reveal 1 Ritual Monster in your hand: Special Summon this card from your hand. You can target 1 \"Libromancer\" card in your GY, except \"Libromancer Agent\"; add it to your hand, then if you added a Spell/Trap by this effect, place 1 card from your hand on the bottom of the Deck. You can only use each effect of \"Libromancer Agent\" once per turn.",
     "release_date": "2022-02-11",
     "available_set": [
-        "BATTLE OF CHAOS",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "BATTLE OF CHAOS"
     ],
     "related_card": [
         "Libromancer Bonded",

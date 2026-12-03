@@ -1,13 +1,15 @@
 {
+    "password": 92084010,
+    "forbidden_limited_status": null,
     "name": "Unshaven Angler",
     "filename": "Unshaven_Angler",
     "card_text": "When Tribute Summoning a WATER monster, you can treat this 1 monster as 2 Tributes.",
     "release_date": "2004-10-01",
     "available_set": [
-        "SOUL OF THE DUELIST",
+        "DARK REVELATION Volume 3",
         "SPEED DUEL GX: MIDTERM PARADOX",
         "STRUCTURE DECK FURY FROM THE DEEP",
-        "DARK REVELATION Volume 3"
+        "SOUL OF THE DUELIST"
     ],
     "related_card": [],
     "attribute": "WATER",

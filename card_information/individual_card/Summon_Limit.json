@@ -1,15 +1,17 @@
 {
+    "password": 23516703,
+    "forbidden_limited_status": "Forbidden",
     "name": "Summon Limit",
     "filename": "Summon_Limit",
     "card_text": "Neither player can Summon more than two times per turn.",
     "release_date": "2008-05-13",
     "available_set": [
         "BATTLES OF LEGEND: HERO'S REVENGE",
-        "25TH ANNIVERSARY RARITY COLLECTION",
-        "OTS TOURNAMENT PACK 22",
-        "DUELIST LEAGUE 17",
         "MAXIMUM GOLD: EL DORADO",
-        "LIGHT OF DESTRUCTION"
+        "25TH ANNIVERSARY RARITY COLLECTION",
+        "LIGHT OF DESTRUCTION",
+        "OTS TOURNAMENT PACK 22",
+        "DUELIST LEAGUE 17"
     ],
     "related_card": [],
     "spell_trap_type": "Trap",

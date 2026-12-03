@@ -1,13 +1,15 @@
 {
+    "password": 49868263,
+    "forbidden_limited_status": null,
     "name": "Ryu Senshi",
     "filename": "Ryu_Senshi",
     "card_text": "\"Warrior Dai Grepher\" + \"Spirit Ryu\"\nA Fusion Summon of this card can only be done with the above Fusion Materials. When a Normal Trap Card is activated (Quick Effect): You can pay 1000 LP; negate that effect. This card must be face-up on the field to activate and to resolve this effect. Negate the effects of any Spell Card that targets this card and destroy it.",
     "release_date": "2003-06-06",
     "available_set": [
-        "LEGACY OF DARKNESS",
         "SPEED DUEL: ATTACK FROM THE DEEP",
-        "TOURNAMENT PACK 6",
         "DARK BEGINNING 2",
+        "LEGACY OF DARKNESS",
+        "TOURNAMENT PACK 6",
         "SPEED DUEL TOURNAMENT PACK 3"
     ],
     "related_card": [

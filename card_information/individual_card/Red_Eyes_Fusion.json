@@ -1,13 +1,15 @@
 {
+    "password": 6172122,
+    "forbidden_limited_status": null,
     "name": "Red-Eyes Fusion",
     "filename": "Red_Eyes_Fusion",
     "card_text": "Fusion Summon 1 Fusion Monster that lists a \"Red-Eyes\" monster as material from your Extra Deck, using monsters from your hand, Deck, or field as Fusion Material, and if you do, its name becomes \"Red-Eyes Black Dragon\". You cannot Normal or Special Summon other monsters the turn you activate this card. You can only activate 1 \"Red-Eyes Fusion\" per turn.",
     "release_date": "2015-08-07",
     "available_set": [
-        "LEGENDARY DUELISTS: SEASON 1",
-        "LEGENDARY DECKS II",
-        "CLASH OF REBELLIONS",
         "LEGENDARY DUELISTS",
+        "LEGENDARY DUELISTS: SEASON 1",
+        "CLASH OF REBELLIONS",
+        "LEGENDARY DECKS II",
         "BROTHERS OF LEGEND"
     ],
     "related_card": [
@@ -26,7 +28,7 @@
         "Kahyoreigetsu",
         "Keeper of Dragon Magic",
         "Magnum the Reliever",
-        "Malefic Red-Eyes Black Dragon (Updated from: Malefic Red-Eyes B. Dragon)",
+        "Malefic Red-Eyes Black Dragon",
         "Meteor Black Comet Dragon",
         "Meteor Dragon Red-Eyes Impact",
         "Paladin of Dark Dragon",

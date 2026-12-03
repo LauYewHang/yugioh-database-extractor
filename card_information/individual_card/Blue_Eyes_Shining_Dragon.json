@@ -1,13 +1,15 @@
 {
+    "password": 53347303,
+    "forbidden_limited_status": null,
     "name": "Blue-Eyes Shining Dragon",
     "filename": "Blue_Eyes_Shining_Dragon",
     "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by Tributing 1 \"Blue-Eyes Ultimate Dragon\". Gains 300 ATK for each Dragon monster in your GY. When a card or effect is activated that targets this card (Quick Effect): You can negate that effect.",
     "release_date": "2004-08-13",
     "available_set": [
-        "MOVIE PACK",
-        "RETRO PACK 2",
+        "LEGENDARY COLLECTION KAIBA MEGA PACK",
         "DUELIST PACK - RIVALS OF THE PHARAOH -",
-        "LEGENDARY COLLECTION KAIBA MEGA PACK"
+        "RETRO PACK 2",
+        "MOVIE PACK"
     ],
     "related_card": [
         "Beacon of White",

@@ -1,14 +1,16 @@
 {
+    "password": 6214884,
+    "forbidden_limited_status": null,
     "name": "Brron, Mad King of Dark World",
     "filename": "Brron__Mad_King_of_Dark_World",
     "card_text": "When this card inflicts battle damage to your opponent: You can discard 1 card.",
     "release_date": "2005-11-05",
     "available_set": [
-        "STRUCTURE DECK: DARK WORLD",
-        "SPEED DUEL GX: DUELISTS OF SHADOWS",
+        "GATES OF THE UNDERWORLD STRUCTURE DECK",
         "ELEMENTAL ENERGY",
         "DARK REVELATION Volume 4",
-        "GATES OF THE UNDERWORLD STRUCTURE DECK",
+        "SPEED DUEL GX: DUELISTS OF SHADOWS",
+        "STRUCTURE DECK: DARK WORLD",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK"
     ],
     "related_card": [

@@ -1,15 +1,17 @@
 {
+    "password": 83407038,
+    "forbidden_limited_status": null,
     "name": "Amazoness Onslaught",
     "filename": "Amazoness_Onslaught",
     "card_text": "Once per turn, during the Battle Phase: You can Special Summon 1 \"Amazoness\" monster from your hand, and if you do, it gains 500 ATK until the end of this turn (even if this card leaves the field). After damage calculation, if your \"Amazoness\" monster battled an opponent's monster while this card is already face-up in your Spell & Trap Zone: You can banish that opponent's monster. If this card on the field is destroyed and sent to the GY: You can target 1 \"Amazoness\" monster in your GY; Special Summon it.",
     "release_date": "2017-09-08",
     "available_set": [
+        "SPEED DUEL: BATTLE CITY FINALS",
         "LEGENDARY DUELISTS: SEASON 1",
-        "LEGENDARY DUELISTS",
-        "SPEED DUEL: BATTLE CITY FINALS"
+        "LEGENDARY DUELISTS"
     ],
     "related_card": [
-        "Amazoness Archer (Updated from: Amazon Archer)",
+        "Amazoness Archer",
         "Amazoness Archers",
         "Amazoness Augusta",
         "Amazoness Baby Tiger",

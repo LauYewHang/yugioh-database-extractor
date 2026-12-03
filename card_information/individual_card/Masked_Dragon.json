@@ -1,15 +1,17 @@
 {
+    "password": 39191307,
+    "forbidden_limited_status": null,
     "name": "Masked Dragon",
     "filename": "Masked_Dragon",
     "card_text": "When this card is destroyed by battle and sent to the Graveyard: You can Special Summon 1 Dragon-Type monster with 1500 or less ATK from your Deck.",
     "release_date": "2004-10-01",
     "available_set": [
-        "SOUL OF THE DUELIST",
-        "RISE OF THE DRAGON LORDS STRUCTURE DECK",
-        "DARK REVELATION Volume 3",
-        "STRUCTURE DECK DRAGON'S ROAR",
-        "DRAGUNITY LEGION STRUCTURE DECK",
         "TURBO PACK BOOSTER SIX",
+        "DARK REVELATION Volume 3",
+        "SOUL OF THE DUELIST",
+        "DRAGUNITY LEGION STRUCTURE DECK",
+        "STRUCTURE DECK DRAGON'S ROAR",
+        "RISE OF THE DRAGON LORDS STRUCTURE DECK",
         "DUEL TERMINAL 4"
     ],
     "related_card": [],

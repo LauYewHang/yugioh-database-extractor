@@ -1,16 +1,18 @@
 {
+    "password": 81275020,
+    "forbidden_limited_status": null,
     "name": "Speedroid Terrortop",
     "filename": "Speedroid_Terrortop",
     "card_text": "If you control no monsters, you can Special Summon this card (from your hand). When this card is Normal or Special Summoned: You can add 1 \"Speedroid\" monster from your Deck to your hand, except \"Speedroid Terrortop\". You can only use this effect of \"Speedroid Terrortop\" once per turn.",
     "release_date": "2015-10-02",
     "available_set": [
         "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "STAR PACK BATTLE ROYAL",
-        "LEGENDARY ARC-V DECKS  - bonus card",
-        "LEGENDARY ARC-V DECKS",
-        "OTS TOURNAMENT PACK 3",
         "HIGH-SPEED RIDERS",
-        "LEGENDARY DUELISTS: SYNCHRO STORM"
+        "LEGENDARY DUELISTS: SYNCHRO STORM",
+        "LEGENDARY ARC-V DECKS  - bonus card",
+        "OTS TOURNAMENT PACK 3",
+        "LEGENDARY ARC-V DECKS",
+        "STAR PACK BATTLE ROYAL"
     ],
     "related_card": [
         "Ambulanceroid",

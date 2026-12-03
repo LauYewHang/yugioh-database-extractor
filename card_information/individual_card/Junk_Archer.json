@@ -1,12 +1,14 @@
 {
+    "password": 42810973,
+    "forbidden_limited_status": null,
     "name": "Junk Archer",
     "filename": "Junk_Archer",
     "card_text": "\"Junk Synchron\" + 1+ non-Tuner monsters\nOnce per turn: You can target 1 monster your opponent controls; banish it. The banished monster returns to the opponent's field during the End Phase of this turn.",
     "release_date": "2010-01-26",
     "available_set": [
         "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "DUELIST PACK - YUSEI 2 -",
-        "BATTLES OF LEGEND: MONSTROUS REVENGE"
+        "BATTLES OF LEGEND: MONSTROUS REVENGE",
+        "DUELIST PACK - YUSEI 2 -"
     ],
     "related_card": [
         "Catapult Warrior",

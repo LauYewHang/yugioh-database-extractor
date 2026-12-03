@@ -1,16 +1,18 @@
 {
+    "password": 26376390,
+    "forbidden_limited_status": null,
     "name": "Copycat",
     "filename": "Copycat",
     "card_text": "If this card is Summoned: Target 1 face-up monster your opponent controls; this card's ATK/DEF become equal to that monster's original ATK/DEF.",
     "release_date": "2008-01-18",
     "available_set": [
-        "DARK LEGENDS",
-        "DUEL TERMINAL 6A",
-        "SHONEN JUMP 4-CARD PACK",
-        "RETRO PACK",
         "SPEED DUEL STARTER DECK: DUELISTS OF TOMORROW",
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "DUEL TERMINAL 6A",
         "5D's STARTER DECK 2008",
+        "DARK LEGENDS",
+        "RETRO PACK",
+        "SHONEN JUMP 4-CARD PACK",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
         "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [],

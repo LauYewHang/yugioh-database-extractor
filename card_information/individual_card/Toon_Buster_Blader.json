@@ -1,14 +1,16 @@
 {
+    "password": 61190918,
+    "forbidden_limited_status": null,
     "name": "Toon Buster Blader",
     "filename": "Toon_Buster_Blader",
     "card_text": "Cannot attack the turn it is Summoned. Gains 500 ATK for each Dragon monster your opponent controls or is in their GY. While you control \"Toon World\" and your opponent controls no Toon monsters, this card can attack directly.",
     "release_date": "2016-01-15",
     "available_set": [
+        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM",
+        "MAGNIFICENT MAESTROS",
         "LEGENDARY DUELISTS: SEASON 1",
         "2016 MEGA-TINS MEGA PACK",
-        "BREAKERS OF SHADOW",
-        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM",
-        "MAGNIFICENT MAESTROS"
+        "BREAKERS OF SHADOW"
     ],
     "related_card": [
         "Animimicat",

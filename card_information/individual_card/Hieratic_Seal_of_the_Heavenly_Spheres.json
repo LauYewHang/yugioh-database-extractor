@@ -1,15 +1,17 @@
 {
+    "password": 24361622,
+    "forbidden_limited_status": null,
     "name": "Hieratic Seal of the Heavenly Spheres",
     "filename": "Hieratic_Seal_of_the_Heavenly_Spheres",
     "card_text": "2 Dragon monsters\nOnce per opponent's turn, if this card is in the Extra Monster Zone (Quick Effect): You can Tribute 1 monster from your hand or field; return 1 face-up card on the field to the hand. If this card is Tributed: Special Summon 1 Dragon monster from your hand or Deck, and make its ATK/DEF 0. You can only use this effect of \"Hieratic Seal of the Heavenly Spheres\" once per turn.",
     "release_date": "2019-04-03",
     "available_set": [
-        "DEMO PROGRESSION SET 2026",
-        "25TH ANNIVERSARY RARITY COLLECTION 2",
-        "GHOSTS FROM THE PAST",
-        "DUEL POWER",
         "STRUCTURE DECK: BLUE-EYES WHITE DESTINY",
-        "BATTLES OF LEGEND: CRYSTAL REVENGE"
+        "DUEL POWER",
+        "GHOSTS FROM THE PAST",
+        "BATTLES OF LEGEND: CRYSTAL REVENGE",
+        "DEMO PROGRESSION SET 2026",
+        "25TH ANNIVERSARY RARITY COLLECTION 2"
     ],
     "related_card": [
         "Hieratic Dragon of Asar",

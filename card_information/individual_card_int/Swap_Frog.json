@@ -1,0 +1,38 @@
+{
+    "password": 9126351,
+    "forbidden_limited_status": null,
+    "name": "Swap Frog",
+    "filename": "Swap_Frog",
+    "card_text": "You can Special Summon this card (from your hand) by discarding 1 other WATER monster. When this card is Summoned: You can send 1 Level 2 or lower WATER Aqua monster from your Deck or face-up field to the GY. Once per turn: You can return 1 monster you control to the hand; you can Normal Summon 1 \"Frog\" monster during your Main Phase this turn, except \"Swap Frog\", in addition to your Normal Summon/Set. (You can only gain this effect once per turn.)",
+    "release_date": 1258387200,
+    "available_set": [
+        "STARDUST OVERDRIVE",
+        "DUEL OVERLOAD",
+        "OTS TOURNAMENT PACK 3",
+        "QUARTER CENTURY BONANZA"
+    ],
+    "related_card": [
+        49522489,
+        47346782,
+        9910360,
+        84451804,
+        46239604,
+        81278754,
+        34351849,
+        56840658,
+        1357146,
+        63948258,
+        20663556,
+        90809975,
+        23408872,
+        12538374,
+        56052205
+    ],
+    "attribute": 13,
+    "attack": 1000,
+    "defense": 500,
+    "monster_type": 14,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 2
+}

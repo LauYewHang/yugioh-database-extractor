@@ -1,0 +1,36 @@
+{
+    "password": 75421661,
+    "forbidden_limited_status": null,
+    "name": "Dododo Swordsman",
+    "filename": "Dododo_Swordsman",
+    "card_text": "While this Flip Summoned card is face-up on the field, it gains 3500 ATK. When this card is flipped face-up: You can target up to 2 face-up monsters on the field; destroy them.",
+    "release_date": 1421337600,
+    "available_set": [
+        "SECRETS OF ETERNITY"
+    ],
+    "related_card": [
+        57996334,
+        85310252,
+        39432962,
+        62880279,
+        73866096,
+        59724555,
+        12908094,
+        88917691,
+        35886170,
+        64283880,
+        55088578,
+        6595475,
+        26493435,
+        85119159,
+        8512558,
+        23720856
+    ],
+    "attribute": 15,
+    "attack": 0,
+    "defense": 3000,
+    "monster_type": 15,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

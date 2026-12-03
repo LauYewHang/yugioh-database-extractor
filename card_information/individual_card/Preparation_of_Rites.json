@@ -1,19 +1,21 @@
 {
+    "password": 96729612,
+    "forbidden_limited_status": null,
     "name": "Preparation of Rites",
     "filename": "Preparation_of_Rites",
     "card_text": "Add 1 Level 7 or lower Ritual Monster from your Deck to your hand, then you can add 1 Ritual Spell from your GY to your hand.",
     "release_date": "2009-11-17",
     "available_set": [
-        "25TH ANNIVERSARY RARITY COLLECTION 2",
-        "HIDDEN SUMMONERS",
-        "BATTLES OF LEGEND: RELENTLESS REVENGE",
-        "AMAZING DEFENDERS",
-        "Gold Series: Maximum Gold",
-        "STARDUST OVERDRIVE",
         "WILD SURVIVORS",
+        "THE SECRET FORCES",
+        "BATTLES OF LEGEND: RELENTLESS REVENGE",
         "PREMIUM GOLD: RETURN OF THE BLING",
+        "HIDDEN SUMMONERS",
+        "AMAZING DEFENDERS",
+        "STARDUST OVERDRIVE",
+        "25TH ANNIVERSARY RARITY COLLECTION 2",
         "BATTLES OF LEGEND - CHAPTER 1",
-        "THE SECRET FORCES"
+        "Gold Series: Maximum Gold"
     ],
     "related_card": [],
     "spell_trap_type": "Spell",

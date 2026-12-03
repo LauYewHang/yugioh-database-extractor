@@ -1,11 +1,13 @@
 {
+    "password": 53100061,
+    "forbidden_limited_status": null,
     "name": "X-Saber Axel",
     "filename": "X_Saber_Axel",
     "card_text": "While you control this face-up card, when a \"Saber\" monster is destroyed by battle and sent to the Graveyard, draw 1 card.",
     "release_date": "2009-11-10",
     "available_set": [
-        "DUEL TERMINAL 1",
-        "HIDDEN ARSENAL"
+        "HIDDEN ARSENAL",
+        "DUEL TERMINAL 1"
     ],
     "related_card": [
         "At One With the Sword",

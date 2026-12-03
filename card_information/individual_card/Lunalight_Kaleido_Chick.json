@@ -1,14 +1,16 @@
 {
+    "password": 35618217,
+    "forbidden_limited_status": null,
     "name": "Lunalight Kaleido Chick",
     "filename": "Lunalight_Kaleido_Chick",
     "card_text": "Once per turn: You can send 1 \"Lunalight\" monster from your Deck or Extra Deck to the GY; the name of this face-up card on the field can be treated as the sent monster's, if used as Fusion Material this turn. If this card is sent to the GY by card effect: You can target 1 \"Polymerization\" in your GY; add it to your hand. You can only use this effect of \"Lunalight Kaleido Chick\" once per turn. If this card is banished: You can activate this effect; this turn, your opponent's cards and effects cannot be activated during the Battle Phase.",
     "release_date": "2017-10-20",
     "available_set": [
+        "BATTLES OF LEGEND: HERO'S REVENGE",
         "2018 MEGA-TINS MEGA PACK",
         "CIRCUIT BREAK",
-        "BATTLES OF LEGEND: HERO'S REVENGE",
-        "LEGENDARY DUELISTS: SISTERS OF THE ROSE",
-        "LEGENDARY ARC-V DECKS"
+        "LEGENDARY ARC-V DECKS",
+        "LEGENDARY DUELISTS: SISTERS OF THE ROSE"
     ],
     "related_card": [
         "Fusion Substitute",

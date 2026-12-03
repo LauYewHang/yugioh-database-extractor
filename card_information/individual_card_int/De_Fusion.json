@@ -1,0 +1,43 @@
+{
+    "password": 95286165,
+    "forbidden_limited_status": null,
+    "name": "De-Fusion",
+    "filename": "De_Fusion",
+    "card_text": "Target 1 Fusion Monster on the field; return that target to the Extra Deck, then, if all the materials that were used for its Fusion Summon are in your GY, you can Special Summon all of them.",
+    "release_date": 1046448000,
+    "available_set": [
+        "LABYRINTH OF NIGHTMARE",
+        "YUGI'S LEGENDARY DECKS",
+        "Speed Duel: Battle City Box",
+        "DARK BEGINNING 2",
+        "SPEED DUEL TOURNAMENT PACK 4",
+        "LEGENDARY COLLECTION KAIBA MEGA PACK",
+        "DUELIST PACK - ZANE TRUESDALE -",
+        "STRUCTURE DECK : YUGI MUTO",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
+        "DUEL TERMINAL 4"
+    ],
+    "related_card": [
+        3410461,
+        44352516,
+        18438874,
+        82896870,
+        43698897,
+        43331750,
+        35622739,
+        39049051,
+        48048590,
+        43227,
+        25586143,
+        61677004,
+        70369116,
+        89176044,
+        80831721,
+        96227613,
+        15839054,
+        40237839,
+        1948619
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

@@ -1,0 +1,25 @@
+{
+    "password": 12071500,
+    "forbidden_limited_status": null,
+    "name": "Dark Calling",
+    "filename": "Dark_Calling",
+    "card_text": "Fusion Summon 1 Fusion Monster from your Extra Deck, that must be Special Summoned with \"Dark Fusion\", by banishing the Fusion Materials mentioned on it from your hand and/or GY. (This is treated as a Fusion Summon with \"Dark Fusion\".)",
+    "release_date": 1201276800,
+    "available_set": [
+        "SPEED DUEL TOURNAMENT PACK 6",
+        "MAGNIFICENT MAVENS",
+        "DUELIST PACK - JADEN YUKI 3 -",
+        "LEGENDARY DUELISTS: IMMORTAL DESTINY",
+        "SPEED DUEL GX: DUELISTS OF SHADOWS",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "LEGENDARY DUELISTS: SEASON 3"
+    ],
+    "related_card": [
+        94820406,
+        13650422,
+        35095329,
+        72043279
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

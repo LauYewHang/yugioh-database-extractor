@@ -1,15 +1,17 @@
 {
+    "password": 88472456,
+    "forbidden_limited_status": null,
     "name": "Zombyra the Dark",
     "filename": "Zombyra_the_Dark",
     "card_text": "Cannot attack directly. If this card destroys a monster by battle: This card loses 200 ATK.",
     "release_date": "2003-03-01",
     "available_set": [
         "LABYRINTH OF NIGHTMARE",
+        "BATTLE PACK EPIC DAWN",
+        "The Lost Art Promotion 8",
+        "Speed Duel: Battle City Box",
         "STARTER DECK YUGI Evolution",
         "DARK BEGINNING 2",
-        "Speed Duel: Battle City Box",
-        "The Lost Art Promotion 8",
-        "BATTLE PACK EPIC DAWN",
         "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [

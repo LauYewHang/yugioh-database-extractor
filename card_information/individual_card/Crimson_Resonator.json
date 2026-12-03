@@ -1,12 +1,14 @@
 {
+    "password": 34761841,
+    "forbidden_limited_status": null,
     "name": "Crimson Resonator",
     "filename": "Crimson_Resonator",
     "card_text": "If you control no monsters: You can Special Summon this card from your hand. If the only other monster you control is exactly 1 DARK Dragon Synchro Monster: You can Special Summon up to 2 \"Resonator\" monsters from your hand or Deck, except \"Crimson Resonator\". You can only use each effect of \"Crimson Resonator\" once per turn. You cannot Special Summon monsters from the Extra Deck, except DARK Dragon Synchro Monsters, the turn you activate either of this card's effects.",
     "release_date": "2020-05-01",
     "available_set": [
+        "STRUCTURE DECK: THE CRIMSON KING",
         "2021 TIN OF ANCIENT BATTLES",
-        "ETERNITY CODE",
-        "STRUCTURE DECK: THE CRIMSON KING"
+        "ETERNITY CODE"
     ],
     "related_card": [
         "Barrier Resonator",

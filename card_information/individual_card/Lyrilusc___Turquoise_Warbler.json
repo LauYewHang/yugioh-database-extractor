@@ -1,11 +1,13 @@
 {
+    "password": 97949165,
+    "forbidden_limited_status": null,
     "name": "Lyrilusc - Turquoise Warbler",
     "filename": "Lyrilusc___Turquoise_Warbler",
     "card_text": "If you control no monsters, you can Special Summon this card (from your hand). If this card is Special Summoned from the hand: You can Special Summon 1 \"Lyrilusc\" monster from your hand or GY. You can only use this effect of \"Lyrilusc - Turquoise Warbler\" once per turn.",
     "release_date": "2017-05-05",
     "available_set": [
-        "MAXIMUM CRISIS",
-        "LEGENDARY DUELISTS: SYNCHRO STORM"
+        "LEGENDARY DUELISTS: SYNCHRO STORM",
+        "MAXIMUM CRISIS"
     ],
     "related_card": [
         "Lyrilusc - Assembled Nightingale",

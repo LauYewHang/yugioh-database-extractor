@@ -1,14 +1,16 @@
 {
+    "password": 5220687,
+    "forbidden_limited_status": null,
     "name": "Super-Nimble Mega Hamster",
     "filename": "Super_Nimble_Mega_Hamster",
     "card_text": "FLIP: You can Special Summon 1 Level 3 or lower Beast monster from your Deck in face-down Defense Position.",
     "release_date": "2010-02-16",
     "available_set": [
         "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "25TH ANNIVERSARY RARITY COLLECTION 2",
         "ABSOLUTE POWERFORCE",
         "DUELIST LEAGUE 15",
-        "EGYPTIAN GOD DECK: OBELISK THE TORMENTOR"
+        "EGYPTIAN GOD DECK: OBELISK THE TORMENTOR",
+        "25TH ANNIVERSARY RARITY COLLECTION 2"
     ],
     "related_card": [
         "Nimble Angler",

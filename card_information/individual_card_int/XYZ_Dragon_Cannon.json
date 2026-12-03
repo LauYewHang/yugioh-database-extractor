@@ -1,0 +1,37 @@
+{
+    "password": 91998119,
+    "forbidden_limited_status": null,
+    "name": "XYZ-Dragon Cannon",
+    "filename": "XYZ_Dragon_Cannon",
+    "card_text": "\"X-Head Cannon\" + \"Y-Dragon Head\" + \"Z-Metal Tank\"\nMust first be Special Summoned (from your Extra Deck) by banishing the above cards you control. Cannot be Special Summoned from the GY. You can discard 1 card, then target 1 card your opponent controls; destroy that target.",
+    "release_date": 1062345600,
+    "available_set": [
+        "25TH ANNIVERSARY ULTIMATE KAIBA SET",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
+        "MILLENNIUM PACK",
+        "SPEED DUEL: BATTLE CITY FINALS",
+        "Speed Duel: Battle City Box",
+        "DARK REVELATION Volume 1",
+        "BOOSTER PACK TIN 2003",
+        "STRUCTURE DECK : SETO KAIBA",
+        "DUELIST PACK - CHAZZ PRINCETON -",
+        "MAGICIAN'S FORCE",
+        "LEGENDARY COLLECTION KAIBA MEGA PACK",
+        "DUELIST PACK - KAIBA -"
+    ],
+    "related_card": [
+        65172015,
+        84243274,
+        62651957,
+        21723081,
+        65622692,
+        64500000
+    ],
+    "attribute": 11,
+    "attack": 2800,
+    "defense": 2600,
+    "monster_type": 7,
+    "monster_card_type": 10,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

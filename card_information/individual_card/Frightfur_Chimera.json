@@ -1,12 +1,14 @@
 {
+    "password": 83866861,
+    "forbidden_limited_status": null,
     "name": "Frightfur Chimera",
     "filename": "Frightfur_Chimera",
     "card_text": "3 \"Frightfur\" monsters\nMust be Fusion Summoned and cannot be Special Summoned by other ways. If this card battles, your opponent cannot activate cards or effects until the end of the Damage Step. When this card destroys an opponent's monster by battle and sends it to the Graveyard: You can Special Summon that monster to your field, but its ATK is halved. You can only use this effect of \"Frightfur Chimera\" once per turn. This card gains 300 ATK for each monster you control that is owned by your opponent.",
     "release_date": "2015-05-15",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
         "STAR PACK BATTLE ROYAL",
-        "CROSSED SOULS"
+        "CROSSED SOULS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Dangerous Frightfur Nightmary",

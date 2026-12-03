@@ -1,11 +1,13 @@
 {
+    "password": 84451804,
+    "forbidden_limited_status": null,
     "name": "Des Frog",
     "filename": "Des_Frog",
     "card_text": "When this card is Tribute Summoned, you can Special Summon \"Des Frog\"(s) from your hand or Deck up to the number of \"T.A.D.P.O.L.E.\"(s) in your Graveyard.",
     "release_date": "2005-08-06",
     "available_set": [
-        "DARK REVELATION Volume 4",
-        "CYBERNETIC REVOLUTION"
+        "CYBERNETIC REVOLUTION",
+        "DARK REVELATION Volume 4"
     ],
     "related_card": [
         "D.3.S. Frog",

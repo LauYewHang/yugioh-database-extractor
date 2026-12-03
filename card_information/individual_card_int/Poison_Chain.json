@@ -1,0 +1,20 @@
+{
+    "password": 33302407,
+    "forbidden_limited_status": null,
+    "name": "Poison Chain",
+    "filename": "Poison_Chain",
+    "card_text": "During the End Phase of your turn, if you did not attack, you can make your opponent send cards equal to the number of face-up \"Iron Chain\" monsters you control from the top of their Deck to the Graveyard.",
+    "release_date": 1226937600,
+    "available_set": [
+        "CROSSROADS OF CHAOS"
+    ],
+    "related_card": [
+        26157485,
+        53152590,
+        19974580,
+        53274132,
+        80769747
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

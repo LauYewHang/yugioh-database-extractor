@@ -1,15 +1,17 @@
 {
+    "password": 89111398,
+    "forbidden_limited_status": null,
     "name": "Dark Dust Spirit",
     "filename": "Dark_Dust_Spirit",
     "card_text": "Cannot be Special Summoned. During the End Phase of the turn this card is Normal Summoned or flipped face-up: Return it to the hand. When this card is Normal Summoned or flipped face-up: Destroy all other face-up monsters on the field.",
     "release_date": "2003-07-18",
     "available_set": [
+        "BATTLE PACK EPIC DAWN",
         "HOBBY LEAGUE 7",
         "PHARAONIC GUARDIAN",
-        "STRUCTURE DECK ZOMBIE MADNESS",
         "DARK BEGINNING 2",
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "BATTLE PACK EPIC DAWN"
+        "STRUCTURE DECK ZOMBIE MADNESS",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK"
     ],
     "related_card": [],
     "attribute": "EARTH",

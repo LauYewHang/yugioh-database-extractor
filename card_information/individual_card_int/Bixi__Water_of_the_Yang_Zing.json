@@ -1,0 +1,39 @@
+{
+    "password": 2095764,
+    "forbidden_limited_status": null,
+    "name": "Bixi, Water of the Yang Zing",
+    "filename": "Bixi__Water_of_the_Yang_Zing",
+    "card_text": "When this card you control is destroyed by battle or card effect and sent to your Graveyard: You can Special Summon 1 \"Yang Zing\" monster from your Deck in Attack Position, except \"Bixi, Water of the Yang Zing\". You can only use this effect of \"Bixi, Water of the Yang Zing\" once per turn. Once per turn, during your opponent's Main Phase or Battle Phase, you can: Immediately after this effect resolves, Synchro Summon 1 Synchro Monster, using only \"Yang Zing\" monsters you control (this is a Quick Effect). A Synchro Monster that used this card as a Synchro Material is unaffected by Trap effects.",
+    "release_date": 1408032000,
+    "available_set": [
+        "DUELIST ALLIANCE",
+        "2015 MEGA-TINS MEGA PACK"
+    ],
+    "related_card": [
+        83755611,
+        66500065,
+        19048328,
+        61488417,
+        65536818,
+        25935625,
+        57831349,
+        35089369,
+        30106950,
+        99946920,
+        67249508,
+        30398342,
+        17183908,
+        43577607,
+        77783947,
+        43202238,
+        58990362,
+        21495657
+    ],
+    "attribute": 13,
+    "attack": 0,
+    "defense": 2000,
+    "monster_type": 26,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 2
+}

@@ -1,11 +1,13 @@
 {
+    "password": 46271408,
+    "forbidden_limited_status": null,
     "name": "Sky Striker Maneuver - Scissors Cross",
     "filename": "Sky_Striker_Maneuver___Scissors_Cross",
     "card_text": "If you control no monsters in your Main Monster Zone: Target 1 Level 4 \"Sky Striker Ace\" monster in your GY; add it to your hand, or if you have 3 or more Spells in your GY, you can Special Summon it instead.",
     "release_date": "2020-01-25",
     "available_set": [
-        "IGNITION ASSAULT",
-        "IGNITION ASSAULT Sneak Peek"
+        "IGNITION ASSAULT Sneak Peek",
+        "IGNITION ASSAULT"
     ],
     "related_card": [
         "Aileron",

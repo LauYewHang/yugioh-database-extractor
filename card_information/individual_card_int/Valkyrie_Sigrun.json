@@ -1,0 +1,40 @@
+{
+    "password": 97854941,
+    "forbidden_limited_status": null,
+    "name": "Valkyrie Sigrun",
+    "filename": "Valkyrie_Sigrun",
+    "card_text": "If this card is in your hand: You can target 1 face-up Spell/Trap you control; send it to the GY, and if you do, Special Summon this card. If this card is Normal or Special Summoned: You can Special Summon 1 Level 8 or lower \"Valkyrie\" monster from your hand or GY. You can only use each effect of \"Valkyrie Sigrun\" once per turn.",
+    "release_date": 1592496000,
+    "available_set": [
+        "TOON CHAOS"
+    ],
+    "related_card": [
+        43341600,
+        17956906,
+        39299733,
+        38576155,
+        91969909,
+        64961254,
+        18478530,
+        92182447,
+        72083436,
+        65687442,
+        2204038,
+        19190082,
+        3026686,
+        83705073,
+        66809920,
+        46701379,
+        44163252,
+        81558967,
+        30411385,
+        45584727
+    ],
+    "attribute": 11,
+    "attack": 2200,
+    "defense": 2400,
+    "monster_type": 17,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 9
+}

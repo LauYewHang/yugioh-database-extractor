@@ -1,0 +1,29 @@
+{
+    "password": 423585,
+    "forbidden_limited_status": null,
+    "name": "Summoner Monk",
+    "filename": "Summoner_Monk",
+    "card_text": "While this card is face-up on the field, it cannot be Tributed. If this card is Normal or Flip Summoned: Change this card to Defense Position. Once per turn: You can discard 1 Spell; Special Summon 1 Level 4 monster from your Deck, but that monster cannot attack this turn.",
+    "release_date": 1238428800,
+    "available_set": [
+        "STRUCTURE DECK : CYBERSE LINK",
+        "STRUCTURE DECK: ALBAZ STRIKE",
+        "SPELLCASTER'S COMMAND STRUCTURE DECK",
+        "PREMIUM GOLD",
+        "STRUCTURE DECK: ORDER OF THE SPELLCASTERS",
+        "DRAGONS COLLIDE STRUCTURE DECK",
+        "VALIANT SMASHERS",
+        "FUSION ENFORCERS",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
+        "HERO STRIKE STRUCTURE DECK",
+        "GOLD SERIES 4 PYRAMIDS EDITION"
+    ],
+    "related_card": [],
+    "attribute": 12,
+    "attack": 800,
+    "defense": 1600,
+    "monster_type": 18,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

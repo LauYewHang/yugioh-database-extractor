@@ -1,14 +1,16 @@
 {
+    "password": 34294855,
+    "forbidden_limited_status": null,
     "name": "Vampire's Curse",
     "filename": "Vampire_s_Curse",
     "card_text": "When this card is destroyed by battle and sent to the GY: You can pay 500 LP; Special Summon it during the Standby Phase of the next turn. If you do: It gains 500 ATK.",
     "release_date": "2008-02-13",
     "available_set": [
+        "PHANTOM DARKNESS",
+        "DUELIST LEAGUE 16",
         "MAGNIFICENT MAVENS",
         "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "PHANTOM DARKNESS",
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "DUELIST LEAGUE 16"
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK"
     ],
     "related_card": [
         "Shadow Vampire",

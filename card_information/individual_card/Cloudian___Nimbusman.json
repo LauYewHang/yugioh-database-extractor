@@ -1,11 +1,13 @@
 {
+    "password": 20003527,
+    "forbidden_limited_status": null,
     "name": "Cloudian - Nimbusman",
     "filename": "Cloudian___Nimbusman",
     "card_text": "Cannot be destroyed by battle. If this card is in face-up Defense Position, destroy it. You can Tribute any number of WATER monsters for the Tribute Summon of this card. If this card is Tribute Summoned: Place 1 Fog Counter on it for each WATER monster you Tributed. This card gains 500 ATK for each Fog Counter on the field.",
     "release_date": "2007-11-14",
     "available_set": [
-        "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "GLADIATOR'S ASSAULT"
+        "GLADIATOR'S ASSAULT",
+        "SPEED DUEL GX: DUELISTS OF SHADOWS"
     ],
     "related_card": [
         "Cloudian - Acid Cloud",

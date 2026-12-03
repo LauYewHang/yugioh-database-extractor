@@ -1,12 +1,14 @@
 {
+    "password": 33041277,
+    "forbidden_limited_status": null,
     "name": "Cyber Revsystem",
     "filename": "Cyber_Revsystem",
     "card_text": "Special Summon 1 \"Cyber Dragon\" from your hand or GY. It cannot be destroyed by card effects.",
     "release_date": "2018-07-27",
     "available_set": [
         "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
-        "MAGNIFICENT MAVENS",
-        "CYBERNETIC HORIZON"
+        "CYBERNETIC HORIZON",
+        "MAGNIFICENT MAVENS"
     ],
     "related_card": [
         "Attachment Cybern",

@@ -1,11 +1,13 @@
 {
+    "password": 48497555,
+    "forbidden_limited_status": null,
     "name": "Scrap-Iron Statue",
     "filename": "Scrap_Iron_Statue",
     "card_text": "When a Spell/Trap Card that is already face-up on your opponent's field activates its effect: Destroy that card, also, after that, Set this card face-down instead of sending it to the GY. If this card is sent to the GY: You can target 1 \"Junk\" monster in your GY; Special Summon it in Defense Position. You can only use each effect of \"Scrap-Iron Statue\" once per turn.",
     "release_date": "2015-08-28",
     "available_set": [
-        "SPIRIT WARRIORS",
-        "SYNCHRON EXTREME STRUCTURE DECK"
+        "SYNCHRON EXTREME STRUCTURE DECK",
+        "SPIRIT WARRIORS"
     ],
     "related_card": [
         "Junk Anchor",

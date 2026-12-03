@@ -1,13 +1,15 @@
 {
+    "password": 16111820,
+    "forbidden_limited_status": null,
     "name": "Jurrac Herra",
     "filename": "Jurrac_Herra",
     "card_text": "When a Defense Position \"Jurrac\" monster you control, except \"Jurrac Herra\", is destroyed by battle and sent to the GY: You can Special Summon this card from your hand or GY.",
     "release_date": "2011-01-28",
     "available_set": [
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
         "SPEED DUEL: TRIALS OF THE KINGDOM",
         "SPEED DUEL TOURNAMENT PACK 4",
-        "DUEL TERMINAL 4",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Jurrac Aeolo",

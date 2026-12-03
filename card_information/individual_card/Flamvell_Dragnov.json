@@ -1,12 +1,14 @@
 {
+    "password": 68226653,
+    "forbidden_limited_status": null,
     "name": "Flamvell Dragnov",
     "filename": "Flamvell_Dragnov",
     "card_text": "If this card is destroyed by battle and sent to the GY: Inflict 500 damage to your opponent. You can banish this card from your GY and 1 face-up FIRE monster you control; add 1 \"Flamvell Dragnov\" from your Deck to your hand.",
     "release_date": "2009-11-10",
     "available_set": [
-        "DUEL TERMINAL 1",
         "HIDDEN ARSENAL",
-        "HIDDEN ARSENAL CHAPTER 1"
+        "HIDDEN ARSENAL CHAPTER 1",
+        "DUEL TERMINAL 1"
     ],
     "related_card": [
         "Flamvell Archer",

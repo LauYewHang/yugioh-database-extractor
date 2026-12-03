@@ -1,0 +1,27 @@
+{
+    "password": 53714009,
+    "forbidden_limited_status": null,
+    "name": "Flamvell Uruquizas",
+    "filename": "Flamvell_Uruquizas",
+    "card_text": "1 Tuner + 1+ non-Tuner monsters\nIf this card attacks a Defense Position monster, inflict piercing battle damage. If this card inflicts battle damage to your opponent: It gains 300 ATK.",
+    "release_date": 1257782400,
+    "available_set": [
+        "HIDDEN ARSENAL",
+        "HIDDEN ARSENAL CHAPTER 1",
+        "DUEL TERMINAL 1"
+    ],
+    "related_card": [
+        54326448,
+        40189917,
+        65156847,
+        66378485,
+        39761138
+    ],
+    "attribute": 14,
+    "attack": 2100,
+    "defense": 400,
+    "monster_type": 4,
+    "monster_card_type": 18,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

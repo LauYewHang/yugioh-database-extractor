@@ -1,12 +1,14 @@
 {
+    "password": 14141448,
+    "forbidden_limited_status": null,
     "name": "Great Moth",
     "filename": "Great_Moth",
     "card_text": "This monster cannot be Normal Summoned or Set. This card can only be Special Summoned by Tributing \"Petit Moth\" on the 4th of your turns after \"Petit Moth\" has been equipped with \"Cocoon of Evolution\".",
     "release_date": "2002-06-26",
     "available_set": [
         "METAL RAIDERS",
-        "METAL RAIDERS (LC01 25th Anniversary Edition)",
-        "DARK BEGINNING 2"
+        "DARK BEGINNING 2",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
     ],
     "related_card": [
         "Cocoon of Evolution",

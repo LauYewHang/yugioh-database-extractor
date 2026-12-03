@@ -1,11 +1,13 @@
 {
+    "password": 2729285,
+    "forbidden_limited_status": null,
     "name": "Fluffal Cat",
     "filename": "Fluffal_Cat",
     "card_text": "If this card is sent to the Graveyard as a Fusion Material for a Fusion Summon: You can target 1 \"Polymerization\" in your Graveyard; add it to your hand. You can only use this effect of \"Fluffal Cat\" once per turn.",
     "release_date": "2014-11-07",
     "available_set": [
-        "2015 MEGA-TINS MEGA PACK",
-        "THE NEW CHALLENGERS"
+        "THE NEW CHALLENGERS",
+        "2015 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Dangerous Frightfur Nightmary",

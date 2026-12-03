@@ -1,14 +1,16 @@
 {
+    "password": 98884569,
+    "forbidden_limited_status": null,
     "name": "Blue Rose Dragon",
     "filename": "Blue_Rose_Dragon",
     "card_text": "When this card on the field is destroyed and sent to the GY: You can target 1 \"Black Rose Dragon\" or 1 Plant monster in your GY; Special Summon that monster.",
     "release_date": "2011-05-10",
     "available_set": [
-        "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "Legendary 5D's Decks",
         "LEGENDARY DUELISTS: SISTERS OF THE ROSE",
-        "LEGENDARY DUELISTS: SEASON 2",
-        "EXTREME VICTORY"
+        "Legendary 5D's Decks",
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "EXTREME VICTORY",
+        "LEGENDARY DUELISTS: SEASON 2"
     ],
     "related_card": [
         "Basal Rose Shoot",

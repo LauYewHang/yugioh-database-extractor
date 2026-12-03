@@ -1,14 +1,16 @@
 {
+    "password": 51196174,
+    "forbidden_limited_status": null,
     "name": "The Calculator",
     "filename": "The_Calculator",
     "card_text": "The ATK of this card is the combined Levels of all face-up monsters you control x 300.",
     "release_date": "2008-02-13",
     "available_set": [
-        "DEMO DECK",
-        "2-PLAYER STARTER DECK YUYA & DECLAN (UK)",
-        "PHANTOM DARKNESS",
         "STARTER DECK SABER FORCE (US)",
-        "BATTLE PACK EPIC DAWN"
+        "BATTLE PACK EPIC DAWN",
+        "PHANTOM DARKNESS",
+        "2-PLAYER STARTER DECK YUYA & DECLAN (UK)",
+        "DEMO DECK"
     ],
     "related_card": [],
     "attribute": "LIGHT",

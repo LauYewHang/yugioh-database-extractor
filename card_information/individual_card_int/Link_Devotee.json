@@ -1,0 +1,22 @@
+{
+    "password": 48068378,
+    "forbidden_limited_status": null,
+    "name": "Link Devotee",
+    "filename": "Link_Devotee",
+    "card_text": "1 Level 4 or lower Cyberse monster\nIf this card is Special Summoned: For the rest of this turn, you cannot Link Summon Link-3 or higher Link Monsters. If this co-linked card is Tributed: You can Special Summon 2 \"Link Tokens\" (Cyberse/LIGHT/Level 1/ATK 0/DEF 0). You can only use this effect of \"Link Devotee\" once per turn.",
+    "release_date": 1532620800,
+    "available_set": [
+        "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
+        "CYBERNETIC HORIZON"
+    ],
+    "related_card": [
+        85243784
+    ],
+    "attribute": 15,
+    "attack": 500,
+    "defense": null,
+    "monster_type": 27,
+    "monster_card_type": 8194,
+    "link_rating": 1,
+    "link_arrow": 256
+}

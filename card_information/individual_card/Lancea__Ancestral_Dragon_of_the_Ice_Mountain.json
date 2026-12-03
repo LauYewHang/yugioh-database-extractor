@@ -1,11 +1,13 @@
 {
+    "password": 96402918,
+    "forbidden_limited_status": null,
     "name": "Lancea, Ancestral Dragon of the Ice Mountain",
     "filename": "Lancea__Ancestral_Dragon_of_the_Ice_Mountain",
     "card_text": "1 WATER Tuner + 1+ non-Tuners\nOnce per Chain, if your opponent Special Summons a monster(s) (except during the Damage Step): You can Special Summon 1 \"Ice Barrier\" monster from your hand, Deck, Extra Deck, or GY, then you can change 1 Attack Position monster your opponent controls to Defense Position. You can only use this effect of \"Lancea, Ancestral Dragon of the Ice Mountain\" twice per turn. If this face-up Synchro Summoned card in its owner's control leaves the field by an opponent's card: You can Special Summon 1 \"Ice Barrier\" Synchro Monster from your Extra Deck (this is treated as a Synchro Summon).",
     "release_date": "2024-06-21",
     "available_set": [
-        "BATTLES OF LEGEND: TERMINAL REVENGE",
-        "RARITY COLLECTION 5"
+        "RARITY COLLECTION 5",
+        "BATTLES OF LEGEND: TERMINAL REVENGE"
     ],
     "related_card": [
         "Blizzed, Defender of the Ice Barrier",

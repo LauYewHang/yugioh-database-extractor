@@ -1,19 +1,21 @@
 {
+    "password": 62015408,
+    "forbidden_limited_status": null,
     "name": "Ghost Reaper & Winter Cherries",
     "filename": "Ghost_Reaper___Winter_Cherries",
     "card_text": "If your opponent controls more monsters than you do (Quick Effect): You can discard this card; reveal 1 card in your Extra Deck, then look at your opponent's Extra Deck, also banish all cards in their Extra Deck with the same name as that revealed card. You can only use this effect of \"Ghost Reaper & Winter Cherries\" once per turn.",
     "release_date": "2016-05-06",
     "available_set": [
-        "SHINING VICTORIES",
-        "Gold Series: Maximum Gold",
-        "QUARTER CENTURY BONANZA",
-        "OTS TOURNAMENT PACK 20",
         "2017 MEGA-TINS MEGA PACK",
+        "SHINING VICTORIES",
+        "OTS TOURNAMENT PACK 20",
         "Duel Devastator",
+        "2022 TIN OF THE PHARAOH'S GODS",
         "YU-GI-OH! ADVENT CALENDAR 2018",
-        "LEGENDARY COLLECTION KAIBA MEGA PACK",
         "DUEL POWER",
-        "2022 TIN OF THE PHARAOH'S GODS"
+        "QUARTER CENTURY BONANZA",
+        "LEGENDARY COLLECTION KAIBA MEGA PACK",
+        "Gold Series: Maximum Gold"
     ],
     "related_card": [],
     "attribute": "DARK",

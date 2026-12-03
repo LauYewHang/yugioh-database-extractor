@@ -1,0 +1,33 @@
+{
+    "password": 79400597,
+    "forbidden_limited_status": null,
+    "name": "Evil Eye Repose",
+    "filename": "Evil_Eye_Repose",
+    "card_text": "When you activate this card: You can banish 1 \"Evil Eye\" card from your GY; draw 1 card. Once per turn, after damage calculation, if your \"Evil Eye\" monster equipped with \"Evil Eye of Selene\" attacked an opponent's monster: You can banish that opponent's monster. If this card in the Spell & Trap Zone is destroyed by card effect: You can target up to 3 of your banished \"Evil Eye\" cards; return them to the GY. You can only activate 1 \"Evil Eye Repose\" per turn.",
+    "release_date": 1553184000,
+    "available_set": [
+        "THE INFINITY CHASERS",
+        "2020 TIN OF LOST MEMORIES"
+    ],
+    "related_card": [
+        81344637,
+        65351555,
+        45955628,
+        17616743,
+        43011492,
+        6494106,
+        70122149,
+        42899204,
+        28957126,
+        44133040,
+        7610394,
+        79383919,
+        8775395,
+        29357687,
+        18551923,
+        82466274,
+        17739335
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

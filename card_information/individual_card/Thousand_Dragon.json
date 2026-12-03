@@ -1,19 +1,21 @@
 {
+    "password": 41462083,
+    "forbidden_limited_status": null,
     "name": "Thousand Dragon",
     "filename": "Thousand_Dragon",
     "card_text": "\"Time Wizard\" + \"Baby Dragon\"",
     "release_date": "2002-06-26",
     "available_set": [
-        "DARK LEGENDS",
-        "STARTER DECK JOEY",
-        "METAL RAIDERS",
-        "SPEED DUEL: STREETS OF BATTLE CITY",
-        "DARK BEGINNING 2",
-        "RETRO PACK",
-        "METAL RAIDERS (LC01 25th Anniversary Edition)",
         "SPEED DUEL STARTER DECK: DUELISTS OF TOMORROW",
+        "MILLENNIUM PACK",
+        "SPEED DUEL: STREETS OF BATTLE CITY",
+        "METAL RAIDERS",
+        "DARK BEGINNING 2",
+        "DARK LEGENDS",
+        "RETRO PACK",
+        "STARTER DECK JOEY",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "MILLENNIUM PACK"
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
     ],
     "related_card": [
         "Baby Dragon",

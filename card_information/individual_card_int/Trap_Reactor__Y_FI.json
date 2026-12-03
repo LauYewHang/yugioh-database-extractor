@@ -1,0 +1,22 @@
+{
+    "password": 52286175,
+    "forbidden_limited_status": null,
+    "name": "Trap Reactor \u30fbY FI",
+    "filename": "Trap_Reactor__Y_FI",
+    "card_text": "Once per turn, when your opponent activates a Trap Card, you can destroy the Trap Card and inflict 800 damage to your opponent.",
+    "release_date": 1236009600,
+    "available_set": [
+        "CRIMSON CRISIS"
+    ],
+    "related_card": [
+        67904682,
+        89493368
+    ],
+    "attribute": 12,
+    "attack": 800,
+    "defense": 1800,
+    "monster_type": 7,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

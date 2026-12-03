@@ -1,12 +1,14 @@
 {
+    "password": 81197327,
+    "forbidden_limited_status": null,
     "name": "Elemental HERO Steam Healer",
     "filename": "Elemental_HERO_Steam_Healer",
     "card_text": "\"Elemental HERO Burstinatrix\" + \"Elemental HERO Bubbleman\"\nMust be Fusion Summoned. If this card destroys a monster by battle and sends it to the GY: Gain LP equal to that monster's original ATK in the GY.",
     "release_date": "2006-02-08",
     "available_set": [
-        "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "DUELIST PACK - JADEN YUKI -",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK"
+        "SPEED DUEL GX: DUEL ACADEMY BOX"
     ],
     "related_card": [
         "A Hero Lives",

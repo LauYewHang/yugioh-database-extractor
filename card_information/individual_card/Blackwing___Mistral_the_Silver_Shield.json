@@ -1,12 +1,14 @@
 {
+    "password": 46710683,
+    "forbidden_limited_status": null,
     "name": "Blackwing - Mistral the Silver Shield",
     "filename": "Blackwing___Mistral_the_Silver_Shield",
     "card_text": "If this card on the field is destroyed and sent to the Graveyard: Reduce the next battle damage you would take this turn to 0.",
     "release_date": "2009-09-01",
     "available_set": [
+        "ANCIENT PROPHECY",
         "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "DUELIST PACK - CROW -",
-        "ANCIENT PROPHECY"
+        "DUELIST PACK - CROW -"
     ],
     "related_card": [
         "Against the Wind",

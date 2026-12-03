@@ -1,12 +1,14 @@
 {
+    "password": 40139997,
+    "forbidden_limited_status": null,
     "name": "Ruddy Rose Dragon",
     "filename": "Ruddy_Rose_Dragon",
     "card_text": "1 Tuner + 1+ non-Tuner monsters\nIf this card is Synchro Summoned: You can banish all cards from the GYs, then, if this card was Synchro Summoned using \"Black Rose Dragon\" or a Plant Synchro Monster as material, you can destroy all other cards on the field. When your opponent activates a card or effect that would destroy a card(s) (Quick Effect): You can Tribute this card; negate the activation, then you can Special Summon 1 \"Black Rose Dragon\" from your Extra Deck or GY.",
     "release_date": "2021-06-04",
     "available_set": [
         "LIGHTNING OVERDRIVE",
-        "2022 TIN OF THE PHARAOH'S GODS",
-        "Legendary 5D's Decks"
+        "Legendary 5D's Decks",
+        "2022 TIN OF THE PHARAOH'S GODS"
     ],
     "related_card": [
         "Basal Rose Shoot",

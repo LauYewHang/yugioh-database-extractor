@@ -1,11 +1,13 @@
 {
+    "password": 56511382,
+    "forbidden_limited_status": null,
     "name": "Genex Ally Volcannon",
     "filename": "Genex_Ally_Volcannon",
     "card_text": "Once per turn, you can send 1 face-up FIRE \"Genex\" monster you control to the Graveyard to select 1 face-up monster your opponent controls, destroy it, and inflict damage to your opponent equal to the Level of the destroyed monster x 400.",
     "release_date": "2011-01-28",
     "available_set": [
-        "DUEL TERMINAL 4",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Arms of Genex Return Zero",

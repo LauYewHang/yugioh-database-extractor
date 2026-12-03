@@ -1,16 +1,18 @@
 {
+    "password": 93554166,
+    "forbidden_limited_status": null,
     "name": "Dark World Lightning",
     "filename": "Dark_World_Lightning",
     "card_text": "Target 1 Set card on the field; destroy that target, then discard 1 card.",
     "release_date": "2005-11-05",
     "available_set": [
-        "CHAMPION PACK GAME THREE",
-        "STRUCTURE DECK: DARK WORLD",
-        "SPEED DUEL GX: DUELISTS OF SHADOWS",
+        "GATES OF THE UNDERWORLD STRUCTURE DECK",
         "ELEMENTAL ENERGY",
         "DARK REVELATION Volume 4",
-        "GATES OF THE UNDERWORLD STRUCTURE DECK",
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK"
+        "SPEED DUEL GX: DUELISTS OF SHADOWS",
+        "STRUCTURE DECK: DARK WORLD",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "CHAMPION PACK GAME THREE"
     ],
     "related_card": [
         "Ceruli, Guru of Dark World",

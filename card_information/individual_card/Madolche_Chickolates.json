@@ -1,11 +1,13 @@
 {
+    "password": 26570480,
+    "forbidden_limited_status": null,
     "name": "Madolche Chickolates",
     "filename": "Madolche_Chickolates",
     "card_text": "When this card in your possession is destroyed by your opponent's card (either by battle or by card effect) and sent to your Graveyard: Shuffle this card into the Deck. Once per turn, when the battle position of a \"Madolche\" monster(s) you control is changed (and is now face-up), while this card is face-up on the field (except during the Damage Step): You can target 1 monster on the field; change it to face-up Defense Position, and if you do, unless it is a \"Madolche\" monster, it cannot attack, also its effects are negated.",
     "release_date": "2013-08-09",
     "available_set": [
-        "2014 MEGA-TINS MEGA PACK",
-        "JUDGMENT OF THE LIGHT"
+        "JUDGMENT OF THE LIGHT",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Madolche Anjelly",

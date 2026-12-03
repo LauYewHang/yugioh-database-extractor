@@ -1,13 +1,15 @@
 {
+    "password": 11224103,
+    "forbidden_limited_status": null,
     "name": "Horus the Black Flame Dragon LV6",
     "filename": "Horus_the_Black_Flame_Dragon_LV6",
     "card_text": "This card is unaffected by Spell effects. During the End Phase, if this card destroyed a monster by battle this turn: You can send this face-up card to the Graveyard; Special Summon 1 \"Horus the Black Flame Dragon LV8\" from your hand or Deck.",
     "release_date": "2004-10-01",
     "available_set": [
+        "STARTER DECK KAIBA RELOADED",
+        "DARK REVELATION Volume 3",
         "SOUL OF THE DUELIST",
         "RISE OF THE DRAGON LORDS STRUCTURE DECK",
-        "DARK REVELATION Volume 3",
-        "STARTER DECK KAIBA RELOADED",
         "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
     ],
     "related_card": [

@@ -1,0 +1,37 @@
+{
+    "password": 2694423,
+    "forbidden_limited_status": null,
+    "name": "Medusa Worm",
+    "filename": "Medusa_Worm",
+    "card_text": "Once per turn: You can flip this card to face-down Defense Position. If this card is Flip Summoned: Target 1 monster your opponent controls; destroy that target.",
+    "release_date": 1117555200,
+    "available_set": [
+        "SPEED DUEL GX: MIDTERM DESTRUCTION",
+        "STRUCTURE DECK INVINCIBLE FORTRESS",
+        "DARK REVELATION Volume 3",
+        "THE LOST MILLENNIUM"
+    ],
+    "related_card": [
+        28506708,
+        51043243,
+        14936691,
+        58760121,
+        10026986,
+        28465301,
+        54860010,
+        81254059,
+        3204467,
+        30299166,
+        76683171,
+        2088870,
+        11722335,
+        74506079
+    ],
+    "attribute": 15,
+    "attack": 500,
+    "defense": 600,
+    "monster_type": 6,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 2
+}

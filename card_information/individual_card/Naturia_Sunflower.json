@@ -1,12 +1,14 @@
 {
+    "password": 7478431,
+    "forbidden_limited_status": null,
     "name": "Naturia Sunflower",
     "filename": "Naturia_Sunflower",
     "card_text": "When your opponent's monster effect is activated (Quick Effect): You can Tribute 1 \"Naturia\" monster and this card; negate the activation, and if you do, destroy that card.",
     "release_date": "2010-09-25",
     "available_set": [
-        "DUEL TERMINAL 3",
+        "HIDDEN ARSENAL CHAPTER 1",
         "HIDDEN ARSENAL 3",
-        "HIDDEN ARSENAL CHAPTER 1"
+        "DUEL TERMINAL 3"
     ],
     "related_card": [
         "Barkion's Bark",

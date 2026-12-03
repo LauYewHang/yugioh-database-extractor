@@ -1,0 +1,31 @@
+{
+    "password": 14733538,
+    "forbidden_limited_status": null,
+    "name": "Draco Face-Off",
+    "filename": "Draco_Face_Off",
+    "card_text": "Reveal 1 \"Dracoslayer\" Pendulum Monster and 1 \"Dracoverlord\" Pendulum Monster from your Deck, your opponent randomly picks 1 of them for you to place in your Pendulum Zone or Special Summon (your choice), and you add the other card to your Extra Deck face-up. You can only activate 1 \"Draco Face-Off\" per turn.",
+    "release_date": 1452787200,
+    "available_set": [
+        "QUARTER CENTURY STAMPEDE",
+        "BREAKERS OF SHADOW",
+        "PREMIUM GOLD: INFINITE GOLD"
+    ],
+    "related_card": [
+        98287529,
+        28720123,
+        22638495,
+        56347375,
+        18239909,
+        7127502,
+        92746535,
+        88722973,
+        92332424,
+        34079868,
+        12800564,
+        75195825,
+        69512157,
+        39016067
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

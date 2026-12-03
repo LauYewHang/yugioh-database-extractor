@@ -1,12 +1,14 @@
 {
+    "password": 34961968,
+    "forbidden_limited_status": null,
     "name": "Phantom Beast Thunder-Pegasus",
     "filename": "Phantom_Beast_Thunder_Pegasus",
     "card_text": "When an opponent's monster declares an attack: You can banish this card from your GY, then target 1 \"Phantom Beast\" monster you control; that monster you control cannot be destroyed by battle this turn.",
     "release_date": "2006-11-16",
     "available_set": [
-        "Yu-Gi-Oh! GX TAG FORCE Bundles",
         "GOLD SERIES 2009",
-        "Speed Duel: Battle City Box"
+        "Speed Duel: Battle City Box",
+        "Yu-Gi-Oh! GX TAG FORCE Bundles"
     ],
     "related_card": [
         "Berfomet the Mythical King of Phantom Beasts",

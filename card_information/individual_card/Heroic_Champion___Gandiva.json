@@ -1,12 +1,14 @@
 {
+    "password": 48009503,
+    "forbidden_limited_status": null,
     "name": "Heroic Champion - Gandiva",
     "filename": "Heroic_Champion___Gandiva",
     "card_text": "2 Level 4 Warrior monsters\nOnce per turn, when a Level 4 or lower monster(s) is Special Summoned to your opponent's field (except during the Damage Step): You can detach 1 material from this card; destroy that Special Summoned monster(s).",
     "release_date": "2012-11-09",
     "available_set": [
         "ABYSS RISING",
-        "BATTLE PACK 3 MONSTER LEAGUE",
-        "OTS TOURNAMENT PACK 19"
+        "OTS TOURNAMENT PACK 19",
+        "BATTLE PACK 3 MONSTER LEAGUE"
     ],
     "related_card": [
         "Gagaga Magician - Gagaga Magic",

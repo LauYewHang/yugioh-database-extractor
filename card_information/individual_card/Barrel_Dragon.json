@@ -1,23 +1,25 @@
 {
+    "password": 81480460,
+    "forbidden_limited_status": null,
     "name": "Barrel Dragon",
     "filename": "Barrel_Dragon",
     "card_text": "Once per turn: You can target 1 monster your opponent controls; toss a coin 3 times and destroy it if at least 2 of the results are heads.",
     "release_date": "2002-06-26",
     "available_set": [
-        "DARK LEGENDS",
-        "LEGENDARY DUELISTS: SEASON 1",
         "METAL RAIDERS",
         "DARK BEGINNING 2",
-        "LEGENDARY DUELISTS: ANCIENT MILLENNIUM",
-        "The Lost Art Promotion 6",
         "SPEED DUEL TOURNAMENT PACK 02",
-        "DUELIST PACK - BATTLE CITY -",
-        "RETRO PACK",
-        "METAL RAIDERS (LC01 25th Anniversary Edition)",
-        "DUEL TERMINAL 2",
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "DARK LEGENDS",
+        "SPEED DUEL: SCARS OF BATTLE",
         "HIDDEN ARSENAL CHAPTER 1",
-        "SPEED DUEL: SCARS OF BATTLE"
+        "The Lost Art Promotion 6",
+        "LEGENDARY DUELISTS: SEASON 1",
+        "RETRO PACK",
+        "DUELIST PACK - BATTLE CITY -",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "DUEL TERMINAL 2",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)",
+        "LEGENDARY DUELISTS: ANCIENT MILLENNIUM"
     ],
     "related_card": [
         "Gatling Dragon"

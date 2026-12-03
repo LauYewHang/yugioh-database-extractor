@@ -1,0 +1,31 @@
+{
+    "password": 19476824,
+    "forbidden_limited_status": null,
+    "name": "Metaphys Ragnarok",
+    "filename": "Metaphys_Ragnarok",
+    "card_text": "If this card is Normal or Special Summoned: You can banish the top 3 cards of your Deck, and if you do, this card gains 300 ATK for each \"Metaphys\" card banished by this effect. When this card inflicts battle damage to your opponent: You can Special Summon 1 Level 5 or higher \"Metaphys\" monster from your Deck, but banish it during the End Phase of the next turn. You can only use each effect of \"Metaphys Ragnarok\" once per turn.",
+    "release_date": 1508428800,
+    "available_set": [
+        "CIRCUIT BREAK"
+    ],
+    "related_card": [
+        66719533,
+        89189982,
+        54199839,
+        45960523,
+        12196873,
+        52714670,
+        45148985,
+        20720928,
+        36898537,
+        72355272,
+        18743376
+    ],
+    "attribute": 11,
+    "attack": 1500,
+    "defense": 1000,
+    "monster_type": 26,
+    "monster_card_type": 1026,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

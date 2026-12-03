@@ -1,11 +1,13 @@
 {
+    "password": 58270977,
+    "forbidden_limited_status": null,
     "name": "Magistery Alchemist",
     "filename": "Magistery_Alchemist",
     "card_text": "Banish 4 \"HERO\" monsters from your GY and/or face-up field, then target 1 \"HERO\" monster in your GY; Special Summon it, ignoring its Summoning conditions. If you banished EARTH, WATER, FIRE, and WIND Attributes to activate this effect, the monster's original ATK becomes doubled, also negate the effects of all face-up cards your opponent currently controls. You can only activate 1 \"Magistery Alchemist\" per turn.",
     "release_date": "2020-01-17",
     "available_set": [
-        "LEGENDARY DUELISTS: SEASON 3",
-        "LEGENDARY DUELISTS: MAGICAL HERO"
+        "LEGENDARY DUELISTS: MAGICAL HERO",
+        "LEGENDARY DUELISTS: SEASON 3"
     ],
     "related_card": [
         "Contrast HERO Chaos",

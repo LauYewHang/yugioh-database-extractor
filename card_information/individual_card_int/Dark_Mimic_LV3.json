@@ -1,0 +1,29 @@
+{
+    "password": 1102515,
+    "forbidden_limited_status": null,
+    "name": "Dark Mimic LV3",
+    "filename": "Dark_Mimic_LV3",
+    "card_text": "If this card is destroyed by battle and sent to the GY: Draw 1 card, but if this card was Special Summoned by the effect of \"Dark Mimic LV1\", draw 2 cards instead.",
+    "release_date": 1096560000,
+    "available_set": [
+        "GOLD SERIES HAUNTED MINE",
+        "SPEED DUEL STARTER DECKS: TWISTED NIGHTMARES",
+        "DARK REVELATION Volume 3",
+        "SOUL OF THE DUELIST"
+    ],
+    "related_card": [
+        74713516,
+        90500169,
+        61850482,
+        25290459,
+        19502505,
+        88089103
+    ],
+    "attribute": 12,
+    "attack": 1000,
+    "defense": 1000,
+    "monster_type": 3,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

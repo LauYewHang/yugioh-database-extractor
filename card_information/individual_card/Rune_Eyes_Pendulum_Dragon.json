@@ -1,13 +1,15 @@
 {
+    "password": 1516510,
+    "forbidden_limited_status": null,
     "name": "Rune-Eyes Pendulum Dragon",
     "filename": "Rune_Eyes_Pendulum_Dragon",
     "card_text": "\"Odd-Eyes Pendulum Dragon\" + 1 Spellcaster-Type monster\nIf this card was Fusion Summoned using a Pendulum Summoned monster(s) on the field as Fusion Material, it is unaffected by your opponent's card effects this turn. Apply the appropriate effect, depending on the original Level of the monster used as Fusion Material that was not \"Odd-Eyes Pendulum Dragon\".\n\u25cfLevel 4 or lower: This card can make up to 2 attacks on monsters during each Battle Phase.\n\u25cfLevel 5 or higher: This card can make up to 3 attacks on monsters during each Battle Phase.",
     "release_date": "2015-01-16",
     "available_set": [
         "2015 MEGA-TINS MEGA PACK",
-        "SECRETS OF ETERNITY",
         "STAR PACK ARC-V",
-        "MASTER OF PENDULUM STRUCTURE DECK"
+        "MASTER OF PENDULUM STRUCTURE DECK",
+        "SECRETS OF ETERNITY"
     ],
     "related_card": [
         "Astrograph Sorcerer",

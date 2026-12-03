@@ -1,17 +1,19 @@
 {
+    "password": 23265594,
+    "forbidden_limited_status": null,
     "name": "Heavy Mech Support Platform",
     "filename": "Heavy_Mech_Support_Platform",
     "card_text": "Once per turn, you can either: Target 1 Machine monster you control; equip this card to that target, OR: Unequip this card and Special Summon it. A monster equipped with this card gains 500 ATK/DEF, also if the equipped monster would be destroyed by battle or card effect, destroy this card instead.",
     "release_date": "2004-12-01",
     "available_set": [
-        "STRUCTURE DECK MACHINE RE-VOLT",
-        "RISE OF DESTINY",
-        "STRUCTURE DECK : SETO KAIBA",
-        "DARK REVELATION Volume 3",
         "Speed Duel: Battle City Box",
+        "STRUCTURE DECK : SETO KAIBA",
+        "STRUCTURE DECK MACHINE RE-VOLT",
+        "DARK REVELATION Volume 3",
         "GEARGIA RAMPAGE STRUCTURE DECK",
+        "MACHINA MAYHEM STRUCTURE DECK",
         "LEGENDARY COLLECTION KAIBA MEGA PACK",
-        "MACHINA MAYHEM STRUCTURE DECK"
+        "RISE OF DESTINY"
     ],
     "related_card": [],
     "attribute": "DARK",

@@ -1,13 +1,15 @@
 {
+    "password": 67629977,
+    "forbidden_limited_status": null,
     "name": "Hoshiningen",
     "filename": "Hoshiningen",
     "card_text": "All LIGHT monsters on the field gain 500 ATK, also all DARK monsters on the field lose 400 ATK.",
     "release_date": "2002-06-26",
     "available_set": [
         "METAL RAIDERS",
+        "DARK BEGINNING 2",
         "METAL RAIDERS (LC01 25th Anniversary Edition)",
-        "YU-GI-OH! ADVENT CALENDAR 2018",
-        "DARK BEGINNING 2"
+        "YU-GI-OH! ADVENT CALENDAR 2018"
     ],
     "related_card": [],
     "attribute": "LIGHT",

@@ -1,12 +1,14 @@
 {
+    "password": 65156847,
+    "forbidden_limited_status": null,
     "name": "Neo Flamvell Garuda",
     "filename": "Neo_Flamvell_Garuda",
     "card_text": "Once per turn, during your End Phase, if you control another \"Flamvell\" monster: Target 1 card in your opponent's GY; banish it.",
     "release_date": "2011-01-28",
     "available_set": [
-        "DUEL TERMINAL 4",
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
         "HIDDEN ARSENAL CHAPTER 1",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Ancient Flamvell Deity",

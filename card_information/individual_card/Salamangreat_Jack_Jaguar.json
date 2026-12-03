@@ -1,14 +1,16 @@
 {
+    "password": 56003780,
+    "forbidden_limited_status": null,
     "name": "Salamangreat Jack Jaguar",
     "filename": "Salamangreat_Jack_Jaguar",
     "card_text": "If this card attacks a Defense Position monster, inflict piercing battle damage. If you control a \"Salamangreat\" Link Monster, while this card is in your GY: You can target 1 \"Salamangreat\" monster in your GY, except \"Salamangreat Jack Jaguar\"; shuffle that target into the Deck, and if you do, Special Summon this card to your zone your \"Salamangreat\" Link Monster points to. You can only use this effect of \"Salamangreat Jack Jaguar\" once per turn.",
     "release_date": "2018-10-19",
     "available_set": [
         "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
-        "OTS TOURNAMENT PACK 12",
+        "STRUCTURE DECK: SOULBURNER",
         "SOUL FUSION",
         "LEGENDARY DUELISTS: SOULBURNING VOLCANO",
-        "STRUCTURE DECK: SOULBURNER"
+        "OTS TOURNAMENT PACK 12"
     ],
     "related_card": [
         "Burning Draw",

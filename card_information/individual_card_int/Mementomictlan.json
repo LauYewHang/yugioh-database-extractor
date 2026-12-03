@@ -1,0 +1,33 @@
+{
+    "password": 43338320,
+    "forbidden_limited_status": null,
+    "name": "Mementomictlan",
+    "filename": "Mementomictlan",
+    "card_text": "If your \"Memento\" monster battles, your opponent cannot activate any Spell/Trap Cards until the end of the Damage Step. If a monster(s) you control is destroyed by battle or card effect: You can target 1 of those monsters; Special Summon 1 \"Memento\" monster with a lower Level from your hand or GY. You can only use this effect of \"Mementomictlan\" once per turn. Once per turn, during your End Phase: You can target 1 \"Memento\" Spell/Trap in your GY; Set it.",
+    "release_date": 1700150400,
+    "available_set": [
+        "VALIANT SMASHERS",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
+    ],
+    "related_card": [
+        23288411,
+        14529511,
+        54207171,
+        54550967,
+        16227633,
+        80722024,
+        79600447,
+        18165869,
+        43215738,
+        66518509,
+        52918032,
+        17943271,
+        81945676,
+        50042011,
+        81677154,
+        19181420,
+        55272555
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

@@ -1,11 +1,13 @@
 {
+    "password": 32134638,
+    "forbidden_limited_status": null,
     "name": "Dinomist Ankylos",
     "filename": "Dinomist_Ankylos",
     "card_text": "Banish any monster destroyed by battle with a \"Dinomist\" monster you control.",
     "release_date": "2016-08-05",
     "available_set": [
-        "THE DARK ILLUSION",
-        "2017 MEGA-TINS MEGA PACK"
+        "2017 MEGA-TINS MEGA PACK",
+        "THE DARK ILLUSION"
     ],
     "related_card": [
         "Dinomic Powerload",

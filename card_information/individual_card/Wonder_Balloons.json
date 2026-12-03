@@ -1,4 +1,6 @@
 {
+    "password": 78574395,
+    "forbidden_limited_status": null,
     "name": "Wonder Balloons",
     "filename": "Wonder_Balloons",
     "card_text": "Once per turn: You can send any number of cards from your hand to the GY; place 1 Balloon Counter on this card for each card sent to the GY. All monsters your opponent controls lose 300 ATK for each Balloon Counter on this card.",
@@ -6,9 +8,9 @@
     "available_set": [
         "DUELIST ALLIANCE DELUXE EDITION",
         "2015 MEGA-TINS MEGA PACK",
+        "LEGENDARY DUELISTS",
         "STAR PACK ARC-V",
-        "THE NEW CHALLENGERS",
-        "LEGENDARY DUELISTS"
+        "THE NEW CHALLENGERS"
     ],
     "related_card": [],
     "spell_trap_type": "Spell",

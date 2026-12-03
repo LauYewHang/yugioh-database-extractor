@@ -1,16 +1,18 @@
 {
+    "password": 13974207,
+    "forbidden_limited_status": null,
     "name": "Denko Sekka",
     "filename": "Denko_Sekka",
     "card_text": "Cannot be Special Summoned. While you control no Set Spells/Traps, neither player can Set Spells/Traps nor activate Spell/Trap Cards that are Set on the field.",
     "release_date": "2014-11-07",
     "available_set": [
-        "2015 MEGA-TINS MEGA PACK",
         "STRUCTURE DECK: SPIRIT CHARMERS",
-        "BATTLES OF LEGEND -LIGHT'S REVENGE-",
+        "2015 MEGA-TINS MEGA PACK",
         "Duel Devastator",
-        "BATTLES OF LEGEND - CHAPTER 1",
+        "2025 MEGA-PACK TIN",
+        "BATTLES OF LEGEND -LIGHT'S REVENGE-",
         "THE NEW CHALLENGERS",
-        "2025 MEGA-PACK TIN"
+        "BATTLES OF LEGEND - CHAPTER 1"
     ],
     "related_card": [],
     "attribute": "LIGHT",

@@ -1,11 +1,13 @@
 {
+    "password": 73694478,
+    "forbidden_limited_status": null,
     "name": "Super Soldier Rebirth",
     "filename": "Super_Soldier_Rebirth",
     "card_text": "Target 1 \"Black Luster Soldier\" monster you control; send it to the Graveyard, and if you do, Special Summon 1 \"Black Luster Soldier\" monster from your hand with a different name from that monster, ignoring its Summoning conditions. During your Main Phase, except the turn this card was sent to the Graveyard: You can banish this card from your Graveyard, then target 1 \"Black Luster Soldier\" monster in your Graveyard; add it to your hand. You can only activate 1 \"Super Soldier Rebirth\" per turn.",
     "release_date": "2015-11-06",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "DIMENSION OF CHAOS"
+        "DIMENSION OF CHAOS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Black Luster Soldier",

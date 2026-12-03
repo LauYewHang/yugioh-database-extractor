@@ -1,11 +1,13 @@
 {
+    "password": 59907935,
+    "forbidden_limited_status": null,
     "name": "Cyber Archfiend",
     "filename": "Cyber_Archfiend",
     "card_text": "At the beginning of your Draw Phase, if you have no cards in your hand, draw 1 more card in addition to your normal draw. During your End Phase, if you have 1 or more card(s) in your hand, destroy this card.",
     "release_date": "2005-08-06",
     "available_set": [
-        "DARK REVELATION Volume 4",
-        "CYBERNETIC REVOLUTION"
+        "CYBERNETIC REVOLUTION",
+        "DARK REVELATION Volume 4"
     ],
     "related_card": [
         "Archfiend Black Skull Dragon",

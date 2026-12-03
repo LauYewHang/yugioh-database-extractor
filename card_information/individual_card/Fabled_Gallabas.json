@@ -1,12 +1,14 @@
 {
+    "password": 60434101,
+    "forbidden_limited_status": null,
     "name": "Fabled Gallabas",
     "filename": "Fabled_Gallabas",
     "card_text": "You can discard 1 card to the GY, then target 1 monster your opponent controls with DEF less than or equal to this card's ATK; destroy that target.",
     "release_date": "2010-05-25",
     "available_set": [
-        "HIDDEN ARSENAL 2",
+        "DUEL TERMINAL 2",
         "HIDDEN ARSENAL CHAPTER 1",
-        "DUEL TERMINAL 2"
+        "HIDDEN ARSENAL 2"
     ],
     "related_card": [
         "Fabled Andwraith",

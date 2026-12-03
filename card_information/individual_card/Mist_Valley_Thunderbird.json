@@ -1,12 +1,14 @@
 {
+    "password": 69448290,
+    "forbidden_limited_status": null,
     "name": "Mist Valley Thunderbird",
     "filename": "Mist_Valley_Thunderbird",
     "card_text": "If this face-up card on the field returns to the hand: Special Summon it, but it cannot attack this turn.",
     "release_date": "2009-11-10",
     "available_set": [
-        "DUEL TERMINAL 1",
         "HIDDEN ARSENAL",
-        "HIDDEN ARSENAL CHAPTER 1"
+        "HIDDEN ARSENAL CHAPTER 1",
+        "DUEL TERMINAL 1"
     ],
     "related_card": [
         "Mist Condor",

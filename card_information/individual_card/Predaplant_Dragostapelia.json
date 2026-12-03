@@ -1,15 +1,17 @@
 {
+    "password": 69946549,
+    "forbidden_limited_status": null,
     "name": "Predaplant Dragostapelia",
     "filename": "Predaplant_Dragostapelia",
     "card_text": "1 Fusion Monster + 1 DARK monster\nOnce per turn (Quick Effect): You can target 1 face-up monster your opponent controls; place 1 Predator Counter on it, and if it is Level 2 or higher, it becomes Level 1 as long as it has a Predator Counter. Negate the activated effects of your opponent's monsters that have Predator Counters.",
     "release_date": "2018-10-19",
     "available_set": [
         "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
-        "SOUL FUSION",
         "25TH ANNIVERSARY RARITY COLLECTION",
-        "LEGENDARY DUELISTS: SEASON 3",
+        "SOUL FUSION",
         "DUEL POWER",
-        "LEGENDARY DUELISTS: IMMORTAL DESTINY"
+        "LEGENDARY DUELISTS: IMMORTAL DESTINY",
+        "LEGENDARY DUELISTS: SEASON 3"
     ],
     "related_card": [
         "Greedy Venom Fusion Dragon",

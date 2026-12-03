@@ -1,12 +1,14 @@
 {
+    "password": 41113025,
+    "forbidden_limited_status": null,
     "name": "Diskblade Rider",
     "filename": "Diskblade_Rider",
     "card_text": "Once per turn: You can target 1 Normal Trap in your GY; banish that target, and if you do, this card gains 500 ATK until the end of your opponent's turn.",
     "release_date": "2008-05-13",
     "available_set": [
         "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "BATTLE PACK 3 MONSTER LEAGUE",
-        "LIGHT OF DESTRUCTION"
+        "LIGHT OF DESTRUCTION",
+        "BATTLE PACK 3 MONSTER LEAGUE"
     ],
     "related_card": [],
     "attribute": "WIND",

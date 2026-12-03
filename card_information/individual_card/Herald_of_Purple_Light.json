@@ -1,15 +1,17 @@
 {
+    "password": 94689635,
+    "forbidden_limited_status": null,
     "name": "Herald of Purple Light",
     "filename": "Herald_of_Purple_Light",
     "card_text": "When your opponent activates a Trap Card (Quick Effect): You can send this card and 1 other Fairy monster from your hand to the GY; negate the activation, and if you do, destroy it.",
     "release_date": "2006-05-17",
     "available_set": [
-        "BATTLES OF LEGEND: MONSTER MAYHEM",
-        "STRUCTURE DECK WAVE OF LIGHT",
+        "BATTLE PACK 3 MONSTER LEAGUE",
         "DARK REVELATION Volume 4",
-        "ENEMY OF JUSTICE",
         "MAZE OF THE MASTER",
-        "BATTLE PACK 3 MONSTER LEAGUE"
+        "ENEMY OF JUSTICE",
+        "STRUCTURE DECK WAVE OF LIGHT",
+        "BATTLES OF LEGEND: MONSTER MAYHEM"
     ],
     "related_card": [],
     "attribute": "LIGHT",

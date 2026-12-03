@@ -1,0 +1,15 @@
+{
+    "password": 81231742,
+    "forbidden_limited_status": null,
+    "name": "Sorcerous Spell Wall",
+    "filename": "Sorcerous_Spell_Wall",
+    "card_text": "All monsters you control gain 300 ATK during your turn only. All monsters you control gain 300 DEF during your opponent's turn only.",
+    "release_date": 1405008000,
+    "available_set": [
+        "DEMO PROGRESSION SET 2026",
+        "SUPER STARTER SPACE-TIME SHOWDOWN"
+    ],
+    "related_card": [],
+    "spell_trap_type": 1,
+    "icon": 22
+}

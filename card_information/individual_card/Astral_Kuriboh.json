@@ -1,11 +1,13 @@
 {
+    "password": 64591429,
+    "forbidden_limited_status": null,
     "name": "Astral Kuriboh",
     "filename": "Astral_Kuriboh",
     "card_text": "You can reveal 1 \"Number\" Xyz Monster in your Extra Deck; Special Summon this card from your hand. If you do, this card's Level becomes the revealed monster's Rank, also while it is face-up in the Monster Zone, you cannot Special Summon monsters from the Extra Deck, except \"Number\" Xyz Monsters. You can only use this effect of \"Astral Kuriboh\" once per turn. A \"Number\" Xyz Monster that was Summoned using this card on the field as material gains this effect.\n\u25cfCannot be destroyed by battle or your opponent's card effects.",
     "release_date": "2021-12-03",
     "available_set": [
-        "BROTHERS OF LEGEND",
-        "QUARTER CENTURY STAMPEDE"
+        "QUARTER CENTURY STAMPEDE",
+        "BROTHERS OF LEGEND"
     ],
     "related_card": [
         "Generation Next",

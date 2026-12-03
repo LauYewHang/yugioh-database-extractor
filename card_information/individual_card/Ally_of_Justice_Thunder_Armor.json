@@ -1,12 +1,14 @@
 {
+    "password": 71438011,
+    "forbidden_limited_status": null,
     "name": "Ally of Justice Thunder Armor",
     "filename": "Ally_of_Justice_Thunder_Armor",
     "card_text": "Cannot be Special Summoned. If your \"Ally of Justice\" monster attacks a Defense Position monster, inflict piercing battle damage to your opponent.",
     "release_date": "2010-05-25",
     "available_set": [
-        "HIDDEN ARSENAL 2",
+        "DUEL TERMINAL 2",
         "HIDDEN ARSENAL CHAPTER 1",
-        "DUEL TERMINAL 2"
+        "HIDDEN ARSENAL 2"
     ],
     "related_card": [
         "Ally of Justice Catastor",

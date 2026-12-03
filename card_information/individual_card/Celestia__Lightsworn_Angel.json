@@ -1,16 +1,18 @@
 {
+    "password": 94381039,
+    "forbidden_limited_status": null,
     "name": "Celestia, Lightsworn Angel",
     "filename": "Celestia__Lightsworn_Angel",
     "card_text": "When you Tribute Summon this card by Tributing a \"Lightsworn\" monster: You can send the top 4 cards of your Deck to the GY, then target up to 2 cards your opponent controls; destroy those targets.",
     "release_date": "2008-05-13",
     "available_set": [
+        "LIGHT OF DESTRUCTION",
         "PREMIUM GOLD",
-        "BATTLES OF LEGEND -LIGHT'S REVENGE-",
         "The Lost Art Promotion 6",
-        "REALM OF LIGHT STRUCTURE DECK",
+        "BATTLES OF LEGEND -LIGHT'S REVENGE-",
         "BATTLES OF LEGEND - CHAPTER 1",
-        "GOLD SERIES 4 PYRAMIDS EDITION",
-        "LIGHT OF DESTRUCTION"
+        "REALM OF LIGHT STRUCTURE DECK",
+        "GOLD SERIES 4 PYRAMIDS EDITION"
     ],
     "related_card": [
         "Aurkus, Lightsworn Druid",

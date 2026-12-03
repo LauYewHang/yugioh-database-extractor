@@ -1,12 +1,14 @@
 {
+    "password": 78835747,
+    "forbidden_limited_status": null,
     "name": "Performapal Kaleidoscorp",
     "filename": "Performapal_Kaleidoscorp",
     "card_text": "Once per turn: You can target 1 face-up monster you control; this turn, it can attack all Special Summoned monsters your opponent controls, once each.",
     "release_date": "2014-08-15",
     "available_set": [
         "DUELIST ALLIANCE",
-        "2015 MEGA-TINS MEGA PACK",
-        "STAR PACK ARC-V"
+        "STAR PACK ARC-V",
+        "2015 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Bubble Barrier",

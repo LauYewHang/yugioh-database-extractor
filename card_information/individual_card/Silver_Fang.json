@@ -1,15 +1,17 @@
 {
+    "password": 90357090,
+    "forbidden_limited_status": null,
     "name": "Silver Fang",
     "filename": "Silver_Fang",
     "card_text": "A snow wolf that's beautiful to the eye, but absolutely vicious in battle.",
     "release_date": "2002-03-08",
     "available_set": [
         "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM",
-        "DARK BEGINNING 1",
         "LEGEND OF BLUE EYES WHITE DRAGON",
+        "STARTER DECK YUGI",
+        "DARK BEGINNING 1",
         "LEGEND OF BLUE EYES WHITE DRAGON (LC01 25th Anniversary Edition)",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
-        "STARTER DECK YUGI"
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
     ],
     "related_card": [
         "Flower Wolf"

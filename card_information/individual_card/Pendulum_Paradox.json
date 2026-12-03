@@ -1,11 +1,13 @@
 {
+    "password": 38203732,
+    "forbidden_limited_status": null,
     "name": "Pendulum Paradox",
     "filename": "Pendulum_Paradox",
     "card_text": "Add 2 face-up Pendulum Monsters with the same Pendulum Scale, but different names, from your Extra Deck to your hand. You can only activate 1 \"Pendulum Paradox\" per turn.",
     "release_date": "2018-02-02",
     "available_set": [
-        "2018 MEGA-TINS MEGA PACK",
-        "EXTREME FORCE"
+        "EXTREME FORCE",
+        "2018 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Duelist Alliance",

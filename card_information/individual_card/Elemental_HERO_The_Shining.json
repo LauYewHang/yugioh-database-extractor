@@ -1,11 +1,13 @@
 {
+    "password": 22061412,
+    "forbidden_limited_status": null,
     "name": "Elemental HERO The Shining",
     "filename": "Elemental_HERO_The_Shining",
     "card_text": "1 \"Elemental HERO\" monster + 1 LIGHT monster\nMust be Fusion Summoned and cannot be Special Summoned by other ways. This card gains 300 ATK for each of your banished \"Elemental HERO\" monsters. When this card is sent from the field to the Graveyard: You can target up to 2 of your banished \"Elemental HERO\" monsters; add those targets to your hand.",
     "release_date": "2011-03-01",
     "available_set": [
-        "PREMIUM COLLECTION TIN",
-        "Yu-Gi-Oh! GX volume 6 Promotional Card"
+        "Yu-Gi-Oh! GX volume 6 Promotional Card",
+        "PREMIUM COLLECTION TIN"
     ],
     "related_card": [
         "A Hero Lives",

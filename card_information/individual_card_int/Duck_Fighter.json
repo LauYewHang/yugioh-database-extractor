@@ -1,0 +1,19 @@
+{
+    "password": 54813225,
+    "forbidden_limited_status": null,
+    "name": "Duck Fighter",
+    "filename": "Duck_Fighter",
+    "card_text": "If this card is in your hand or Graveyard: You can Tribute Tokens whose total Levels equal 3 or more; Special Summon this card. You can only use the effect of \"Duck Fighter\" once per turn.",
+    "release_date": 1368720000,
+    "available_set": [
+        "LORD OF THE TACHYON GALAXY"
+    ],
+    "related_card": [],
+    "attribute": 16,
+    "attack": 1300,
+    "defense": 1400,
+    "monster_type": 7,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

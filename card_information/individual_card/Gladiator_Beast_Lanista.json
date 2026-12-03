@@ -1,11 +1,13 @@
 {
+    "password": 2067935,
+    "forbidden_limited_status": null,
     "name": "Gladiator Beast Lanista",
     "filename": "Gladiator_Beast_Lanista",
     "card_text": "When this card is Special Summoned by the effect of a \"Gladiator Beast\" monster: Target 1 \"Gladiator Beast\" monster in your Graveyard; banish that target, and this card's name becomes the target's name until the End Phase. At the end of the Battle Phase, if this card attacked or was attacked: You can shuffle it into the Deck; Special Summon 1 \"Gladiator Beast\" monster from your Deck, except \"Gladiator Beast Lanista\".",
     "release_date": "2011-10-04",
     "available_set": [
-        "RA YELLOW MEGA PACK",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK"
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "RA YELLOW MEGA PACK"
     ],
     "related_card": [
         "Colosseum - Cage of the Gladiator Beasts",

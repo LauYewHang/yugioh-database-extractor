@@ -1,12 +1,14 @@
 {
+    "password": 10209545,
+    "forbidden_limited_status": null,
     "name": "Decayed Commander",
     "filename": "Decayed_Commander",
     "card_text": "When this card is Normal Summoned: You can Special Summon 1 \"Zombie Tiger\" from your hand. If this card inflicts battle damage to your opponent by a direct attack: Discard 1 random card from their hand.",
     "release_date": "2003-10-10",
     "available_set": [
-        "DARK REVELATION Volume 1",
+        "MAGICIAN'S FORCE",
         "SPEED DUEL: ARENA OF LOST SOULS",
-        "MAGICIAN'S FORCE"
+        "DARK REVELATION Volume 1"
     ],
     "related_card": [
         "Zombie Tiger"

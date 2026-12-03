@@ -1,13 +1,15 @@
 {
+    "password": 26725158,
+    "forbidden_limited_status": null,
     "name": "Exile of the Wicked",
     "filename": "Exile_of_the_Wicked",
     "card_text": "Destroy all Fiend monsters on the field.",
     "release_date": "2002-10-01",
     "available_set": [
+        "LEGENDARY COLLECTION KAIBA MEGA PACK",
         "TOURNAMENT PACK 2ND SEASON",
-        "TOURNAMENT PACK 4",
         "GOLD SERIES 2009",
-        "LEGENDARY COLLECTION KAIBA MEGA PACK"
+        "TOURNAMENT PACK 4"
     ],
     "related_card": [],
     "spell_trap_type": "Spell",

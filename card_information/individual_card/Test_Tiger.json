@@ -1,13 +1,15 @@
 {
+    "password": 92373006,
+    "forbidden_limited_status": null,
     "name": "Test Tiger",
     "filename": "Test_Tiger",
     "card_text": "If you control a face-up \"Gladiator Beast\" monster, you can Special Summon this card (from your hand). You can Tribute this card to target 1 face-up \"Gladiator Beast\" monster you control; shuffle that target into the Deck, then Special Summon 1 \"Gladiator Beast\" from your Deck, and treat it as if it was Special Summoned by the effect of a \"Gladiator Beast\" monster.",
     "release_date": "2007-11-14",
     "available_set": [
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "QUARTER CENTURY BONANZA",
         "RA YELLOW MEGA PACK",
         "GLADIATOR'S ASSAULT",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "QUARTER CENTURY BONANZA",
         "GOLD SERIES 2009"
     ],
     "related_card": [

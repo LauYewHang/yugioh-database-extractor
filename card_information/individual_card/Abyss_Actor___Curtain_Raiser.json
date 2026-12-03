@@ -1,11 +1,13 @@
 {
+    "password": 44179224,
+    "forbidden_limited_status": null,
     "name": "Abyss Actor - Curtain Raiser",
     "filename": "Abyss_Actor___Curtain_Raiser",
     "card_text": "Gains 1100 ATK if you control no other monsters. Once per turn: You can send 1 \"Abyss Script\" Spell from your Deck to the GY; add 1 face-up \"Abyss Actor\" Pendulum Monster from your Extra Deck to your hand.",
     "release_date": "2017-07-07",
     "available_set": [
-        "BATTLES OF LEGEND -LIGHT'S REVENGE-",
-        "OTS TOURNAMENT PACK 21"
+        "OTS TOURNAMENT PACK 21",
+        "BATTLES OF LEGEND -LIGHT'S REVENGE-"
     ],
     "related_card": [
         "Abyss Actor - Comic Relief",

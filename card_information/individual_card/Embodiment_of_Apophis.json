@@ -1,18 +1,20 @@
 {
+    "password": 28649820,
+    "forbidden_limited_status": null,
     "name": "Embodiment of Apophis",
     "filename": "Embodiment_of_Apophis",
     "card_text": "During the Main Phase: Special Summon this card as a Normal Monster (Reptile/EARTH/Level 4/ATK 1600/DEF 1800) (this card is also still a Trap).",
     "release_date": "2005-08-06",
     "available_set": [
-        "DARK LEGENDS",
+        "SPEED DUEL: BATTLE CITY FINALS",
         "DUEL TERMINAL 6B",
         "Speed Duel: Battle City Box",
-        "SPEED DUEL: BATTLE CITY FINALS",
+        "CYBERNETIC REVOLUTION Sneak Peek",
+        "DARK LEGENDS",
+        "RETRO PACK",
+        "MAZE OF THE MASTER",
         "DUELIST PACK - BATTLE CITY -",
         "GOLD SERIES HAUNTED MINE",
-        "RETRO PACK",
-        "CYBERNETIC REVOLUTION Sneak Peek",
-        "MAZE OF THE MASTER",
         "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [

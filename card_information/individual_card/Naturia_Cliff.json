@@ -1,12 +1,14 @@
 {
+    "password": 33866130,
+    "forbidden_limited_status": null,
     "name": "Naturia Cliff",
     "filename": "Naturia_Cliff",
     "card_text": "When this card is sent from the field to the GY: You can Special Summon 1 Level 4 or lower \"Naturia\" monster from your Deck in Attack Position.",
     "release_date": "2010-09-25",
     "available_set": [
-        "DUEL TERMINAL 3",
+        "HIDDEN ARSENAL CHAPTER 1",
         "HIDDEN ARSENAL 3",
-        "HIDDEN ARSENAL CHAPTER 1"
+        "DUEL TERMINAL 3"
     ],
     "related_card": [
         "Barkion's Bark",

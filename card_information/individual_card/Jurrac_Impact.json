@@ -1,12 +1,14 @@
 {
+    "password": 5479217,
+    "forbidden_limited_status": null,
     "name": "Jurrac Impact",
     "filename": "Jurrac_Impact",
     "card_text": "If you control a Dinosaur monster with 2500 or more ATK: Destroy all cards on the field.",
     "release_date": "2013-01-25",
     "available_set": [
-        "ASTRAL PACK FIVE",
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
         "COSMO BLAZER",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "ASTRAL PACK FIVE"
     ],
     "related_card": [
         "Jurrac Aeolo",

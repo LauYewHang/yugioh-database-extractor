@@ -1,11 +1,13 @@
 {
+    "password": 51531505,
+    "forbidden_limited_status": null,
     "name": "Dragonpit Magician",
     "filename": "Dragonpit_Magician",
     "card_text": "This gifted magician can awaken the energy stored in the deep places of the earth, known as the Pits of the Dragon. His stoic approach wins him few friends, and he often bends to the desires of his pupil.",
     "release_date": "2015-12-04",
     "available_set": [
-        "PENDULUM EVOLUTION",
-        "MASTER OF PENDULUM STRUCTURE DECK"
+        "MASTER OF PENDULUM STRUCTURE DECK",
+        "PENDULUM EVOLUTION"
     ],
     "related_card": [
         "Acrobatic Magician",

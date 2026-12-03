@@ -1,0 +1,19 @@
+{
+    "password": 3987233,
+    "forbidden_limited_status": null,
+    "name": "Missus Radiant",
+    "filename": "Missus_Radiant",
+    "card_text": "2 EARTH monsters\nAll EARTH monsters on the field gain 500 ATK and DEF, also all WIND monsters on the field lose 400 ATK and DEF. If this card is destroyed by battle or card effect: You can target 1 EARTH monster in your GY; add it to your hand. You can only use this effect of \"Missus Radiant\" once per turn.",
+    "release_date": 1501776000,
+    "available_set": [
+        "CODE OF THE DUELIST"
+    ],
+    "related_card": [],
+    "attribute": 15,
+    "attack": 1400,
+    "defense": null,
+    "monster_type": 11,
+    "monster_card_type": 8194,
+    "link_rating": 2,
+    "link_arrow": 10
+}

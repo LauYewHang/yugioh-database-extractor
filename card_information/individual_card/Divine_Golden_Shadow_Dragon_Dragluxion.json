@@ -1,11 +1,13 @@
 {
+    "password": 44698398,
+    "forbidden_limited_status": null,
     "name": "Divine Golden Shadow Dragon Dragluxion",
     "filename": "Divine_Golden_Shadow_Dragon_Dragluxion",
     "card_text": "2 Level 8 monsters\nIf this card is Special Summoned from the Extra Deck: You can add 1 \"Galaxy\" or \"Tachyon\" card from your Deck to your hand. You can detach 2 materials from this card; Special Summon from your Extra Deck, 1 Rank 8 Dragon Xyz Monster with 3000 ATK, using this card you control as material (this is treated as an Xyz Summon, transfer this card's materials), then you can attach 1 \"Galaxy\" monster from your Extra Deck to it. You can only use each effect of \"Divine Golden Shadow Dragon Dragluxion\" once per turn.",
     "release_date": "2025-03-14",
     "available_set": [
-        "MAGNIFICENT MONSTERS",
-        "MAZE OF THE MASTER"
+        "MAZE OF THE MASTER",
+        "MAGNIFICENT MONSTERS"
     ],
     "related_card": [
         "Eternal Galaxy",

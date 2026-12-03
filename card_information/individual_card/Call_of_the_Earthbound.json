@@ -1,13 +1,15 @@
 {
+    "password": 65743242,
+    "forbidden_limited_status": null,
     "name": "Call of the Earthbound",
     "filename": "Call_of_the_Earthbound",
     "card_text": "When an opponent's monster declares an attack: You choose the target of the attack.",
     "release_date": "2008-02-13",
     "available_set": [
-        "LEGENDARY DUELISTS: SEASON 3",
         "LEGENDARY DUELISTS: IMMORTAL DESTINY",
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
         "PHANTOM DARKNESS",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "LEGENDARY DUELISTS: SEASON 3"
     ],
     "related_card": [
         "Earthbound Fusion",

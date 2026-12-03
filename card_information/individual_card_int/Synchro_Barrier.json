@@ -1,0 +1,17 @@
+{
+    "password": 21879581,
+    "forbidden_limited_status": null,
+    "name": "Synchro Barrier",
+    "filename": "Synchro_Barrier",
+    "card_text": "Tribute 1 Synchro Monster you control. You do not take any damage until the End Phase of the next turn.",
+    "release_date": 1258387200,
+    "available_set": [
+        "STARDUST OVERDRIVE",
+        "DUELIST PACK - YUSEI 3 -"
+    ],
+    "related_card": [
+        97474300
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

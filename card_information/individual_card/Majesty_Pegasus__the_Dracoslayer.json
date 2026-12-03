@@ -1,11 +1,13 @@
 {
+    "password": 92332424,
+    "forbidden_limited_status": null,
     "name": "Majesty Pegasus, the Dracoslayer",
     "filename": "Majesty_Pegasus__the_Dracoslayer",
     "card_text": "(This card is always treated as a \"Majespecter\" card.)\n(Quick Effect): You can discard this card; for the rest of this turn, your opponent cannot target \"Dracoslayer\" monsters you control with card effects, also they cannot be destroyed by your opponent's card effects. If this card is Special Summoned by the effect of a \"Dracoslayer\" card, or Pendulum Summoned: You can add 1 Field Spell from your Deck to your hand, then discard 1 card. You can only use this effect of \"Majesty Pegasus, the Dracoslayer\" once per turn.",
     "release_date": "2022-10-21",
     "available_set": [
-        "DARKWING BLAST",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "DARKWING BLAST"
     ],
     "related_card": [
         "Dinomight Powerload, the Dracoslayer",

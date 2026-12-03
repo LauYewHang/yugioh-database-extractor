@@ -1,4 +1,6 @@
 {
+    "password": 8868767,
+    "forbidden_limited_status": null,
     "name": "Dice It",
     "filename": "Dice_It",
     "card_text": "Roll a six-sided die. Apply this effect, depending on whose turn it is.\n\u25cfDuring your turn: Banish cards from your GY equal to the result. Then, if the result was 1, send 6 cards from the top of your Deck to the GY.\n\u25cfDuring your opponent's turn: Send cards from the top of your Deck to the GY equal to the result. Then, if the result was 6, banish 1 card from your GY.",

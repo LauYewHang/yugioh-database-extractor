@@ -1,11 +1,13 @@
 {
+    "password": 87010442,
+    "forbidden_limited_status": null,
     "name": "Legacy Hunter",
     "filename": "Legacy_Hunter",
     "card_text": "When this card attacks a face-down Defense Position monster and destroys it and sends it to the Graveyard as a result of battle, your opponent returns 1 random card from their hand to their Deck. Their Deck is then shuffled.",
     "release_date": "2004-06-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
-        "ANCIENT SANCTUARY"
+        "ANCIENT SANCTUARY",
+        "DARK REVELATION Volume 2"
     ],
     "related_card": [],
     "attribute": "EARTH",

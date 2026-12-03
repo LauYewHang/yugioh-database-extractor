@@ -1,11 +1,13 @@
 {
+    "password": 47030842,
+    "forbidden_limited_status": null,
     "name": "Geargiaccelerator",
     "filename": "Geargiaccelerator",
     "card_text": "If you control a \"Geargia\" monster, you can Special Summon this card (from your hand) in Defense Position. When this card is sent from the field to the Graveyard: You can target 1 \"Geargia\" monster in your Graveyard, except \"Geargiaccelerator\"; add that target to your hand.",
     "release_date": "2012-08-28",
     "available_set": [
-        "ASTRAL PACK TWO",
         "GEARGIA RAMPAGE STRUCTURE DECK",
+        "ASTRAL PACK TWO",
         "RETURN OF THE DUELIST"
     ],
     "related_card": [

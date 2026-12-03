@@ -1,0 +1,25 @@
+{
+    "password": 45151304,
+    "forbidden_limited_status": null,
+    "name": "Amduat Zenet",
+    "filename": "Amduat_Zenet",
+    "card_text": "Ritual Summon 1 \"Zenet\" Ritual Monster from your hand or GY, by sending Normal Monster Cards with different names from your hand, Deck, and/or face-up field to the GY whose total Levels equal or exceed its Level, then you can equip 1 Normal Monster from your GY to it as an Equip Spell. If a Normal Monster Card(s) you control would be destroyed by battle or card effect, you can banish this card from your GY instead. You can only activate 1 \"Amduat Zenet\" per turn.",
+    "release_date": 1796313600,
+    "available_set": [
+        "GLORIOUS VICTORS"
+    ],
+    "related_card": [
+        46273941,
+        9762295,
+        73490148,
+        12555008,
+        72278590,
+        10007434,
+        84512726,
+        48940617,
+        10884847,
+        47095439
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

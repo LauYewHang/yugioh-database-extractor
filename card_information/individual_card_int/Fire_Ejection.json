@@ -1,0 +1,32 @@
+{
+    "password": 11654067,
+    "forbidden_limited_status": null,
+    "name": "Fire Ejection",
+    "filename": "Fire_Ejection",
+    "card_text": "Send 1 Pyro monster from your Deck to the GY, then, if you sent a \"Volcanic\" monster to the GY, you can apply 1 of these effects.\n\u25cfInflict damage to your opponent equal to its Level x 100.\n\u25cfSpecial Summon 1 \"Bomb Token\" (Pyro/FIRE/Level 1/ATK 1000/DEF 1000) to your opponent's field. Each time 1 is destroyed, its controller takes 500 damage.\nYou can only activate 1 \"Fire Ejection\" per turn.",
+    "release_date": 1691683200,
+    "available_set": [
+        "LEGENDARY DUELISTS: SOULBURNING VOLCANO"
+    ],
+    "related_card": [
+        81020140,
+        85250352,
+        66436257,
+        32543380,
+        58143766,
+        46412900,
+        54514594,
+        84138874,
+        63014935,
+        33112041,
+        33725271,
+        59805313,
+        76459806,
+        69750546,
+        33365932,
+        17415895,
+        22411609
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

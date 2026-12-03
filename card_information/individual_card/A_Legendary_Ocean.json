@@ -1,20 +1,22 @@
 {
+    "password": 295517,
+    "forbidden_limited_status": null,
     "name": "A Legendary Ocean",
     "filename": "A_Legendary_Ocean",
     "card_text": "(This card is always treated as \"Umi\".)\nAll WATER monsters on the field gain 200 ATK/DEF. Reduce the Level of all WATER monsters in both players' hands and on the field by 1.",
     "release_date": "2003-06-06",
     "available_set": [
-        "LEGENDARY DUELISTS: SEASON 1",
-        "MAGNIFICENT MAVENS",
-        "LEGACY OF DARKNESS",
-        "REALM OF THE SEA EMPEROR STRUCTURE DECK",
-        "SPEED DUEL: STREETS OF BATTLE CITY",
-        "DARK BEGINNING 2",
-        "SPEED DUEL GX: MIDTERM PARADOX",
-        "STRUCTURE DECK FURY FROM THE DEEP",
         "HOBBY LEAGUE 1",
         "LEGENDARY DUELISTS",
-        "RETRO PACK 2"
+        "REALM OF THE SEA EMPEROR STRUCTURE DECK",
+        "DARK BEGINNING 2",
+        "MAGNIFICENT MAVENS",
+        "STRUCTURE DECK FURY FROM THE DEEP",
+        "LEGENDARY DUELISTS: SEASON 1",
+        "SPEED DUEL GX: MIDTERM PARADOX",
+        "LEGACY OF DARKNESS",
+        "RETRO PACK 2",
+        "SPEED DUEL: STREETS OF BATTLE CITY"
     ],
     "related_card": [
         "Abyss-strom",

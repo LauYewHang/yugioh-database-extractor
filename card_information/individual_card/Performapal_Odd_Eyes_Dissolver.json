@@ -1,4 +1,6 @@
 {
+    "password": 46136942,
+    "forbidden_limited_status": null,
     "name": "Performapal Odd-Eyes Dissolver",
     "filename": "Performapal_Odd_Eyes_Dissolver",
     "card_text": "At the start of the Damage Step, if your Pendulum Monster battles an opponent's monster: You can Special Summon this card from your hand, and if you do, your monster cannot be destroyed by that battle. You can only use this effect of \"Performapal Odd-Eyes Dissolver\" once per turn. During your Main Phase: You can Fusion Summon 1 Fusion Monster from your Extra Deck, using monsters from your field and/or Pendulum Zones, including this card.",
@@ -6,8 +8,8 @@
     "available_set": [
         "LEGENDARY ARC-V DECKS",
         "2025 MEGA-PACK TIN",
-        "OTS TOURNAMENT PACK 19",
-        "BATTLES OF LEGEND -LIGHT'S REVENGE-"
+        "BATTLES OF LEGEND -LIGHT'S REVENGE-",
+        "OTS TOURNAMENT PACK 19"
     ],
     "related_card": [
         "Bubble Barrier",

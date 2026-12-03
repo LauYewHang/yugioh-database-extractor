@@ -1,13 +1,15 @@
 {
+    "password": 91554542,
+    "forbidden_limited_status": null,
     "name": "Neo Flamvell Sabre",
     "filename": "Neo_Flamvell_Sabre",
     "card_text": "While your opponent has 4 or less cards in their GY, this card gains 600 ATK. While your opponent has 8 or more cards in their GY, this card loses 300 ATK.",
     "release_date": "2011-01-28",
     "available_set": [
-        "ONSLAUGHT OF THE FIRE KINGS STRUCTURE DECK",
-        "DUEL TERMINAL 4",
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
         "HIDDEN ARSENAL CHAPTER 1",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "ONSLAUGHT OF THE FIRE KINGS STRUCTURE DECK",
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Flamvell Archer",

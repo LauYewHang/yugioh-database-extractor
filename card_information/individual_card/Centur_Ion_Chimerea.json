@@ -1,11 +1,13 @@
 {
+    "password": 81696879,
+    "forbidden_limited_status": null,
     "name": "Centur-Ion Chimerea",
     "filename": "Centur_Ion_Chimerea",
     "card_text": "When your opponent activates a monster effect as Chain Link 2 or higher (Quick Effect): You can make the activated effect become \"Your opponent places 1 \"Centur-Ion\" monster from their face-up field or GY in their Spell & Trap Zone as a face-up Continuous Trap\", also you cannot Special Summon \"Centur-Ion Chimerea\" for the rest of this turn. During the Main Phase, if this card is a Continuous Trap: You can Special Summon this card. You can only use each effect of \"Centur-Ion Chimerea\" once per turn.",
     "release_date": "2024-10-11",
     "available_set": [
-        "RAGE OF THE ABYSS",
-        "2025 MEGA-PACK TIN"
+        "2025 MEGA-PACK TIN",
+        "RAGE OF THE ABYSS"
     ],
     "related_card": [
         "Centur-Ion Atrii",

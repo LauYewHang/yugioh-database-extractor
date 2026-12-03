@@ -1,11 +1,13 @@
 {
+    "password": 83500096,
+    "forbidden_limited_status": null,
     "name": "Genex Ally Solid",
     "filename": "Genex_Ally_Solid",
     "card_text": "Once per turn, you can send 1 face-up WATER \"Genex\" monster you control to the Graveyard to draw 2 cards.",
     "release_date": "2011-01-28",
     "available_set": [
-        "DUEL TERMINAL 4",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Arms of Genex Return Zero",

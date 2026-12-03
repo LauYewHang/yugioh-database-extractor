@@ -1,12 +1,14 @@
 {
+    "password": 91438994,
+    "forbidden_limited_status": null,
     "name": "Genex Ally Bellflame",
     "filename": "Genex_Ally_Bellflame",
     "card_text": "Each time a monster(s) you control is sent to the Graveyard, place 1 Genex Counter on this card. Each time a card(s) in your opponent's Graveyard is banished, place 2 Genex Counters on this card. This card gains 100 ATK for each Genex Counter on the field. If this card is destroyed by battle and sent to the Graveyard: Inflict 300 damage to your opponent for each Genex Counter that was on this card.",
     "release_date": "2011-01-28",
     "available_set": [
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
         "DUEL TERMINAL 4",
-        "BATTLE PACK 3 MONSTER LEAGUE",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "BATTLE PACK 3 MONSTER LEAGUE"
     ],
     "related_card": [
         "Arms of Genex Return Zero",

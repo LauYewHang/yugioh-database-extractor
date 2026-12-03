@@ -1,14 +1,16 @@
 {
+    "password": 63749102,
+    "forbidden_limited_status": null,
     "name": "Exarion Universe",
     "filename": "Exarion_Universe",
     "card_text": "During your Battle Step, if this card attacks a Defense Position monster: You can make this card lose exactly 400 ATK, and if it does, it will inflict piercing battle damage. These effects last until the end of this turn.",
     "release_date": "2005-09-01",
     "available_set": [
-        "COLLECTIBLE TIN SERIES 2",
-        "STARTER DECK - LINK STRIKE -",
-        "DARK REVELATION Volume 4",
-        "STARTER DECK CODEBREAKER",
         "BATTLE PACK EPIC DAWN",
+        "STARTER DECK CODEBREAKER",
+        "COLLECTIBLE TIN SERIES 2",
+        "DARK REVELATION Volume 4",
+        "STARTER DECK - LINK STRIKE -",
         "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [],

@@ -1,12 +1,14 @@
 {
+    "password": 97317530,
+    "forbidden_limited_status": null,
     "name": "Kalantosa, Mystical Beast of the Forest",
     "filename": "Kalantosa__Mystical_Beast_of_the_Forest",
     "card_text": "If this card is Special Summoned by the effect of a Beast monster: You can target 1 card on the field; destroy that target.",
     "release_date": "2014-01-24",
     "available_set": [
-        "LEGACY OF THE VALIANT",
         "BATTLES OF LEGEND: ARMAGEDDON",
-        "BATTLES OF LEGEND - CHAPTER 1"
+        "BATTLES OF LEGEND - CHAPTER 1",
+        "LEGACY OF THE VALIANT"
     ],
     "related_card": [
         "Carpiponica, Mystical Beast of the Forest"

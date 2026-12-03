@@ -1,14 +1,16 @@
 {
+    "password": 89086566,
+    "forbidden_limited_status": null,
     "name": "Detonate",
     "filename": "Detonate",
     "card_text": "Destroy as many \"Kuriboh\" and \"Kuriboh Tokens\" you control as possible, then destroy cards your opponent controls, up to the number of cards destroyed by this effect.",
     "release_date": "2009-11-10",
     "available_set": [
-        "HIDDEN ARSENAL",
-        "YUGI'S LEGENDARY DECKS",
         "ADVENT CALENDAR 2019",
-        "DUEL TERMINAL 1",
+        "YUGI'S LEGENDARY DECKS",
+        "HIDDEN ARSENAL",
         "HIDDEN ARSENAL CHAPTER 1",
+        "DUEL TERMINAL 1",
         "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
         "BROTHERS OF LEGEND"
     ],

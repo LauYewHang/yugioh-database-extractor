@@ -1,0 +1,28 @@
+{
+    "password": 25419323,
+    "forbidden_limited_status": null,
+    "name": "Dinomorphia Shell",
+    "filename": "Dinomorphia_Shell",
+    "card_text": "At the start of your opponent's Battle Phase: Pay half your LP; Special Summon 1 \"Dinomorphia Token\" (Dinosaur/DARK/Level 10/ATK 0/DEF 3000), and if you do, for the rest of this turn, while you control that Token in your Monster Zone, your opponent cannot target other monsters for attacks, except that one. During damage calculation, while your LP are 2000 or less, if you would take battle damage: You can banish this card from your GY; you take no battle damage from that battle. You can only activate 1 \"Dinomorphia Shell\" per turn.",
+    "release_date": 1644508800,
+    "available_set": [
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "BATTLE OF CHAOS"
+    ],
+    "related_card": [
+        52020510,
+        99414629,
+        38628859,
+        26631975,
+        78420796,
+        7336745,
+        48832775,
+        28292031,
+        92798873,
+        52807032,
+        74936480,
+        92133240
+    ],
+    "spell_trap_type": 2,
+    "icon": 21
+}

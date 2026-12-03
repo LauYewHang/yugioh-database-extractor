@@ -1,15 +1,17 @@
 {
+    "password": 49036338,
+    "forbidden_limited_status": null,
     "name": "PSY-Frame Driver",
     "filename": "PSY_Frame_Driver",
     "card_text": "A Psychic soldier that rides into battle against the Security Forces on currents of lightning, using an autonomic amplifier called \"PSY-Frame\".",
     "release_date": "2015-10-02",
     "available_set": [
-        "TOON CHAOS",
-        "BATTLES OF LEGEND: RELENTLESS REVENGE",
-        "BATTLES OF LEGEND - CHAPTER 1",
+        "HIGH-SPEED RIDERS",
         "MAXIMUM GOLD: EL DORADO",
-        "RARITY COLLECTION 5",
-        "HIGH-SPEED RIDERS"
+        "BATTLES OF LEGEND: RELENTLESS REVENGE",
+        "TOON CHAOS",
+        "BATTLES OF LEGEND - CHAPTER 1",
+        "RARITY COLLECTION 5"
     ],
     "related_card": [
         "PSY-Frame Accelerator",

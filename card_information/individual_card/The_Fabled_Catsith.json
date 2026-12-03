@@ -1,12 +1,14 @@
 {
+    "password": 56399890,
+    "forbidden_limited_status": null,
     "name": "The Fabled Catsith",
     "filename": "The_Fabled_Catsith",
     "card_text": "If this card is discarded to the GY: Target 1 face-up card on the field; destroy that target.",
     "release_date": "2011-01-28",
     "available_set": [
-        "DUEL TERMINAL 4",
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
         "HIDDEN ARSENAL CHAPTER 1",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Fabled Andwraith",

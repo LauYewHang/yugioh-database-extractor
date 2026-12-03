@@ -1,0 +1,24 @@
+{
+    "password": 4290468,
+    "forbidden_limited_status": null,
+    "name": "Splendid Rose",
+    "filename": "Splendid_Rose",
+    "card_text": "1 Tuner + 1+ non-Tuner monsters\nOnce per turn: You can banish 1 Plant monster from your GY, then target 1 face-up monster your opponent controls; halve that target's ATK, until the end of this turn. During the Battle Phase, if this card attacked: You can banish 1 Plant monster from your GY; halve this card's ATK until the end of this turn, and if you do, this card can make a second attack during this Battle Phase.",
+    "release_date": 1273507200,
+    "available_set": [
+        "LEGENDARY DUELISTS: SEASON 2",
+        "Legendary 5D's Decks",
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "THE SHINING DARKNESS"
+    ],
+    "related_card": [
+        72218246
+    ],
+    "attribute": 16,
+    "attack": 2200,
+    "defense": 2000,
+    "monster_type": 13,
+    "monster_card_type": 18,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

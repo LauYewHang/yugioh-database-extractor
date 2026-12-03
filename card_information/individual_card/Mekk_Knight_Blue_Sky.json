@@ -1,13 +1,15 @@
 {
+    "password": 20537097,
+    "forbidden_limited_status": null,
     "name": "Mekk-Knight Blue Sky",
     "filename": "Mekk_Knight_Blue_Sky",
     "card_text": "If 2 or more cards are in the same column, you can Special Summon this card (from your hand) in that column. You can only Special Summon \"Mekk-Knight Blue Sky\" once per turn this way. If this card is Normal or Special Summoned from the hand: You can add \"Mekk-Knight\" monsters with different names, except \"Mekk-Knight Blue Sky\", from your Deck to your hand, equal to the number of your opponent's cards in this card's column. You can only use this effect of \"Mekk-Knight Blue Sky\" once per turn.",
     "release_date": "2018-02-02",
     "available_set": [
-        "2018 MEGA-TINS MEGA PACK",
         "EXTREME FORCE",
-        "MAZE OF MEMORIES",
-        "STRUCTURE DECK: BEWARE OF TRAPTRIX"
+        "STRUCTURE DECK: BEWARE OF TRAPTRIX",
+        "2018 MEGA-TINS MEGA PACK",
+        "MAZE OF MEMORIES"
     ],
     "related_card": [
         "Enlilgirsu, the Orcust Mekk-Knight",

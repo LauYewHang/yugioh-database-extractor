@@ -1,12 +1,14 @@
 {
+    "password": 6137095,
+    "forbidden_limited_status": null,
     "name": "Malfunction",
     "filename": "Malfunction",
     "card_text": "Pay 500 Life Points. Negate the activation of a Trap Card and return it to its original position.",
     "release_date": "2006-02-18",
     "available_set": [
-        "STRUCTURE DECK DINOSAUR'S RAGE",
+        "SHADOW OF INFINITY",
         "DARK REVELATION Volume 4",
-        "SHADOW OF INFINITY"
+        "STRUCTURE DECK DINOSAUR'S RAGE"
     ],
     "related_card": [],
     "spell_trap_type": "Trap",

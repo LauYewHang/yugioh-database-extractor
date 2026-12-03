@@ -1,13 +1,15 @@
 {
+    "password": 37440988,
+    "forbidden_limited_status": null,
     "name": "Rainbow Overdragon",
     "filename": "Rainbow_Overdragon",
     "card_text": "7 \"Crystal Beast\" monsters\n(This card is always treated as an \"Ultimate Crystal\" card.)\nMust be either Fusion Summoned, or Special Summoned by Tributing 1 Level 10 \"Ultimate Crystal\" monster. Once per turn: You can banish 1 \"Crystal Beast\" monster from your GY; this card gains ATK equal to the banished monster's, until the end of this turn. (Quick Effect): You can Tribute this Fusion Summoned card; shuffle all cards on the field into the Deck.",
     "release_date": "2018-02-23",
     "available_set": [
+        "LEGENDARY DUELISTS: ANCIENT MILLENNIUM",
         "STRUCTURE DECK: LEGEND OF THE CRYSTAL BEASTS",
         "SPEED DUEL GX: DUEL ACADEMY BOX",
-        "LEGENDARY DUELISTS: SEASON 1",
-        "LEGENDARY DUELISTS: ANCIENT MILLENNIUM"
+        "LEGENDARY DUELISTS: SEASON 1"
     ],
     "related_card": [
         "Advanced Crystal Beast Amber Mammoth",

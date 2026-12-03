@@ -1,0 +1,36 @@
+{
+    "password": 20419926,
+    "forbidden_limited_status": null,
+    "name": "Execute Protocols",
+    "filename": "Execute_Protocols",
+    "card_text": "During each Battle Phase: You can banish 1 DARK Link Monster from your GY, then target 1 \"Borrel\" monster you control; until the end of this turn, it gains ATK equal to the ATK of the monster banished to activate this effect. You can only use this effect of \"Execute Protocols\" once per turn.",
+    "release_date": 1565884800,
+    "available_set": [
+        "STRUCTURE DECK: ROKKET REVOLT"
+    ],
+    "related_card": [
+        62753201,
+        87607094,
+        6556178,
+        30131474,
+        67288539,
+        98630720,
+        68987122,
+        31833038,
+        6247535,
+        84464389,
+        92892239,
+        27096833,
+        7987191,
+        27548199,
+        66452432,
+        85289965,
+        90011273,
+        73341839,
+        29296344,
+        89875646,
+        3957130
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

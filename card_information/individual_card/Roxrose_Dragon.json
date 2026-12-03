@@ -1,12 +1,14 @@
 {
+    "password": 93708824,
+    "forbidden_limited_status": null,
     "name": "Roxrose Dragon",
     "filename": "Roxrose_Dragon",
     "card_text": "If this card is Normal or Special Summoned: You can add 1 card that mentions \"Black Rose Dragon\" from your Deck to your hand, except \"Roxrose Dragon\". While this card is in your GY, if a face-up \"Rose Dragon\" monster(s) or Plant Synchro Monster(s) you control is destroyed by battle or an opponent's card effect: You can add this card to your hand. You can only use each effect of \"Roxrose Dragon\" once per turn.",
     "release_date": "2021-06-04",
     "available_set": [
         "LIGHTNING OVERDRIVE",
-        "2022 TIN OF THE PHARAOH'S GODS",
-        "Legendary 5D's Decks"
+        "Legendary 5D's Decks",
+        "2022 TIN OF THE PHARAOH'S GODS"
     ],
     "related_card": [
         "Basal Rose Shoot",

@@ -1,11 +1,13 @@
 {
+    "password": 99357565,
+    "forbidden_limited_status": null,
     "name": "D Cubed",
     "filename": "D_Cubed",
     "card_text": "If this card is Normal Summoned: It is also treated as a \"Destiny HERO\" monster while face-up on the field. You can only use each of the following effects of \"D Cubed\" once per turn.\n\u25cfYou can discard up to 2 cards; Special Summon \"D Cubed\" from your hand, Deck, and/or GY, equal to the number discarded, also for the rest of this turn, you cannot Normal or Special Summon other monsters, except \"Destiny HERO\" monsters.\n\u25cfIf this card is destroyed by battle or card effect: You can send 1 \"Destiny HERO\" monster from your Deck to the GY.",
     "release_date": "2016-11-18",
     "available_set": [
-        "LEGENDARY HERO DECKS",
-        "DESTINY SOLDIERS"
+        "DESTINY SOLDIERS",
+        "LEGENDARY HERO DECKS"
     ],
     "related_card": [
         "Destiny HERO - Blade Master",

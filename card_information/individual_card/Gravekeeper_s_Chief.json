@@ -1,16 +1,18 @@
 {
+    "password": 62473983,
+    "forbidden_limited_status": null,
     "name": "Gravekeeper's Chief",
     "filename": "Gravekeeper_s_Chief",
     "card_text": "You can only control 1 face-up \"Gravekeeper's Chief\". Your GY is unaffected by \"Necrovalley\". When this card is Tribute Summoned: You can target 1 \"Gravekeeper's\" monster in your GY; Special Summon that target.",
     "release_date": "2003-07-18",
     "available_set": [
-        "DARK REVELATION Volume 1",
-        "CHAMPION PACK GAME THREE",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
         "PHARAONIC GUARDIAN",
+        "DARK REVELATION Volume 1",
+        "RETRO PACK 2",
         "SPEED DUEL STARTER DECK: DESTINY MASTERS",
         "STRUCTURE DECK - MARIK -",
-        "RETRO PACK 2"
+        "CHAMPION PACK GAME THREE",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
     ],
     "related_card": [
         "Charm of Shabti",

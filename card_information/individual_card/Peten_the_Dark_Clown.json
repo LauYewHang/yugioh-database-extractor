@@ -1,12 +1,14 @@
 {
+    "password": 52624755,
+    "forbidden_limited_status": null,
     "name": "Peten the Dark Clown",
     "filename": "Peten_the_Dark_Clown",
     "card_text": "When this card is sent to the GY: You can banish this card from your GY; Special Summon 1 \"Peten the Dark Clown\" from your hand or Deck.",
     "release_date": "2004-08-01",
     "available_set": [
-        "STRUCTURE DECK : SETO KAIBA",
-        "DUELIST PACK - KAIBA -",
         "EXCLUSIVE PACK",
+        "DUELIST PACK - KAIBA -",
+        "STRUCTURE DECK : SETO KAIBA",
         "OTS TOURNAMENT PACK 16"
     ],
     "related_card": [],

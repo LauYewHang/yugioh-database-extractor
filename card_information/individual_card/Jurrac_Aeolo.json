@@ -1,12 +1,14 @@
 {
+    "password": 80727721,
+    "forbidden_limited_status": null,
     "name": "Jurrac Aeolo",
     "filename": "Jurrac_Aeolo",
     "card_text": "You can Tribute this card, then target 1 Level 4 or lower \"Jurrac\" monster in your GY, except \"Jurrac Aeolo\"; Special Summon it.",
     "release_date": "2011-01-28",
     "available_set": [
-        "DUEL TERMINAL 4",
         "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Jurrac Astero",

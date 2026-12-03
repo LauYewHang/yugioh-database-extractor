@@ -1,11 +1,13 @@
 {
+    "password": 96427353,
+    "forbidden_limited_status": null,
     "name": "Aqua Armor Ninja",
     "filename": "Aqua_Armor_Ninja",
     "card_text": "When your opponent's monster declares a direct attack, if you have another \"Ninja\" monster in your Graveyard: You can banish this card from your Graveyard to target the attacking monster; negate that attack.",
     "release_date": "2012-01-24",
     "available_set": [
-        "ORDER OF CHAOS",
-        "STAR PACK 2013"
+        "STAR PACK 2013",
+        "ORDER OF CHAOS"
     ],
     "related_card": [
         "Air Armor Ninja",

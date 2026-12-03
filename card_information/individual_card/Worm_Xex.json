@@ -1,11 +1,13 @@
 {
+    "password": 11722335,
+    "forbidden_limited_status": null,
     "name": "Worm Xex",
     "filename": "Worm_Xex",
     "card_text": "When this card is Normal Summoned, you can send 1 Reptile-Type \"Worm\" monster form your Deck to the Graveyard. If you control a face-up \"Worm Yagan\", this card cannot be destroyed by battle.",
     "release_date": "2010-09-25",
     "available_set": [
-        "DUEL TERMINAL 3",
-        "HIDDEN ARSENAL 3"
+        "HIDDEN ARSENAL 3",
+        "DUEL TERMINAL 3"
     ],
     "related_card": [
         "Aztekipede, the Worm Warrior",

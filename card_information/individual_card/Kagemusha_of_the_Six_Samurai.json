@@ -1,11 +1,13 @@
 {
+    "password": 1498130,
+    "forbidden_limited_status": null,
     "name": "Kagemusha of the Six Samurai",
     "filename": "Kagemusha_of_the_Six_Samurai",
     "card_text": "During either player's turn, when exactly 1 face-up \"Six Samurai\" monster you control is targeted by a Spell Card, Trap Card, or card effect that could have targeted this card: You can activate this effect; that Spell/Trap/effect now targets this face-up card on the field, instead.",
     "release_date": "2011-02-08",
     "available_set": [
-        "ASTRAL PACK ONE",
-        "STORM OF RAGNAROK"
+        "STORM OF RAGNAROK",
+        "ASTRAL PACK ONE"
     ],
     "related_card": [
         "Anarchist Monk of the Six Samurai",

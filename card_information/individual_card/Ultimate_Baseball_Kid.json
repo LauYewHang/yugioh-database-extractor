@@ -1,13 +1,15 @@
 {
+    "password": 67934141,
+    "forbidden_limited_status": null,
     "name": "Ultimate Baseball Kid",
     "filename": "Ultimate_Baseball_Kid",
     "card_text": "This card gains 1000 ATK for each face-up FIRE monster on the field, except this card. You can send 1 other face-up FIRE monster you control to the Graveyard; inflict 500 damage to your opponent.",
     "release_date": "2004-10-01",
     "available_set": [
-        "SOUL OF THE DUELIST",
-        "STRUCTURE DECK BLAZE OF DESTRUCTION",
         "DARK REVELATION Volume 3",
-        "DUELIST LEAGUE 15"
+        "STRUCTURE DECK BLAZE OF DESTRUCTION",
+        "DUELIST LEAGUE 15",
+        "SOUL OF THE DUELIST"
     ],
     "related_card": [],
     "attribute": "FIRE",

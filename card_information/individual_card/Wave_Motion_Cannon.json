@@ -1,14 +1,16 @@
 {
+    "password": 38992735,
+    "forbidden_limited_status": null,
     "name": "Wave-Motion Cannon",
     "filename": "Wave_Motion_Cannon",
     "card_text": "During your Main Phase: You can send this face-up card to the GY; inflict 1000 damage to your opponent for each of your Standby Phases that have passed since this card was activated.",
     "release_date": "2003-10-10",
     "available_set": [
-        "DARK REVELATION Volume 1",
-        "QUARTER CENTURY BONANZA",
-        "CHAMPION PACK GAME FIVE",
         "Duel Devastator",
-        "MAGICIAN'S FORCE"
+        "DARK REVELATION Volume 1",
+        "MAGICIAN'S FORCE",
+        "CHAMPION PACK GAME FIVE",
+        "QUARTER CENTURY BONANZA"
     ],
     "related_card": [],
     "spell_trap_type": "Spell",

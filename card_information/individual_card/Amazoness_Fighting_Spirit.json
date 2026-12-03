@@ -1,15 +1,17 @@
 {
+    "password": 36100154,
+    "forbidden_limited_status": null,
     "name": "Amazoness Fighting Spirit",
     "filename": "Amazoness_Fighting_Spirit",
     "card_text": "If your \"Amazoness\" monster attacks a monster with higher ATK, the attacking monster gains 1000 ATK during damage calculation only.",
     "release_date": "2010-08-17",
     "available_set": [
-        "SPEED DUEL GX: DUELISTS OF SHADOWS",
+        "SPEED DUEL: BATTLE CITY FINALS",
         "DUELIST REVOLUTION",
-        "SPEED DUEL: BATTLE CITY FINALS"
+        "SPEED DUEL GX: DUELISTS OF SHADOWS"
     ],
     "related_card": [
-        "Amazoness Archer (Updated from: Amazon Archer)",
+        "Amazoness Archer",
         "Amazoness Archers",
         "Amazoness Augusta",
         "Amazoness Baby Tiger",

@@ -1,11 +1,13 @@
 {
+    "password": 51126152,
+    "forbidden_limited_status": null,
     "name": "Night Express Knight",
     "filename": "Night_Express_Knight",
     "card_text": "Cannot be Special Summoned from the Deck. You can Normal Summon this card without Tributing, but its original ATK becomes 0.",
     "release_date": "2014-06-26",
     "available_set": [
-        "LEGENDARY DUELISTS: SISTERS OF THE ROSE",
         "Yu-Gi-Oh! ZEXAL World Duel Carnival Bundles (UK)",
+        "LEGENDARY DUELISTS: SISTERS OF THE ROSE",
         "DRAGONS OF LEGEND: THE COMPLETE SERIES",
         "DRAGONS OF LEGEND -UNLEASHED-"
     ],

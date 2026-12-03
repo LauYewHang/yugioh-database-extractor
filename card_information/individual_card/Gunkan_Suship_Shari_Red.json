@@ -1,11 +1,13 @@
 {
+    "password": 63748694,
+    "forbidden_limited_status": null,
     "name": "Gunkan Suship Shari Red",
     "filename": "Gunkan_Suship_Shari_Red",
     "card_text": "This card's name becomes \"Gunkan Suship Shari\" while in the hand, Deck, GY, or on the field. You can only use the following effect of \"Gunkan Suship Shari Red\" once per turn. You can reveal 1 other \"Gunkan Suship Shari\" in your hand; Special Summon this card from your hand, then you can apply this effect.\n\u25cfSpecial Summon 1 \"Gunkan\" monster from your Deck, except \"Gunkan Suship Shari\", but negate its effects (if any), then, Special Summon from your Extra Deck, 1 Xyz Monster that mentions that Special Summoned monster's name, using that monster and this card as material. (This is treated as an Xyz Summon.)",
     "release_date": "2022-08-05",
     "available_set": [
-        "POWER OF THE ELEMENTS",
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
+        "POWER OF THE ELEMENTS"
     ],
     "related_card": [
         "Gunkan Suship Catch-of-the-Day",

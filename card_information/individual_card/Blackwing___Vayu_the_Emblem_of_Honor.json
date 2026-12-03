@@ -1,15 +1,17 @@
 {
+    "password": 72714392,
+    "forbidden_limited_status": null,
     "name": "Blackwing - Vayu the Emblem of Honor",
     "filename": "Blackwing___Vayu_the_Emblem_of_Honor",
     "card_text": "This face-up card on the field cannot be used as a Synchro Material. If this card is in the GY: You can target 1 non-Tuner \"Blackwing\" monster in your GY; banish both this card and that target, and if you do, Special Summon 1 \"Blackwing\" Synchro Monster from your Extra Deck whose Level equals the total Levels of the banished monsters, but its effects are negated.",
     "release_date": "2009-09-01",
     "available_set": [
+        "Legendary 5D's Decks",
         "LEGENDARY COLLECTION 5D's MEGA PACK",
         "ANCIENT PROPHECY",
-        "Legendary 5D's Decks",
+        "BATTLES OF LEGEND: CRYSTAL REVENGE",
         "QUARTER CENTURY BONANZA",
-        "COLLECTIBLE TIN 2010 WAVE 1",
-        "BATTLES OF LEGEND: CRYSTAL REVENGE"
+        "COLLECTIBLE TIN 2010 WAVE 1"
     ],
     "related_card": [
         "Against the Wind",

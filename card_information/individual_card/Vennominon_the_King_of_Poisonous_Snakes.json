@@ -1,13 +1,15 @@
 {
+    "password": 72677437,
+    "forbidden_limited_status": null,
     "name": "Vennominon the King of Poisonous Snakes",
     "filename": "Vennominon_the_King_of_Poisonous_Snakes",
     "card_text": "Cannot be Special Summoned by another Effect Monster's effect. Unaffected by \"Venom Swamp\". Gains 500 ATK for each Reptile monster in your GY. When this card is destroyed by battle and sent to the GY: You can banish 1 other Reptile monster from your GY; Special Summon this card.",
     "release_date": "2007-08-15",
     "available_set": [
-        "RA YELLOW MEGA PACK",
         "TACTICAL EVOLUTION",
-        "ANCIENT\u3000GUARDIANS",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK"
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "RA YELLOW MEGA PACK",
+        "ANCIENT\u3000GUARDIANS"
     ],
     "related_card": [
         "Rise of the Snake Deity",

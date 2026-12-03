@@ -1,12 +1,14 @@
 {
+    "password": 20726052,
+    "forbidden_limited_status": null,
     "name": "Maliss <C> GWC-06",
     "filename": "Maliss__C__GWC_06",
     "card_text": "You can activate this card the turn it was Set, by banishing 1 face-up \"Maliss\" monster you control. Special Summon 1 of your \"Maliss\" monsters that is banished or in your GY, then if you control a \"Maliss\" Link Monster, you can gain LP equal to the original ATK of that Special Summoned monster. You can only activate 1 \"Maliss <C> GWC-06\" per turn.",
     "release_date": "2024-12-06",
     "available_set": [
         "LIMITED PACK WORLD CHAMPIONSHIP 2025",
-        "2025 MEGA-PACK TIN",
-        "CROSSOVER BREAKERS"
+        "CROSSOVER BREAKERS",
+        "2025 MEGA-PACK TIN"
     ],
     "related_card": [
         "Maliss <C> MTP-07",

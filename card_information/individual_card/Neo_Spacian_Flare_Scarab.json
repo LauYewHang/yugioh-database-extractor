@@ -1,13 +1,15 @@
 {
+    "password": 89621922,
+    "forbidden_limited_status": null,
     "name": "Neo-Spacian Flare Scarab",
     "filename": "Neo_Spacian_Flare_Scarab",
     "card_text": "Gains 400 ATK for each Spell/Trap your opponent controls.",
     "release_date": "2006-08-16",
     "available_set": [
-        "SHADOWS IN VALHALLA",
         "DUELIST PACK - JADEN YUKI 2 -",
         "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "POWER OF THE DUELIST"
+        "POWER OF THE DUELIST",
+        "SHADOWS IN VALHALLA"
     ],
     "related_card": [
         "Chrysalis Larva",

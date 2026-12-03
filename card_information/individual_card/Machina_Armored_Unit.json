@@ -1,4 +1,6 @@
 {
+    "password": 31828916,
+    "forbidden_limited_status": null,
     "name": "Machina Armored Unit",
     "filename": "Machina_Armored_Unit",
     "card_text": "Once per turn, when a Machine monster is destroyed by battle and sent to your GY: You can Special Summon 1 Machine monster from your Deck that has the same Attribute and less ATK than that destroyed monster in the GY.",
@@ -6,9 +8,9 @@
     "available_set": [
         "STRUCTURE DECK: MECHANIZED MADNESS",
         "CYBER DRAGON REVOLUTION STRUCTURE DECK",
-        "LEGENDARY DRAGON DECKS",
         "ASTRAL PACK TWO",
-        "MACHINA MAYHEM STRUCTURE DECK"
+        "MACHINA MAYHEM STRUCTURE DECK",
+        "LEGENDARY DRAGON DECKS"
     ],
     "related_card": [
         "Machina Air Raider",

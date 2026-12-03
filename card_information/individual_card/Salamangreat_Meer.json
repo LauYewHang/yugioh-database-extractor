@@ -1,12 +1,14 @@
 {
+    "password": 67225377,
+    "forbidden_limited_status": null,
     "name": "Salamangreat Meer",
     "filename": "Salamangreat_Meer",
     "card_text": "If this card is added to your hand, except by drawing it for your normal draw: You can reveal this card; Special Summon it from your hand. If this card is in your hand: You can discard 1 other \"Salamangreat\" card; Special Summon this card from your hand. You can only use each effect of \"Salamangreat Meer\" once per turn.",
     "release_date": "2018-10-19",
     "available_set": [
         "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
-        "SOUL FUSION",
-        "STRUCTURE DECK: SOULBURNER"
+        "STRUCTURE DECK: SOULBURNER",
+        "SOUL FUSION"
     ],
     "related_card": [
         "Burning Draw",

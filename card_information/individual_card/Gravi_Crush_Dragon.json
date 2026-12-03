@@ -1,11 +1,13 @@
 {
+    "password": 9391354,
+    "forbidden_limited_status": null,
     "name": "Gravi-Crush Dragon",
     "filename": "Gravi_Crush_Dragon",
     "card_text": "You can send 1 face-up Continuous Spell Card you control to the Graveyard, then target 1 monster your opponent controls; destroy that target.",
     "release_date": "2007-05-16",
     "available_set": [
-        "DUELIST PACK - JESSE ANDERSON -",
         "FORCE OF THE BREAKER",
+        "DUELIST PACK - JESSE ANDERSON -",
         "STARTER DECK DARK LEGION (US)"
     ],
     "related_card": [],

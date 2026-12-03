@@ -1,11 +1,13 @@
 {
+    "password": 34206604,
+    "forbidden_limited_status": "Forbidden",
     "name": "Magical Scientist",
     "filename": "Magical_Scientist",
     "card_text": "You can pay 1000 LP; Special Summon 1 Level 6 or lower Fusion Monster from your Extra Deck, but it cannot attack directly, also return it to the Extra Deck during the End Phase.",
     "release_date": "2003-10-10",
     "available_set": [
-        "DARK REVELATION Volume 1",
         "MAGICIAN'S FORCE",
+        "DARK REVELATION Volume 1",
         "MAGNIFICENT MAESTROS"
     ],
     "related_card": [],

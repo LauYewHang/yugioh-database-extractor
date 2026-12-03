@@ -1,12 +1,15 @@
 {
+    "password": 52467217,
+    "forbidden_limited_status": null,
     "name": "Gozuki",
     "filename": "Gozuki",
     "card_text": "During your Main Phase: You can send 1 Zombie monster from your Deck to the GY. If this card is sent to the GY: You can banish 1 Zombie monster from your GY, except \"Gozuki\"; Special Summon 1 Zombie monster from your hand. You can only use each effect of \"Gozuki\" once per turn.",
     "release_date": "2017-03-31",
     "available_set": [
-        "DUELIST SAGA",
+        "STRUCTURE DECK: ZOMBIE HORDE",
         "OTS TOURNAMENT PACK 6",
-        "STRUCTURE DECK: ZOMBIE HORDE"
+        "DUELIST SAGA",
+        "GLORIOUS VICTORS"
     ],
     "related_card": [],
     "attribute": "EARTH",

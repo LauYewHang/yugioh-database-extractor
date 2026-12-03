@@ -1,0 +1,35 @@
+{
+    "password": 59741415,
+    "forbidden_limited_status": null,
+    "name": "Machina Overdrive",
+    "filename": "Machina_Overdrive",
+    "card_text": "Target 1 Machine monster you control; Special Summon 1 \"Machina\" monster with a different name from your hand or Deck, and if you do, destroy that targeted monster. You can banish this card from your GY, then target 3 of your Machine monsters that are banished and/or in your GY; shuffle them into your Deck, then draw 1 card. You can only use 1 \"Machina Overdrive\" effect per turn, and only once that turn.",
+    "release_date": 1587052800,
+    "available_set": [
+        "STRUCTURE DECK: MECHANIZED MADNESS"
+    ],
+    "related_card": [
+        23469398,
+        31828916,
+        39284521,
+        87074380,
+        96384007,
+        13247801,
+        58054262,
+        5556499,
+        42940404,
+        50863093,
+        51617185,
+        69838761,
+        78349103,
+        85136114,
+        86852702,
+        54563536,
+        46033517,
+        23782705,
+        60999392,
+        45674286
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

@@ -1,13 +1,15 @@
 {
+    "password": 99745551,
+    "forbidden_limited_status": null,
     "name": "Danger!? Tsuchinoko?",
     "filename": "Danger___Tsuchinoko_",
     "card_text": "You can reveal this card in your hand; your opponent randomly chooses 1 card from your entire hand, then you discard the chosen card. Then, if the discarded card was not \"Danger!? Tsuchinoko?\", Special Summon 1 \"Danger!? Tsuchinoko?\" from your hand, and if you do, draw 1 card. If this card is discarded: You can Special Summon this card. You can only use this effect of \"Danger!? Tsuchinoko?\" once per turn.",
     "release_date": "2018-10-19",
     "available_set": [
+        "QUARTER CENTURY STAMPEDE",
         "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
         "STRUCTURE DECK: DARK WORLD",
-        "SOUL FUSION",
-        "QUARTER CENTURY STAMPEDE"
+        "SOUL FUSION"
     ],
     "related_card": [
         "Danger! Chupacabra!",

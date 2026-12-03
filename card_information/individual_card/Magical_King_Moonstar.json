@@ -1,11 +1,13 @@
 {
+    "password": 35058857,
+    "forbidden_limited_status": null,
     "name": "Magical King Moonstar",
     "filename": "Magical_King_Moonstar",
     "card_text": "Cannot be used as Synchro Material, except for the Synchro Summon of a DARK Synchro Monster. If you control a Tuner, you can Special Summon this card (from your hand). If this card is Normal or Special Summoned: You can target 1 other face-up monster you control or in your GY; until the end of this turn, this card's Level becomes the same as that monster's, also you cannot Special Summon, except by Synchro Summon.",
     "release_date": "2016-03-18",
     "available_set": [
-        "PREMIUM GOLD: INFINITE GOLD",
-        "STRUCTURE DECK: THE CRIMSON KING"
+        "STRUCTURE DECK: THE CRIMSON KING",
+        "PREMIUM GOLD: INFINITE GOLD"
     ],
     "related_card": [],
     "attribute": "DARK",

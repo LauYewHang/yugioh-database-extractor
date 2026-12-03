@@ -1,0 +1,36 @@
+{
+    "password": 53829527,
+    "forbidden_limited_status": null,
+    "name": "Crystron Cluster",
+    "filename": "Crystron_Cluster",
+    "card_text": "\"Crystron\" cards you control cannot be banished by your opponent's card effects. You can target 1 face-up card on the field, or you can target 2 if you control a \"Crystron\" Synchro Monster; shuffle 1 \"Crystron\" card from your GY or banishment into the Deck, except \"Crystron Cluster\", and if you do, destroy the targeted card(s). You can only use this effect of \"Crystron Cluster\" once per turn.",
+    "release_date": 1737648000,
+    "available_set": [
+        "SUPREME DARKNESS"
+    ],
+    "related_card": [
+        3576031,
+        76359406,
+        20050865,
+        47736165,
+        52176579,
+        50588353,
+        65400671,
+        99274184,
+        31552317,
+        2743001,
+        56049970,
+        93665266,
+        39964797,
+        13455674,
+        66938505,
+        55326322,
+        83443619,
+        25865565,
+        3422200,
+        29838323,
+        99471856
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

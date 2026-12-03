@@ -1,11 +1,13 @@
 {
+    "password": 25123713,
+    "forbidden_limited_status": null,
     "name": "Dyna, Hero Fur Hire",
     "filename": "Dyna__Hero_Fur_Hire",
     "card_text": "If this card is Special Summoned: You can banish cards from your opponent's GY, up to the number of monsters \"Fur Hire\" you control with different names. You can only use this effect of \"Dyna, Hero Fur Hire\" once per turn. Monsters your opponent controls cannot target monsters \"Fur Hire\" you control for attacks, except this one.",
     "release_date": "2018-05-25",
     "available_set": [
-        "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
-        "DARK SAVIORS"
+        "DARK SAVIORS",
+        "2019 GOLD SARCOPHAGUS TIN MEGA PACK"
     ],
     "related_card": [
         "Beat, Bladesman Fur Hire",

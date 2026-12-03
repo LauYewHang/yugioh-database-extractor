@@ -1,0 +1,22 @@
+{
+    "password": 69572024,
+    "forbidden_limited_status": null,
+    "name": "Tongyo",
+    "filename": "Tongyo",
+    "card_text": "This monster captures other fish with its long tongue and sucks the energy out of them.",
+    "release_date": 1025020800,
+    "available_set": [
+        "METAL RAIDERS",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
+    ],
+    "related_card": [
+        28593363
+    ],
+    "attribute": 13,
+    "attack": 1350,
+    "defense": 800,
+    "monster_type": 8,
+    "monster_card_type": 1,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

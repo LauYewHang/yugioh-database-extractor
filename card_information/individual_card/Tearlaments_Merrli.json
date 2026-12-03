@@ -1,11 +1,13 @@
 {
+    "password": 74078255,
+    "forbidden_limited_status": "Limited",
     "name": "Tearlaments Merrli",
     "filename": "Tearlaments_Merrli",
     "card_text": "If this card is Normal or Special Summoned: You can send the top 3 cards of your Deck to the GY. If this card is sent to the GY by card effect (except during the Damage Step): You can Fusion Summon 1 Fusion Monster from your Extra Deck, by placing Fusion Materials mentioned on it from your hand, field, and/or GY, including this card from your GY, on the bottom of the Deck in any order. You can only use each effect of \"Tearlaments Merrli\" once per turn.",
     "release_date": "2022-08-05",
     "available_set": [
-        "POWER OF THE ELEMENTS",
-        "OTS TOURNAMENT PACK 21"
+        "OTS TOURNAMENT PACK 21",
+        "POWER OF THE ELEMENTS"
     ],
     "related_card": [
         "Primeval Planet Perlereino",

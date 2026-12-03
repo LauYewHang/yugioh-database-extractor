@@ -1,11 +1,13 @@
 {
+    "password": 19462747,
+    "forbidden_limited_status": null,
     "name": "Blackwing - Decay the Ill Wind",
     "filename": "Blackwing___Decay_the_Ill_Wind",
     "card_text": "Once per turn, during the End Phase, if this card is in the Graveyard because it was sent there this turn: Take 1000 damage. When this card is Normal or Special Summoned: You can target 1 \"Blackwing\" monster you control, then activate 1 of these effects;\n\u25cfIncrease its Level by 1.\n\u25cfReduce its Level by 1.\nYou can only use this effect of \"Blackwing - Decay the Ill Wind\" once per turn.",
     "release_date": "2016-05-06",
     "available_set": [
-        "SHINING VICTORIES",
-        "2017 MEGA-TINS MEGA PACK"
+        "2017 MEGA-TINS MEGA PACK",
+        "SHINING VICTORIES"
     ],
     "related_card": [
         "Against the Wind",

@@ -1,13 +1,15 @@
 {
+    "password": 93187568,
+    "forbidden_limited_status": null,
     "name": "Spell Striker",
     "filename": "Spell_Striker",
     "card_text": "You can Special Summon this card (from your hand) by banishing 1 Spell Card from your Graveyard. This card can attack directly. You take no battle damage from attacks involving this card.",
     "release_date": "2007-03-20",
     "available_set": [
-        "Yu-Gi-Oh! WORLD CHAMPIONSHIP 2007 Bundles",
         "CHAMPION PACK GAME SEVEN",
-        "MACHINE REACTOR STRUCTURE DECK",
         "WARRIORS' STRIKE STRUCTURE DECK",
+        "Yu-Gi-Oh! WORLD CHAMPIONSHIP 2007 Bundles",
+        "MACHINE REACTOR STRUCTURE DECK",
         "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [],

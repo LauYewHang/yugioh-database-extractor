@@ -1,0 +1,20 @@
+{
+    "password": 80457744,
+    "forbidden_limited_status": null,
+    "name": "Boost Warrior",
+    "filename": "Boost_Warrior",
+    "card_text": "If you control a Tuner, you can Special Summon this card (from your hand) in Defense Position. All Warrior monsters you control gain 300 ATK.",
+    "release_date": 1295884800,
+    "available_set": [
+        "BATTLES OF LEGEND: ARMAGEDDON",
+        "DUELIST PACK - YUSEI 3 -"
+    ],
+    "related_card": [],
+    "attribute": 14,
+    "attack": 300,
+    "defense": 200,
+    "monster_type": 15,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 1
+}

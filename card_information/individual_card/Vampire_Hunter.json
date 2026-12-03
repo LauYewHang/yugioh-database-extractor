@@ -1,12 +1,14 @@
 {
+    "password": 80485722,
+    "forbidden_limited_status": null,
     "name": "Vampire Hunter",
     "filename": "Vampire_Hunter",
     "card_text": "At the start of the Damage Step, if this card battles a DARK monster: Destroy that monster.",
     "release_date": "2013-11-08",
     "available_set": [
         "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "2014 MEGA-TINS MEGA PACK",
-        "SHADOW SPECTERS"
+        "SHADOW SPECTERS",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Shadow Vampire",

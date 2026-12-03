@@ -1,0 +1,33 @@
+{
+    "password": 68001309,
+    "forbidden_limited_status": null,
+    "name": "Subterror Cave Clash",
+    "filename": "Subterror_Cave_Clash",
+    "card_text": "All \"Subterror\" monsters you control gain 500 ATK and DEF for each Set monster on the field. Once per turn, when a \"Subterror\" monster you control inflicts battle damage to your opponent: You can target 1 \"Subterror\" card in your Graveyard, except \"Subterror Cave Clash\"; add it to your hand.",
+    "release_date": 1486656000,
+    "available_set": [
+        "RAGING TEMPEST"
+    ],
+    "related_card": [
+        28369508,
+        95218695,
+        74937659,
+        1151281,
+        47556396,
+        78202553,
+        65976795,
+        92970404,
+        42713844,
+        21607304,
+        74762582,
+        74640994,
+        16428514,
+        39581190,
+        68823957,
+        16719140,
+        73575650,
+        5697558
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

@@ -1,11 +1,13 @@
 {
+    "password": 69000994,
+    "forbidden_limited_status": null,
     "name": "Fire King Avatar Barong",
     "filename": "Fire_King_Avatar_Barong",
     "card_text": "If a face-up \"Fire King\" monster(s) you control is destroyed by card effect (except during the Damage Step): You can Special Summon this card from your hand. Once per turn, during the next Standby Phase after this card was destroyed by card effect and sent to the GY: Add 1 \"Fire King\" card from your Deck to your hand, except \"Fire King Avatar Barong\".",
     "release_date": "2013-02-08",
     "available_set": [
-        "ONSLAUGHT OF THE FIRE KINGS STRUCTURE DECK",
-        "STRUCTURE DECK: FIRE KINGS"
+        "STRUCTURE DECK: FIRE KINGS",
+        "ONSLAUGHT OF THE FIRE KINGS STRUCTURE DECK"
     ],
     "related_card": [
         "Circle of the Fire Kings",

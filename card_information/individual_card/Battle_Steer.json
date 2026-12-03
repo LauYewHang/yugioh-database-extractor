@@ -1,12 +1,14 @@
 {
+    "password": 18246479,
+    "forbidden_limited_status": null,
     "name": "Battle Steer",
     "filename": "Battle_Steer",
     "card_text": "A bull monster often found in the woods, it charges enemy monsters with a pair of deadly horns.",
     "release_date": "2002-06-26",
     "available_set": [
         "METAL RAIDERS",
-        "METAL RAIDERS (LC01 25th Anniversary Edition)",
-        "DARK BEGINNING 2"
+        "DARK BEGINNING 2",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
     ],
     "related_card": [],
     "attribute": "EARTH",

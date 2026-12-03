@@ -1,11 +1,13 @@
 {
+    "password": 66194206,
+    "forbidden_limited_status": null,
     "name": "Lightsworn Judgment",
     "filename": "Lightsworn_Judgment",
     "card_text": "Place this card on top of the Deck. If this card is sent from the Deck to the Graveyard by a \"Lightsworn\" monster's effect: You can add 1 \"Judgment Dragon\" from your Deck to your hand.",
     "release_date": "2017-02-10",
     "available_set": [
-        "RAGING TEMPEST",
-        "2017 MEGA-TINS MEGA PACK"
+        "2017 MEGA-TINS MEGA PACK",
+        "RAGING TEMPEST"
     ],
     "related_card": [
         "Aurkus, Lightsworn Druid",

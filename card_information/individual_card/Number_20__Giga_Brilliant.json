@@ -1,13 +1,15 @@
 {
+    "password": 47805931,
+    "forbidden_limited_status": null,
     "name": "Number 20: Giga-Brilliant",
     "filename": "Number_20__Giga_Brilliant",
     "card_text": "2 Level 3 monsters\nOnce per turn: You can detach 1 material from this card; all monsters you currently control gain 300 ATK.",
     "release_date": "2011-11-15",
     "available_set": [
-        "2-PLAYER STARTER SET",
-        "BATTLE PACK 3 MONSTER LEAGUE",
         "ZEXAL COLLECTION TIN",
-        "PHOTON SHOCKWAVE"
+        "PHOTON SHOCKWAVE",
+        "2-PLAYER STARTER SET",
+        "BATTLE PACK 3 MONSTER LEAGUE"
     ],
     "related_card": [
         "Abyss Shark",

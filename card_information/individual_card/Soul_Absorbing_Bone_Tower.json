@@ -1,13 +1,15 @@
 {
+    "password": 63012333,
+    "forbidden_limited_status": null,
     "name": "Soul-Absorbing Bone Tower",
     "filename": "Soul_Absorbing_Bone_Tower",
     "card_text": "If you control another Zombie-Type monster, your opponent cannot target this card for attacks. Each time a Zombie-Type monster(s) is Special Summoned: Send the top 2 cards of your opponent's Deck to the Graveyard.",
     "release_date": "2004-06-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "STRUCTURE DECK ZOMBIE MADNESS",
         "ANCIENT SANCTUARY",
-        "STRUCTURE DECK ZOMBIE MADNESS"
+        "DARK REVELATION Volume 2"
     ],
     "related_card": [],
     "attribute": "DARK",

@@ -1,18 +1,20 @@
 {
+    "password": 84327329,
+    "forbidden_limited_status": null,
     "name": "Elemental HERO Clayman",
     "filename": "Elemental_HERO_Clayman",
     "card_text": "An Elemental HERO with a clay body built-to-last. He'll preserve his Elemental HERO colleagues at any cost.",
     "release_date": "2005-06-01",
     "available_set": [
+        "DUELIST PACK - JADEN YUKI -",
         "ELEMENTAL HERO COLLECTION 2",
+        "THE LOST MILLENNIUM",
         "SPEED DUEL GX: DUEL ACADEMY BOX",
         "STARTER DECK 2006",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "SPEED DUEL GX: DUELISTS OF SHADOWS",
         "DARK REVELATION Volume 3",
-        "THE LOST MILLENNIUM",
         "SPEED DUEL GX: MIDTERM PARADOX",
-        "DUELIST PACK - JADEN YUKI -",
+        "SPEED DUEL GX: DUELISTS OF SHADOWS",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "STARTER DECK JADEN YUKI"
     ],
     "related_card": [

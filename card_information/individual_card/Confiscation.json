@@ -1,4 +1,6 @@
 {
+    "password": 17375316,
+    "forbidden_limited_status": "Forbidden",
     "name": "Confiscation",
     "filename": "Confiscation",
     "card_text": "Pay 1000 Life Points. Look at your opponent's hand, select 1 card in it and discard that card.",
@@ -6,8 +8,8 @@
     "available_set": [
         "SPELL RULER",
         "CHAMPION PACK GAME FOUR",
-        "DARK BEGINNING 1",
-        "SPELL RULER (LC01 25th Anniversary Edition)"
+        "SPELL RULER (LC01 25th Anniversary Edition)",
+        "DARK BEGINNING 1"
     ],
     "related_card": [],
     "spell_trap_type": "Spell",

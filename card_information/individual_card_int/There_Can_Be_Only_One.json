@@ -1,0 +1,19 @@
+{
+    "password": 24207889,
+    "forbidden_limited_status": 1,
+    "name": "There Can Be Only One",
+    "filename": "There_Can_Be_Only_One",
+    "card_text": "Each player can only control 1 monster of each Type. If a player controls 2 or more monsters of the same Type, they must send some to the GY so they control no more than 1 monster of that Type.",
+    "release_date": 1517500800,
+    "available_set": [
+        "WILD SURVIVORS",
+        "Duel Devastator",
+        "STRUCTURE DECK: ALBAZ STRIKE",
+        "EXTREME FORCE",
+        "VALIANT SMASHERS",
+        "Gold Series: Maximum Gold"
+    ],
+    "related_card": [],
+    "spell_trap_type": 2,
+    "icon": 24
+}

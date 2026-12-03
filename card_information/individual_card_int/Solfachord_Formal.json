@@ -1,0 +1,33 @@
+{
+    "password": 92043888,
+    "forbidden_limited_status": null,
+    "name": "Solfachord Formal",
+    "filename": "Solfachord_Formal",
+    "card_text": "While you have a \"Solfachord\" card(s) in your Pendulum Zone, when your opponent activates a Spell/Trap Card, or monster effect: Shuffle 1 face-up Pendulum Monster from your Extra Deck into the Deck, then apply these effects.\n\u25cfPendulum Monsters you control are unaffected by that effect.\n\u25cfCards in your Pendulum Zone cannot be destroyed by that effect.\n\u25cfCards in your Pendulum Zone cannot be banished by that effect.\nYou can only activate 1 \"Solfachord Formal\" per turn.",
+    "release_date": 1620316800,
+    "available_set": [
+        "ANCIENT\u3000GUARDIANS"
+    ],
+    "related_card": [
+        80776622,
+        55226153,
+        54100561,
+        84521924,
+        37972500,
+        27993919,
+        28115467,
+        92610868,
+        27870337,
+        93481594,
+        29650040,
+        56058749,
+        11688916,
+        53265336,
+        84693918,
+        56510115,
+        91598270,
+        54387923
+    ],
+    "spell_trap_type": 2,
+    "icon": 21
+}

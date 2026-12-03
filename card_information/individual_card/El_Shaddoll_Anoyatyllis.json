@@ -1,12 +1,14 @@
 {
+    "password": 19261966,
+    "forbidden_limited_status": null,
     "name": "El Shaddoll Anoyatyllis",
     "filename": "El_Shaddoll_Anoyatyllis",
     "card_text": "1 \"Shaddoll\" monster + 1 WATER monster\nMust first be Fusion Summoned. Neither player can Special Summon monsters from the hand or GY using Spell/Trap effects. If this card is sent to the GY: You can target 1 \"Shaddoll\" Spell/Trap in your GY; add it to your hand.",
     "release_date": "2015-05-15",
     "available_set": [
+        "CROSSED SOULS",
         "BATTLES OF LEGEND: GLORIOUS GALLERY",
-        "STRUCTURE DECK: SHADDOLL SHOWDOWN",
-        "CROSSED SOULS"
+        "STRUCTURE DECK: SHADDOLL SHOWDOWN"
     ],
     "related_card": [
         "Curse of the Shadow Prison",

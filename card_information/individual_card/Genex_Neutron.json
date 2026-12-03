@@ -1,11 +1,13 @@
 {
+    "password": 19182751,
+    "forbidden_limited_status": null,
     "name": "Genex Neutron",
     "filename": "Genex_Neutron",
     "card_text": "Once per turn, during the End Phase, if this card was Normal Summoned this turn: You can add 1 Machine-Type Tuner monster from your Deck to your hand.",
     "release_date": "2010-05-11",
     "available_set": [
-        "COLLECTIBLE TIN 2012 WAVE 1",
         "SYNCHRON EXTREME STRUCTURE DECK",
+        "COLLECTIBLE TIN 2012 WAVE 1",
         "THE SHINING DARKNESS"
     ],
     "related_card": [

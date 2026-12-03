@@ -1,13 +1,15 @@
 {
+    "password": 14225239,
+    "forbidden_limited_status": null,
     "name": "Elemental HERO Mariner",
     "filename": "Elemental_HERO_Mariner",
     "card_text": "\"Elemental HERO Bubbleman\" + \"Elemental HERO Avian\"\nMust be Fusion Summoned and cannot be Special Summoned by other ways. While you have any face-down card(s) in your Spell & Trap Card Zones, this card can attack your opponent directly.",
     "release_date": "2006-05-17",
     "available_set": [
-        "DARK REVELATION Volume 4",
-        "ENEMY OF JUSTICE",
         "SPEED DUEL GX: MIDTERM PARADOX",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK"
+        "ENEMY OF JUSTICE",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "DARK REVELATION Volume 4"
     ],
     "related_card": [
         "A Hero Lives",

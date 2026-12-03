@@ -1,0 +1,41 @@
+{
+    "password": 61728808,
+    "forbidden_limited_status": null,
+    "name": "Heavymetalfoes Amalgam",
+    "filename": "Heavymetalfoes_Amalgam",
+    "card_text": "2 \"Metalfoes\" monsters\nIf this card is sent from the Monster Zone to the GY by a card effect: You can activate 1 of these effects;\n\u25cfTarget 1 \"Metalfoes\" monster you control; equip this card to it. It gains 1000 ATK.\n\u25cfTarget 1 \"Metalfoes\" card you control; destroy it, and if you do, Special Summon this card.\nYou can only use this effect of \"Heavymetalfoes Amalgam\" once per turn.",
+    "release_date": 1612454400,
+    "available_set": [
+        "BLAZING VORTEX",
+        "2022 TIN OF THE PHARAOH'S GODS"
+    ],
+    "related_card": [
+        77693536,
+        39564736,
+        24094258,
+        81612598,
+        69711728,
+        33327029,
+        54401832,
+        73594093,
+        33256280,
+        4688231,
+        28016193,
+        7868571,
+        60473572,
+        56518311,
+        69351984,
+        46500985,
+        37491810,
+        58549532,
+        10024317,
+        18716735
+    ],
+    "attribute": 14,
+    "attack": 2000,
+    "defense": null,
+    "monster_type": 21,
+    "monster_card_type": 8194,
+    "link_rating": 2,
+    "link_arrow": 80
+}

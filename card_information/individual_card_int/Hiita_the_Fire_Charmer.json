@@ -1,0 +1,36 @@
+{
+    "password": 759393,
+    "forbidden_limited_status": null,
+    "name": "Hiita the Fire Charmer",
+    "filename": "Hiita_the_Fire_Charmer",
+    "card_text": "FLIP: Target 1 FIRE monster your opponent controls; take control of that monster while this card is face-up on the field.",
+    "release_date": 1117555200,
+    "available_set": [
+        "STRUCTURE DECK: SPIRIT CHARMERS",
+        "DUEL TERMINAL 6B",
+        "THE LOST MILLENNIUM",
+        "DARK REVELATION Volume 3",
+        "THE CHRONICLES DECK: SPIRIT CHARMERS (ALL-FOIL EDITION)",
+        "THE CHRONICLES DECK: SPIRIT CHARMERS (ALL-FOIL EDITION) - bonus extra card"
+    ],
+    "related_card": [
+        62803464,
+        62256492,
+        48016074,
+        15746348,
+        4376658,
+        76615300,
+        45508030,
+        11911336,
+        91530236,
+        25704359,
+        86395581
+    ],
+    "attribute": 14,
+    "attack": 500,
+    "defense": 1500,
+    "monster_type": 18,
+    "monster_card_type": 2050,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

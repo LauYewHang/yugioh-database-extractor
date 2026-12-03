@@ -1,11 +1,13 @@
 {
+    "password": 46895036,
+    "forbidden_limited_status": null,
     "name": "Ghostrick Dullahan",
     "filename": "Ghostrick_Dullahan",
     "card_text": "2 Level 1 monsters\nThis card gains 200 ATK for each \"Ghostrick\" card you control. Once per turn (Quick Effect): You can detach 1 material from this card, then target 1 face-up monster on the field; halve its ATK, until the end of this turn. If this card is sent to the GY: You can target 1 other \"Ghostrick\" card in your GY; add that target to your hand.",
     "release_date": "2014-01-24",
     "available_set": [
-        "LEGACY OF THE VALIANT",
         "GHOSTS FROM THE PAST: THE 2ND HAUNTING",
+        "LEGACY OF THE VALIANT",
         "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [

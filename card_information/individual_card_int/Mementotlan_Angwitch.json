@@ -1,0 +1,38 @@
+{
+    "password": 54550967,
+    "forbidden_limited_status": null,
+    "name": "Mementotlan Angwitch",
+    "filename": "Mementotlan_Angwitch",
+    "card_text": "If this card is Normal or Special Summoned: You can add 1 \"Memento\" monster from your Deck to your hand, except \"Mementotlan Angwitch\". You can target 1 Level 2 or lower \"Memento\" monster in your GY; destroy 1 \"Memento\" monster you control, and if you do, Special Summon the targeted monster. You can only use each effect of \"Mementotlan Angwitch\" once per turn.",
+    "release_date": 1700150400,
+    "available_set": [
+        "QUARTER CENTURY STAMPEDE",
+        "VALIANT SMASHERS"
+    ],
+    "related_card": [
+        23288411,
+        43338320,
+        14529511,
+        54207171,
+        16227633,
+        80722024,
+        79600447,
+        18165869,
+        43215738,
+        66518509,
+        52918032,
+        17943271,
+        81945676,
+        50042011,
+        81677154,
+        19181420,
+        55272555
+    ],
+    "attribute": 12,
+    "attack": 800,
+    "defense": 1000,
+    "monster_type": 18,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

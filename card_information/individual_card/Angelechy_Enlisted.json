@@ -1,11 +1,13 @@
 {
+    "password": 81797573,
+    "forbidden_limited_status": null,
     "name": "Angelechy Enlisted",
     "filename": "Angelechy_Enlisted",
     "card_text": "1 Tuner + 1 non-Tuner\nYou can target 1 opponent's monster in this card's adjacent column; banish it, then change control of this card by moving it to one of your opponent's Main Monster Zones in this card's adjacent columns. If the control of this face-up card changes: Return this card to the Extra Deck, then the owner of this card Special Summons 1 \"Angelechy\" monster from their Extra Deck. You can only use each effect of \"Angelechy Enlisted\" once per turn.",
     "release_date": "2026-07-03",
     "available_set": [
-        "CHAOS ORIGINS",
-        "MAGNIFICENT MAESTROS"
+        "MAGNIFICENT MAESTROS",
+        "CHAOS ORIGINS"
     ],
     "related_card": [
         "Angelechy Bastion",

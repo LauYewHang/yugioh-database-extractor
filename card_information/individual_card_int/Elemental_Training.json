@@ -1,0 +1,29 @@
+{
+    "password": 11167052,
+    "forbidden_limited_status": null,
+    "name": "Elemental Training",
+    "filename": "Elemental_Training",
+    "card_text": "Your opponent cannot target \"Palace of the Elemental Lords\" you control with card effects, also it cannot be destroyed by card effects. Once per turn: You can Tribute 1 monster; Special Summon 1 \"Elementsaber\" monster from your Deck with a different original Attribute than that monster's. You can send this face-up card from the field to the GY; discard your entire hand, then add \"Elemental Lord\" monsters from your GY to your hand, equal to the number of cards discarded.",
+    "release_date": 1525363200,
+    "available_set": [
+        "FLAMES OF DESTRUCTION"
+    ],
+    "related_card": [
+        83032858,
+        18214905,
+        71797713,
+        19036557,
+        72819261,
+        45702014,
+        46425662,
+        61468779,
+        13959634,
+        61557074,
+        8192327,
+        35842855,
+        59281822,
+        53027855
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

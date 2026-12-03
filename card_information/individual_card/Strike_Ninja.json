@@ -1,18 +1,20 @@
 {
+    "password": 41006930,
+    "forbidden_limited_status": null,
     "name": "Strike Ninja",
     "filename": "Strike_Ninja",
     "card_text": "(Quick Effect): You can banish 2 DARK monsters from your GY; banish this face-up card until the End Phase. You can only use this effect of \"Strike Ninja\" once per turn.",
     "release_date": "2004-03-01",
     "available_set": [
-        "QUARTER CENTURY BONANZA",
-        "Speed Duel: Battle City Box",
-        "SHADOWS IN VALHALLA",
-        "DARK REVELATION Volume 2",
-        "BATTLE PACK TOURNAMENT",
-        "INVASION OF CHAOS",
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
         "INVASION OF CHAOS (LC01 25th Anniversary Edition)",
-        "DUELIST LEAGUE 13"
+        "SHADOWS IN VALHALLA",
+        "DUELIST LEAGUE 13",
+        "Speed Duel: Battle City Box",
+        "INVASION OF CHAOS",
+        "BATTLE PACK TOURNAMENT",
+        "DARK REVELATION Volume 2",
+        "QUARTER CENTURY BONANZA",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK"
     ],
     "related_card": [
         "Air Armor Ninja",

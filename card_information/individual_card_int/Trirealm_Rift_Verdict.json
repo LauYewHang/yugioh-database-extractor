@@ -1,0 +1,25 @@
+{
+    "password": 65195679,
+    "forbidden_limited_status": null,
+    "name": "Trirealm Rift Verdict",
+    "filename": "Trirealm_Rift_Verdict",
+    "card_text": "If your opponent Normal or Special Summons a monster(s) (except during the Damage Step): You can target 1 of them; choose 1 of your face-down banished \"Trirealm Rift\" monsters with the same Attribute, and either add it to your hand or Special Summon it (you cannot choose monsters with that same Attribute by this effect of \"Trirealm Rift Verdict\" again this turn), also you cannot activate non-\"Trirealm Rift\" cards or effects for the rest of this turn. While you have no cards in your Deck, once per battle, during damage calculation, if your \"Trirealm Rift\" monster battles an opponent's monster: You can change the ATK of that opponent's monster to 0.",
+    "release_date": 1796313600,
+    "available_set": [
+        "GLORIOUS VICTORS"
+    ],
+    "related_card": [
+        34645790,
+        8540055,
+        60811211,
+        96205925,
+        7428507,
+        61033809,
+        71155456,
+        35761342,
+        33822112,
+        33700664
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

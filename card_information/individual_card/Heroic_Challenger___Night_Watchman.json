@@ -1,12 +1,14 @@
 {
+    "password": 61132951,
+    "forbidden_limited_status": null,
     "name": "Heroic Challenger - Night Watchman",
     "filename": "Heroic_Challenger___Night_Watchman",
     "card_text": "If this card attacks a Defense Position monster your opponent controls, before damage calculation: You can destroy that monster.",
     "release_date": "2012-11-09",
     "available_set": [
+        "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2",
         "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS",
-        "ABYSS RISING",
-        "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2"
+        "ABYSS RISING"
     ],
     "related_card": [
         "Heroic Advance",

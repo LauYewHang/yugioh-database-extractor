@@ -1,0 +1,35 @@
+{
+    "password": 10612222,
+    "forbidden_limited_status": null,
+    "name": "Yosenjus' Sword Sting",
+    "filename": "Yosenjus__Sword_Sting",
+    "card_text": "If you control no monsters: Reveal up to 2 \"Yosenju\" monsters with different names in your hand, then target the same number of face-up cards your opponent controls; return them to the hand. You can only activate 1 \"Yosenjus' Sword Sting\" per turn.",
+    "release_date": 1564156800,
+    "available_set": [
+        "RISING RAMPAGE"
+    ],
+    "related_card": [
+        62681049,
+        93368494,
+        21364070,
+        27918963,
+        79861914,
+        85970321,
+        65247798,
+        92246806,
+        28630501,
+        23740893,
+        49249907,
+        39853199,
+        61884774,
+        69838592,
+        58981727,
+        65025250,
+        91420254,
+        25244515,
+        54880296,
+        54903668
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

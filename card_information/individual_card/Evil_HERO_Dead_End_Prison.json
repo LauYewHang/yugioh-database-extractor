@@ -1,11 +1,13 @@
 {
+    "password": 30583090,
+    "forbidden_limited_status": null,
     "name": "Evil HERO Dead-End Prison",
     "filename": "Evil_HERO_Dead_End_Prison",
     "card_text": "If you control a Fusion Monster that must be Special Summoned with \"Dark Fusion\", you can Special Summon this card (from your hand). You can only Special Summon \"Evil HERO Dead-End Prison\" once per turn this way. You can send 1 \"HERO\" monster from your Deck to the GY; if you Fusion Summon a \"HERO\" monster this turn, this face-up card can be used as a substitute for 1 material mentioned by name, but all other Fusion Materials must be correct. You can only use this effect of \"Evil HERO Dead-End Prison\" once per turn.",
     "release_date": "2025-01-24",
     "available_set": [
-        "SUPREME DARKNESS",
-        "MAGNIFICENT MAESTROS"
+        "MAGNIFICENT MAESTROS",
+        "SUPREME DARKNESS"
     ],
     "related_card": [
         "Apparition",

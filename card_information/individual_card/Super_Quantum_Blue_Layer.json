@@ -1,12 +1,14 @@
 {
+    "password": 12369277,
+    "forbidden_limited_status": null,
     "name": "Super Quantum Blue Layer",
     "filename": "Super_Quantum_Blue_Layer",
     "card_text": "When this card is Normal or Special Summoned: You can add 1 \"Super Quant\" card from your Deck to your hand, except \"Super Quantum Blue Layer\". If this card is sent to the GY: You can target up to 3 \"Super Quant\" cards in your GY; shuffle them into the Deck. You can only use each effect of \"Super Quantum Blue Layer\" once per turn.",
     "release_date": "2016-02-12",
     "available_set": [
+        "WING RAIDERS",
         "OTS TOURNAMENT PACK 2",
-        "RARITY COLLECTION 5",
-        "WING RAIDERS"
+        "RARITY COLLECTION 5"
     ],
     "related_card": [
         "Layer 19 \"Sudden Incursion! Super Quantum Black!!\"",

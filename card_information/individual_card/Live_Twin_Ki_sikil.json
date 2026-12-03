@@ -1,11 +1,13 @@
 {
+    "password": 36326160,
+    "forbidden_limited_status": null,
     "name": "Live\u2606Twin Ki-sikil",
     "filename": "Live_Twin_Ki_sikil",
     "card_text": "Each time an opponent's monster declares an attack, you gain 500 LP. If this card is Normal or Special Summoned and you control no other monsters: You can Special Summon 1 \"Lil-la\" monster from your hand or Deck. You can only use this effect of \"Live\u2606Twin Ki-sikil\" once per turn.",
     "release_date": "2020-12-03",
     "available_set": [
-        "GENESIS IMPACT",
-        "QUARTER CENTURY STAMPEDE"
+        "QUARTER CENTURY STAMPEDE",
+        "GENESIS IMPACT"
     ],
     "related_card": [
         "Evil\u2605Twin Challenge",

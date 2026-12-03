@@ -1,4 +1,6 @@
 {
+    "password": 4058065,
+    "forbidden_limited_status": null,
     "name": "Evilswarm Salamandra",
     "filename": "Evilswarm_Salamandra",
     "card_text": "Up to twice per turn: You can banish 1 monster from your GY; this card gains 300 ATK until the end of your opponent's turn.",
@@ -6,10 +8,10 @@
     "available_set": [
         "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2",
         "DINOSMASHER\u2019S FURY STRUCTURE DECK",
-        "EGYPTIAN GOD DECK: OBELISK THE TORMENTOR",
-        "DUEL TERMINAL 7B",
+        "HIDDEN ARSENAL 7 KNIGHT OF STARS",
         "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS",
-        "HIDDEN ARSENAL 7 KNIGHT OF STARS"
+        "EGYPTIAN GOD DECK: OBELISK THE TORMENTOR",
+        "DUEL TERMINAL 7B"
     ],
     "related_card": [
         "Evilswarm Bahamut",

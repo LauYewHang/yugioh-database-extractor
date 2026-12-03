@@ -1,0 +1,29 @@
+{
+    "password": 41554273,
+    "forbidden_limited_status": null,
+    "name": "Dinomist Rush",
+    "filename": "Dinomist_Rush",
+    "card_text": "Special Summon 1 \"Dinomist\" monster from your Deck, and if you do, it is unaffected by other cards' effects, also destroy it during the End Phase. You can only activate 1 \"Dinomist Rush\" per turn.",
+    "release_date": 1452787200,
+    "available_set": [
+        "BREAKERS OF SHADOW",
+        "2016 MEGA-TINS MEGA PACK"
+    ],
+    "related_card": [
+        41128647,
+        28720123,
+        32134638,
+        368382,
+        37752990,
+        77116346,
+        74582050,
+        38988538,
+        64973287,
+        63251695,
+        5067884,
+        1580833,
+        60675348
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

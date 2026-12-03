@@ -1,0 +1,27 @@
+{
+    "password": 30996652,
+    "forbidden_limited_status": null,
+    "name": "Appliancer Reuse",
+    "filename": "Appliancer_Reuse",
+    "card_text": "Target 1 \"Appliancer\" monster in your GY; Special Summon it, but place it on the bottom of the Deck when it leaves the field.",
+    "release_date": 1595520000,
+    "available_set": [
+        "BATTLES OF LEGEND: ARMAGEDDON"
+    ],
+    "related_card": [
+        5846183,
+        78225596,
+        27157996,
+        41830887,
+        3507053,
+        3875465,
+        4729591,
+        77102944,
+        81769387,
+        78447174,
+        66380357,
+        30118200
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

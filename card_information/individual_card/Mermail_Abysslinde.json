@@ -1,11 +1,13 @@
 {
+    "password": 23899727,
+    "forbidden_limited_status": null,
     "name": "Mermail Abysslinde",
     "filename": "Mermail_Abysslinde",
     "card_text": "If this card on the field is destroyed and sent to the GY: You can Special Summon 1 \"Mermail\" monster from your Deck, except \"Mermail Abysslinde\". You can only use this effect of \"Mermail Abysslinde\" once per turn.",
     "release_date": "2012-11-09",
     "available_set": [
-        "ABYSS RISING",
-        "QUARTER CENTURY STAMPEDE"
+        "QUARTER CENTURY STAMPEDE",
+        "ABYSS RISING"
     ],
     "related_card": [
         "Abyss-scale of Cetus",

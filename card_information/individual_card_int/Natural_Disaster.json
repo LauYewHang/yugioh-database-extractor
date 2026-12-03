@@ -1,0 +1,26 @@
+{
+    "password": 18158397,
+    "forbidden_limited_status": null,
+    "name": "Natural Disaster",
+    "filename": "Natural_Disaster",
+    "card_text": "Inflict 500 damage to your opponent each time a card(s) they control is destroyed and sent to the Graveyard by the effect of a \"Cloudian\" monster.",
+    "release_date": 1194969600,
+    "available_set": [
+        "GLADIATOR'S ASSAULT"
+    ],
+    "related_card": [
+        17810268,
+        79703905,
+        43318266,
+        57610714,
+        83604828,
+        20003527,
+        83982270,
+        56597272,
+        80825553,
+        13474291,
+        16197610
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

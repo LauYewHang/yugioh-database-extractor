@@ -1,12 +1,14 @@
 {
+    "password": 8512558,
+    "forbidden_limited_status": null,
     "name": "Utopic Onomatopoeia",
     "filename": "Utopic_Onomatopoeia",
     "card_text": "(This card is always treated as a \"Zubaba\", \"Gagaga\", \"Gogogo\", and \"Dododo\" card.)\nDuring your Main Phase: You can Special Summon up to 1 each \"Zubaba\", \"Gagaga\", \"Gogogo\", and/or \"Dododo\" monster(s) from your hand in Defense Position, except \"Utopic Onomatopoeia\", also you cannot Special Summon from the Extra Deck for the rest of this turn, except Xyz Monsters. You can only use this effect of \"Utopic Onomatopoeia\" once per turn.",
     "release_date": "2019-04-03",
     "available_set": [
-        "DUEL POWER",
+        "QUARTER CENTURY STAMPEDE",
         "OTS TOURNAMENT PACK 25",
-        "QUARTER CENTURY STAMPEDE"
+        "DUEL POWER"
     ],
     "related_card": [
         "Astraltopia",

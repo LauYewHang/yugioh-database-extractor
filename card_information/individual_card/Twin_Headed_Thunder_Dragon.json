@@ -1,13 +1,16 @@
 {
+    "password": 54752875,
+    "forbidden_limited_status": null,
     "name": "Twin-Headed Thunder Dragon",
     "filename": "Twin_Headed_Thunder_Dragon",
     "card_text": "\"Thunder Dragon\" + \"Thunder Dragon\"",
     "release_date": "2002-06-26",
     "available_set": [
-        "DARK LEGENDS",
         "METAL RAIDERS",
         "DARK BEGINNING 2",
+        "DARK LEGENDS",
         "RETRO PACK",
+        "GLORIOUS VICTORS",
         "METAL RAIDERS (LC01 25th Anniversary Edition)"
     ],
     "related_card": [

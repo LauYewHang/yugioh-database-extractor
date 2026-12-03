@@ -1,0 +1,30 @@
+{
+    "password": 88083109,
+    "forbidden_limited_status": null,
+    "name": "Libromancer Displaced",
+    "filename": "Libromancer_Displaced",
+    "card_text": "Target 1 \"Libromancer\" monster you control and 1 monster your opponent controls; return your monster to the hand, and if you do, take control of that opponent's monster. If your \"Libromancer\" monster you targeted was not a Ritual Monster, the monster you took control of returns to the hand during the End Phase. You can only activate 1 \"Libromancer Displaced\" per turn.",
+    "release_date": 1652976000,
+    "available_set": [
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "DIMENSION FORCE"
+    ],
+    "related_card": [
+        19516687,
+        41085464,
+        71406430,
+        16312943,
+        88106656,
+        45001322,
+        18890039,
+        46123974,
+        44889144,
+        82128978,
+        52707042,
+        84121302,
+        14478717,
+        15590355
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

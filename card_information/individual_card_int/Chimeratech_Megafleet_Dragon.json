@@ -1,0 +1,37 @@
+{
+    "password": 87116928,
+    "forbidden_limited_status": null,
+    "name": "Chimeratech Megafleet Dragon",
+    "filename": "Chimeratech_Megafleet_Dragon",
+    "card_text": "1 \"Cyber Dragon\" monster + 1+ monsters in the Extra Monster Zone\nCannot be used as Fusion Material. Must first be Special Summoned (from your Extra Deck) by sending the above cards from either field to the GY. The original ATK of this card becomes 1200 x the number of materials used for its Special Summon.",
+    "release_date": 1507219200,
+    "available_set": [
+        "BATTLES OF LEGEND: ARMAGEDDON",
+        "GHOSTS FROM THE PAST: THE 2ND HAUNTING",
+        "LEGENDARY DRAGON DECKS",
+        "BATTLES OF LEGEND: GLORIOUS GALLERY"
+    ],
+    "related_card": [
+        70095154,
+        23893227,
+        59281922,
+        56364287,
+        10443957,
+        1142880,
+        58069384,
+        46724542,
+        29975188,
+        5373478,
+        66664203,
+        56100345,
+        26439287,
+        83629030
+    ],
+    "attribute": 12,
+    "attack": 0,
+    "defense": 0,
+    "monster_type": 7,
+    "monster_card_type": 10,
+    "level_rank_type": 1,
+    "level_rank_rating": 10
+}

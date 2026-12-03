@@ -1,11 +1,13 @@
 {
+    "password": 24672164,
+    "forbidden_limited_status": null,
     "name": "Bloom Prima the Melodious Choir",
     "filename": "Bloom_Prima_the_Melodious_Choir",
     "card_text": "1 \"Melodious Maestra\" monster + 1 or more \"Melodious\" monsters\nThis card gains 300 ATK for each Fusion Material used for its Fusion Summon. This card can make a second attack during each Battle Phase. If this Fusion Summoned card is sent to the Graveyard: You can target 1 \"Melodious\" monster in your Graveyard; add it to your hand.",
     "release_date": "2016-05-06",
     "available_set": [
-        "SHINING VICTORIES",
-        "STAR PACK BATTLE ROYAL"
+        "STAR PACK BATTLE ROYAL",
+        "SHINING VICTORIES"
     ],
     "related_card": [
         "1st Movement Solo",

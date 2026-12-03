@@ -1,11 +1,13 @@
 {
+    "password": 80237445,
+    "forbidden_limited_status": "Forbidden",
     "name": "Artifact Mjollnir",
     "filename": "Artifact_Mjollnir",
     "card_text": "You can Set this card from your hand to your Spell & Trap Zone as a Spell. During your opponent's turn, if this Set card in the Spell & Trap Zone is destroyed and sent to your GY: Special Summon it. If this card is Special Summoned during your opponent's turn: Target 1 \"Artifact\" monster in your GY; Special Summon it in Defense Position, also you cannot Special Summon monsters until the end of the next turn, except \"Artifact\" monsters. You can only use this effect of \"Artifact Mjollnir\" once per turn.",
     "release_date": "2018-02-02",
     "available_set": [
-        "2018 MEGA-TINS MEGA PACK",
-        "EXTREME FORCE"
+        "EXTREME FORCE",
+        "2018 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Artifact Achilleshield",

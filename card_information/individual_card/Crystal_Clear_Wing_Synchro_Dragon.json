@@ -1,13 +1,15 @@
 {
+    "password": 59765225,
+    "forbidden_limited_status": null,
     "name": "Crystal Clear Wing Synchro Dragon",
     "filename": "Crystal_Clear_Wing_Synchro_Dragon",
     "card_text": "1 Tuner Synchro Monster + 1 non-Tuner \"Clear Wing\" monster\nOnce per turn, when your opponent activates a monster effect (except during the Damage Step) (Quick Effect): You can activate this effect; until the end of this turn, this face-up card is unaffected by the activated effects of your opponent's monsters, also this card gains ATK equal to that opponent's monster's original ATK. Once per turn, when a Spell/Trap Card or effect is activated (Quick Effect): You can negate the activation, and if you do, destroy that card. If this Synchro Summoned card you control is sent to your GY by an opponent's card: You can add 1 WIND monster from your Deck to your hand.",
     "release_date": "2021-10-29",
     "available_set": [
         "LEGENDARY ARC-V DECKS",
-        "LEGENDARY DUELISTS: SYNCHRO STORM",
+        "QUARTER CENTURY STAMPEDE",
         "2025 MEGA-PACK TIN",
-        "QUARTER CENTURY STAMPEDE"
+        "LEGENDARY DUELISTS: SYNCHRO STORM"
     ],
     "related_card": [
         "Astrograph Sorcerer",

@@ -1,20 +1,22 @@
 {
+    "password": 65458948,
+    "forbidden_limited_status": null,
     "name": "Toon Mermaid",
     "filename": "Toon_Mermaid",
     "card_text": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand), while you control \"Toon World\". Cannot attack the turn it is Special Summoned. You must pay 500 LP to declare an attack with this monster. If \"Toon World\" on the field is destroyed, destroy this card. Can attack your opponent directly, unless they control a Toon monster, in which case this card must target a Toon monster for its attacks.",
     "release_date": "2002-09-16",
     "available_set": [
+        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM",
+        "SPELL RULER",
         "DARK LEGENDS",
-        "LEGENDARY DUELISTS: SEASON 1",
-        "STARTER DECK PEGASUS",
-        "DARK BEGINNING 1",
-        "SPEED DUEL STARTER DECK: DESTINY MASTERS",
         "RETRO PACK",
+        "LEGENDARY DUELISTS: SEASON 1",
+        "SPEED DUEL STARTER DECK: DESTINY MASTERS",
+        "DARK BEGINNING 1",
+        "STARTER DECK PEGASUS",
         "ULTIMATE TOURNAMENT PACK 2",
         "SPELL RULER (LC01 25th Anniversary Edition)",
-        "SPELL RULER",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
-        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM"
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
     ],
     "related_card": [
         "Animimicat",

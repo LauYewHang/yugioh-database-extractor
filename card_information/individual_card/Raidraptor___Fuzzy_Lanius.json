@@ -1,12 +1,14 @@
 {
+    "password": 5929801,
+    "forbidden_limited_status": null,
     "name": "Raidraptor - Fuzzy Lanius",
     "filename": "Raidraptor___Fuzzy_Lanius",
     "card_text": "If you control a \"Raidraptor\" monster other than \"Raidraptor - Fuzzy Lanius\": You can Special Summon this card from your hand. If this card is sent to the Graveyard: You can add 1 \"Raidraptor - Fuzzy Lanius\" from your Deck to your hand. You can only use each effect of \"Raidraptor - Fuzzy Lanius\" once per turn. You cannot Special Summon monsters the turn you activate either of this card's effects, except \"Raidraptor\" monsters.",
     "release_date": "2015-08-07",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
+        "WING RAIDERS",
         "CLASH OF REBELLIONS",
-        "WING RAIDERS"
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Phantom Knights' Rank-Up-Magic Force",

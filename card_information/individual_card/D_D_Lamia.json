@@ -1,11 +1,13 @@
 {
+    "password": 19580308,
+    "forbidden_limited_status": null,
     "name": "D/D Lamia",
     "filename": "D_D_Lamia",
     "card_text": "If this card is in your hand or GY: You can send 1 \"D/D\" or \"Dark Contract\" card from your hand or face-up field to the GY, except \"D/D Lamia\"; Special Summon this card, but banish it when it leaves the field. You can only use this effect of \"D/D Lamia\" once per turn.",
     "release_date": "2017-01-20",
     "available_set": [
-        "PENDULUM DOMINATION STRUCTURE DECK",
-        "GHOSTS FROM THE PAST: THE 2ND HAUNTING"
+        "GHOSTS FROM THE PAST: THE 2ND HAUNTING",
+        "PENDULUM DOMINATION STRUCTURE DECK"
     ],
     "related_card": [
         "D/D Ark",

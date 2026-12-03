@@ -1,0 +1,39 @@
+{
+    "password": 4611341,
+    "forbidden_limited_status": null,
+    "name": "S-Force Mystify",
+    "filename": "S_Force_Mystify",
+    "card_text": "2+ monsters, including an \"S-Force\" monster\nWhile your opponent controls a monster in this card's column, they cannot target this card with card effects, nor Special Summon by an activated monster effect. (Quick Effect): You can target 1 monster on the field; move it to another Main Monster Zone on its controller's field. You can only use this effect of \"S-Force Mystify\" once per turn.",
+    "release_date": 1783008000,
+    "available_set": [
+        "CHAOS ORIGINS"
+    ],
+    "related_card": [
+        23377425,
+        55049722,
+        65479980,
+        91864689,
+        21368442,
+        35334193,
+        27383719,
+        67216732,
+        20515672,
+        99199231,
+        95974848,
+        58363151,
+        58589739,
+        22180094,
+        53782828,
+        69761020,
+        19951423,
+        82977464,
+        11642993
+    ],
+    "attribute": 11,
+    "attack": 2700,
+    "defense": null,
+    "monster_type": 27,
+    "monster_card_type": 8194,
+    "link_rating": 3,
+    "link_arrow": 84
+}

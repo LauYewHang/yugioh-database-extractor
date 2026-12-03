@@ -1,13 +1,15 @@
 {
+    "password": 90660762,
+    "forbidden_limited_status": null,
     "name": "Meteor Black Dragon",
     "filename": "Meteor_Black_Dragon",
     "card_text": "\"Red-Eyes Black Dragon\" + \"Meteor Dragon\"",
     "release_date": "2012-03-20",
     "available_set": [
+        "LEGENDARY DUELISTS: SEASON 1",
         "PREMIUM COLLECTION TIN",
-        "SPEED DUEL TOURNAMENT PACK 3",
         "SPEED DUEL: ARENA OF LOST SOULS",
-        "LEGENDARY DUELISTS: SEASON 1"
+        "SPEED DUEL TOURNAMENT PACK 3"
     ],
     "related_card": [
         "Meteor Dragon",

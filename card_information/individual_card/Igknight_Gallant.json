@@ -1,12 +1,14 @@
 {
+    "password": 96802306,
+    "forbidden_limited_status": null,
     "name": "Igknight Gallant",
     "filename": "Igknight_Gallant",
     "card_text": "A leader of the most dashing Igknight commando unit. His greatest challenge is keeping the hot tempers of his men under control.",
     "release_date": "2015-08-07",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
         "CLASH OF REBELLIONS",
-        "ASTRAL PACK EIGHT"
+        "ASTRAL PACK EIGHT",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Igknight Burst",

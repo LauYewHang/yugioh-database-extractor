@@ -1,15 +1,17 @@
 {
+    "password": 71209500,
+    "forbidden_limited_status": null,
     "name": "Amazoness Scouts",
     "filename": "Amazoness_Scouts",
     "card_text": "(Quick Effect): You can Tribute this card; this turn, neither player can target \"Amazoness\" monsters you currently control with monster effects, also they cannot be destroyed by card effects.",
     "release_date": "2010-08-17",
     "available_set": [
-        "SPEED DUEL GX: DUELISTS OF SHADOWS",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "DUELIST REVOLUTION"
+        "DUELIST REVOLUTION",
+        "SPEED DUEL GX: DUELISTS OF SHADOWS"
     ],
     "related_card": [
-        "Amazoness Archer (Updated from: Amazon Archer)",
+        "Amazoness Archer",
         "Amazoness Archers",
         "Amazoness Augusta",
         "Amazoness Baby Tiger",

@@ -1,0 +1,28 @@
+{
+    "password": 5431722,
+    "forbidden_limited_status": null,
+    "name": "Dracotail Flame",
+    "filename": "Dracotail_Flame",
+    "card_text": "Target 1 face-up Spell on the field; negate its effects (until the end of this turn), then you can place 1 \"Dracotail\" card from your GY or banishment on the bottom of the Deck, except \"Dracotail Flame\", then draw 1 card. You can only activate 1 \"Dracotail Flame\" per turn.",
+    "release_date": 1753977600,
+    "available_set": [
+        "Justice Hunters"
+    ],
+    "related_card": [
+        33760966,
+        1498449,
+        79755671,
+        69932023,
+        75003700,
+        7375867,
+        44482554,
+        84477320,
+        42125140,
+        80208225,
+        70871153,
+        6153210,
+        32548318
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

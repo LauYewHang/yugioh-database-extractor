@@ -1,0 +1,35 @@
+{
+    "password": 2364438,
+    "forbidden_limited_status": null,
+    "name": "Mayakashi Return",
+    "filename": "Mayakashi_Return",
+    "card_text": "Take 1 \"Mayakashi\" card from your Deck, except \"Mayakashi Return\", and either add it to your hand or send it to the GY. You can only activate 1 \"Mayakashi Return\" per turn.",
+    "release_date": 1542297600,
+    "available_set": [
+        "HIDDEN SUMMONERS",
+        "MAGNIFICENT MAVENS"
+    ],
+    "related_card": [
+        42542842,
+        39475024,
+        62219643,
+        83266006,
+        41729254,
+        41867019,
+        39753577,
+        51225407,
+        30607616,
+        78936551,
+        4103668,
+        77092311,
+        5325155,
+        77714963,
+        3486020,
+        72700231,
+        2645637,
+        66870733,
+        36114945
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

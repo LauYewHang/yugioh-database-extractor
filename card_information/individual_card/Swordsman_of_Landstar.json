@@ -1,13 +1,15 @@
 {
+    "password": 3573512,
+    "forbidden_limited_status": null,
     "name": "Swordsman of Landstar",
     "filename": "Swordsman_of_Landstar",
     "card_text": "An amateur with a sword, this fairy warrior relies on its mysterious powers.",
     "release_date": "2003-03-01",
     "available_set": [
-        "STARTER DECK JOEY",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
         "DARK BEGINNING 1",
-        "LABYRINTH OF NIGHTMARE"
+        "LABYRINTH OF NIGHTMARE",
+        "STARTER DECK JOEY"
     ],
     "related_card": [],
     "attribute": "EARTH",

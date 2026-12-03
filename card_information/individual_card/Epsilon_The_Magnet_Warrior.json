@@ -1,11 +1,13 @@
 {
+    "password": 52566270,
+    "forbidden_limited_status": null,
     "name": "Epsilon The Magnet Warrior",
     "filename": "Epsilon_The_Magnet_Warrior",
     "card_text": "If this card is Normal or Special Summoned: You can send 1 Level 4 or lower \"Magnet Warrior\" monster from your Deck to the GY, except \"Epsilon The Magnet Warrior\"; this card's name becomes the sent monster's name (until the End Phase), then you can Special Summon 1 \"Magnet Warrior\" or \"Magna Warrior\" monster from your GY with a different name than the cards you control. You can only use this effect of \"Epsilon The Magnet Warrior\" once per turn.",
     "release_date": "2022-02-11",
     "available_set": [
-        "BATTLE OF CHAOS",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "BATTLE OF CHAOS"
     ],
     "related_card": [
         "Alpha The Electromagnet Warrior",

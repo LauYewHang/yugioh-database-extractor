@@ -1,14 +1,16 @@
 {
+    "password": 31849106,
+    "forbidden_limited_status": null,
     "name": "Different Dimension Ground",
     "filename": "Different_Dimension_Ground",
     "card_text": "This turn, any monster sent to the GY is banished instead.",
     "release_date": "2010-11-16",
     "available_set": [
-        "BATTLES OF LEGEND -LIGHT'S REVENGE-",
+        "QUARTER CENTURY STAMPEDE",
         "Duel Devastator",
-        "BATTLES OF LEGEND - CHAPTER 1",
+        "BATTLES OF LEGEND -LIGHT'S REVENGE-",
         "STARSTRIKE BLAST",
-        "QUARTER CENTURY STAMPEDE"
+        "BATTLES OF LEGEND - CHAPTER 1"
     ],
     "related_card": [],
     "spell_trap_type": "Trap",

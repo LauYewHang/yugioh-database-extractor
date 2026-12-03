@@ -1,11 +1,13 @@
 {
+    "password": 14464864,
+    "forbidden_limited_status": null,
     "name": "Gleipnir, the Fetters of Fenrir",
     "filename": "Gleipnir__the_Fetters_of_Fenrir",
     "card_text": "Add 1 \"Nordic\" monster from your Deck to your hand.",
     "release_date": "2011-02-08",
     "available_set": [
-        "LEGENDARY HERO DECKS",
         "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "LEGENDARY HERO DECKS",
         "BATTLE PACK TOURNAMENT",
         "STORM OF RAGNAROK"
     ],

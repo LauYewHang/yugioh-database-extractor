@@ -1,0 +1,29 @@
+{
+    "password": 52838896,
+    "forbidden_limited_status": null,
+    "name": "Summoning Swarm",
+    "filename": "Summoning_Swarm",
+    "card_text": "Target Level 4 or lower \"Battlewasp\" monsters in your GY, up to the number of monsters your opponent controls; Special Summon them. You can only activate 1 \"Summoning Swarm\" per turn. You cannot Special Summon monsters from the Extra Deck the turn you activate this card, except Insect monsters.",
+    "release_date": 1562860800,
+    "available_set": [
+        "BATTLES OF LEGEND: HERO'S REVENGE"
+    ],
+    "related_card": [
+        21056275,
+        90161770,
+        27565379,
+        26443791,
+        91283212,
+        35057188,
+        53950487,
+        80949182,
+        65899613,
+        56146300,
+        71456737,
+        28388927,
+        54772065,
+        67441879
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

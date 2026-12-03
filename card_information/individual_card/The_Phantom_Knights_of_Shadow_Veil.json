@@ -1,14 +1,16 @@
 {
+    "password": 77462146,
+    "forbidden_limited_status": null,
     "name": "The Phantom Knights of Shadow Veil",
     "filename": "The_Phantom_Knights_of_Shadow_Veil",
     "card_text": "Target 1 face-up monster you control; it gains 300 ATK/DEF. When an opponent's monster declares a direct attack while this card is in your GY: Special Summon this card in Defense Position as a Normal Monster (Warrior/DARK/Level 4/ATK 0/DEF 300). (This card is NOT treated as a Trap.) If Summoned this way, banish this card when it leaves the field.",
     "release_date": "2014-11-07",
     "available_set": [
         "2015 MEGA-TINS MEGA PACK",
-        "LEGENDARY HERO DECKS",
+        "WING RAIDERS",
         "STAR PACK ARC-V",
-        "THE NEW CHALLENGERS",
-        "WING RAIDERS"
+        "LEGENDARY HERO DECKS",
+        "THE NEW CHALLENGERS"
     ],
     "related_card": [
         "Dark Rebellion Xyz Dragon, Four Heavenly Dragons",

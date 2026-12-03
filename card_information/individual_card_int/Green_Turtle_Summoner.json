@@ -1,0 +1,19 @@
+{
+    "password": 54747648,
+    "forbidden_limited_status": null,
+    "name": "Green Turtle Summoner",
+    "filename": "Green_Turtle_Summoner",
+    "card_text": "FLIP: Target 1 monster your opponent controls; destroy it.",
+    "release_date": 1405008000,
+    "available_set": [
+        "SUPER STARTER SPACE-TIME SHOWDOWN"
+    ],
+    "related_card": [],
+    "attribute": 13,
+    "attack": 400,
+    "defense": 1500,
+    "monster_type": 18,
+    "monster_card_type": 2050,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

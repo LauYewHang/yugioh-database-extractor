@@ -1,0 +1,39 @@
+{
+    "password": 49551909,
+    "forbidden_limited_status": null,
+    "name": "Heroic Retribution Sword",
+    "filename": "Heroic_Retribution_Sword",
+    "card_text": "Target 1 face-up \"Heroic\" monster you control; equip this card to that target. All Battle Damage you take from battles involving the equipped monster is also inflicted to your opponent. After damage calculation: Destroy any opponent's monster that battles the equipped monster.",
+    "release_date": 1346083200,
+    "available_set": [
+        "RETURN OF THE DUELIST"
+    ],
+    "related_card": [
+        21924381,
+        32175429,
+        92609670,
+        65848811,
+        28194325,
+        89774530,
+        34143852,
+        71549257,
+        18548966,
+        61132951,
+        50491121,
+        52370835,
+        1833916,
+        26885836,
+        97453744,
+        60645181,
+        48009503,
+        23848752,
+        74593218,
+        14301396,
+        53466826,
+        45337544,
+        95920682,
+        63504681
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

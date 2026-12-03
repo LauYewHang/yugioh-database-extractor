@@ -1,11 +1,13 @@
 {
+    "password": 43598843,
+    "forbidden_limited_status": null,
     "name": "Gimmick Puppet Terror Baby",
     "filename": "Gimmick_Puppet_Terror_Baby",
     "card_text": "When this card is Normal Summoned: You can target 1 \"Gimmick Puppet\" monster in your GY, except \"Gimmick Puppet Terror Baby\"; Special Summon it in Defense Position. You can banish this card from your GY; your opponent cannot activate cards or effects in response to the activation of your \"Gimmick Puppet\" monster effects this turn.",
     "release_date": "2019-09-27",
     "available_set": [
-        "LEGENDARY DUELISTS: SEASON 3",
-        "LEGENDARY DUELISTS: IMMORTAL DESTINY"
+        "LEGENDARY DUELISTS: IMMORTAL DESTINY",
+        "LEGENDARY DUELISTS: SEASON 3"
     ],
     "related_card": [
         "Condolence Puppet",

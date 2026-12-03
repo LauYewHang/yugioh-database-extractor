@@ -1,12 +1,14 @@
 {
+    "password": 27995943,
+    "forbidden_limited_status": null,
     "name": "Dr. Frankenderp",
     "filename": "Dr__Frankenderp",
     "card_text": "If this card is Normal or Special Summoned: You can pay 500 LP; look at the top card of your Deck, then place it on the bottom of your Deck, OR reveal it and add it to your hand, but skip your next Draw Phase if added to the hand. You can only use this effect of \"Dr. Frankenderp\" once per turn.",
     "release_date": "2015-11-06",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
+        "DIMENSION OF CHAOS",
         "SPEED DUEL: STREETS OF BATTLE CITY",
-        "DIMENSION OF CHAOS"
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [],
     "attribute": "DARK",

@@ -1,12 +1,14 @@
 {
+    "password": 98416533,
+    "forbidden_limited_status": null,
     "name": "Melffy Wally",
     "filename": "Melffy_Wally",
     "card_text": "If your opponent Normal or Special Summons a monster(s) (except during the Damage Step), or if an opponent's monster targets this card for an attack: You can return this card to the hand, then you can Special Summon 2 \"Melffy\" monsters from your Deck with different names from each other, except \"Melffy Wally\". During your End Phase: You can Special Summon this card from your hand. You can only use each effect of \"Melffy Wally\" once per turn.",
     "release_date": "2022-08-05",
     "available_set": [
-        "POWER OF THE ELEMENTS",
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
         "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "POWER OF THE ELEMENTS"
     ],
     "related_card": [
         "Joyous Melffys",

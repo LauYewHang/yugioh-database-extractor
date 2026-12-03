@@ -1,17 +1,19 @@
 {
+    "password": 581014,
+    "forbidden_limited_status": "Limited",
     "name": "Daigusto Emeral",
     "filename": "Daigusto_Emeral",
     "card_text": "2 Level 4 monsters\nOnce per turn: You can detach 1 material from this card, then activate 1 of these effects;\n\u25cfTarget 3 monsters in your GY; shuffle all 3 into the Deck, then draw 1 card.\n\u25cfTarget 1 non-Effect Monster in your GY; Special Summon that target.",
     "release_date": "2012-09-28",
     "available_set": [
-        "DEMO PROGRESSION SET 2026",
-        "DUEL TERMINAL 7A",
-        "PREMIUM GOLD: INFINITE GOLD",
-        "HIDDEN ARSENAL 7 KNIGHT OF STARS",
-        "2-PLAYER STARTER SET",
+        "QUARTER CENTURY STAMPEDE",
         "DUEL OVERLOAD",
         "BATTLE PACK 3 MONSTER LEAGUE",
-        "QUARTER CENTURY STAMPEDE"
+        "2-PLAYER STARTER SET",
+        "HIDDEN ARSENAL 7 KNIGHT OF STARS",
+        "DEMO PROGRESSION SET 2026",
+        "DUEL TERMINAL 7A",
+        "PREMIUM GOLD: INFINITE GOLD"
     ],
     "related_card": [
         "Blessings for Gusto",

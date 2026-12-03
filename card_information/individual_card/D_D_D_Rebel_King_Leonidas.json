@@ -1,12 +1,14 @@
 {
+    "password": 92536468,
+    "forbidden_limited_status": null,
     "name": "D/D/D Rebel King Leonidas",
     "filename": "D_D_D_Rebel_King_Leonidas",
     "card_text": "When you take effect damage (except during the Damage Step): You can Special Summon this card from your hand, and if you do, gain LP equal to the damage you took. You take no effect damage.",
     "release_date": "2015-11-06",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
         "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
-        "DIMENSION OF CHAOS"
+        "DIMENSION OF CHAOS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "D/D Ark",

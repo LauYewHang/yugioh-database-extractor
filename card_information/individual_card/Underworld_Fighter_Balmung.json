@@ -1,12 +1,14 @@
 {
+    "password": 52639377,
+    "forbidden_limited_status": null,
     "name": "Underworld Fighter Balmung",
     "filename": "Underworld_Fighter_Balmung",
     "card_text": "1 Tuner + 1+ non-Tuner monsters\nWhen this card is destroyed by card effect and sent to the GY: You can target 1 Level 4 or lower monster in your GY, except this card; Special Summon that target.",
     "release_date": "2013-08-09",
     "available_set": [
         "DEMO PROGRESSION SET 2026",
-        "ASTRAL PACK SIX",
-        "JUDGMENT OF THE LIGHT"
+        "JUDGMENT OF THE LIGHT",
+        "ASTRAL PACK SIX"
     ],
     "related_card": [],
     "attribute": "DARK",

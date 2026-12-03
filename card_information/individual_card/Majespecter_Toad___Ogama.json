@@ -1,11 +1,13 @@
 {
+    "password": 645794,
+    "forbidden_limited_status": null,
     "name": "Majespecter Toad - Ogama",
     "filename": "Majespecter_Toad___Ogama",
     "card_text": "When this card is Normal or Special Summoned: You can Set 1 \"Majespecter\" Spell/Trap directly from your Deck, but it cannot be activated this turn. You can only use this effect of \"Majespecter Toad - Ogama\" once per turn. While this card is in your Monster Zone, your opponent cannot target it with card effects, also it cannot be destroyed by your opponent's card effects.",
     "release_date": "2016-01-15",
     "available_set": [
-        "BREAKERS OF SHADOW",
-        "MAZE OF MILLENNIA"
+        "MAZE OF MILLENNIA",
+        "BREAKERS OF SHADOW"
     ],
     "related_card": [
         "Majespecter Cat - Nekomata",

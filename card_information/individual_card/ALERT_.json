@@ -1,11 +1,13 @@
 {
+    "password": 26372118,
+    "forbidden_limited_status": null,
     "name": "ALERT!",
     "filename": "ALERT_",
     "card_text": "(This card is always treated as a \"Rescue-ACE\" card.)\nAdd 1 \"Rescue-ACE\" monster from your GY to your hand, or if you control \"Rescue-ACE Hydrant\", you can add 1 \"Rescue-ACE\" monster from your Deck to your hand instead. You can only activate 1 \"ALERT!\" per turn.",
     "release_date": "2023-01-20",
     "available_set": [
-        "AMAZING DEFENDERS",
-        "MAZE OF MILLENNIA"
+        "MAZE OF MILLENNIA",
+        "AMAZING DEFENDERS"
     ],
     "related_card": [
         "CONTAIN!",

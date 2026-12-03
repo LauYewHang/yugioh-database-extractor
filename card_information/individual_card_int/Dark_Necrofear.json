@@ -1,0 +1,31 @@
+{
+    "password": 31829185,
+    "forbidden_limited_status": null,
+    "name": "Dark Necrofear",
+    "filename": "Dark_Necrofear",
+    "card_text": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by banishing 3 Fiend monsters from your GY. During the End Phase, if this card is in your GY because it was destroyed in your Monster Zone by an opponent's card and sent there this turn: Target 1 face-up monster your opponent controls; equip this card to that target. While this card is equipped to a monster by this effect, take control of that monster.",
+    "release_date": 1046448000,
+    "available_set": [
+        "LABYRINTH OF NIGHTMARE",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD",
+        "SPEED DUEL: BATTLE CITY FINALS",
+        "DUELIST LEAGUE SERIES 2",
+        "DARK BEGINNING 2",
+        "CHAMPION PACK GAME FIVE",
+        "SPEED DUEL STARTER DECKS: TWISTED NIGHTMARES",
+        "LEGENDARY DUELISTS: IMMORTAL DESTINY",
+        "DUELIST PACK - RIVALS OF THE PHARAOH -",
+        "LEGENDARY DUELISTS: SEASON 3",
+        "DUELIST PACK - BATTLE CITY -",
+        "DUEL TERMINAL 2",
+        "RETRO PACK 2"
+    ],
+    "related_card": [],
+    "attribute": 12,
+    "attack": 2200,
+    "defense": 2800,
+    "monster_type": 3,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

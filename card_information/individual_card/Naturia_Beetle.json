@@ -1,12 +1,14 @@
 {
+    "password": 27762803,
+    "forbidden_limited_status": null,
     "name": "Naturia Beetle",
     "filename": "Naturia_Beetle",
     "card_text": "Each time a Spell Card is activated, switch the original ATK and DEF of this card.",
     "release_date": "2010-05-25",
     "available_set": [
-        "HIDDEN ARSENAL 2",
+        "DUEL TERMINAL 2",
         "HIDDEN ARSENAL CHAPTER 1",
-        "DUEL TERMINAL 2"
+        "HIDDEN ARSENAL 2"
     ],
     "related_card": [
         "Barkion's Bark",

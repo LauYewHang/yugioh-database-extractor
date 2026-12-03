@@ -1,21 +1,23 @@
 {
+    "password": 1546123,
+    "forbidden_limited_status": null,
     "name": "Cyber End Dragon",
     "filename": "Cyber_End_Dragon",
     "card_text": "\"Cyber Dragon\" + \"Cyber Dragon\" + \"Cyber Dragon\"\nA Fusion Summon of this card can only be done with the above Fusion Materials. If this card attacks a Defense Position monster, inflict piercing battle damage.",
     "release_date": "2005-08-06",
     "available_set": [
-        "SPEED DUEL GX: DUEL ACADEMY BOX",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "Mattel Action Figure Series 2",
-        "QUARTER CENTURY BONANZA",
-        "STRUCTURE DECK: CYBER STRIKE",
         "RA YELLOW MEGA PACK",
-        "DUELIST PACK - ZANE TRUESDALE -",
-        "CYBERNETIC REVOLUTION",
-        "LEGENDARY DUELISTS: WHITE DRAGON ABYSS",
-        "DUELIST LEAGUE 17",
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
         "DARK REVELATION Volume 4",
-        "LEGENDARY DRAGON DECKS"
+        "Mattel Action Figure Series 2",
+        "LEGENDARY DUELISTS: WHITE DRAGON ABYSS",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "CYBERNETIC REVOLUTION",
+        "QUARTER CENTURY BONANZA",
+        "DUELIST LEAGUE 17",
+        "STRUCTURE DECK: CYBER STRIKE",
+        "LEGENDARY DRAGON DECKS",
+        "DUELIST PACK - ZANE TRUESDALE -"
     ],
     "related_card": [
         "Armored Cybern",

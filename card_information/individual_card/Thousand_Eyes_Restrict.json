@@ -1,19 +1,21 @@
 {
+    "password": 63519819,
+    "forbidden_limited_status": null,
     "name": "Thousand-Eyes Restrict",
     "filename": "Thousand_Eyes_Restrict",
     "card_text": "\"Relinquished\" + \"Thousand-Eyes Idol\"\nOther monsters on the field cannot change their battle positions or attack. Once per turn: You can target 1 monster your opponent controls; equip that target to this card (max. 1). This card's ATK/DEF become equal to that equipped monster's. If this card would be destroyed by battle, destroy that equipped monster instead.",
     "release_date": "2002-10-20",
     "available_set": [
+        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM",
+        "DUELIST LEAGUE SERIES 1",
         "LEGENDARY DUELISTS: SEASON 1",
-        "SPEED DUEL TOURNAMENT PACK 7",
+        "DUELIST PACK - RIVALS OF THE PHARAOH -",
         "PHARAOH'S SERVANT (LC01 25th Anniversary Edition)",
         "PHARAOH'S SERVANT",
         "DARK BEGINNING 1",
-        "DUELIST PACK - RIVALS OF THE PHARAOH -",
+        "RETRO PACK 2",
         "LEGENDARY DUELISTS: ANCIENT MILLENNIUM",
-        "DUELIST LEAGUE SERIES 1",
-        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM",
-        "RETRO PACK 2"
+        "SPEED DUEL TOURNAMENT PACK 7"
     ],
     "related_card": [
         "Golden-Eyes Idol",

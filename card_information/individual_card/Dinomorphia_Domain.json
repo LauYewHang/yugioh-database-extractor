@@ -1,11 +1,13 @@
 {
+    "password": 26631975,
+    "forbidden_limited_status": null,
     "name": "Dinomorphia Domain",
     "filename": "Dinomorphia_Domain",
     "card_text": "During the Main Phase: Pay half your LP; Fusion Summon 1 \"Dinomorphia\" Fusion Monster from your Extra Deck, using monsters from your hand, Deck, or field as material. When your opponent activates a card or effect, while your LP are 2000 or less: You can banish this card from your GY; you take no effect damage from your opponent's card effects this turn. You can only activate 1 \"Dinomorphia Domain\" per turn.",
     "release_date": "2022-02-11",
     "available_set": [
-        "BATTLE OF CHAOS",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "BATTLE OF CHAOS"
     ],
     "related_card": [
         "Dinomorphia Alert",

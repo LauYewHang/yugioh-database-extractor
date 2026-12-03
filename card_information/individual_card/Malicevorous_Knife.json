@@ -1,11 +1,13 @@
 {
+    "password": 98780137,
+    "forbidden_limited_status": null,
     "name": "Malicevorous Knife",
     "filename": "Malicevorous_Knife",
     "card_text": "When this card is Normal Summoned: You can target 1 \"Malicevorous\" monster in your Graveyard except \"Malicevorous Knife\"; Special Summon that target.",
     "release_date": "2013-11-08",
     "available_set": [
-        "2014 MEGA-TINS MEGA PACK",
-        "SHADOW SPECTERS"
+        "SHADOW SPECTERS",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Malicevorous Fork",

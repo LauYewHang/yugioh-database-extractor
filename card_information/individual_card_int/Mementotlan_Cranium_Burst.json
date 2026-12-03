@@ -1,0 +1,32 @@
+{
+    "password": 79600447,
+    "forbidden_limited_status": null,
+    "name": "Mementotlan Cranium Burst",
+    "filename": "Mementotlan_Cranium_Burst",
+    "card_text": "While you control a \"Memento\" monster, your opponent's monsters that can attack must attack the \"Memento\" monster you control with the highest ATK (their choice, if tied). When your opponent activates a monster effect on the field (except during the Damage Step): You can target 1 \"Mementoal Tecuhtlica - Combined Creation\" you control; it loses exactly 1000 ATK/DEF, and if it does, negate that activated effect. You can only activate this effect of \"Mementotlan Cranium Burst\" once per Chain.",
+    "release_date": 1700150400,
+    "available_set": [
+        "VALIANT SMASHERS"
+    ],
+    "related_card": [
+        23288411,
+        43338320,
+        14529511,
+        54207171,
+        54550967,
+        16227633,
+        80722024,
+        18165869,
+        43215738,
+        66518509,
+        52918032,
+        17943271,
+        81945676,
+        50042011,
+        81677154,
+        19181420,
+        55272555
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

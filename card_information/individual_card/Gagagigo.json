@@ -1,14 +1,16 @@
 {
+    "password": 49003308,
+    "forbidden_limited_status": null,
     "name": "Gagagigo",
     "filename": "Gagagigo",
     "card_text": "This young evildoer used to have an evil heart, but by meeting a special person, he discovered justice.",
     "release_date": "2003-12-01",
     "available_set": [
+        "DARK CRISIS",
         "DARK REVELATION Volume 1",
-        "DARK CRISIS (LC01 25th Anniversary Edition)",
-        "DARK CRISIS (Reprint)",
         "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "DARK CRISIS"
+        "DARK CRISIS (LC01 25th Anniversary Edition)",
+        "DARK CRISIS (Reprint)"
     ],
     "related_card": [],
     "attribute": "WATER",

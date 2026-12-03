@@ -1,11 +1,13 @@
 {
+    "password": 811734,
+    "forbidden_limited_status": null,
     "name": "D/D/D Contract Change",
     "filename": "D_D_D_Contract_Change",
     "card_text": "When an opponent's monster declares an attack: Activate 1 of these effects;\n\u25cfBanish 1 \"D/D/D\" monster from your Graveyard, and if you do, the attacking monster loses ATK equal to the banished monster's ATK.\n\u25cfAdd 1 Level 4 or lower \"D/D\" Pendulum Monster from your Deck to your hand.",
     "release_date": "2015-11-06",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "DIMENSION OF CHAOS"
+        "DIMENSION OF CHAOS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "D/D Ark",

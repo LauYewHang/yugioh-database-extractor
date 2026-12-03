@@ -1,12 +1,14 @@
 {
+    "password": 91110378,
+    "forbidden_limited_status": null,
     "name": "Star Seraph Sovereignty",
     "filename": "Star_Seraph_Sovereignty",
     "card_text": "Cannot be used as material for an Xyz Summon, except for an Xyz Summon that uses 3 or more monsters as material. If you Normal or Special Summon a \"Star Seraph\" monster(s) (except during the Damage Step): You can Special Summon this card from your hand, and if you do, draw 1 card, then you can Special Summon it if it is a \"Star Seraph\" monster.",
     "release_date": "2015-04-17",
     "available_set": [
-        "DUEL POWER",
+        "CROSSOVER BREAKERS",
         "WORLD SUPERSTARS",
-        "CROSSOVER BREAKERS"
+        "DUEL POWER"
     ],
     "related_card": [
         "Number 102: Star Seraph Sentry",

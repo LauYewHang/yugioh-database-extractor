@@ -1,11 +1,13 @@
 {
+    "password": 17881964,
+    "forbidden_limited_status": null,
     "name": "Darkfire Dragon",
     "filename": "Darkfire_Dragon",
     "card_text": "\"Firegrass\" + \"Petit Dragon\"",
     "release_date": "2002-03-08",
     "available_set": [
-        "TOURNAMENT PACK 3RD SEASON",
         "LEGEND OF BLUE EYES WHITE DRAGON (LC01 25th Anniversary Edition)",
+        "TOURNAMENT PACK 3RD SEASON",
         "LEGEND OF BLUE EYES WHITE DRAGON"
     ],
     "related_card": [

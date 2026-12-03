@@ -1,13 +1,15 @@
 {
+    "password": 88820235,
+    "forbidden_limited_status": null,
     "name": "Elemental HERO Shining Phoenix Enforcer",
     "filename": "Elemental_HERO_Shining_Phoenix_Enforcer",
     "card_text": "\"Elemental HERO Phoenix Enforcer\" + \"Elemental HERO Sparkman\"\nMust be Fusion Summoned and cannot be Special Summoned by other ways. This card gains 300 ATK for each \"Elemental HERO\" card in your Graveyard. This card cannot be destroyed by battle.",
     "release_date": "2006-05-17",
     "available_set": [
-        "DARK REVELATION Volume 4",
-        "ENEMY OF JUSTICE",
         "DUELIST PACK - ASTER PHOENIX -",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK"
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "ENEMY OF JUSTICE",
+        "DARK REVELATION Volume 4"
     ],
     "related_card": [
         "A Hero Lives",

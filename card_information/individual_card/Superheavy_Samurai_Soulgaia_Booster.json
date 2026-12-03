@@ -1,11 +1,13 @@
 {
+    "password": 56727340,
+    "forbidden_limited_status": null,
     "name": "Superheavy Samurai Soulgaia Booster",
     "filename": "Superheavy_Samurai_Soulgaia_Booster",
     "card_text": "You can target 1 \"Superheavy Samurai\" monster you control; equip this card from your hand or field to that monster you control. The equipped monster is treated as a Tuner. If you have no Spells/Traps in your GY and this card was equipped to a monster by this card's effect: You can Special Summon this equipped card. You can only use this effect of \"Superheavy Samurai Soulgaia Booster\" once per turn.",
     "release_date": "2023-05-05",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "CYBERSTORM ACCESS"
+        "CYBERSTORM ACCESS",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [
         "Superheavy Samurai Battleball",

@@ -1,13 +1,15 @@
 {
+    "password": 6077601,
+    "forbidden_limited_status": null,
     "name": "Frightfur Fusion",
     "filename": "Frightfur_Fusion",
     "card_text": "Fusion Summon 1 \"Frightfur\" Fusion Monster from your Extra Deck, by banishing Fusion Materials listed on it from your field or Graveyard. You can only activate 1 \"Frightfur Fusion\" per turn.",
     "release_date": "2015-05-15",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
         "STAR PACK BATTLE ROYAL",
+        "CROSSED SOULS",
         "FUSION ENFORCERS",
-        "CROSSED SOULS"
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Alba-Lenatus the Abyss Dragon",

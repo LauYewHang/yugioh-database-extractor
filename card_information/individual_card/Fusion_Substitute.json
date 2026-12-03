@@ -1,14 +1,16 @@
 {
+    "password": 74335036,
+    "forbidden_limited_status": null,
     "name": "Fusion Substitute",
     "filename": "Fusion_Substitute",
     "card_text": "(This card is always treated as \"Polymerization\".)\nFusion Summon 1 Fusion Monster from your Extra Deck, using monsters you control as Fusion Material. You can banish this card from your GY, then target 1 Fusion Monster in your GY; return it to the Extra Deck, then draw 1 card.",
     "release_date": "2014-11-07",
     "available_set": [
+        "STRUCTURE DECK: ALBAZ STRIKE",
         "OTS TOURNAMENT PACK 9",
-        "FUSION ENFORCERS",
-        "LEGENDARY DECKS II",
         "THE NEW CHALLENGERS",
-        "STRUCTURE DECK: ALBAZ STRIKE"
+        "FUSION ENFORCERS",
+        "LEGENDARY DECKS II"
     ],
     "related_card": [
         "Alba-Lenatus the Abyss Dragon",

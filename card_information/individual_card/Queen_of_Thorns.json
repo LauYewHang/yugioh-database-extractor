@@ -1,12 +1,14 @@
 {
+    "password": 45500495,
+    "forbidden_limited_status": null,
     "name": "Queen of Thorns",
     "filename": "Queen_of_Thorns",
     "card_text": "1 Tuner + 1+ non-Tuner Plant monsters\nEach player must pay 1000 LP for each monster Normal or Special Summoned from their hand, except Plant monsters.",
     "release_date": "2008-11-18",
     "available_set": [
+        "CROSSROADS OF CHAOS",
         "BATTLES OF LEGEND: GLORIOUS GALLERY",
-        "ASTRAL PACK FIVE",
-        "CROSSROADS OF CHAOS"
+        "ASTRAL PACK FIVE"
     ],
     "related_card": [],
     "attribute": "LIGHT",

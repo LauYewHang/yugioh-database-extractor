@@ -1,15 +1,17 @@
 {
+    "password": 46565218,
+    "forbidden_limited_status": null,
     "name": "Santa Claws",
     "filename": "Santa_Claws",
     "card_text": "You can Special Summon this card (from your hand) to your opponent's field in Defense Position, by Tributing 1 monster they control. If Summoned this way, once, during the End Phase of this turn: You can draw 1 card.",
     "release_date": "2015-03-20",
     "available_set": [
-        "SPEED DUEL TOURNAMENT PACK 7",
-        "MAZE OF MUERTOS",
         "PREMIUM GOLD: RETURN OF THE BLING",
+        "SPEED DUEL STARTER DECKS: TWISTED NIGHTMARES",
+        "MAZE OF MUERTOS",
         "SPEED DUEL TOURNAMENT PACK 3",
         "YU-GI-OH! ADVENT CALENDAR 2018",
-        "SPEED DUEL STARTER DECKS: TWISTED NIGHTMARES"
+        "SPEED DUEL TOURNAMENT PACK 7"
     ],
     "related_card": [],
     "attribute": "LIGHT",

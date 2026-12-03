@@ -1,0 +1,19 @@
+{
+    "password": 42233477,
+    "forbidden_limited_status": null,
+    "name": "Battleguard Rage",
+    "filename": "Battleguard_Rage",
+    "card_text": "Activate this card by targeting 1 Warrior monster you control; it gains 1000 ATK. Monsters destroyed by battle with it are returned to the hand instead of going to the GY. When that monster leaves the field, destroy this card.",
+    "release_date": 1408032000,
+    "available_set": [
+        "DUELIST ALLIANCE",
+        "Speed Duel: Battle City Box",
+        "2015 MEGA-TINS MEGA PACK"
+    ],
+    "related_card": [
+        5577149,
+        74213995
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

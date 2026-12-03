@@ -1,12 +1,14 @@
 {
+    "password": 88123329,
+    "forbidden_limited_status": null,
     "name": "Spiritual Beast Rampengu",
     "filename": "Spiritual_Beast_Rampengu",
     "card_text": "Once per turn, during your Main Phase: You can banish 1 \"Ritual Beast\" monster from your Extra Deck and send 1 \"Ritual Beast\" monster with the same Type as that monster from your Deck to the GY. You can only Special Summon \"Spiritual Beast Rampengu(s)\" once per turn.",
     "release_date": "2015-01-16",
     "available_set": [
-        "ASTRAL PACK EIGHT",
+        "SECRETS OF ETERNITY",
         "BATTLES OF LEGEND: TERMINAL REVENGE",
-        "SECRETS OF ETERNITY"
+        "ASTRAL PACK EIGHT"
     ],
     "related_card": [
         "Ritual Beast Ambush",

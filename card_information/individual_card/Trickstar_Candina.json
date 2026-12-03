@@ -1,11 +1,13 @@
 {
+    "password": 61283655,
+    "forbidden_limited_status": null,
     "name": "Trickstar Candina",
     "filename": "Trickstar_Candina",
     "card_text": "When this card is Normal Summoned: You can add 1 \"Trickstar\" card from your Deck to your hand. Each time your opponent activates a Spell/Trap Card, inflict 200 damage to them immediately after it resolves.",
     "release_date": "2017-08-04",
     "available_set": [
-        "2018 MEGA-TINS MEGA PACK",
         "CODE OF THE DUELIST",
+        "2018 MEGA-TINS MEGA PACK",
         "STAR PACK: VRAINS"
     ],
     "related_card": [

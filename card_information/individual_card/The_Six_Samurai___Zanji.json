@@ -1,15 +1,17 @@
 {
+    "password": 95519486,
+    "forbidden_limited_status": null,
     "name": "The Six Samurai - Zanji",
     "filename": "The_Six_Samurai___Zanji",
     "card_text": "At the end of the Damage Step, if this card attacked: Destroy the monster this card attacked. You must control a face-up \"Six Samurai\" monster with a different name to activate and to resolve this effect. If this card would be destroyed, you can destroy another face-up \"Six Samurai\" monster you control instead.",
     "release_date": "2007-02-28",
     "available_set": [
-        "GOLD SERIES 2009",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "RA YELLOW MEGA PACK",
         "STRIKE OF NEOS",
+        "RA YELLOW MEGA PACK",
         "HOBBY LEAGUE 5",
-        "SAMURAI WARLORDS STRUCTURE DECK"
+        "SAMURAI WARLORDS STRUCTURE DECK",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "GOLD SERIES 2009"
     ],
     "related_card": [
         "Anarchist Monk of the Six Samurai",

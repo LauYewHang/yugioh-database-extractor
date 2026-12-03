@@ -1,12 +1,14 @@
 {
+    "password": 26304459,
+    "forbidden_limited_status": null,
     "name": "Ancient Flamvell Deity",
     "filename": "Ancient_Flamvell_Deity",
     "card_text": "1 FIRE Tuner + 1+ non-Tuner Pyro monsters\nIf this card is Synchro Summoned: Banish cards from your opponent's GY, up to the number of cards in their hand, and if you do, this card gains 200 ATK for each card banished by this effect.",
     "release_date": "2011-01-28",
     "available_set": [
-        "DUEL TERMINAL 4",
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
         "HIDDEN ARSENAL CHAPTER 1",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Flamvell Archer",

@@ -1,0 +1,35 @@
+{
+    "password": 22398665,
+    "forbidden_limited_status": null,
+    "name": "Meteonis Drytron",
+    "filename": "Meteonis_Drytron",
+    "card_text": "This card can be used to Ritual Summon any Ritual Monster from your hand or GY. You must also Tribute Machine monsters from your hand or field whose total ATK equal or exceed the ATK of the Ritual Monster you Ritual Summon. If this card is in your GY: You can target 1 \"Drytron\" monster you control; it loses exactly 1000 ATK until the end of your opponent's turn, and if it does, add this card to your hand. You can only use this effect of \"Meteonis Drytron\" once per turn.",
+    "release_date": 1606924800,
+    "available_set": [
+        "QUARTER CENTURY STAMPEDE",
+        "GENESIS IMPACT"
+    ],
+    "related_card": [
+        97148796,
+        57970721,
+        33543890,
+        22420202,
+        21576077,
+        58793369,
+        60037599,
+        56863746,
+        69815951,
+        95209656,
+        84965420,
+        1174075,
+        94187078,
+        22435424,
+        96026108,
+        24166324,
+        14959144,
+        33250142,
+        89771220
+    ],
+    "spell_trap_type": 1,
+    "icon": 26
+}

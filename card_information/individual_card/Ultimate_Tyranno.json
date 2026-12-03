@@ -1,16 +1,18 @@
 {
+    "password": 15894048,
+    "forbidden_limited_status": null,
     "name": "Ultimate Tyranno",
     "filename": "Ultimate_Tyranno",
     "card_text": "This card can attack all monsters your opponent controls, once each. During your Battle Phase, if you control an \"Ultimate Tyranno\" that can attack, monsters other than \"Ultimate Tyranno\" cannot attack.",
     "release_date": "2006-08-16",
     "available_set": [
-        "BATTLE PACK 2 WAR OF THE GIANTS",
+        "SPEED DUEL GX: MIDTERM DESTRUCTION",
+        "DUELIST LEAGUE 13",
         "DINOSMASHER\u2019S FURY STRUCTURE DECK",
         "STRUCTURE DECK DINOSAUR'S RAGE",
-        "SPEED DUEL GX: MIDTERM DESTRUCTION",
         "DUEL TERMINAL 2",
         "POWER OF THE DUELIST",
-        "DUELIST LEAGUE 13"
+        "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [],
     "attribute": "EARTH",

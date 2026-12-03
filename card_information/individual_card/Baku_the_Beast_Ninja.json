@@ -1,11 +1,13 @@
 {
+    "password": 94670654,
+    "forbidden_limited_status": null,
     "name": "Baku the Beast Ninja",
     "filename": "Baku_the_Beast_Ninja",
     "card_text": "If this card is added to your hand, except by drawing it: You can Special Summon it. If this card is Special Summoned or flipped face-up: You can target 1 \"Ninja\" or \"Ninjitsu Art\" card from your GY or face-up Spell & Trap Zone, except \"Baku the Beast Ninja\"; return it to the hand. You can only use each effect of \"Baku the Beast Ninja\" once per turn.",
     "release_date": "2022-10-21",
     "available_set": [
-        "DARKWING BLAST",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "DARKWING BLAST"
     ],
     "related_card": [
         "Air Armor Ninja",

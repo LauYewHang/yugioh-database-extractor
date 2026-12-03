@@ -1,11 +1,13 @@
 {
+    "password": 4367330,
+    "forbidden_limited_status": null,
     "name": "Zoodiac Bunnyblast",
     "filename": "Zoodiac_Bunnyblast",
     "card_text": "If this card is destroyed by battle or card effect: You can target 1 \"Zoodiac\" card in your Graveyard, except \"Zoodiac Bunnyblast\"; add it to your hand. An Xyz Monster whose original Type is Beast-Warrior and has this card as Xyz Material gains this effect.\n\u25cfDuring either player's turn, when your opponent activates a Spell Card or effect that targets this card: You can detach 1 Xyz Material from this card; negate the activation.",
     "release_date": "2017-02-10",
     "available_set": [
-        "RAGING TEMPEST",
-        "2017 MEGA-TINS MEGA PACK"
+        "2017 MEGA-TINS MEGA PACK",
+        "RAGING TEMPEST"
     ],
     "related_card": [
         "Zodiac Sign",

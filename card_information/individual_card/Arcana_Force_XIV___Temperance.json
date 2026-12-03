@@ -1,12 +1,14 @@
 {
+    "password": 60953118,
+    "forbidden_limited_status": null,
     "name": "Arcana Force XIV - Temperance",
     "filename": "Arcana_Force_XIV___Temperance",
     "card_text": "During damage calculation (Quick Effect): You can discard this card; you take no battle damage from that battle. If this card is Summoned: Toss a coin.\n\u25cfHeads: Halve all battle damage you take.\n\u25cfTails: Halve all battle damage your opponent takes.",
     "release_date": "2008-05-13",
     "available_set": [
         "SPEED DUEL GX: MIDTERM DESTRUCTION",
-        "BATTLE PACK EPIC DAWN",
-        "LIGHT OF DESTRUCTION"
+        "LIGHT OF DESTRUCTION",
+        "BATTLE PACK EPIC DAWN"
     ],
     "related_card": [
         "Arcana Call",

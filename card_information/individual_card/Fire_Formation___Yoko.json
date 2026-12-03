@@ -1,12 +1,14 @@
 {
+    "password": 36499284,
+    "forbidden_limited_status": null,
     "name": "Fire Formation - Yoko",
     "filename": "Fire_Formation___Yoko",
     "card_text": "When this card is activated: You can target 1 face-up card your opponent controls; discard 1 Beast-Warrior monster, and if you do, destroy that card. All Beast-Warrior monsters you control gain 100 ATK.",
     "release_date": "2013-08-09",
     "available_set": [
-        "2014 MEGA-TINS MEGA PACK",
         "JUDGMENT OF THE LIGHT",
-        "FISTS OF THE GADGETS"
+        "FISTS OF THE GADGETS",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Brotherhood of the Fire Fist - Bear",

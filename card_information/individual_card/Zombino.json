@@ -1,11 +1,13 @@
 {
+    "password": 14575467,
+    "forbidden_limited_status": null,
     "name": "Zombino",
     "filename": "Zombino",
     "card_text": "The two are so close \nThey die and return to life\nInseparable",
     "release_date": "2018-02-02",
     "available_set": [
-        "2018 MEGA-TINS MEGA PACK",
-        "EXTREME FORCE"
+        "EXTREME FORCE",
+        "2018 MEGA-TINS MEGA PACK"
     ],
     "related_card": [],
     "attribute": "EARTH",

@@ -1,15 +1,17 @@
 {
+    "password": 23771716,
+    "forbidden_limited_status": null,
     "name": "7 Colored Fish",
     "filename": "7_Colored_Fish",
     "card_text": "A rare rainbow fish that has never been caught by mortal man.",
     "release_date": "2002-06-26",
     "available_set": [
-        "STARTER DECK JOEY",
-        "METAL RAIDERS",
         "SPEED DUEL: STREETS OF BATTLE CITY",
+        "METAL RAIDERS",
+        "GOLD SERIES",
         "STRUCTURE DECK FURY FROM THE DEEP",
-        "METAL RAIDERS (LC01 25th Anniversary Edition)",
-        "GOLD SERIES"
+        "STARTER DECK JOEY",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
     ],
     "related_card": [],
     "attribute": "WATER",

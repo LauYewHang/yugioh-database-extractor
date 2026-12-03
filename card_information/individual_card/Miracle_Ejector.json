@@ -1,11 +1,13 @@
 {
+    "password": 30875635,
+    "forbidden_limited_status": null,
     "name": "Miracle Ejector",
     "filename": "Miracle_Ejector",
     "card_text": "(This card is always treated as an \"Elemental HERO\" card.)\nIf this card is in your hand: You can send 1 \"Neo-Spacian\" monster from your Deck to the GY; Special Summon this card. If this card is Normal or Special Summoned: You can add 1 Spell/Trap that mentions an \"Elemental HERO\" monster's card name from your Deck to your hand. If this card is sent to the GY: You can target 1 card in your opponent's GY; banish it. You can only use each effect of \"Miracle Ejector\" once per turn.",
     "release_date": "2026-05-08",
     "available_set": [
-        "ULTIMATE TOURNAMENT PACK 2",
-        "BLAZING DOMINION"
+        "BLAZING DOMINION",
+        "ULTIMATE TOURNAMENT PACK 2"
     ],
     "related_card": [
         "A Hero Lives",

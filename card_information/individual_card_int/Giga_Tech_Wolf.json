@@ -1,0 +1,22 @@
+{
+    "password": 8471389,
+    "forbidden_limited_status": null,
+    "name": "Giga-Tech Wolf",
+    "filename": "Giga_Tech_Wolf",
+    "card_text": "An iron wolf with razor-sharp fangs that can penetrate any armor.",
+    "release_date": 1025020800,
+    "available_set": [
+        "METAL RAIDERS",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
+    ],
+    "related_card": [
+        99551425
+    ],
+    "attribute": 14,
+    "attack": 1200,
+    "defense": 1400,
+    "monster_type": 7,
+    "monster_card_type": 1,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

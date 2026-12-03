@@ -1,0 +1,17 @@
+{
+    "password": 47870325,
+    "forbidden_limited_status": null,
+    "name": "Smile Action",
+    "filename": "Smile_Action",
+    "card_text": "When this card is activated: Each player can banish up to 5 Spells from their own GY, face-down. If a monster declares an attack: The attacked player activates this effect;\n\u25cfYou (the attacked player) can randomly add 1 of your cards banished by this card's effect to your hand, then you can discard it and negate that attack, but if you do not discard that added card, any battle damage you take this turn is doubled (even if this card leaves the field).",
+    "release_date": 1579190400,
+    "available_set": [
+        "LEGENDARY DUELISTS: MAGICAL HERO",
+        "LEGENDARY DUELISTS: SEASON 3"
+    ],
+    "related_card": [
+        7799906
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

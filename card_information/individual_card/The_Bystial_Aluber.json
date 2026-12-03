@@ -1,11 +1,13 @@
 {
+    "password": 45005708,
+    "forbidden_limited_status": null,
     "name": "The Bystial Aluber",
     "filename": "The_Bystial_Aluber",
     "card_text": "This card's name becomes \"Fallen of Albaz\" while on the field or in the GY. If this card is Normal or Special Summoned: You can discard 1 card, then target 1 Dragon monster your opponent controls or in their GY, and activate the appropriate effect;\n\u25cfSend this card to the GY, and if you do, take control of that monster on the field until the End Phase.\n\u25cfSend this card to the GY, and if you do, Special Summon that monster from the GY to your field.\nYou can only use this effect of \"The Bystial Aluber\" once per turn.",
     "release_date": "2023-05-05",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "CYBERSTORM ACCESS"
+        "CYBERSTORM ACCESS",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [
         "Alba System Dogmatikalamity",

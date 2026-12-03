@@ -1,12 +1,14 @@
 {
+    "password": 7602840,
+    "forbidden_limited_status": null,
     "name": "UFOroid",
     "filename": "UFOroid",
     "card_text": "When this card is destroyed by battle and sent to the Graveyard, you can Special Summon 1 Machine-Type monster with 1500 or less ATK from your Deck in face-up Attack Position.",
     "release_date": "2005-08-06",
     "available_set": [
         "SPEED DUEL GX: MIDTERM PARADOX",
-        "DARK REVELATION Volume 4",
-        "CYBERNETIC REVOLUTION"
+        "CYBERNETIC REVOLUTION",
+        "DARK REVELATION Volume 4"
     ],
     "related_card": [
         "Ambulanceroid",

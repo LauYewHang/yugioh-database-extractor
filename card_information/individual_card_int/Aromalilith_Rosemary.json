@@ -1,0 +1,40 @@
+{
+    "password": 30989084,
+    "forbidden_limited_status": null,
+    "name": "Aromalilith Rosemary",
+    "filename": "Aromalilith_Rosemary",
+    "card_text": "2+ Plant monsters\nIf this card is Special Summoned: You can add 1 \"Aroma\" card from your Deck to your hand. If you gain LP, even during the Damage Step: You can Special Summon up to 3 \"Aroma\" monsters from your hand to your zones this card points to. You can Tribute 1 monster this card points to, then target 1 card on the field; banish it, and if you do, gain 1000 LP. You can only use each effect of \"Aromalilith Rosemary\" once per turn.",
+    "release_date": 1707408000,
+    "available_set": [
+        "PHANTOM NIGHTMARE"
+    ],
+    "related_card": [
+        25861589,
+        5050644,
+        29189613,
+        12804701,
+        21452275,
+        85967160,
+        22174866,
+        96789758,
+        14169843,
+        40663548,
+        58569561,
+        73167098,
+        24689197,
+        16759958,
+        21200905,
+        38148100,
+        79656239,
+        15177750,
+        28265983,
+        92266279
+    ],
+    "attribute": 12,
+    "attack": 2200,
+    "defense": null,
+    "monster_type": 13,
+    "monster_card_type": 8194,
+    "link_rating": 3,
+    "link_arrow": 14
+}

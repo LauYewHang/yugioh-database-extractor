@@ -1,13 +1,15 @@
 {
+    "password": 54757758,
+    "forbidden_limited_status": null,
     "name": "Mudragon of the Swamp",
     "filename": "Mudragon_of_the_Swamp",
     "card_text": "2 monsters with the same Attribute but different Types\nYour opponent cannot target this card, or monsters on the field with the same Attribute as this card, with card effects. Once per turn (Quick Effect): You can declare 1 Attribute; this card becomes that Attribute until the end of this turn.",
     "release_date": "2018-08-31",
     "available_set": [
         "TOON CHAOS",
-        "25TH ANNIVERSARY RARITY COLLECTION",
+        "OTS TOURNAMENT PACK 21",
         "2018 MEGA-TINS",
-        "OTS TOURNAMENT PACK 21"
+        "25TH ANNIVERSARY RARITY COLLECTION"
     ],
     "related_card": [],
     "attribute": "WATER",

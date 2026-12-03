@@ -1,14 +1,16 @@
 {
+    "password": 31833038,
+    "forbidden_limited_status": null,
     "name": "Borreload Dragon",
     "filename": "Borreload_Dragon",
     "card_text": "3+ Effect Monsters\nNeither player can target this card with monster effects. Once per turn (Quick Effect): You can target 1 face-up monster on the field; it loses 500 ATK/DEF. Your opponent cannot activate cards or effects in response to this effect's activation. At the start of the Damage Step, if this card attacks an opponent's monster: You can place that opponent's monster in a zone this card points to and take control of it, but send it to the GY during the End Phase of the next turn.",
     "release_date": "2017-10-20",
     "available_set": [
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
         "CIRCUIT BREAK",
         "2018 MEGA-TINS MEGA PACK",
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "STRUCTURE DECK: ROKKET REVOLT",
-        "DUEL POWER"
+        "DUEL POWER",
+        "STRUCTURE DECK: ROKKET REVOLT"
     ],
     "related_card": [
         "Bayonet Punisher",

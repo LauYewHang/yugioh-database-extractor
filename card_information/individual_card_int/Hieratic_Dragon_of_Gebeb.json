@@ -1,0 +1,39 @@
+{
+    "password": 78033100,
+    "forbidden_limited_status": null,
+    "name": "Hieratic Dragon of Gebeb",
+    "filename": "Hieratic_Dragon_of_Gebeb",
+    "card_text": "When this card destroys an opponent's monster by battle and sends it to the Graveyard: Special Summon 1 Dragon-Type Normal Monster from your hand, Deck, or Graveyard, and make its ATK and DEF 0. When this card is Tributed: Special Summon 1 \"Hieratic\" Normal Monster from your hand, Deck or Graveyard.",
+    "release_date": 1336406400,
+    "available_set": [
+        "GALACTIC OVERLORD"
+    ],
+    "related_card": [
+        27337596,
+        30794966,
+        4022819,
+        31516413,
+        41639001,
+        3300267,
+        66789970,
+        77901552,
+        53670497,
+        11975962,
+        25377819,
+        39680372,
+        47360060,
+        51365514,
+        64514622,
+        24361622,
+        13140300,
+        3292267,
+        64332231
+    ],
+    "attribute": 11,
+    "attack": 1800,
+    "defense": 400,
+    "monster_type": 1,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

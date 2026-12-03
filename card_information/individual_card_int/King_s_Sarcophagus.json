@@ -1,0 +1,29 @@
+{
+    "password": 16528181,
+    "forbidden_limited_status": null,
+    "name": "King's Sarcophagus",
+    "filename": "King_s_Sarcophagus",
+    "card_text": "\"Horus\" monsters you control cannot be destroyed by card effects that do not target them. You can send 1 card from your hand to the GY; send 1 \"Horus\" monster from your Deck to the GY. You can only use this effect of \"King's Sarcophagus\" up to four times per turn. Once per turn, at the start of the Damage Step, if your \"Horus\" monster battles an opponent's monster: You can send that opponent's monster to the GY.",
+    "release_date": 1697731200,
+    "available_set": [
+        "AGE OF OVERLORD",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
+        "THE CHRONICLES DECK: SPIRIT CHARMERS (ALL-FOIL EDITION)"
+    ],
+    "related_card": [
+        66214679,
+        11335209,
+        47330808,
+        99307040,
+        75830094,
+        11224103,
+        48229808,
+        9264485,
+        84941194,
+        36898537,
+        74725513,
+        26984177
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

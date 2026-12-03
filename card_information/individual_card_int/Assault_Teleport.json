@@ -1,0 +1,28 @@
+{
+    "password": 29863101,
+    "forbidden_limited_status": null,
+    "name": "Assault Teleport",
+    "filename": "Assault_Teleport",
+    "card_text": "Return 1 \"/Assault Mode\" monster from your hand to the Deck. Draw 2 cards.",
+    "release_date": 1236009600,
+    "available_set": [
+        "CRIMSON CRISIS"
+    ],
+    "related_card": [
+        14553285,
+        33171768,
+        38898779,
+        50604072,
+        1764972,
+        37169670,
+        23219323,
+        62606805,
+        77336644,
+        82323997,
+        5848934,
+        61257789,
+        47027714
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

@@ -1,0 +1,35 @@
+{
+    "password": 61070601,
+    "forbidden_limited_status": null,
+    "name": "Fusion Armament",
+    "filename": "Fusion_Armament",
+    "card_text": "Reveal 1 Fusion Monster in your Extra Deck, and Special Summon 1 of the Fusion Materials whose name is mentioned on that monster from your Extra Deck or GY, but until the end of your opponent's turn, it cannot attack and its effects (if any) are negated. You can only activate 1 \"Fusion Armament\" per turn.",
+    "release_date": 1690473600,
+    "available_set": [
+        "DUELIST NEXUS",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
+    ],
+    "related_card": [
+        3410461,
+        44352516,
+        18438874,
+        82896870,
+        43698897,
+        43331750,
+        35622739,
+        39049051,
+        48048590,
+        43227,
+        25586143,
+        61677004,
+        70369116,
+        89176044,
+        80831721,
+        96227613,
+        15839054,
+        40237839,
+        1948619
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

@@ -1,11 +1,13 @@
 {
+    "password": 89238128,
+    "forbidden_limited_status": null,
     "name": "Cyberse Accelerator",
     "filename": "Cyberse_Accelerator",
     "card_text": "2+ monsters, except Tokens\nDuring the Battle Phase (Quick Effect): You can target 1 Cyberse monster this card points to and activate 1 of these effects;\n\u25cfIt gains 2000 ATK until the end of this turn.\n\u25cfIt can make up to 2 attacks on monsters during each Battle Phase this turn.\nThis card cannot attack the turn this effect is activated. You can only use this effect of \"Cyberse Accelerator\" once per turn.",
     "release_date": "2020-03-06",
     "available_set": [
-        "IGNITION ASSAULT SPECIAL EDITION",
-        "2021 TIN OF ANCIENT BATTLES"
+        "2021 TIN OF ANCIENT BATTLES",
+        "IGNITION ASSAULT SPECIAL EDITION"
     ],
     "related_card": [
         "Attachment Cybern",

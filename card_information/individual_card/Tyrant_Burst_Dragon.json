@@ -1,13 +1,15 @@
 {
+    "password": 58293343,
+    "forbidden_limited_status": null,
     "name": "Tyrant Burst Dragon",
     "filename": "Tyrant_Burst_Dragon",
     "card_text": "Must be Special Summoned with \"The Fang of Critias\", using \"Tyrant Wing\". This card can attack all your opponent's monsters, once each. You can target 1 face-up monster you control; equip this monster to that target. It gains 400 ATK/DEF, also it can make 3 attacks during each Battle Phase.",
     "release_date": "2015-07-17",
     "available_set": [
         "DRAGONS OF LEGEND: THE COMPLETE SERIES",
+        "DRAGONS OF LEGEND -UNLEASHED-",
         "LEGENDARY COLLECTION KAIBA MEGA PACK",
         "LEGENDARY DRAGON DECKS",
-        "DRAGONS OF LEGEND -UNLEASHED-",
         "DRAGONS OF LEGEND 2"
     ],
     "related_card": [

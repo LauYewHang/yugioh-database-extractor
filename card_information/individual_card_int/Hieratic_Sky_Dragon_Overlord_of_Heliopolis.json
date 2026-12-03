@@ -1,0 +1,32 @@
+{
+    "password": 3292267,
+    "forbidden_limited_status": null,
+    "name": "Hieratic Sky Dragon Overlord of Heliopolis",
+    "filename": "Hieratic_Sky_Dragon_Overlord_of_Heliopolis",
+    "card_text": "2 Level 8 monsters\nOnce per turn, when your opponent activates a card or effect that targets a card(s) on your field, your GY, and/or your banished card(s) (Quick Effect): You can detach 1 material from this card; negate the activation, and if you do, destroy that card.",
+    "release_date": 1618502400,
+    "available_set": [
+        "GHOSTS FROM THE PAST"
+    ],
+    "related_card": [
+        30794966,
+        4022819,
+        78033100,
+        31516413,
+        3300267,
+        53670497,
+        11975962,
+        25377819,
+        39680372,
+        47360060,
+        51365514,
+        64514622
+    ],
+    "attribute": 11,
+    "attack": 3000,
+    "defense": 2400,
+    "monster_type": 1,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 8
+}

@@ -1,11 +1,13 @@
 {
+    "password": 78748366,
+    "forbidden_limited_status": null,
     "name": "Void Vanishment",
     "filename": "Void_Vanishment",
     "card_text": "You can discard 1 card; add 1 \"Void\" Spell/Trap from your Deck to your hand, except \"Void Vanishment\" or \"Null and Void\", also you cannot Normal or Special Summon for the rest of this turn, except \"Infernoid\" monsters. You can only use this effect of \"Void Vanishment\" once per turn. If an \"Infernoid\" monster you control battles an opponent's monster, after damage calculation: You can send this card to the GY; banish those monsters.",
     "release_date": "2015-05-15",
     "available_set": [
-        "BATTLES OF LEGEND: TERMINAL REVENGE",
-        "CROSSED SOULS"
+        "CROSSED SOULS",
+        "BATTLES OF LEGEND: TERMINAL REVENGE"
     ],
     "related_card": [
         "Blast Magician",

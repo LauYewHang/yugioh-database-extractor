@@ -1,12 +1,14 @@
 {
+    "password": 15808381,
+    "forbidden_limited_status": null,
     "name": "Achichi @Ignister",
     "filename": "Achichi__Ignister",
     "card_text": "If this card is Normal or Special Summoned: You can add 1 Level 4 or lower \"@Ignister\" monster from your Deck to your hand, except \"Achichi @Ignister\". At the start of the Damage Step, when your Cyberse monster battles: You can banish this card from your GY; destroy that monster you control. You can only use each effect of \"Achichi @Ignister\" once per turn.",
     "release_date": "2020-01-31",
     "available_set": [
+        "OTS TOURNAMENT PACK 28",
         "2021 TIN OF ANCIENT BATTLES",
-        "IGNITION ASSAULT",
-        "OTS TOURNAMENT PACK 28"
+        "IGNITION ASSAULT"
     ],
     "related_card": [
         "A.I. Challenge You",

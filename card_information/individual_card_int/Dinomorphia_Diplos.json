@@ -1,0 +1,33 @@
+{
+    "password": 38628859,
+    "forbidden_limited_status": null,
+    "name": "Dinomorphia Diplos",
+    "filename": "Dinomorphia_Diplos",
+    "card_text": "If this card is Normal or Special Summoned: You can send 1 \"Dinomorphia\" card from your Deck to the GY, then if your LP are 2000 or less, inflict 500 damage to your opponent. If this card is destroyed by battle or card effect: You can banish 1 Trap from your GY; Special Summon 1 Level 4 or lower \"Dinomorphia\" monster from your GY, except \"Dinomorphia Diplos\". You can only use each effect of \"Dinomorphia Diplos\" once per turn.",
+    "release_date": 1644508800,
+    "available_set": [
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "BATTLE OF CHAOS"
+    ],
+    "related_card": [
+        52020510,
+        99414629,
+        26631975,
+        78420796,
+        7336745,
+        48832775,
+        28292031,
+        92798873,
+        25419323,
+        52807032,
+        74936480,
+        92133240
+    ],
+    "attribute": 12,
+    "attack": 1000,
+    "defense": 0,
+    "monster_type": 9,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

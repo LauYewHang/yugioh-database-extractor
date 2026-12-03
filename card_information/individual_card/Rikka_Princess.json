@@ -1,11 +1,13 @@
 {
+    "password": 132308,
+    "forbidden_limited_status": null,
     "name": "Rikka Princess",
     "filename": "Rikka_Princess",
     "card_text": "During your Main Phase: You can Special Summon this card from your hand, but while it is face-up in the Monster Zone, you cannot Special Summon monsters, except Plant monsters. When your opponent activates a monster effect, while you control a \"Rikka\" monster (Quick Effect): You can shuffle this card from your hand or GY into the Deck and Tribute 1 Plant monster; negate that effect. You can only use each effect of \"Rikka Princess\" once per turn.",
     "release_date": "2022-08-05",
     "available_set": [
-        "POWER OF THE ELEMENTS",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "POWER OF THE ELEMENTS"
     ],
     "related_card": [
         "Cyclamen the Rikka Fairy",

@@ -1,0 +1,30 @@
+{
+    "password": 65496951,
+    "forbidden_limited_status": null,
+    "name": "Vaalmonica Disarmonia",
+    "filename": "Vaalmonica_Disarmonia",
+    "card_text": "Place 1 Resonance Counter on 1 card in your Pendulum Zone that you can place a Resonance Counter on, then apply 1 of these effects.\n\u25cfGain 500 LP, then you can add 1 of your banished \"Vaalmonica\" cards to your hand, except \"Vaalmonica Disarmonia\".\n\u25cfTake 500 damage, then you can add 1 \"Vaalmonica\" card from your GY to your hand, except \"Vaalmonica Disarmonia\".\nYou can only activate 1 \"Vaalmonica Disarmonia\" per turn.",
+    "release_date": 1714060800,
+    "available_set": [
+        "LEGACY OF DESTRUCTION"
+    ],
+    "related_card": [
+        3048768,
+        30432463,
+        76821171,
+        23093373,
+        31971040,
+        98167225,
+        14972952,
+        4582942,
+        78598237,
+        38491852,
+        5605529,
+        42193638,
+        39210885,
+        1340142,
+        2815176
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

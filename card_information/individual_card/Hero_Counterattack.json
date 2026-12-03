@@ -1,4 +1,6 @@
 {
+    "password": 19024706,
+    "forbidden_limited_status": null,
     "name": "Hero Counterattack",
     "filename": "Hero_Counterattack",
     "card_text": "When an \"Elemental HERO\" monster you control is destroyed by battle: Your opponent chooses and reveals 1 random card from your hand, then, if it is an \"Elemental HERO\" monster, you destroy 1 monster your opponent controls and Special Summon the chosen monster.",
@@ -6,8 +8,8 @@
     "available_set": [
         "TACTICAL EVOLUTION",
         "SPEED DUEL GX: MIDTERM PARADOX",
-        "DUELIST PACK - JADEN YUKI 3 -",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK"
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "DUELIST PACK - JADEN YUKI 3 -"
     ],
     "related_card": [
         "Contrast HERO Chaos",

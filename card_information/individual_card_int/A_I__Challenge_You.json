@@ -1,0 +1,41 @@
+{
+    "password": 28645123,
+    "forbidden_limited_status": null,
+    "name": "A.I. Challenge You",
+    "filename": "A_I__Challenge_You",
+    "card_text": "Monsters your opponent controls lose 100 ATK for each card you control. If your \"@Ignister\" monster battles, your opponent cannot activate cards or effects until the end of the Damage Step. When your \"@Ignister\" monster is destroyed by battle: You can target 1 other Cyberse monster with 2300 ATK in your GY; Special Summon it. You can only use this effect of \"A.I. Challenge You\" once per turn.",
+    "release_date": 1622736000,
+    "available_set": [
+        "LIGHTNING OVERDRIVE"
+    ],
+    "related_card": [
+        22933016,
+        15808381,
+        39138610,
+        30118811,
+        42429678,
+        5088741,
+        66192538,
+        74567889,
+        97383507,
+        14146794,
+        78751195,
+        88413677,
+        62111090,
+        24882256,
+        16926971,
+        82257671,
+        55762976,
+        41306080,
+        66102515,
+        61399402,
+        61168637,
+        16020923,
+        11738489,
+        37061511,
+        98506199,
+        3723262
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

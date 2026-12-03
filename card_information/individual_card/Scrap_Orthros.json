@@ -1,11 +1,13 @@
 {
+    "password": 64550682,
+    "forbidden_limited_status": null,
     "name": "Scrap Orthros",
     "filename": "Scrap_Orthros",
     "card_text": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) while you control a \"Scrap\" monster. If Summoned this way: Target 1 \"Scrap\" monster you control; destroy that target. If this card is destroyed by the effect of a \"Scrap\" card and sent to the GY: You can target 1 \"Scrap\" monster in your GY, except \"Scrap Orthros\"; add that target to your hand.",
     "release_date": "2011-05-10",
     "available_set": [
-        "EXTREME VICTORY",
-        "DUEL OVERLOAD"
+        "DUEL OVERLOAD",
+        "EXTREME VICTORY"
     ],
     "related_card": [
         "Atomic Scrap Dragon",

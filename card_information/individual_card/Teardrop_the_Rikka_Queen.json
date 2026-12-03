@@ -1,11 +1,13 @@
 {
+    "password": 33779875,
+    "forbidden_limited_status": null,
     "name": "Teardrop the Rikka Queen",
     "filename": "Teardrop_the_Rikka_Queen",
     "card_text": "2 Level 8 monsters\nYou can detach 1 material from this card, then target 1 monster on the field; Tribute it. This is a Quick Effect if this card has a Plant monster as material. You can only use this effect of \"Teardrop the Rikka Queen\" once per turn. Each time a monster(s) is Tributed: This card gains 200 ATK for each, until the end of this turn.",
     "release_date": "2020-04-02",
     "available_set": [
-        "SECRET SLAYERS",
-        "MAZE OF MEMORIES"
+        "MAZE OF MEMORIES",
+        "SECRET SLAYERS"
     ],
     "related_card": [
         "Hellebore the Rikka Fairy",

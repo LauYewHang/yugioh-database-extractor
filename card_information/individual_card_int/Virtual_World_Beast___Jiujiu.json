@@ -1,0 +1,31 @@
+{
+    "password": 35252119,
+    "forbidden_limited_status": null,
+    "name": "Virtual World Beast - Jiujiu",
+    "filename": "Virtual_World_Beast___Jiujiu",
+    "card_text": "1 Tuner + 1+ non-Tuner monsters\nCannot be destroyed by battle or card effects while you have 2 or more monsters in your GY with the same original Type and Attribute, but different names. You can banish 2 monsters from your GY with the same original Type and Attribute, but different names, then target 1 card on the field; send it to the GY. You can only use this effect of \"Virtual World Beast - Jiujiu\" once per turn.",
+    "release_date": 1604592000,
+    "available_set": [
+        "2021 TIN OF ANCIENT BATTLES",
+        "PHANTOM RAGE"
+    ],
+    "related_card": [
+        14886190,
+        13364097,
+        50275295,
+        18249921,
+        49966326,
+        49088914,
+        27069566,
+        86483512,
+        95243515,
+        12571621
+    ],
+    "attribute": 16,
+    "attack": 2400,
+    "defense": 1700,
+    "monster_type": 21,
+    "monster_card_type": 18,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

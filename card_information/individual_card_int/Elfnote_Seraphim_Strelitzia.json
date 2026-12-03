@@ -1,0 +1,35 @@
+{
+    "password": 42302563,
+    "forbidden_limited_status": null,
+    "name": "Elfnote Seraphim Strelitzia",
+    "filename": "Elfnote_Seraphim_Strelitzia",
+    "card_text": "1 Tuner + 1+ non-Tuners\nThis card's original ATK becomes 3000, while in the center Main Monster Zone. During the Main Phase (Quick Effect): You can Special Summon 1 Level 6 or lower \"Elfnote\" monster from your hand or GY, then you can reduce the Levels of all Level 4 or higher monsters on the field by 3 until the end of this turn, also you cannot Special Summon from the Extra Deck for the rest of this turn, except Synchro Monsters. You can only use this effect of \"Elfnote Seraphim Strelitzia\" once per turn.",
+    "release_date": 1770307200,
+    "available_set": [
+        "BURST PROTOCOL"
+    ],
+    "related_card": [
+        37279096,
+        85976588,
+        5559570,
+        13597785,
+        12375297,
+        56651978,
+        59581480,
+        90880453,
+        50590801,
+        58809685,
+        24092792,
+        64491754,
+        10266279,
+        5914858,
+        36709484
+    ],
+    "attribute": 14,
+    "attack": "?",
+    "defense": 3000,
+    "monster_type": 13,
+    "monster_card_type": 18,
+    "level_rank_type": 1,
+    "level_rank_rating": 7
+}

@@ -1,0 +1,41 @@
+{
+    "password": 59975920,
+    "forbidden_limited_status": null,
+    "name": "Super Quantum Red Layer",
+    "filename": "Super_Quantum_Red_Layer",
+    "card_text": "If you control no monsters, you can Special Summon this card (from your hand). You can only use each of the following effects of \"Super Quantum Red Layer\" once per turn. When this card is Normal or Special Summoned: You can target 1 \"Super Quant\" card in your GY; add it to your hand. If this card is sent to the GY: You can target 1 \"Super Quant\" monster in your GY, except \"Super Quantum Red Layer\"; Special Summon it, but it cannot activate its effects.",
+    "release_date": 1455206400,
+    "available_set": [
+        "WING RAIDERS",
+        "OTS TOURNAMENT PACK 10",
+        "RARITY COLLECTION 5",
+        "OTS TOURNAMENT PACK 14"
+    ],
+    "related_card": [
+        98349765,
+        95493471,
+        72332074,
+        15721392,
+        58753372,
+        66646087,
+        11646785,
+        85252081,
+        57450198,
+        57031794,
+        84025439,
+        10424147,
+        47819246,
+        1825445,
+        92034192,
+        12369277,
+        85374678,
+        73422829
+    ],
+    "attribute": 14,
+    "attack": 2000,
+    "defense": 800,
+    "monster_type": 15,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 5
+}

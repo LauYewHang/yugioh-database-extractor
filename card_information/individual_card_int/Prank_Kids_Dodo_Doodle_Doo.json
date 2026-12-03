@@ -1,0 +1,35 @@
+{
+    "password": 17382973,
+    "forbidden_limited_status": null,
+    "name": "Prank-Kids Dodo-Doodle-Doo",
+    "filename": "Prank_Kids_Dodo_Doodle_Doo",
+    "card_text": "2 \"Prank-Kids\" monsters\nIf this card is Link Summoned: You can add 1 \"Prank-Kids\" Spell/Trap from your Deck to your hand. You can Tribute this card, then target 2 \"Prank-Kids\" cards with different names in your GY, except Link Monsters; add them to your hand. You can only use each effect of \"Prank-Kids Dodo-Doodle-Doo\" once per turn.",
+    "release_date": 1542297600,
+    "available_set": [
+        "HIDDEN SUMMONERS",
+        "MAXIMUM GOLD: EL DORADO"
+    ],
+    "related_card": [
+        81997228,
+        43886072,
+        55725117,
+        81119816,
+        18236002,
+        25725326,
+        79059098,
+        16269385,
+        15447747,
+        43664494,
+        70875686,
+        18514525,
+        31440046,
+        44509529
+    ],
+    "attribute": 16,
+    "attack": 2000,
+    "defense": null,
+    "monster_type": 19,
+    "monster_card_type": 8194,
+    "link_rating": 2,
+    "link_arrow": 20
+}

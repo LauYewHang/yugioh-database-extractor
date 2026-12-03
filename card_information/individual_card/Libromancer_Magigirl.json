@@ -1,11 +1,13 @@
 {
+    "password": 82128978,
+    "forbidden_limited_status": null,
     "name": "Libromancer Magigirl",
     "filename": "Libromancer_Magigirl",
     "card_text": "You can reveal 1 Ritual Monster in your hand: Special Summon this card from your hand. During your opponent's turn (Quick Effect): You can Ritual Summon 1 \"Libromancer\" Ritual Monster from your hand, by Tributing monsters from your hand or field whose total Levels equal or exceed its Level. You can only use each effect of \"Libromancer Magigirl\" once per turn.",
     "release_date": "2022-02-11",
     "available_set": [
-        "BATTLE OF CHAOS",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "BATTLE OF CHAOS"
     ],
     "related_card": [
         "Libromancer Agent",

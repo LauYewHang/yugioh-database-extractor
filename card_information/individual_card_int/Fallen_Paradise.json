@@ -1,0 +1,25 @@
+{
+    "password": 13301895,
+    "forbidden_limited_status": null,
+    "name": "Fallen Paradise",
+    "filename": "Fallen_Paradise",
+    "card_text": "Your opponent cannot target \"Uria, Lord of Searing Flames\", \"Hamon, Lord of Striking Thunder\", \"Raviel, Lord of Phantasms\", or \"Armityle the Chaos Phantasm\" in your Monster Zones with card effects, also those monsters cannot be destroyed by your opponent's card effects while you control them. If you control \"Uria, Lord of Searing Flames\", \"Hamon, Lord of Striking Thunder\", \"Raviel, Lord of Phantasms\" or \"Armityle the Chaos Phantasm\" in your Monster Zone: You can draw 2 cards. You can only use this effect of \"Fallen Paradise\" once per turn.",
+    "release_date": 1490889600,
+    "available_set": [
+        "DUELIST SAGA",
+        "SPEED DUEL GX: DUELISTS OF SHADOWS",
+        "STRUCTURE DECK: SACRED BEASTS"
+    ],
+    "related_card": [
+        43378048,
+        60110982,
+        27439792,
+        81034083,
+        32491822,
+        80312545,
+        69890967,
+        6007213
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

@@ -1,12 +1,14 @@
 {
+    "password": 3549275,
+    "forbidden_limited_status": null,
     "name": "Dice Jar",
     "filename": "Dice_Jar",
     "card_text": "FLIP: Both players roll a six-sided die. The player with the lower result takes damage equal to their opponent's roll x 500. However, if the winner rolled a 6, the loser takes 6000 damage. If the rolls are the same, both players roll again.",
     "release_date": "2003-07-18",
     "available_set": [
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "PHARAONIC GUARDIAN",
-        "DARK BEGINNING 2"
+        "DARK BEGINNING 2",
+        "PHARAONIC GUARDIAN"
     ],
     "related_card": [],
     "attribute": "LIGHT",

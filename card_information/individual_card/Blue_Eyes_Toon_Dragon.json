@@ -1,21 +1,23 @@
 {
+    "password": 53183600,
+    "forbidden_limited_status": null,
     "name": "Blue-Eyes Toon Dragon",
     "filename": "Blue_Eyes_Toon_Dragon",
     "card_text": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by Tributing 2 monsters, while you control \"Toon World\". Cannot attack the turn it is Special Summoned. You must pay 500 LP to declare an attack with this monster. If \"Toon World\" on the field is destroyed, destroy this card. Can attack your opponent directly, unless they control a Toon monster, in which case this card must target a Toon monster for its attacks.",
     "release_date": "2002-09-16",
     "available_set": [
+        "SPELL RULER",
+        "MAGNIFICENT MAESTROS",
         "DARK LEGENDS",
-        "LEGENDARY DUELISTS: SEASON 1",
-        "STARTER DECK PEGASUS",
-        "DARK BEGINNING 1",
-        "DUELIST PACK - BATTLE CITY -",
         "RETRO PACK",
+        "LEGENDARY DUELISTS: SEASON 1",
+        "DARK BEGINNING 1",
+        "RARITY COLLECTION 5",
+        "DUELIST PACK - BATTLE CITY -",
+        "STARTER DECK PEGASUS",
         "ULTIMATE TOURNAMENT PACK 2",
         "SPELL RULER (LC01 25th Anniversary Edition)",
-        "SPELL RULER",
-        "RARITY COLLECTION 5",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
-        "MAGNIFICENT MAESTROS"
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
     ],
     "related_card": [
         "Animimicat",

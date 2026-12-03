@@ -1,0 +1,27 @@
+{
+    "password": 24566654,
+    "forbidden_limited_status": null,
+    "name": "Crimson Fire",
+    "filename": "Crimson_Fire",
+    "card_text": "When your opponent activates a Spell/Trap Card that would inflict damage to you, while you control a \"Red Dragon Archfiend\": Your opponent takes twice the effect damage you would have taken, instead.",
+    "release_date": 1242057600,
+    "available_set": [
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "RAGING BATTLE"
+    ],
+    "related_card": [
+        99398682,
+        98173209,
+        56838842,
+        24662957,
+        70902743,
+        50056656,
+        80666118,
+        87451661,
+        62991792,
+        67809530,
+        98396890
+    ],
+    "spell_trap_type": 2,
+    "icon": 21
+}

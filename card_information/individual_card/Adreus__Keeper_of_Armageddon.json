@@ -1,11 +1,13 @@
 {
+    "password": 94119480,
+    "forbidden_limited_status": null,
     "name": "Adreus, Keeper of Armageddon",
     "filename": "Adreus__Keeper_of_Armageddon",
     "card_text": "2 Level 5 monsters\nOnce per turn: You can detach 1 material from this card, then target 1 face-up card your opponent controls; destroy it.",
     "release_date": "2011-08-16",
     "available_set": [
-        "BATTLES OF LEGEND: GLORIOUS GALLERY",
         "GENERATION FORCE",
+        "BATTLES OF LEGEND: GLORIOUS GALLERY",
         "BATTLE PACK EPIC DAWN"
     ],
     "related_card": [],

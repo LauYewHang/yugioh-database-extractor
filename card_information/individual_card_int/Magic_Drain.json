@@ -1,0 +1,23 @@
+{
+    "password": 59344077,
+    "forbidden_limited_status": null,
+    "name": "Magic Drain",
+    "filename": "Magic_Drain",
+    "card_text": "When your opponent activates a Spell Card: They can discard 1 Spell to negate this card's effect, otherwise negate the activation of their Spell Card, and if you do, destroy it.",
+    "release_date": 1035043200,
+    "available_set": [
+        "BATTLE PACK EPIC DAWN",
+        "STRUCTURE DECK INVINCIBLE FORTRESS",
+        "DUELIST LEAGUE 13",
+        "Speed Duel: Battle City Box",
+        "TOURNAMENT PACK 4",
+        "5D's STARTER DECK 2009",
+        "PHARAOH'S SERVANT (LC01 25th Anniversary Edition)",
+        "PHARAOH'S SERVANT",
+        "DARK BEGINNING 1",
+        "RETRO PACK 2"
+    ],
+    "related_card": [],
+    "spell_trap_type": 2,
+    "icon": 21
+}

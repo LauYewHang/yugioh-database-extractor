@@ -1,0 +1,30 @@
+{
+    "password": 64018647,
+    "forbidden_limited_status": null,
+    "name": "Breath of Resurrection",
+    "filename": "Breath_of_Resurrection",
+    "card_text": "If you control an \"Adventurer Token\": Special Summon up to 2 monsters from your hand and/or GY with different names (but banish them when they leave the field), then you can equip 1 Equip Spell that mentions \"Adventurer Token\" from your hand or GY to 1 monster you control. You can only activate 1 \"Breath of Resurrection\" per turn.",
+    "release_date": 1643299200,
+    "available_set": [
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "THE GRAND CREATORS"
+    ],
+    "related_card": [
+        54092240,
+        34690953,
+        38745520,
+        65952776,
+        39568067,
+        91228233,
+        42198835,
+        66078354,
+        3285551,
+        92341815,
+        27623932,
+        2563463,
+        30680659,
+        64230128
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

@@ -1,14 +1,16 @@
 {
+    "password": 25451383,
+    "forbidden_limited_status": null,
     "name": "Albion the Shrouded Dragon",
     "filename": "Albion_the_Shrouded_Dragon",
     "card_text": "This card's name becomes \"Fallen of Albaz\" while on the field or in the GY. If this card is in your hand or GY: You can send 1 \"Fallen of Albaz\" or 1 \"Branded\" Spell/Trap from your hand or Deck to the GY; apply the following effect based on where you sent it from.\n\u25cfHand: Special Summon this card.\n\u25cfDeck: Place this card on the bottom of the Deck, then if you placed this card from your hand, draw 1 card.\nYou can only use this effect of \"Albion the Shrouded Dragon\" once per turn.",
     "release_date": "2021-08-13",
     "available_set": [
+        "STRUCTURE DECK: ALBAZ STRIKE",
+        "2022 TIN OF THE PHARAOH'S GODS",
         "DAWN OF MAJESTY",
         "THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)",
-        "RARITY COLLECTION 5",
-        "STRUCTURE DECK: ALBAZ STRIKE",
-        "2022 TIN OF THE PHARAOH'S GODS"
+        "RARITY COLLECTION 5"
     ],
     "related_card": [
         "Alba System Dogmatikalamity",

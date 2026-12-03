@@ -1,0 +1,33 @@
+{
+    "password": 39987164,
+    "forbidden_limited_status": null,
+    "name": "Vylon Disigma",
+    "filename": "Vylon_Disigma",
+    "card_text": "3 Level 4 monsters\nOnce per turn: You can detach 1 Xyz Material from this card to target 1 face-up Attack Position Effect Monster your opponent controls; equip that target to this card. At the start of the Damage Step, if this card battles a monster whose Attribute is the same as a card equipped by this effect: Destroy that monster.",
+    "release_date": 1337875200,
+    "available_set": [
+        "DUEL TERMINAL 6B",
+        "HIDDEN ARSENAL 6 OMEGA XYZ"
+    ],
+    "related_card": [
+        56768355,
+        55046718,
+        92035412,
+        90592429,
+        168917,
+        74657662,
+        93157004,
+        47228077,
+        65659181,
+        1644289,
+        10712320,
+        84313685
+    ],
+    "attribute": 11,
+    "attack": 2500,
+    "defense": 2100,
+    "monster_type": 17,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 4
+}

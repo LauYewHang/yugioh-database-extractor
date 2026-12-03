@@ -1,0 +1,23 @@
+{
+    "password": 23535429,
+    "forbidden_limited_status": null,
+    "name": "Stronghold Guardian",
+    "filename": "Stronghold_Guardian",
+    "card_text": "If a Defense Position monster you control is attacked, you can send this card from your hand to the Graveyard during the Damage Step to have your attacked monster gain 1500 DEF until the End Phase.",
+    "release_date": 1281974400,
+    "available_set": [
+        "DUELIST REVOLUTION",
+        "DUELIST PACK - YUSEI 3 -"
+    ],
+    "related_card": [
+        85489096,
+        11496832
+    ],
+    "attribute": 15,
+    "attack": 0,
+    "defense": 1500,
+    "monster_type": 15,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

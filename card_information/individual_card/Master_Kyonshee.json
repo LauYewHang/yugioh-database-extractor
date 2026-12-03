@@ -1,13 +1,15 @@
 {
+    "password": 24530661,
+    "forbidden_limited_status": null,
     "name": "Master Kyonshee",
     "filename": "Master_Kyonshee",
     "card_text": "A wandering Kyonshee searching for a strong rival to defeat. They say he was known as the master of all martial arts.",
     "release_date": "2003-07-18",
     "available_set": [
+        "STRUCTURE DECK ZOMBIE MADNESS",
         "DARK REVELATION Volume 1",
-        "PHARAONIC GUARDIAN",
         "ZOMBIE WORLD STRUCTURE DECK",
-        "STRUCTURE DECK ZOMBIE MADNESS"
+        "PHARAONIC GUARDIAN"
     ],
     "related_card": [],
     "attribute": "EARTH",

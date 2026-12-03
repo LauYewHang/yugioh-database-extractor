@@ -1,11 +1,13 @@
 {
+    "password": 75582395,
+    "forbidden_limited_status": null,
     "name": "Faith Bird",
     "filename": "Faith_Bird",
     "card_text": "This long-tailed bird blinds its enemies with mystical light.",
     "release_date": "2002-10-01",
     "available_set": [
-        "TOURNAMENT PACK 2ND SEASON",
-        "STAR PACK 2013"
+        "STAR PACK 2013",
+        "TOURNAMENT PACK 2ND SEASON"
     ],
     "related_card": [
         "Crimson Sunbird"

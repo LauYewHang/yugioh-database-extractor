@@ -1,12 +1,14 @@
 {
+    "password": 28332833,
+    "forbidden_limited_status": null,
     "name": "Flamvell Poun",
     "filename": "Flamvell_Poun",
     "card_text": "When this card is destroyed by battle and sent to the Graveyard: You can add 1 monster with 200 DEF from your Deck to your hand.",
     "release_date": "2010-01-29",
     "available_set": [
-        "ONSLAUGHT OF THE FIRE KINGS STRUCTURE DECK",
         "DUEL TERMINAL 1",
-        "DUELIST REVOLUTION"
+        "DUELIST REVOLUTION",
+        "ONSLAUGHT OF THE FIRE KINGS STRUCTURE DECK"
     ],
     "related_card": [
         "Flamvell Archer",

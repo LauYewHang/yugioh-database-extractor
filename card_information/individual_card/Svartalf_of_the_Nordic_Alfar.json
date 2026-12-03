@@ -1,13 +1,15 @@
 {
+    "password": 77060848,
+    "forbidden_limited_status": null,
     "name": "Svartalf of the Nordic Alfar",
     "filename": "Svartalf_of_the_Nordic_Alfar",
     "card_text": "When this card is Normal Summoned: You can target 1 \"Nordic\" monster in your GY; add that target to your hand.",
     "release_date": "2011-02-08",
     "available_set": [
-        "LEGENDARY HERO DECKS",
+        "STAR PACK 2014",
         "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "STORM OF RAGNAROK",
-        "STAR PACK 2014"
+        "LEGENDARY HERO DECKS",
+        "STORM OF RAGNAROK"
     ],
     "related_card": [
         "Alviss of the Nordic Alfar",

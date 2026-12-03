@@ -1,12 +1,14 @@
 {
+    "password": 30271097,
+    "forbidden_limited_status": null,
     "name": "The Fallen & The Virtuous",
     "filename": "The_Fallen___The_Virtuous",
     "card_text": "(This card is always treated as a \"Branded\" and \"Dogmatika\" card.)\nActivate 1 of these effects;\n\u25cfSend 1 monster that mentions \"Fallen of Albaz\" from your Extra Deck to the GY, then target 1 face-up card on the field; destroy it.\n\u25cfIf you have an \"Ecclesia\" monster in your field or GY: Target 1 monster in either GY; Special Summon it to your field.\nYou can only activate 1 \"The Fallen & The Virtuous\" per turn.",
     "release_date": "2025-10-24",
     "available_set": [
+        "THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)",
         "THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition) - bonus extra card",
-        "OTS ULTIMATE TOURNAMENT PACK 1",
-        "THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)"
+        "OTS ULTIMATE TOURNAMENT PACK 1"
     ],
     "related_card": [
         "Alba System Dogmatikalamity",

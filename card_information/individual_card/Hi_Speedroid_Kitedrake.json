@@ -1,13 +1,15 @@
 {
+    "password": 5772618,
+    "forbidden_limited_status": null,
     "name": "Hi-Speedroid Kitedrake",
     "filename": "Hi_Speedroid_Kitedrake",
     "card_text": "1 WIND Machine Tuner + 1+ non-Tuner monsters\nIf this card is Synchro Summoned: You can activate 1 of these effects;\n\u25cfDestroy all other cards on the field.\n\u25cfNegate the effects of all face-up cards your opponent currently controls.\nIf this card in your possession is sent to your GY by an opponent's card: You can add 1 \"Speedroid\" monster from your Deck to your hand.\nYou can only use each effect of \"Hi-Speedroid Kitedrake\" once per turn.",
     "release_date": "2019-07-12",
     "available_set": [
         "LEGENDARY ARC-V DECKS",
-        "BATTLES OF LEGEND: HERO'S REVENGE",
         "BATTLES OF LEGEND - CHAPTER 1",
-        "LEGENDARY DUELISTS: SYNCHRO STORM"
+        "LEGENDARY DUELISTS: SYNCHRO STORM",
+        "BATTLES OF LEGEND: HERO'S REVENGE"
     ],
     "related_card": [
         "Ambulanceroid",

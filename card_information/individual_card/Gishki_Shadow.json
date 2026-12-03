@@ -1,12 +1,14 @@
 {
+    "password": 29888389,
+    "forbidden_limited_status": null,
     "name": "Gishki Shadow",
     "filename": "Gishki_Shadow",
     "card_text": "If you Ritual Summon exactly 1 WATER Ritual Monster with a card effect that requires use of monsters, this card can be used as the entire requirement. You can discard this card; add 1 \"Gishki\" Ritual Spell Card from your Deck to your hand.",
     "release_date": "2011-09-29",
     "available_set": [
         "DUEL TERMINAL 5B",
-        "HIDDEN ARSENAL 5 STEELSWARM INVASION",
-        "THE SECRET FORCES"
+        "THE SECRET FORCES",
+        "HIDDEN ARSENAL 5 STEELSWARM INVASION"
     ],
     "related_card": [
         "Aquamirror Illusion",

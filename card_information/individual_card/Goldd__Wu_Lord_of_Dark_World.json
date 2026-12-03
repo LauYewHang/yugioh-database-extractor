@@ -1,18 +1,20 @@
 {
+    "password": 78004197,
+    "forbidden_limited_status": null,
     "name": "Goldd, Wu-Lord of Dark World",
     "filename": "Goldd__Wu_Lord_of_Dark_World",
     "card_text": "If this card is discarded to the GY by card effect: If it was discarded from your hand to your GY by an opponent's card effect, you can target up to 2 cards your opponent controls; Special Summon this card, then destroy those targets (if any).",
     "release_date": "2005-11-05",
     "available_set": [
-        "CHAMPION PACK GAME THREE",
-        "STRUCTURE DECK: DARK WORLD",
-        "PREMIUM GOLD",
-        "QUARTER CENTURY BONANZA",
-        "ELEMENTAL ENERGY",
-        "DARK REVELATION Volume 4",
         "GATES OF THE UNDERWORLD STRUCTURE DECK",
+        "ELEMENTAL ENERGY",
+        "GOLD SERIES",
+        "PREMIUM GOLD",
+        "DARK REVELATION Volume 4",
+        "STRUCTURE DECK: DARK WORLD",
+        "QUARTER CENTURY BONANZA",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "GOLD SERIES"
+        "CHAMPION PACK GAME THREE"
     ],
     "related_card": [
         "Ceruli, Guru of Dark World",

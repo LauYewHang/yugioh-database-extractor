@@ -1,12 +1,14 @@
 {
+    "password": 36553319,
+    "forbidden_limited_status": null,
     "name": "Farfa, Malebranche of the Burning Abyss",
     "filename": "Farfa__Malebranche_of_the_Burning_Abyss",
     "card_text": "If you control a monster that is not a \"Burning Abyss\" monster, destroy this card. You can only use 1 of these effects of \"Farfa, Malebranche of the Burning Abyss\" per turn, and only once that turn.\n\u25cfIf you control no Spells/Traps: You can Special Summon this card from your hand.\n\u25cfIf this card is sent to the GY: You can target 1 monster on the field; banish it until the End Phase.",
     "release_date": "2015-01-16",
     "available_set": [
-        "PREMIUM GOLD: INFINITE GOLD",
         "SECRETS OF ETERNITY",
-        "STRUCTURE DECK: SACRED BEASTS"
+        "STRUCTURE DECK: SACRED BEASTS",
+        "PREMIUM GOLD: INFINITE GOLD"
     ],
     "related_card": [
         "Alich, Malebranche of the Burning Abyss",

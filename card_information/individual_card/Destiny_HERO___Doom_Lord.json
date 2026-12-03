@@ -1,14 +1,16 @@
 {
+    "password": 41613948,
+    "forbidden_limited_status": null,
     "name": "Destiny HERO - Doom Lord",
     "filename": "Destiny_HERO___Doom_Lord",
     "card_text": "Once per turn: You can target 1 monster your opponent controls; banish that target. You cannot declare an attack the turn you activate this effect. You must control this face-up Attack Position card to activate and to resolve this effect. The banished monster returns to the opponent's field during your 2nd Standby Phase after activation.",
     "release_date": "2006-05-17",
     "available_set": [
         "SPEED DUEL GX: DUEL ACADEMY BOX",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "DUELIST PACK - ASTER PHOENIX -",
         "DARK REVELATION Volume 4",
-        "ENEMY OF JUSTICE"
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "ENEMY OF JUSTICE",
+        "DUELIST PACK - ASTER PHOENIX -"
     ],
     "related_card": [
         "Apparition",

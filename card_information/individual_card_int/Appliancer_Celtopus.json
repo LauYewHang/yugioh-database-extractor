@@ -1,0 +1,32 @@
+{
+    "password": 78225596,
+    "forbidden_limited_status": null,
+    "name": "Appliancer Celtopus",
+    "filename": "Appliancer_Celtopus",
+    "card_text": "2 \"Appliancer\" monsters\nThis linked card cannot be targeted by your opponent's card effects, or their monsters' attacks. During damage calculation, if an \"Appliancer\" Link Monster you control co-linked to this card battles an opponent's monster: Your battling monster gains ATK equal to the number of monsters co-linked to this card x 1000, during that damage calculation only. Once per turn, if an \"Appliancer\" Link Monster(s) you control that is not co-linked to this card is destroyed by battle or card effect: You can draw 1 card.",
+    "release_date": 1595520000,
+    "available_set": [
+        "BATTLES OF LEGEND: ARMAGEDDON"
+    ],
+    "related_card": [
+        5846183,
+        27157996,
+        41830887,
+        3507053,
+        3875465,
+        4729591,
+        77102944,
+        81769387,
+        30996652,
+        78447174,
+        66380357,
+        30118200
+    ],
+    "attribute": 12,
+    "attack": 0,
+    "defense": null,
+    "monster_type": 7,
+    "monster_card_type": 8194,
+    "link_rating": 2,
+    "link_arrow": 6
+}

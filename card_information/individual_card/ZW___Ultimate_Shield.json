@@ -1,11 +1,13 @@
 {
+    "password": 18865703,
+    "forbidden_limited_status": null,
     "name": "ZW - Ultimate Shield",
     "filename": "ZW___Ultimate_Shield",
     "card_text": "When this card is Normal or Special Summoned: You can target 1 of your banished Xyz Monsters; Special Summon that target in face-up Defense Position. You can target 1 \"Utopia\" monster you control; equip this monster on the field to that target. It gains 2000 DEF. You can only control 1 face-up \"ZW - Ultimate Shield\".",
     "release_date": "2013-01-25",
     "available_set": [
-        "COSMO BLAZER",
-        "KING'S COURT"
+        "KING'S COURT",
+        "COSMO BLAZER"
     ],
     "related_card": [
         "Gagaga Magician - Gagaga Magic",

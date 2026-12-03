@@ -1,0 +1,39 @@
+{
+    "password": 68819554,
+    "forbidden_limited_status": null,
+    "name": "Performage Damage Juggler",
+    "filename": "Performage_Damage_Juggler",
+    "card_text": "When a card or effect is activated that would inflict damage to you (Quick Effect): You can discard this card; negate the activation, and if you do, destroy that card. During the Battle Phase (Quick Effect): You can discard this card; reduce the next battle damage you would take this turn to 0. You can banish this card from your GY; add 1 \"Performage\" monster from your Deck to your hand, except \"Performage Damage Juggler\". You can only use this effect of \"Performage Damage Juggler\" once per turn.",
+    "release_date": 1438876800,
+    "available_set": [
+        "GENESIS IMPACT",
+        "CLASH OF REBELLIONS",
+        "BATTLES OF LEGEND: RELENTLESS REVENGE"
+    ],
+    "related_card": [
+        79777187,
+        92530005,
+        6812770,
+        7934362,
+        4807253,
+        31292357,
+        71578874,
+        7563579,
+        69655484,
+        4081665,
+        6659193,
+        17016362,
+        33206889,
+        67696066,
+        34323367,
+        70417076,
+        93983867
+    ],
+    "attribute": 11,
+    "attack": 1500,
+    "defense": 1000,
+    "monster_type": 18,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

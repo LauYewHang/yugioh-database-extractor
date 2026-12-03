@@ -1,0 +1,20 @@
+{
+    "password": 30655537,
+    "forbidden_limited_status": null,
+    "name": "Cyber Falcon",
+    "filename": "Cyber_Falcon",
+    "card_text": "A jet-powered hawk that travels at the speed of sound.\n\n(This card is not treated as a \"Cyber\" card.)",
+    "release_date": 1035043200,
+    "available_set": [
+        "PHARAOH'S SERVANT",
+        "PHARAOH'S SERVANT (LC01 25th Anniversary Edition)"
+    ],
+    "related_card": [],
+    "attribute": 16,
+    "attack": 1400,
+    "defense": 1200,
+    "monster_type": 7,
+    "monster_card_type": 1,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

@@ -1,12 +1,14 @@
 {
+    "password": 35215622,
+    "forbidden_limited_status": null,
     "name": "Blindly Loyal Goblin",
     "filename": "Blindly_Loyal_Goblin",
     "card_text": "As long as this card remains face-up on the field, control of this card cannot switch.",
     "release_date": "2003-12-01",
     "available_set": [
+        "DARK CRISIS",
         "DARK REVELATION Volume 1",
         "DARK CRISIS (LC01 25th Anniversary Edition)",
-        "DARK CRISIS",
         "DARK CRISIS (Reprint)"
     ],
     "related_card": [

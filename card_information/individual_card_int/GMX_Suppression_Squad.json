@@ -1,0 +1,34 @@
+{
+    "password": 39706423,
+    "forbidden_limited_status": null,
+    "name": "GMX Suppression Squad",
+    "filename": "GMX_Suppression_Squad",
+    "card_text": "If this card is in your hand and you control a \"GMX\" monster or a Dinosaur monster: You can Special Summon this card. You can target 1 face-up monster on the field; excavate the top cards of your Deck until you excavate a Dinosaur monster, send that Dinosaur monster to the GY, and if you do, the targeted monster becomes a Dinosaur monster (until the end of this turn), also shuffle the rest into the Deck. You can only use each effect of \"GMX Suppression Squad\" once per turn.",
+    "release_date": 1778169600,
+    "available_set": [
+        "BLAZING DOMINION",
+        "ULTIMATE TOURNAMENT PACK 2"
+    ],
+    "related_card": [
+        1463589,
+        1595137,
+        56311997,
+        75191028,
+        82706696,
+        38984832,
+        18795635,
+        83528184,
+        56034579,
+        74378580,
+        2618725,
+        20049870,
+        29927283
+    ],
+    "attribute": 16,
+    "attack": 1900,
+    "defense": 0,
+    "monster_type": 12,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

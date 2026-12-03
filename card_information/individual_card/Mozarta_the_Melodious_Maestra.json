@@ -1,12 +1,14 @@
 {
+    "password": 3395226,
+    "forbidden_limited_status": null,
     "name": "Mozarta the Melodious Maestra",
     "filename": "Mozarta_the_Melodious_Maestra",
     "card_text": "Once per turn: You can Special Summon 1 LIGHT Fairy-Type monster from your hand. You cannot Special Summon other monsters the turn you activate this effect, except for LIGHT monsters.",
     "release_date": "2014-08-15",
     "available_set": [
         "DUELIST ALLIANCE",
-        "2015 MEGA-TINS MEGA PACK",
-        "STAR PACK ARC-V"
+        "STAR PACK ARC-V",
+        "2015 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "1st Movement Solo",

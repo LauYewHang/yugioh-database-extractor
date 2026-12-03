@@ -1,11 +1,13 @@
 {
+    "password": 49702428,
+    "forbidden_limited_status": null,
     "name": "Dark Burning Attack",
     "filename": "Dark_Burning_Attack",
     "card_text": "If you control a \"Dark Magician Girl\" monster: Destroy all face-up monsters your opponent controls.",
     "release_date": "2016-10-07",
     "available_set": [
-        "LEGENDARY DECKS II",
-        "QUARTER CENTURY STAMPEDE"
+        "QUARTER CENTURY STAMPEDE",
+        "LEGENDARY DECKS II"
     ],
     "related_card": [
         "Bond Between Teacher and Student",

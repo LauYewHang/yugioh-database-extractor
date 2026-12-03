@@ -1,11 +1,13 @@
 {
+    "password": 88940154,
+    "forbidden_limited_status": null,
     "name": "Bujingi Centipede",
     "filename": "Bujingi_Centipede",
     "card_text": "If you control a Beast-Warrior-Type \"Bujin\" monster: You can banish this card from your Graveyard, then target 1 Spell/Trap Card your opponent controls; destroy that target. You can only use the effect of \"Bujingi Centipede\" once per turn.",
     "release_date": "2013-11-08",
     "available_set": [
-        "2014 MEGA-TINS MEGA PACK",
-        "SHADOW SPECTERS"
+        "SHADOW SPECTERS",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Bujin Arasuda",

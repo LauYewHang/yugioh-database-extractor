@@ -1,13 +1,15 @@
 {
+    "password": 11460577,
+    "forbidden_limited_status": null,
     "name": "Etoile Cyber",
     "filename": "Etoile_Cyber",
     "card_text": "If this card attacks directly, it gains 500 ATK during the Damage Step only.",
     "release_date": "2005-11-05",
     "available_set": [
+        "DUELIST PACK - DIMENSIONAL GUARDIANS -",
         "SPEED DUEL GX: DUEL ACADEMY BOX",
-        "ELEMENTAL ENERGY",
         "DARK REVELATION Volume 4",
-        "DUELIST PACK - DIMENSIONAL GUARDIANS -"
+        "ELEMENTAL ENERGY"
     ],
     "related_card": [
         "Attachment Cybern",

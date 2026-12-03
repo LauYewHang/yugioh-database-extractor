@@ -1,13 +1,15 @@
 {
+    "password": 94693857,
+    "forbidden_limited_status": null,
     "name": "Deskbot 001",
     "filename": "Deskbot_001",
     "card_text": "Gains 500 ATK/DEF for each Machine monster you control. If 2 or more Machine monsters are Special Summoned at the same time, while this card is in your GY (except during the Damage Step): You can Special Summon this card.",
     "release_date": "2014-08-15",
     "available_set": [
-        "STRUCTURE DECK: MECHANIZED MADNESS",
         "DUELIST ALLIANCE",
         "GHOSTS FROM THE PAST: THE 2ND HAUNTING",
-        "2015 MEGA-TINS MEGA PACK"
+        "2015 MEGA-TINS MEGA PACK",
+        "STRUCTURE DECK: MECHANIZED MADNESS"
     ],
     "related_card": [
         "Deskbot 002",

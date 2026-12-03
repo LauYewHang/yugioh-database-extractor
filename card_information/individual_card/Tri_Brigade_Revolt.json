@@ -1,12 +1,14 @@
 {
+    "password": 40975243,
+    "forbidden_limited_status": null,
     "name": "Tri-Brigade Revolt",
     "filename": "Tri_Brigade_Revolt",
     "card_text": "Special Summon a number of your Beast, Beast-Warrior, and/or Winged Beast monsters, that are banished and/or in your GY, but negate their effects, then, immediately after this effect resolves, Link Summon 1 \"Tri-Brigade\" Link Monster using only those monsters. You can only activate 1 \"Tri-Brigade Revolt\" per turn.",
     "release_date": "2020-11-06",
     "available_set": [
+        "2021 TIN OF ANCIENT BATTLES",
         "PHANTOM RAGE",
-        "25TH ANNIVERSARY RARITY COLLECTION",
-        "2021 TIN OF ANCIENT BATTLES"
+        "25TH ANNIVERSARY RARITY COLLECTION"
     ],
     "related_card": [
         "Brigrand the Glory Dragon",

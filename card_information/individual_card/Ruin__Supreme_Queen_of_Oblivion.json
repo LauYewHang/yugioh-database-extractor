@@ -1,11 +1,13 @@
 {
+    "password": 13518809,
+    "forbidden_limited_status": null,
     "name": "Ruin, Supreme Queen of Oblivion",
     "filename": "Ruin__Supreme_Queen_of_Oblivion",
     "card_text": "You can Ritual Summon this card with \"Cycle of the World\". This card's name becomes \"Ruin, Queen of Oblivion\" while in the hand or on the field. While this Ritual Summoned card is on the field, Ritual Monsters you control cannot be destroyed by card effects. If all monsters used to Ritual Summon this card were Ritual Monsters, it can make a second attack during each Battle Phase. If this card destroys an opponent's monster by battle: You can inflict damage to your opponent equal to that destroyed monster's original ATK.",
     "release_date": "2018-07-27",
     "available_set": [
-        "CYBERNETIC HORIZON",
-        "OTS TOURNAMENT PACK 8"
+        "OTS TOURNAMENT PACK 8",
+        "CYBERNETIC HORIZON"
     ],
     "related_card": [
         "Breaking of the World",

@@ -1,12 +1,14 @@
 {
+    "password": 14001430,
+    "forbidden_limited_status": null,
     "name": "Madolche Chateau",
     "filename": "Madolche_Chateau",
     "card_text": "When this card is activated: Shuffle all \"Madolche\" monsters in your GY into the Deck. All \"Madolche\" monsters on the field gain 500 ATK/DEF. If a monster(s) in your GY would be returned to the Deck by the effect of a \"Madolche\" monster, you can add it to your hand instead.",
     "release_date": "2012-08-28",
     "available_set": [
-        "RETURN OF THE DUELIST",
         "GHOSTS FROM THE PAST",
-        "Gold Series: Maximum Gold"
+        "Gold Series: Maximum Gold",
+        "RETURN OF THE DUELIST"
     ],
     "related_card": [
         "Madolche Anjelly",

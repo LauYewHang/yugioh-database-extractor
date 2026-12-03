@@ -1,17 +1,19 @@
 {
+    "password": 48343627,
+    "forbidden_limited_status": null,
     "name": "Grave Squirmer",
     "filename": "Grave_Squirmer",
     "card_text": "If this card is destroyed by battle and sent to the GY: Target 1 card on the field; destroy that target.",
     "release_date": "2008-01-26",
     "available_set": [
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "2-PLAYER STARTER DECK YUYA & DECLAN (UK)",
-        "STARTER DECK DARK LEGION (US)",
         "GATES OF THE UNDERWORLD STRUCTURE DECK",
-        "DUELIST PACK - JESSE ANDERSON -",
-        "DUEL TERMINAL 4",
+        "STRUCTURE DECK: SACRED BEASTS",
         "BATTLE PACK EPIC DAWN",
-        "STRUCTURE DECK: SACRED BEASTS"
+        "2-PLAYER STARTER DECK YUYA & DECLAN (UK)",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "DUELIST PACK - JESSE ANDERSON -",
+        "STARTER DECK DARK LEGION (US)",
+        "DUEL TERMINAL 4"
     ],
     "related_card": [],
     "attribute": "DARK",

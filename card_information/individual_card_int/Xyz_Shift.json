@@ -1,0 +1,23 @@
+{
+    "password": 8339504,
+    "forbidden_limited_status": null,
+    "name": "Xyz Shift",
+    "filename": "Xyz_Shift",
+    "card_text": "Tribute 1 Xyz Monster; Special Summon from your Extra Deck, 1 monster with the same Type, Attribute, and Rank as that Tributed monster had on the field, but with a different name, and if you do, attach this card to it as an Xyz Material. During the End Phase, send it to the Graveyard. You can only activate 1 \"Xyz Shift\" per turn.",
+    "release_date": 1390492800,
+    "available_set": [
+        "LEGACY OF THE VALIANT"
+    ],
+    "related_card": [
+        69852487,
+        35989913,
+        67630394,
+        88917691,
+        87890143,
+        90315086,
+        31398842,
+        43150717
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

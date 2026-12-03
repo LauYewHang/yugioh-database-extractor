@@ -1,0 +1,23 @@
+{
+    "password": 80727036,
+    "forbidden_limited_status": null,
+    "name": "Man-eating Black Shark",
+    "filename": "Man_eating_Black_Shark",
+    "card_text": "\"Sea Kamen\" + \"Gruesome Goo\" + \"Amazon of the Seas\"",
+    "release_date": 1417708800,
+    "available_set": [
+        "ASTRAL PACK SIX"
+    ],
+    "related_card": [
+        17968114,
+        65623423,
+        71746462
+    ],
+    "attribute": 13,
+    "attack": 2100,
+    "defense": 1300,
+    "monster_type": 8,
+    "monster_card_type": 8,
+    "level_rank_type": 1,
+    "level_rank_rating": 5
+}

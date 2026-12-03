@@ -1,12 +1,14 @@
 {
+    "password": 98225108,
+    "forbidden_limited_status": null,
     "name": "Leotaur",
     "filename": "Leotaur",
     "card_text": "If this card battles a non-Normal Monster, this card gains 500 ATK during the Damage Step only.",
     "release_date": "2013-01-25",
     "available_set": [
+        "LEGENDARY DUELISTS",
         "COSMO BLAZER",
-        "BATTLE PACK 3 MONSTER LEAGUE",
-        "LEGENDARY DUELISTS"
+        "BATTLE PACK 3 MONSTER LEAGUE"
     ],
     "related_card": [],
     "attribute": "EARTH",

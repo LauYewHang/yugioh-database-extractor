@@ -1,11 +1,13 @@
 {
+    "password": 75290703,
+    "forbidden_limited_status": null,
     "name": "Therion Irregular",
     "filename": "Therion_Irregular",
     "card_text": "You can target up to 3 \"Therion\" monsters in your GY; Special Summon this card from your hand, and if you do, equip them to this card. You can discard 1 \"Endless Engine Argyro System\"; destroy all cards your opponent controls. While this card is equipped to a monster: You can Special Summon this card, then equip the monster this card was equipped to, to this card. You can only use each effect of \"Therion Irregular\" once per turn.",
     "release_date": "2022-08-05",
     "available_set": [
-        "POWER OF THE ELEMENTS",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "POWER OF THE ELEMENTS"
     ],
     "related_card": [
         "Endless Engine Argyro System",

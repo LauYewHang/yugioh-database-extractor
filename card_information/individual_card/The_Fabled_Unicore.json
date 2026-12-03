@@ -1,12 +1,14 @@
 {
+    "password": 44155002,
+    "forbidden_limited_status": null,
     "name": "The Fabled Unicore",
     "filename": "The_Fabled_Unicore",
     "card_text": "1 \"Fabled\" Tuner + 1+ non-Tuner monsters\nWhile you and your opponent have the same number of cards in hand, negate all cards and effects activated by your opponent, and if you do, destroy those cards.",
     "release_date": "2011-01-28",
     "available_set": [
-        "DUEL TERMINAL 4",
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
         "HIDDEN ARSENAL CHAPTER 1",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Fabled Andwraith",

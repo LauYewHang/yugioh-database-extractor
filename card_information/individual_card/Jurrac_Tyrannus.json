@@ -1,11 +1,13 @@
 {
+    "password": 62701967,
+    "forbidden_limited_status": null,
     "name": "Jurrac Tyrannus",
     "filename": "Jurrac_Tyrannus",
     "card_text": "You can Tribute 1 Dinosaur monster; this card gains 500 ATK. If this card destroys an opponent's monster by battle and sends it to the GY: This card gains 300 ATK.",
     "release_date": "2010-05-25",
     "available_set": [
-        "HIDDEN ARSENAL 2",
         "DUEL TERMINAL 2",
+        "HIDDEN ARSENAL 2",
         "SPEED DUEL: SCARS OF BATTLE"
     ],
     "related_card": [

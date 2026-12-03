@@ -1,16 +1,18 @@
 {
+    "password": 1861629,
+    "forbidden_limited_status": null,
     "name": "Decode Talker",
     "filename": "Decode_Talker",
     "card_text": "2+ Effect Monsters\nGains 500 ATK for each monster it points to. When your opponent activates a card or effect that targets a card(s) you control (Quick Effect): You can Tribute 1 monster this card points to; negate the activation, and if you do, destroy that card.",
     "release_date": "2017-07-21",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING HEROES",
-        "OTS TOURNAMENT PACK 6",
-        "DUEL POWER VARIANT CARDS",
-        "STARTER DECK - LINK STRIKE -",
         "Duel Devastator",
         "STARTER DECK CODEBREAKER",
-        "STAR PACK: VRAINS"
+        "DUEL POWER VARIANT CARDS",
+        "OTS TOURNAMENT PACK 6",
+        "STAR PACK: VRAINS",
+        "25TH ANNIVERSARY TIN: DUELING HEROES",
+        "STARTER DECK - LINK STRIKE -"
     ],
     "related_card": [
         "Code Exporter",

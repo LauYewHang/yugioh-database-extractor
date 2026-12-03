@@ -1,4 +1,6 @@
 {
+    "password": 87188910,
+    "forbidden_limited_status": null,
     "name": "Ravenous Crocodragon Archethys",
     "filename": "Ravenous_Crocodragon_Archethys",
     "card_text": "1 Tuner + 1+ non-Tuners\nGains 500 ATK/DEF for each card in your hand. You can only use each of the following effects of \"Ravenous Crocodragon Archethys\" once per turn. If this card is Synchro Summoned: You can draw cards equal to the number of non-Tuners used for its Synchro Summon. (Quick Effect): You can discard 2 cards, then target 1 card on the field; destroy it.",
@@ -6,8 +8,8 @@
     "available_set": [
         "DEMO PROGRESSION SET 2026",
         "2021 TIN OF ANCIENT BATTLES",
-        "LEGENDARY MODERN DECKS 2026",
-        "ETERNITY CODE"
+        "ETERNITY CODE",
+        "LEGENDARY MODERN DECKS 2026"
     ],
     "related_card": [],
     "attribute": "WATER",

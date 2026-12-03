@@ -1,0 +1,27 @@
+{
+    "password": 34351849,
+    "forbidden_limited_status": null,
+    "name": "Froggy Forcefield",
+    "filename": "Froggy_Forcefield",
+    "card_text": "Activate only when a face-up \"Frog\" monster you control, except \"Frog the Jam\", is selected as an attack target. Destroy all Attack Position monsters your opponent controls.",
+    "release_date": 1210608000,
+    "available_set": [
+        "LIGHT OF DESTRUCTION"
+    ],
+    "related_card": [
+        49522489,
+        47346782,
+        9910360,
+        84451804,
+        46239604,
+        81278754,
+        56840658,
+        1357146,
+        63948258,
+        9126351,
+        12538374,
+        56052205
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

@@ -1,0 +1,26 @@
+{
+    "password": 29095457,
+    "forbidden_limited_status": null,
+    "name": "Primite Drillbeam",
+    "filename": "Primite_Drillbeam",
+    "card_text": "Reveal 1 \"Primite\" card, or 1 Normal Monster, in your hand, except \"Primite Drillbeam\" (or if you control a Normal Monster or a Level 5 or higher \"Primite\" monster, except a Token, you can activate this effect without revealing a card), then target 1 face-up card on the field; negate its effects, and if you do, banish it. During your Main Phase, if you control a \"Primite\" monster: You can Set this card from your GY. You can only use each effect of \"Primite Drillbeam\" once per turn.",
+    "release_date": 1728576000,
+    "available_set": [
+        "LEGENDARY ARC-V DECKS",
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "2025 MEGA-PACK TIN",
+        "RAGE OF THE ABYSS"
+    ],
+    "related_card": [
+        63198739,
+        26462013,
+        99161253,
+        41488249,
+        81418467,
+        56506740,
+        92501449,
+        27556460
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

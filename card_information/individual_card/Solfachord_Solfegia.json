@@ -1,11 +1,13 @@
 {
+    "password": 84693918,
+    "forbidden_limited_status": null,
     "name": "Solfachord Solfegia",
     "filename": "Solfachord_Solfegia",
     "card_text": "If you control no monsters, or all monsters you control are \"Solfachord\" monsters: You can Special Summon this card from your hand. During your Main Phase: You can activate this effect (you can also Tribute this card); Special Summon 1 \"Solfachord\" monster from your hand, except \"Solfachord Solfegia\", or, if you Tributed this card when you activated this effect, you can Special Summon from your face-up Extra Deck or GY instead. You can only use each effect of \"Solfachord Solfegia\" once per turn.",
     "release_date": "2025-09-26",
     "available_set": [
-        "MAGNIFICENT MONSTERS",
-        "DOOM OF DIMENSIONS"
+        "DOOM OF DIMENSIONS",
+        "MAGNIFICENT MONSTERS"
     ],
     "related_card": [
         "DoSolfachord Coolia",

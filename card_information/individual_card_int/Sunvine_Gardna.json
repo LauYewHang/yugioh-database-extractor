@@ -1,0 +1,29 @@
+{
+    "password": 28168762,
+    "forbidden_limited_status": null,
+    "name": "Sunvine Gardna",
+    "filename": "Sunvine_Gardna",
+    "card_text": "1 Plant Normal Monster\nIf a \"Sunavalon\" Link Monster you control leaves the field by card effect: Destroy this card. When an attack is declared involving this card, linked to a \"Sunavalon\" Link Monster, and an opponent's monster: You can activate this effect; the damage you take from that battle is halved. When this card is destroyed by battle: End the Battle Phase after the Damage Step.",
+    "release_date": 1618502400,
+    "available_set": [
+        "GHOSTS FROM THE PAST"
+    ],
+    "related_card": [
+        54340229,
+        7984540,
+        39880350,
+        65285459,
+        93896655,
+        92770064,
+        44478599,
+        30013902,
+        53618293
+    ],
+    "attribute": 15,
+    "attack": 600,
+    "defense": null,
+    "monster_type": 13,
+    "monster_card_type": 8194,
+    "link_rating": 1,
+    "link_arrow": 256
+}

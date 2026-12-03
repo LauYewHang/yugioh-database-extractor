@@ -1,0 +1,19 @@
+{
+    "password": 4215636,
+    "forbidden_limited_status": null,
+    "name": "Shrine of Mist Valley",
+    "filename": "Shrine_of_Mist_Valley",
+    "card_text": "Once per turn, when a WIND monster(s) is destroyed by a card effect and sent to your Graveyard (except during the Damage Step): You can Special Summon 1 Level 3 or lower WIND monster from your hand or Deck. Its effects are negated.",
+    "release_date": 1327334400,
+    "available_set": [
+        "ASTRAL PACK ONE",
+        "ORDER OF CHAOS"
+    ],
+    "related_card": [
+        65549080,
+        29587993,
+        89310929
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

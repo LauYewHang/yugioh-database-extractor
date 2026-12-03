@@ -1,17 +1,19 @@
 {
+    "password": 6983839,
+    "forbidden_limited_status": null,
     "name": "Tornado Dragon",
     "filename": "Tornado_Dragon",
     "card_text": "2 Level 4 monsters\nOnce per turn (Quick Effect): You can detach 1 material from this card, then target 1 Spell/Trap on the field; destroy it.",
     "release_date": "2017-05-05",
     "available_set": [
-        "DEMO PROGRESSION SET 2026",
-        "LEGENDARY MODERN DECKS 2026",
-        "BATTLES OF LEGEND: RELENTLESS REVENGE",
-        "MAXIMUM CRISIS",
         "QUARTER CENTURY STAMPEDE",
+        "LEGENDARY DUELISTS: SYNCHRO STORM",
         "Duel Devastator",
+        "BATTLES OF LEGEND: RELENTLESS REVENGE",
+        "LEGENDARY MODERN DECKS 2026",
+        "DEMO PROGRESSION SET 2026",
         "CROSSOVER BREAKERS",
-        "LEGENDARY DUELISTS: SYNCHRO STORM"
+        "MAXIMUM CRISIS"
     ],
     "related_card": [],
     "attribute": "WIND",

@@ -1,16 +1,18 @@
 {
+    "password": 80770678,
+    "forbidden_limited_status": null,
     "name": "Spirit of the Harp",
     "filename": "Spirit_of_the_Harp",
     "card_text": "A spirit that soothes the soul with the music of its heavenly harp.",
     "release_date": "2002-03-08",
     "available_set": [
+        "TOURNAMENT PACK 3RD SEASON",
+        "LEGEND OF BLUE EYES WHITE DRAGON",
         "STARTER DECK XYZ SYMPHONY",
         "STARTER DECK JOEY",
-        "TOURNAMENT PACK 3RD SEASON",
-        "LEGEND OF BLUE EYES WHITE DRAGON (LC01 25th Anniversary Edition)",
-        "STARTER DECK DAWN OF THE XYZ",
         "2-PLAYER STARTER SET",
-        "LEGEND OF BLUE EYES WHITE DRAGON"
+        "STARTER DECK DAWN OF THE XYZ",
+        "LEGEND OF BLUE EYES WHITE DRAGON (LC01 25th Anniversary Edition)"
     ],
     "related_card": [],
     "attribute": "LIGHT",

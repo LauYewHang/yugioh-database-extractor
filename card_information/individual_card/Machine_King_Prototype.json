@@ -1,12 +1,14 @@
 {
+    "password": 89222931,
+    "forbidden_limited_status": null,
     "name": "Machine King Prototype",
     "filename": "Machine_King_Prototype",
     "card_text": "This card gains 100 ATK and DEF for each Machine-Type monster on the field, except this card.",
     "release_date": "2006-02-18",
     "available_set": [
-        "BATTLE PACK 3 MONSTER LEAGUE",
+        "SHADOW OF INFINITY",
         "DARK REVELATION Volume 4",
-        "SHADOW OF INFINITY"
+        "BATTLE PACK 3 MONSTER LEAGUE"
     ],
     "related_card": [],
     "attribute": "EARTH",

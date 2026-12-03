@@ -1,11 +1,13 @@
 {
+    "password": 64603182,
+    "forbidden_limited_status": null,
     "name": "Ancient Gear Dark Golem",
     "filename": "Ancient_Gear_Dark_Golem",
     "card_text": "This card's name becomes \"Ancient Gear Golem\" while on the field or in the GY. If this card is Normal or Special Summoned: You can add up to 2 cards (\"Ancient Gear\" cards and/or \"Geartown\") from your Deck to your hand, except \"Ancient Gear Dark Golem\", then discard 1 card, also you cannot Set cards for the rest of this turn. You can only use this effect of \"Ancient Gear Dark Golem\" once per turn. If this card attacks, your opponent cannot activate Spell/Trap Cards until the end of the Damage Step.",
     "release_date": "2024-04-26",
     "available_set": [
-        "2025 MEGA-PACK TIN",
-        "LEGACY OF DESTRUCTION"
+        "LEGACY OF DESTRUCTION",
+        "2025 MEGA-PACK TIN"
     ],
     "related_card": [
         "Ancient Gear",

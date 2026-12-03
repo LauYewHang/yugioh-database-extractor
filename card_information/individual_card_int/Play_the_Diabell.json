@@ -1,0 +1,25 @@
+{
+    "password": 39881252,
+    "forbidden_limited_status": null,
+    "name": "Play the Diabell",
+    "filename": "Play_the_Diabell",
+    "card_text": "If a Spell/Trap(s) is sent to the GY to activate a card or effect: Send 1 Illusion or Spellcaster monster from your hand, Deck, or Extra Deck to the GY. During your Main Phase: You can banish 3 Spells/Traps from your GY, including this card; Special Summon 1 \"Diabell\" monster from your hand or GY. You can only use each effect of \"Play the Diabell\" once per turn.",
+    "release_date": 1737648000,
+    "available_set": [
+        "SUPREME DARKNESS"
+    ],
+    "related_card": [
+        64998567,
+        14307929,
+        72270339,
+        23151193,
+        53765052,
+        60145298,
+        78293584,
+        65289956,
+        90386276,
+        27260347
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

@@ -1,16 +1,18 @@
 {
+    "password": 38517737,
+    "forbidden_limited_status": null,
     "name": "Blue-Eyes Alternative White Dragon",
     "filename": "Blue_Eyes_Alternative_White_Dragon",
     "card_text": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by revealing \"Blue-Eyes White Dragon\" in your hand. You can only Special Summon \"Blue-Eyes Alternative White Dragon\" once per turn this way. This card's name becomes \"Blue-Eyes White Dragon\" while on the field or in the GY. Once per turn: You can target 1 monster your opponent controls; destroy it. This card cannot attack the turn this effect is activated.",
     "release_date": "2016-07-22",
     "available_set": [
-        "25TH ANNIVERSARY RARITY COLLECTION 2",
-        "GHOSTS FROM THE PAST",
-        "LEGENDARY DUELISTS: SEASON 2",
-        "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS MOVIE PACK GOLD EDITION",
         "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS MOVIE PACK",
         "STRUCTURE DECK: BLUE-EYES WHITE DESTINY",
-        "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS MOVIE PACK SECRET EDITION"
+        "GHOSTS FROM THE PAST",
+        "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS MOVIE PACK GOLD EDITION",
+        "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS MOVIE PACK SECRET EDITION",
+        "LEGENDARY DUELISTS: SEASON 2",
+        "25TH ANNIVERSARY RARITY COLLECTION 2"
     ],
     "related_card": [
         "Beacon of White",

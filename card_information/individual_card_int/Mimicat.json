@@ -1,0 +1,26 @@
+{
+    "password": 88032456,
+    "forbidden_limited_status": null,
+    "name": "Mimicat",
+    "filename": "Mimicat",
+    "card_text": "If you control \"Toon World\" and a Toon monster: Target 1 card in your opponent's GY; if it is a monster, Special Summon it to your field, or if it is a Spell/Trap, Set it to your field. You can only activate 1 \"Mimicat\" per turn.",
+    "release_date": 1437062400,
+    "available_set": [
+        "DRAGONS OF LEGEND: THE COMPLETE SERIES",
+        "DRAGONS OF LEGEND 2",
+        "SPEED DUEL STARTER DECK: DESTINY MASTERS",
+        "LEGENDARY DUELISTS: ANCIENT MILLENNIUM"
+    ],
+    "related_card": [
+        72921536,
+        71808988,
+        34314989,
+        45536531,
+        7293697,
+        91500017,
+        43175858,
+        15259703
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

@@ -1,11 +1,13 @@
 {
+    "password": 51402908,
+    "forbidden_limited_status": null,
     "name": "The Supremacy Sun",
     "filename": "The_Supremacy_Sun",
     "card_text": "Cannot be Special Summoned, except by its own effect. After this face-up card on the field is destroyed and sent to the Graveyard, during the Standby Phase of the next turn: You can discard 1 card; Special Summon this card from the Graveyard.",
     "release_date": "2013-07-01",
     "available_set": [
-        "SHONEN JUMP Promotional Card - January 2012 -",
-        "DUELIST LEAGUE 16"
+        "DUELIST LEAGUE 16",
+        "SHONEN JUMP Promotional Card - January 2012 -"
     ],
     "related_card": [],
     "attribute": "DARK",

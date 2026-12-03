@@ -1,0 +1,35 @@
+{
+    "password": 60832978,
+    "forbidden_limited_status": null,
+    "name": "Double Resonator",
+    "filename": "Double_Resonator",
+    "card_text": "If this card is Normal or Special Summoned: You can target 1 face-up monster on the field; that target is treated as a Tuner this turn. You can banish this card from your GY, then target 1 Fiend monster you control; that Fiend monster is treated as a Tuner this turn. You can only use this effect of \"Double Resonator\" once per turn.",
+    "release_date": 1493913600,
+    "available_set": [
+        "2018 MEGA-TINS MEGA PACK",
+        "MAXIMUM CRISIS"
+    ],
+    "related_card": [
+        13764881,
+        3294539,
+        34761841,
+        83445539,
+        19434243,
+        41197012,
+        66141736,
+        45313993,
+        59593925,
+        23008320,
+        8559524,
+        15576074,
+        77360173,
+        68490573
+    ],
+    "attribute": 14,
+    "attack": 0,
+    "defense": 0,
+    "monster_type": 3,
+    "monster_card_type": 1026,
+    "level_rank_type": 1,
+    "level_rank_rating": 1
+}

@@ -1,0 +1,33 @@
+{
+    "password": 12213463,
+    "forbidden_limited_status": null,
+    "name": "White Rose Dragon",
+    "filename": "White_Rose_Dragon",
+    "card_text": "When this card is Normal Summoned: You can Special Summon 1 \"Rose Dragon\" monster from your hand or GY, except \"White Rose Dragon\". You can only use each of these effects of \"White Rose Dragon\" once per turn.\n\u25cfIf you control a Dragon Tuner or Plant Tuner: You can Special Summon this card from your hand.\n\u25cfIf this card is sent to the GY as Synchro Material: You can send 1 Level 4 or higher Plant monster from your Deck to the GY.",
+    "release_date": 1551974400,
+    "available_set": [
+        "LEGENDARY DUELISTS: SEASON 2",
+        "Legendary 5D's Decks",
+        "SAVAGE STRIKE SPECIAL EDITION",
+        "2025 MEGA-PACK TIN"
+    ],
+    "related_card": [
+        73580471,
+        69053263,
+        98884569,
+        6560411,
+        72218246,
+        53325667,
+        26118970,
+        93708824,
+        40139997,
+        84335863
+    ],
+    "attribute": 12,
+    "attack": 1200,
+    "defense": 1000,
+    "monster_type": 1,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

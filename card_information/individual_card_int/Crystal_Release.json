@@ -1,0 +1,40 @@
+{
+    "password": 10004783,
+    "forbidden_limited_status": null,
+    "name": "Crystal Release",
+    "filename": "Crystal_Release",
+    "card_text": "Equip only to a \"Crystal Beast\" monster. It gains 800 ATK. When this card is sent from the field to the GY: You can place 1 \"Crystal Beast\" monster from your Deck face-up in your Spell & Trap Zone as a Continuous Spell.",
+    "release_date": 1201276800,
+    "available_set": [
+        "RA YELLOW MEGA PACK",
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "LEGENDARY DUELISTS: SEASON 1",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "STRUCTURE DECK: LEGEND OF THE CRYSTAL BEASTS",
+        "DUELIST PACK - JESSE ANDERSON -",
+        "LEGENDARY DUELISTS: ANCIENT MILLENNIUM"
+    ],
+    "related_card": [
+        18847598,
+        19963185,
+        45236142,
+        46358784,
+        83575471,
+        71620241,
+        72843899,
+        69937550,
+        32933942,
+        21698716,
+        68215963,
+        36795102,
+        32710364,
+        7093411,
+        95600067,
+        87475570,
+        3574681,
+        63945693,
+        10938846
+    ],
+    "spell_trap_type": 1,
+    "icon": 23
+}

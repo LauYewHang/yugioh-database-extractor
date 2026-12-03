@@ -1,0 +1,31 @@
+{
+    "password": 38273745,
+    "forbidden_limited_status": 1,
+    "name": "Evilswarm Ouroboros",
+    "filename": "Evilswarm_Ouroboros",
+    "card_text": "3 Level 4 monsters\nOnce per turn: You can detach 1 material from this card, then activate 1 of these effects. Each effect can only be used once while this card is face-up on the field.\n\u25cfTarget 1 card your opponent controls; return that target to the hand.\n\u25cfSend 1 random card from your opponent's hand to the GY.\n\u25cfTarget 1 card in your opponent's GY; banish that target.",
+    "release_date": 1359648000,
+    "available_set": [
+        "HIDDEN ARSENAL 7 KNIGHT OF STARS",
+        "CROSSOVER BREAKERS",
+        "DUEL TERMINAL 7B",
+        "PREMIUM GOLD: INFINITE GOLD"
+    ],
+    "related_card": [
+        36757171,
+        79785958,
+        4756629,
+        91279700,
+        35419032,
+        27541267,
+        90934570,
+        61888819
+    ],
+    "attribute": 12,
+    "attack": 2750,
+    "defense": 1950,
+    "monster_type": 1,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 4
+}

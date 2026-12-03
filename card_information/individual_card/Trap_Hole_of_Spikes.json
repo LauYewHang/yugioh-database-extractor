@@ -1,12 +1,14 @@
 {
+    "password": 75902998,
+    "forbidden_limited_status": null,
     "name": "Trap Hole of Spikes",
     "filename": "Trap_Hole_of_Spikes",
     "card_text": "When an opponent's monster that was Normal or Special Summoned this turn declares an attack: Destroy that attacking monster, and if you do, inflict damage to your opponent equal to half the original ATK of that monster.",
     "release_date": "2016-04-15",
     "available_set": [
+        "SPEED DUEL: BATTLE CITY FINALS",
         "OTS TOURNAMENT PACK 21",
-        "MILLENNIUM PACK",
-        "SPEED DUEL: BATTLE CITY FINALS"
+        "MILLENNIUM PACK"
     ],
     "related_card": [
         "Goblin Pothole Squad",

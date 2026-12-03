@@ -1,0 +1,30 @@
+{
+    "password": 45792753,
+    "forbidden_limited_status": null,
+    "name": "Ghoti Chain",
+    "filename": "Ghoti_Chain",
+    "card_text": "Banish 1 face-up Fish monster you control; Special Summon 1 of your \"Ghoti\" monsters that is banished, or in your hand, Deck, or GY, with a different original name from the monster banished to activate this card, but banish it when it leaves the field. You can only activate 1 \"Ghoti Chain\" per turn.",
+    "release_date": 1659628800,
+    "available_set": [
+        "POWER OF THE ELEMENTS"
+    ],
+    "related_card": [
+        65910922,
+        46815301,
+        9416697,
+        38409239,
+        65898344,
+        72309040,
+        2405631,
+        3137279,
+        99529628,
+        46037983,
+        26523337,
+        73421698,
+        39522887,
+        8794055,
+        76133574
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

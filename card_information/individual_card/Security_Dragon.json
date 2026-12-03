@@ -1,11 +1,13 @@
 {
+    "password": 99111753,
+    "forbidden_limited_status": null,
     "name": "Security Dragon",
     "filename": "Security_Dragon",
     "card_text": "2 monsters\nOnce while face-up on the field, if this card is co-linked: You can target 1 monster your opponent controls; return it to the hand. You can only use this effect of \"Security Dragon\" once per turn.",
     "release_date": "2019-04-03",
     "available_set": [
-        "DUEL POWER",
-        "BATTLES OF LEGEND - CHAPTER 1"
+        "BATTLES OF LEGEND - CHAPTER 1",
+        "DUEL POWER"
     ],
     "related_card": [],
     "attribute": "LIGHT",

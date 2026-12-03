@@ -1,12 +1,14 @@
 {
+    "password": 4055337,
+    "forbidden_limited_status": null,
     "name": "Orcust Knightmare",
     "filename": "Orcust_Knightmare",
     "card_text": "Cannot be destroyed by battle with a Link Monster. You can banish this card from your GY, then target 1 face-up monster on the field; you cannot Special Summon, except DARK monsters, for the rest of this turn, also send 1 DARK Machine monster from your Deck to the GY, except \"Orcust Knightmare\", and if you do, the targeted monster gains ATK equal to the Level of the monster sent to the GY x 100, until the end of this turn. You can only use this effect of \"Orcust Knightmare\" once per turn.",
     "release_date": "2019-02-01",
     "available_set": [
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
         "OTS TOURNAMENT PACK 11",
-        "SAVAGE STRIKE",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "SAVAGE STRIKE"
     ],
     "related_card": [
         "Dingirsu, the Orcust of the Evening Star",

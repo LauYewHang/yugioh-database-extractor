@@ -1,11 +1,13 @@
 {
+    "password": 47611119,
+    "forbidden_limited_status": null,
     "name": "Gem-Knight Lady Lapis Lazuli",
     "filename": "Gem_Knight_Lady_Lapis_Lazuli",
     "card_text": "\"Gem-Knight Lapis\" + 1 \"Gem-Knight\" monster\nMust first be Fusion Summoned with the above Fusion Materials. You can only Special Summon \"Gem-Knight Lady Lapis Lazuli(s)\" once per turn. Once per turn: You can send 1 \"Gem-Knight\" monster from your Deck/Extra Deck to the GY, and if you do, inflict 500 damage to your opponent for each Special Summoned monster on the field.",
     "release_date": "2015-01-16",
     "available_set": [
-        "SECRETS OF ETERNITY",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "SECRETS OF ETERNITY"
     ],
     "related_card": [
         "Absorb Fusion",

@@ -1,16 +1,18 @@
 {
+    "password": 32452818,
+    "forbidden_limited_status": null,
     "name": "Beaver Warrior",
     "filename": "Beaver_Warrior",
     "card_text": "What this creature lacks in size it makes up for in defense when battling in the prairie.",
     "release_date": "2002-03-08",
     "available_set": [
         "YUGI'S LEGENDARY DECKS",
+        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM",
+        "LEGEND OF BLUE EYES WHITE DRAGON",
+        "STARTER DECK YUGI",
         "STARTER DECK YUGI Evolution",
         "DARK BEGINNING 1",
-        "STARTER DECK YUGI",
-        "LEGEND OF BLUE EYES WHITE DRAGON (LC01 25th Anniversary Edition)",
-        "LEGEND OF BLUE EYES WHITE DRAGON",
-        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM"
+        "LEGEND OF BLUE EYES WHITE DRAGON (LC01 25th Anniversary Edition)"
     ],
     "related_card": [],
     "attribute": "EARTH",

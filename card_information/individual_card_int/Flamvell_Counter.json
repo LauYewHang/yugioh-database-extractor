@@ -1,0 +1,23 @@
+{
+    "password": 60718396,
+    "forbidden_limited_status": null,
+    "name": "Flamvell Counter",
+    "filename": "Flamvell_Counter",
+    "card_text": "When a Spell/Trap Card is activated: Banish 1 FIRE monster with 200 DEF from your GY; negate the activation, and if you do, destroy it.",
+    "release_date": 1251734400,
+    "available_set": [
+        "ANCIENT PROPHECY",
+        "STRUCTURE DECK: FIRE KINGS",
+        "ONSLAUGHT OF THE FIRE KINGS STRUCTURE DECK"
+    ],
+    "related_card": [
+        11522479,
+        54326448,
+        40189917,
+        65156847,
+        66378485,
+        39761138
+    ],
+    "spell_trap_type": 2,
+    "icon": 21
+}

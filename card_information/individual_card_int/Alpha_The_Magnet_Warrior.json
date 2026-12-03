@@ -1,0 +1,40 @@
+{
+    "password": 99785935,
+    "forbidden_limited_status": null,
+    "name": "Alpha The Magnet Warrior",
+    "filename": "Alpha_The_Magnet_Warrior",
+    "card_text": "Alpha, Beta, and Gamma meld as one to form a powerful monster.",
+    "release_date": 1045324800,
+    "available_set": [
+        "YUGI'S LEGENDARY DECKS",
+        "Speed Duel: Battle City Box",
+        "RETRO PACK 2",
+        "Yu-Gi-Oh! THE DUELISTS OF THE ROSES Bundles",
+        "STRUCTURE DECK : YUGI MUTO",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
+    ],
+    "related_card": [
+        42023223,
+        42901635,
+        79418928,
+        44839512,
+        47247792,
+        12262393,
+        52566270,
+        15502037,
+        65514302,
+        77133792,
+        54734082,
+        87814728,
+        51826619,
+        4740489,
+        75347539
+    ],
+    "attribute": 15,
+    "attack": 1400,
+    "defense": 1700,
+    "monster_type": 6,
+    "monster_card_type": 1,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

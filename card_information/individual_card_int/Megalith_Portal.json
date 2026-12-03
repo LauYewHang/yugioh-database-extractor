@@ -1,0 +1,28 @@
+{
+    "password": 84504242,
+    "forbidden_limited_status": null,
+    "name": "Megalith Portal",
+    "filename": "Megalith_Portal",
+    "card_text": "The first time each Ritual Summoned monster would be destroyed by battle each turn, it is not destroyed. If a \"Megalith\" monster is Special Summoned (except during the Damage Step): You can target 1 Ritual Monster in your GY; add it to your hand. You can only use this effect of \"Megalith Portal\" once per turn.",
+    "release_date": 1580400000,
+    "available_set": [
+        "IGNITION ASSAULT"
+    ],
+    "related_card": [
+        29876299,
+        25726386,
+        99628747,
+        76209339,
+        90444325,
+        44293356,
+        36849933,
+        63056220,
+        63233638,
+        78990927,
+        8805651,
+        40204620,
+        69003792
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

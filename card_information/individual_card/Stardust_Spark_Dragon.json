@@ -1,12 +1,14 @@
 {
+    "password": 83994433,
+    "forbidden_limited_status": null,
     "name": "Stardust Spark Dragon",
     "filename": "Stardust_Spark_Dragon",
     "card_text": "1 Tuner + 1+ non-Tuner monsters\nOnce per turn (Quick Effect): You can target 1 face-up card you control; once during this turn, it cannot be destroyed by battle or card effects.",
     "release_date": "2013-11-05",
     "available_set": [
         "Yu-Gi-Oh! 5D's volume 5 Promotional Card",
-        "Duel Devastator",
-        "HIGH-SPEED RIDERS"
+        "HIGH-SPEED RIDERS",
+        "Duel Devastator"
     ],
     "related_card": [
         "Cosmic Flare",

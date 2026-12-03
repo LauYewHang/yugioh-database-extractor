@@ -1,15 +1,17 @@
 {
+    "password": 61173621,
+    "forbidden_limited_status": null,
     "name": "Edge Imp Chain",
     "filename": "Edge_Imp_Chain",
     "card_text": "When this card declares an attack: You can add 1 \"Edge Imp Chain\" from your Deck to your hand. If this card is sent from the hand or field to the GY: You can add 1 \"Frightfur\" card from your Deck to your hand. You can only use 1 \"Edge Imp Chain\" effect per turn, and only once that turn.",
     "release_date": "2015-05-15",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
         "QUARTER CENTURY STAMPEDE",
-        "FUSION ENFORCERS",
         "CROSSED SOULS",
-        "Justice Hunters",
-        "BATTLES OF LEGEND: CRYSTAL REVENGE"
+        "BATTLES OF LEGEND: CRYSTAL REVENGE",
+        "2016 MEGA-TINS MEGA PACK",
+        "FUSION ENFORCERS",
+        "Justice Hunters"
     ],
     "related_card": [
         "Dangerous Frightfur Nightmary",

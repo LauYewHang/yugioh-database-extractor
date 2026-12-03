@@ -1,11 +1,13 @@
 {
+    "password": 34116027,
+    "forbidden_limited_status": null,
     "name": "Dragunity Knight - Gae Dearg",
     "filename": "Dragunity_Knight___Gae_Dearg",
     "card_text": "1 Dragon Tuner + 1+ non-Tuner Winged Beast monsters\nOnce per turn: You can add 1 Level 4 or lower Dragon or Winged Beast monster from your Deck to your hand, then discard 1 Dragon or Winged Beast monster.",
     "release_date": "2010-11-16",
     "available_set": [
-        "STARSTRIKE BLAST",
         "HIDDEN ARSENAL CHAPTER 1",
+        "STARSTRIKE BLAST",
         "BATTLES OF LEGEND -LIGHT'S REVENGE-"
     ],
     "related_card": [

@@ -1,0 +1,25 @@
+{
+    "password": 72278590,
+    "forbidden_limited_status": null,
+    "name": "Zenet Per Aarkh",
+    "filename": "Zenet_Per_Aarkh",
+    "card_text": "Add 1 \"Zenet\" monster from your Deck to your hand. If you discard a \"Zenet\" Ritual Monster(s) while this card is in your GY (except during the Damage Step): You can banish this card; Special Summon 1 non-Effect Fusion Monster from your Extra Deck with ATK less than or equal to the discarded monster's ATK (it is treated as a Normal Monster Card), but it cannot attack directly this turn, also you cannot activate monster effects for the rest of this turn, except Zombie monsters. You can only use each effect of \"Zenet Per Aarkh\" once per turn.",
+    "release_date": "2026-12-04",
+    "available_set": [
+        "GLORIOUS VICTORS"
+    ],
+    "related_card": [
+        "Amduat Zenet",
+        "Pere-Zenet Em Heru",
+        "Return Journey to the Light \"Zenet\"",
+        "Tau-Zenet Adjat",
+        "Zenet Cataract",
+        "Zenet Revelator Amenhotep",
+        "Zenet Revelator Nefertari",
+        "Zenet Thunder Fall",
+        "Zenet-Mose Nekhbet",
+        "Zenet-Nakhte Sphinx"
+    ],
+    "spell_trap_type": "Spell",
+    "icon": "Normal"
+}

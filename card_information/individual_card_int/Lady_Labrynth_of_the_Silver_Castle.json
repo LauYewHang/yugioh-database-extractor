@@ -1,0 +1,37 @@
+{
+    "password": 81497285,
+    "forbidden_limited_status": null,
+    "name": "Lady Labrynth of the Silver Castle",
+    "filename": "Lady_Labrynth_of_the_Silver_Castle",
+    "card_text": "While you control a Set card, your opponent cannot target this card with card effects, also it cannot be destroyed by your opponent's card effects. You can only use each of the following effects of \"Lady Labrynth of the Silver Castle\" once per turn. If a \"Labrynth\" card or effect or a Normal Trap Card was activated this turn, except \"Lady Labrynth of the Silver Castle\" (Quick Effect): You can Special Summon this card from your hand in Defense Position. When a Normal Trap Card is activated (Quick Effect): You can Set 1 Normal Trap with a different name directly from your Deck.",
+    "release_date": 1666281600,
+    "available_set": [
+        "QUARTER CENTURY STAMPEDE",
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "DARKWING BLAST",
+        "BATTLES OF LEGEND: MONSTROUS REVENGE"
+    ],
+    "related_card": [
+        75730490,
+        1225009,
+        73602965,
+        92714517,
+        32785578,
+        48745395,
+        68779682,
+        37629703,
+        2511,
+        33407125,
+        69895264,
+        74018812,
+        2347656,
+        5380979
+    ],
+    "attribute": 12,
+    "attack": 3000,
+    "defense": 2900,
+    "monster_type": 3,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

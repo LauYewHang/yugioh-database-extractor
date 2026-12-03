@@ -1,13 +1,15 @@
 {
+    "password": 87564352,
+    "forbidden_limited_status": null,
     "name": "Blackland Fire Dragon",
     "filename": "Blackland_Fire_Dragon",
     "card_text": "A dragon that dwells in the depths of darkness, its vulnerability lies in its poor eyesight.",
     "release_date": "2002-06-26",
     "available_set": [
         "METAL RAIDERS",
-        "ASTRAL PACK FIVE",
+        "DARK BEGINNING 2",
         "METAL RAIDERS (LC01 25th Anniversary Edition)",
-        "DARK BEGINNING 2"
+        "ASTRAL PACK FIVE"
     ],
     "related_card": [
         "Skelgon"

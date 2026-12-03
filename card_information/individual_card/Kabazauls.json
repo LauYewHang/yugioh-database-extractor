@@ -1,14 +1,16 @@
 {
+    "password": 51934376,
+    "forbidden_limited_status": null,
     "name": "Kabazauls",
     "filename": "Kabazauls",
     "card_text": "A huge monster in the shape of a hippopotamus. The sneezing from his gigantic body is so fierce that people mistake it for a hurricane.",
     "release_date": "2003-07-18",
     "available_set": [
-        "DARK REVELATION Volume 1",
         "PHARAONIC GUARDIAN",
-        "STRUCTURE DECK DINOSAUR'S RAGE",
-        "SPEED DUEL TOURNAMENT PACK 02",
+        "DARK REVELATION Volume 1",
         "DUELIST LEAGUE 14",
+        "SPEED DUEL TOURNAMENT PACK 02",
+        "STRUCTURE DECK DINOSAUR'S RAGE",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
         "SPEED DUEL: SCARS OF BATTLE"
     ],

@@ -1,14 +1,16 @@
 {
+    "password": 27288416,
+    "forbidden_limited_status": null,
     "name": "Mokey Mokey",
     "filename": "Mokey_Mokey",
     "card_text": "An outcast angel. Nobody knows what he is thinking at all. Sometimes he gets mad and that is dreadful.",
     "release_date": "2004-06-01",
     "available_set": [
+        "QUARTER CENTURY STAMPEDE",
         "SPEED DUEL GX: DUEL ACADEMY BOX",
         "ANCIENT SANCTUARY",
         "DARK REVELATION Volume 2",
-        "TURBO PACK BOOSTER FOUR",
-        "QUARTER CENTURY STAMPEDE"
+        "TURBO PACK BOOSTER FOUR"
     ],
     "related_card": [
         "Mokey Mokey Adrift",

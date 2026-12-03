@@ -1,0 +1,28 @@
+{
+    "password": 76209339,
+    "forbidden_limited_status": null,
+    "name": "Megalith Emergence",
+    "filename": "Megalith_Emergence",
+    "card_text": "You can target 1 \"Megalith\" monster in your GY; Special Summon it in Defense Position, but place it on the bottom of the Deck when it leaves the field (even if this card leaves the field). You can only use this effect of \"Megalith Emergence\" once per turn.",
+    "release_date": 1580400000,
+    "available_set": [
+        "IGNITION ASSAULT"
+    ],
+    "related_card": [
+        29876299,
+        25726386,
+        99628747,
+        90444325,
+        44293356,
+        36849933,
+        63056220,
+        63233638,
+        78990927,
+        8805651,
+        84504242,
+        40204620,
+        69003792
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

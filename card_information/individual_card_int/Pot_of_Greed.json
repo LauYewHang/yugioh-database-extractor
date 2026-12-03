@@ -1,0 +1,33 @@
+{
+    "password": 55144522,
+    "forbidden_limited_status": 1,
+    "name": "Pot of Greed",
+    "filename": "Pot_of_Greed",
+    "card_text": "Draw 2 cards.",
+    "release_date": 1015516800,
+    "available_set": [
+        "YUGI'S LEGENDARY DECKS",
+        "TOURNAMENT PACK 3RD SEASON",
+        "BATTLE PACK EPIC DAWN",
+        "LEGEND OF BLUE EYES WHITE DRAGON",
+        "STARTER DECK YUGI Evolution",
+        "2025 MEGA-PACK TIN",
+        "STRUCTURE DECK FURY FROM THE DEEP",
+        "STRUCTURE DECK ZOMBIE MADNESS",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
+        "DARK BEGINNING 1",
+        "STRUCTURE DECK DRAGON'S ROAR",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "STRUCTURE DECK BLAZE OF DESTRUCTION",
+        "LEGEND OF BLUE EYES WHITE DRAGON (LC01 25th Anniversary Edition)",
+        "BATTLE PACK 2 WAR OF THE GIANTS",
+        "DUELIST PACK - KAIBA -"
+    ],
+    "related_card": [
+        99284890,
+        33784505,
+        4896788
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

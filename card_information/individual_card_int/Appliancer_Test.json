@@ -1,0 +1,27 @@
+{
+    "password": 66380357,
+    "forbidden_limited_status": null,
+    "name": "Appliancer Test",
+    "filename": "Appliancer_Test",
+    "card_text": "Target 1 \"Appliancer\" Link Monster you control; Special Summon as many Link-1 \"Appliancer\" monsters from your GY as possible to your zones that monster points to, but banish them during the End Phase. You can only activate 1 \"Appliancer Test\" per turn.",
+    "release_date": 1595520000,
+    "available_set": [
+        "BATTLES OF LEGEND: ARMAGEDDON"
+    ],
+    "related_card": [
+        5846183,
+        78225596,
+        27157996,
+        41830887,
+        3507053,
+        3875465,
+        4729591,
+        77102944,
+        81769387,
+        30996652,
+        78447174,
+        30118200
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

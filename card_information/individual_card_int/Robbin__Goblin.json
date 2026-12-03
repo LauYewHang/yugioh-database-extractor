@@ -1,0 +1,35 @@
+{
+    "password": 88279736,
+    "forbidden_limited_status": null,
+    "name": "Robbin' Goblin",
+    "filename": "Robbin__Goblin",
+    "card_text": "Each time a monster you control inflicts Battle Damage to your opponent, your opponent discards 1 random card.",
+    "release_date": 1025020800,
+    "available_set": [
+        "CHAMPION PACK GAME FOUR",
+        "STRUCTURE DECK INVINCIBLE FORTRESS",
+        "METAL RAIDERS",
+        "DARK BEGINNING 2",
+        "STARTER DECK PEGASUS",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)",
+        "GOLD SERIES 4 PYRAMIDS EDITION"
+    ],
+    "related_card": [
+        34001672,
+        51473858,
+        64327901,
+        29111045,
+        15094540,
+        90711610,
+        90946420,
+        50311058,
+        64257161,
+        44241999,
+        46014517,
+        55320758,
+        71100270,
+        12152769
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

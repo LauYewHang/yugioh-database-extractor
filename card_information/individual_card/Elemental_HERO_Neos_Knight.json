@@ -1,12 +1,14 @@
 {
+    "password": 72926163,
+    "forbidden_limited_status": null,
     "name": "Elemental HERO Neos Knight",
     "filename": "Elemental_HERO_Neos_Knight",
     "card_text": "\"Elemental HERO Neos\" + 1 Warrior monster\nMust be Fusion Summoned. Gains ATK equal to half the original ATK of the Warrior Fusion Material used for its Fusion Summon, except \"Elemental HERO Neos\". Can make a second attack during each Battle Phase. Your opponent takes no battle damage from attacks involving this card.",
     "release_date": "2011-05-10",
     "available_set": [
-        "EXTREME VICTORY",
         "BATTLES OF LEGEND: HERO'S REVENGE",
-        "BATTLES OF LEGEND - CHAPTER 1"
+        "BATTLES OF LEGEND - CHAPTER 1",
+        "EXTREME VICTORY"
     ],
     "related_card": [
         "A Hero Lives",

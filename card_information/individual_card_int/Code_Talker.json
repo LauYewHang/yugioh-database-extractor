@@ -1,0 +1,33 @@
+{
+    "password": 53413628,
+    "forbidden_limited_status": null,
+    "name": "Code Talker",
+    "filename": "Code_Talker",
+    "card_text": "2 Effect Monsters\nGains 500 ATK for each monster this card points to. Cannot be destroyed by battle or your opponent's card effects, while this card points to a monster.",
+    "release_date": 1566489600,
+    "available_set": [
+        "MAXIMUM GOLD: EL DORADO",
+        "FISTS OF THE GADGETS"
+    ],
+    "related_card": [
+        37119142,
+        30114823,
+        33750856,
+        75130221,
+        60018643,
+        7403341,
+        34010534,
+        86607583,
+        2347477,
+        70238111,
+        77189532,
+        96380700
+    ],
+    "attribute": 12,
+    "attack": 1300,
+    "defense": null,
+    "monster_type": 27,
+    "monster_card_type": 8194,
+    "link_rating": 2,
+    "link_arrow": 260
+}

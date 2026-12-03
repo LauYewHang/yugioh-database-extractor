@@ -1,0 +1,25 @@
+{
+    "password": 33700664,
+    "forbidden_limited_status": null,
+    "name": "Trirealm Rift Vilvortex",
+    "filename": "Trirealm_Rift_Vilvortex",
+    "card_text": "Activate this card by banishing (face-down) 5 cards from your GY and/or the top of your Deck. During your Main Phase: You can add 1 of your face-down banished \"Trirealm Rift\" cards to your hand, except \"Trirealm Rift Vilvortex\". You can only use this effect of \"Trirealm Rift Vilvortex\" once per turn. During your turn, while you control a Level 5 or higher \"Trirealm Rift\" monster and have no cards in your Deck, your opponent cannot activate cards or effects.",
+    "release_date": 1796313600,
+    "available_set": [
+        "GLORIOUS VICTORS"
+    ],
+    "related_card": [
+        34645790,
+        8540055,
+        60811211,
+        96205925,
+        7428507,
+        61033809,
+        71155456,
+        35761342,
+        33822112,
+        65195679
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

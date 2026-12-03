@@ -1,12 +1,14 @@
 {
+    "password": 39765958,
+    "forbidden_limited_status": null,
     "name": "Hot Red Dragon Archfiend",
     "filename": "Hot_Red_Dragon_Archfiend",
     "card_text": "1 Tuner + 1+ non-Tuner monsters\nOnce per turn, during your Main Phase 1: You can destroy all other face-up Attack Position monsters on the field. Other monsters cannot attack the turn you activate this effect.",
     "release_date": "2014-09-02",
     "available_set": [
-        "Yu-Gi-Oh! 5D's volume 6 Promotional Card",
         "HIGH-SPEED RIDERS",
-        "MAXIMUM GOLD: EL DORADO"
+        "MAXIMUM GOLD: EL DORADO",
+        "Yu-Gi-Oh! 5D's volume 6 Promotional Card"
     ],
     "related_card": [
         "Archfiend Black Skull Dragon",

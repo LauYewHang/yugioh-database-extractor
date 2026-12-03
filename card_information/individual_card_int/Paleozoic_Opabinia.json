@@ -1,0 +1,32 @@
+{
+    "password": 37649320,
+    "forbidden_limited_status": null,
+    "name": "Paleozoic Opabinia",
+    "filename": "Paleozoic_Opabinia",
+    "card_text": "2 Level 2 monsters\nThis card is unaffected by other monsters' effects. You can activate \"Paleozoic\" Trap Cards from your hand. If this card has a Trap Card as Xyz Material: You can detach 1 Xyz Material from this card; add 1 \"Paleozoic\" Trap Card from your Deck to your hand. You can only use this effect of \"Paleozoic Opabinia\" once per turn.",
+    "release_date": 1478188800,
+    "available_set": [
+        "2017 MEGA-TINS MEGA PACK",
+        "2025 MEGA-PACK TIN",
+        "INVASION: VENGEANCE"
+    ],
+    "related_card": [
+        61307542,
+        36346532,
+        98414735,
+        38761908,
+        2376209,
+        61420130,
+        1154611,
+        64765016,
+        35035481,
+        24903843
+    ],
+    "attribute": 13,
+    "attack": 0,
+    "defense": 2400,
+    "monster_type": 14,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 2
+}

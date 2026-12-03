@@ -1,12 +1,14 @@
 {
+    "password": 52840267,
+    "forbidden_limited_status": null,
     "name": "Darklord Ixchel",
     "filename": "Darklord_Ixchel",
     "card_text": "You can discard this card and 1 \"Darklord\" card; draw 2 cards. (Quick Effect): You can pay 1000 LP, then target 1 \"Darklord\" Spell/Trap in your GY; apply that target's effect, then shuffle that target into the Deck. You can only use each effect of \"Darklord Ixchel\" once per turn. You can only Special Summon \"Darklord Ixchel(s)\" once per turn.",
     "release_date": "2016-11-18",
     "available_set": [
         "DESTINY SOLDIERS",
-        "BATTLES OF LEGEND: RELENTLESS REVENGE",
         "RARITY COLLECTION 5",
+        "BATTLES OF LEGEND: RELENTLESS REVENGE",
         "Gold Series: Maximum Gold"
     ],
     "related_card": [
@@ -24,11 +26,11 @@
         "Darklord Enchantment",
         "Darklord Eveningstar",
         "Darklord Gulgolet",
-        "Darklord Marie (Updated from: Marie the Fallen One)",
+        "Darklord Marie",
         "Darklord Morningstar",
         "Darklord Nasten",
         "Darklord Nergal",
-        "Darklord Nurse Reficule (Updated from: Nurse Reficule the Fallen One)",
+        "Darklord Nurse Reficule",
         "Darklord Rebellion",
         "Darklord Superbia",
         "Darklord Tezcatlipoca",

@@ -1,14 +1,16 @@
 {
+    "password": 53262004,
+    "forbidden_limited_status": null,
     "name": "Odd-Eyes Vortex Dragon",
     "filename": "Odd_Eyes_Vortex_Dragon",
     "card_text": "1 \"Odd-Eyes\" monster + 1 Pendulum Monster\nWhen this card is Special Summoned: You can target 1 opponent's Attack Position monster; return it to the hand. When a Spell/Trap Card or another monster's effect is activated (Quick Effect): You can shuffle 1 face-up Pendulum Monster from your Extra Deck into the Deck, negate the activation, and if you do, destroy that card. You can only use each effect of \"Odd-Eyes Vortex Dragon\" once per turn.",
     "release_date": "2015-11-06",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "PENDULUM EVOLUTION",
         "DIMENSION OF CHAOS",
+        "2016 MEGA-TINS MEGA PACK",
+        "LEGENDARY ARC-V DECKS",
         "LEGENDARY DRAGON DECKS",
-        "LEGENDARY ARC-V DECKS"
+        "PENDULUM EVOLUTION"
     ],
     "related_card": [
         "Horoscope Sorcerer, the Stargazer Magician",

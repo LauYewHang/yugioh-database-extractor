@@ -1,4 +1,6 @@
 {
+    "password": 76403456,
+    "forbidden_limited_status": null,
     "name": "Power Wall",
     "filename": "Power_Wall",
     "card_text": "During damage calculation, when you would take battle damage from an opponent's attacking monster: Send 1 card from the top of your Deck to the GY for every 500 damage (round up) you would take, instead.",

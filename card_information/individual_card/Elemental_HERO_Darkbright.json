@@ -1,13 +1,15 @@
 {
+    "password": 41517968,
+    "forbidden_limited_status": null,
     "name": "Elemental HERO Darkbright",
     "filename": "Elemental_HERO_Darkbright",
     "card_text": "\"Elemental HERO Sparkman\" + \"Elemental HERO Necroshade\"\nMust be Fusion Summoned. If this card attacks a Defense Position monster, inflict piercing battle damage. If this card attacks, change it to Defense Position at the end of the Damage Step. If this card is destroyed: Target 1 monster your opponent controls; destroy that target.",
     "release_date": "2007-08-15",
     "available_set": [
         "TACTICAL EVOLUTION",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "SPEED DUEL GX: DUEL ACADEMY BOX",
-        "DUEL TERMINAL 4",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK"
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "A Hero Lives",

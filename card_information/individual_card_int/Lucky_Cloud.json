@@ -1,0 +1,26 @@
+{
+    "password": 82760689,
+    "forbidden_limited_status": null,
+    "name": "Lucky Cloud",
+    "filename": "Lucky_Cloud",
+    "card_text": "During the End Phase, if you Summoned 2 or more \"Cloudian\" monsters with the same name this turn, draw 2 cards.",
+    "release_date": 1194969600,
+    "available_set": [
+        "GLADIATOR'S ASSAULT"
+    ],
+    "related_card": [
+        17810268,
+        79703905,
+        43318266,
+        57610714,
+        83604828,
+        20003527,
+        83982270,
+        56597272,
+        80825553,
+        13474291,
+        16197610
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

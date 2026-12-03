@@ -1,17 +1,19 @@
 {
+    "password": 70074904,
+    "forbidden_limited_status": null,
     "name": "D.D. Assailant",
     "filename": "D_D__Assailant",
     "card_text": "After damage calculation, when this card is destroyed by battle with an opponent's monster: Banish that monster, also banish this card.",
     "release_date": "2004-10-26",
     "available_set": [
-        "THE DARK EMPEROR STRUCTURE DECK",
-        "CHAMPION PACK GAME THREE",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
-        "QUARTER CENTURY BONANZA",
+        "BATTLE PACK 2 WAR OF THE GIANTS",
+        "BATTLE PACK EPIC DAWN",
         "DARK REVELATION Volume 4",
         "Yu-Gi-Oh! Destiny Board Traveler Bundles",
-        "BATTLE PACK EPIC DAWN",
-        "BATTLE PACK 2 WAR OF THE GIANTS"
+        "THE DARK EMPEROR STRUCTURE DECK",
+        "QUARTER CENTURY BONANZA",
+        "CHAMPION PACK GAME THREE",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
     ],
     "related_card": [],
     "attribute": "EARTH",

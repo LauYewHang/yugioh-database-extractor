@@ -1,0 +1,30 @@
+{
+    "password": 48716527,
+    "forbidden_limited_status": null,
+    "name": "The Monarchs Erupt",
+    "filename": "The_Monarchs_Erupt",
+    "card_text": "Activate this card only if you have no cards in your Extra Deck and control a Tribute Summoned monster. Negate the effects of all face-up monsters on the field, while those monsters are face-up on the field, except Tribute Summoned monsters'. During your End Phase, if you control no Tribute Summoned monsters, send this card to the GY.",
+    "release_date": 1400169600,
+    "available_set": [
+        "2015 MEGA-TINS MEGA PACK",
+        "EMPEROR OF DARKNESS STRUCTURE DECK",
+        "PRIMAL ORIGIN",
+        "GHOSTS FROM THE PAST",
+        "Gold Series: Maximum Gold"
+    ],
+    "related_card": [
+        95457011,
+        96570609,
+        31596518,
+        23064604,
+        99940363,
+        59983249,
+        22842126,
+        33609262,
+        67584223,
+        63899196,
+        54241725
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

@@ -1,11 +1,13 @@
 {
+    "password": 45103815,
+    "forbidden_limited_status": null,
     "name": "Risebell the Summoner",
     "filename": "Risebell_the_Summoner",
     "card_text": "A kindly elder brother, Risebell takes good care of his little sister Saambell. He reads a Magical Book with his sister each early-afternoon, a harmonious routine that brings a smile to everyone.",
     "release_date": "2015-08-07",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "CLASH OF REBELLIONS"
+        "CLASH OF REBELLIONS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [],
     "attribute": "WIND",

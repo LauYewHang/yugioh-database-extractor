@@ -1,0 +1,42 @@
+{
+    "password": 93920745,
+    "forbidden_limited_status": null,
+    "name": "Penguin Soldier",
+    "filename": "Penguin_Soldier",
+    "card_text": "FLIP: You can target up to 2 monsters on the field; return those targets to the hand.",
+    "release_date": 1048953600,
+    "available_set": [
+        "DUELIST LEAGUE 18",
+        "BATTLE PACK EPIC DAWN",
+        "SPEED DUEL: BATTLE CITY FINALS",
+        "OTS TOURNAMENT PACK 17",
+        "DUEL TERMINAL 6B",
+        "STARTER DECK XYZ SYMPHONY",
+        "REALM OF THE SEA EMPEROR STRUCTURE DECK",
+        "DUELIST LEAGUE 2010",
+        "2-PLAYER STARTER SET",
+        "5D's STARTER DECK 2009",
+        "DARK LEGENDS",
+        "RETRO PACK",
+        "DARK BEGINNING 2",
+        "STARTER DECK JOEY"
+    ],
+    "related_card": [
+        32623004,
+        91397409,
+        73640163,
+        41255165,
+        14761450,
+        69792699,
+        76442347,
+        80893872,
+        6836211
+    ],
+    "attribute": 13,
+    "attack": 750,
+    "defense": 500,
+    "monster_type": 14,
+    "monster_card_type": 2050,
+    "level_rank_type": 1,
+    "level_rank_rating": 2
+}

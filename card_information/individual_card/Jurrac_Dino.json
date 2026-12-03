@@ -1,11 +1,13 @@
 {
+    "password": 17948378,
+    "forbidden_limited_status": null,
     "name": "Jurrac Dino",
     "filename": "Jurrac_Dino",
     "card_text": "Once during each player's End Phase, if this card destroyed an opponent's monster by battle this turn, you can Tribute 1 \"Jurrac\" monster to draw 2 cards.",
     "release_date": "2011-01-28",
     "available_set": [
-        "DUEL TERMINAL 4",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Jurrac Aeolo",

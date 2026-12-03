@@ -1,0 +1,35 @@
+{
+    "password": 9634146,
+    "forbidden_limited_status": null,
+    "name": "Signal Warrior",
+    "filename": "Signal_Warrior",
+    "card_text": "1 Tuner + 1+ non-Tuner monsters\nOnce per turn, during the Standby Phase: Place 1 Signal Counter on each face-up card in the Field Zone, also place 1 on this card. This card with a Signal Counter(s) cannot be destroyed by battle or your opponent's card effects. Once per turn: You can remove 4, 7, or 10 Signal Counters from anywhere on the field; apply this effect, depending on the number removed.\n\u25cf4: Inflict 800 damage to your opponent.\n\u25cf7: Draw 1 card.\n\u25cf10: Destroy 1 card on the field.",
+    "release_date": 1554220800,
+    "available_set": [
+        "DUEL POWER"
+    ],
+    "related_card": [
+        35756798,
+        17201951,
+        91215724,
+        39520293,
+        73218792,
+        31006879,
+        36736723,
+        57458399,
+        84664085,
+        16449363,
+        42711820,
+        63184227,
+        74892653,
+        23442438,
+        36742774
+    ],
+    "attribute": 11,
+    "attack": 2400,
+    "defense": 1000,
+    "monster_type": 15,
+    "monster_card_type": 18,
+    "level_rank_type": 1,
+    "level_rank_rating": 7
+}

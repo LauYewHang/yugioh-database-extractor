@@ -1,0 +1,33 @@
+{
+    "password": 4740489,
+    "forbidden_limited_status": null,
+    "name": "Magnetic Field",
+    "filename": "Magnetic_Field",
+    "card_text": "If you control a Level 4 or lower EARTH Rock monster: You can target 1 Level 4 or lower \"Magnet Warrior\" monster in your GY; Special Summon it. You can only use this effect of \"Magnetic Field\" once per turn. Once per turn, at the end of the Damage Step, when an EARTH Rock monster you control battled an opponent's monster, but the opponent's monster was not destroyed by the battle: You can return that opponent's monster to the hand.",
+    "release_date": 1476979200,
+    "available_set": [
+        "STRUCTURE DECK : YUGI MUTO",
+        "SPEED DUEL TOURNAMENT PACK 4",
+        "Speed Duel: Battle City Box",
+        "MAZE OF MUERTOS"
+    ],
+    "related_card": [
+        42023223,
+        99785935,
+        42901635,
+        79418928,
+        39256679,
+        47247792,
+        12262393,
+        52566270,
+        15502037,
+        11549357,
+        86289475,
+        87814728,
+        51826619,
+        24431911,
+        75347539
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

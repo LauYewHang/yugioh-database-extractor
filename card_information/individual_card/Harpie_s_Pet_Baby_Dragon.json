@@ -1,14 +1,16 @@
 {
+    "password": 6924874,
+    "forbidden_limited_status": null,
     "name": "Harpie's Pet Baby Dragon",
     "filename": "Harpie_s_Pet_Baby_Dragon",
     "card_text": "Gains effects based on the number of \"Harpie\" monsters you control, except \"Harpie's Pet Baby Dragon\".\n\u25cf1+: Your opponent cannot target \"Harpie\" monsters you control for attacks, except \"Harpie's Pet Baby Dragon\".\n\u25cf2+: Double the original ATK/DEF of this card.\n\u25cf3+: Once per turn: You can target 1 card your opponent controls; destroy that target.",
     "release_date": "2006-05-17",
     "available_set": [
         "STRUCTURE DECK LORD OF THE STORM",
-        "LEGENDARY DUELISTS: SEASON 2",
         "DARK REVELATION Volume 4",
+        "ENEMY OF JUSTICE",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "ENEMY OF JUSTICE"
+        "LEGENDARY DUELISTS: SEASON 2"
     ],
     "related_card": [
         "Alluring Mirror Split",

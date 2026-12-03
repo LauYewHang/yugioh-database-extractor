@@ -1,12 +1,14 @@
 {
+    "password": 89194103,
+    "forbidden_limited_status": null,
     "name": "The Fabled Kudabbi",
     "filename": "The_Fabled_Kudabbi",
     "card_text": "1 \"Fabled\" Tuner + 1+ non-Tuner monsters\nThis card gains the following effect based on the number of cards in your hand.\n\u25cf0: Cannot be destroyed by battle or card effects.\n\u25cf3+: Once per turn, during the End Phase: Destroy this card.",
     "release_date": "2011-01-28",
     "available_set": [
-        "DUEL TERMINAL 4",
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
         "HIDDEN ARSENAL CHAPTER 1",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Fabled Andwraith",

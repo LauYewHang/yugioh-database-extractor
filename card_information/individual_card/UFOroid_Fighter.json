@@ -1,12 +1,14 @@
 {
+    "password": 32752319,
+    "forbidden_limited_status": null,
     "name": "UFOroid Fighter",
     "filename": "UFOroid_Fighter",
     "card_text": "\"UFOroid\" + 1 Warrior-Type monster\nA Fusion Summon of this card can only be conducted with the above Fusion Material Monsters. The original ATK and DEF of this card become equal to the combined original ATK of the 2 Fusion Material Monsters you used for the Fusion Summon of this card.",
     "release_date": "2005-08-06",
     "available_set": [
         "SPEED DUEL GX: MIDTERM PARADOX",
-        "DARK REVELATION Volume 4",
-        "CYBERNETIC REVOLUTION"
+        "CYBERNETIC REVOLUTION",
+        "DARK REVELATION Volume 4"
     ],
     "related_card": [
         "Ambulanceroid",

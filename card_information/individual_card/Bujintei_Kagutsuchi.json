@@ -1,11 +1,13 @@
 {
+    "password": 1855932,
+    "forbidden_limited_status": null,
     "name": "Bujintei Kagutsuchi",
     "filename": "Bujintei_Kagutsuchi",
     "card_text": "2 Level 4 Beast-Warrior-Type monsters\nWhen this card is Xyz Summoned: Send the top 5 cards of your Deck to the Graveyard (or your entire Deck, if less than 5), also this card gains 100 ATK for each \"Bujin\" card sent to the Graveyard by this effect. If a \"Bujin\" Beast-Warrior-Type monster(s) you control would be destroyed by battle or by card effect, you can detach 1 Xyz Material from this card instead of destroying 1 of those monsters. You can only control 1 \"Bujintei Kagutsuchi\".",
     "release_date": "2013-11-08",
     "available_set": [
-        "2014 MEGA-TINS MEGA PACK",
-        "SHADOW SPECTERS"
+        "SHADOW SPECTERS",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Bujin Arasuda",

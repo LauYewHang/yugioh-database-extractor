@@ -1,11 +1,13 @@
 {
+    "password": 56562619,
+    "forbidden_limited_status": null,
     "name": "Black Dragon Ninja",
     "filename": "Black_Dragon_Ninja",
     "card_text": "Cannot be Special Summoned, except with the effect of a \"Ninja\" monster or \"Ninjitsu Art\" card. Once per turn, during either player's turn: You can send 1 \"Ninja\" monster and 1 \"Ninjitsu Art\" card from your hand and/or face-up from your field to the Graveyard, then target 1 monster on the field; banish it. If this face-up card leaves the field: Special Summon as many monsters banished by this card's effect as possible to their owner's field(s).",
     "release_date": "2016-08-05",
     "available_set": [
-        "THE DARK ILLUSION",
-        "2017 MEGA-TINS MEGA PACK"
+        "2017 MEGA-TINS MEGA PACK",
+        "THE DARK ILLUSION"
     ],
     "related_card": [
         "Air Armor Ninja",

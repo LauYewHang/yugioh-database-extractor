@@ -1,0 +1,25 @@
+{
+    "password": 95382988,
+    "forbidden_limited_status": null,
+    "name": "Regenesis Commands",
+    "filename": "Regenesis_Commands",
+    "card_text": "Apply these effects to all cards your opponent controls in the same column as your \"Regenesis\" monsters.\n\u25cfFace-up cards: Negate their effects.\n\u25cfFace-down monsters: Cannot change their battle positions.\n\u25cfFace-down Spells/Traps: Cannot be activated until the end of the next turn.\nYou can only activate 1 \"Regenesis Commands\" per turn.",
+    "release_date": 1751558400,
+    "available_set": [
+        "DUELIST'S ADVANCE"
+    ],
+    "related_card": [
+        31786838,
+        95718355,
+        27781371,
+        67171933,
+        36672909,
+        59323650,
+        22812963,
+        47082621,
+        22938501,
+        96540807
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

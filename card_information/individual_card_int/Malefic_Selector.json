@@ -1,0 +1,32 @@
+{
+    "password": 18378992,
+    "forbidden_limited_status": null,
+    "name": "Malefic Selector",
+    "filename": "Malefic_Selector",
+    "card_text": "Banish 2 \"Malefic\" cards from your GY; add 2 \"Malefic\" cards from your Deck to your hand, except \"Malefic Selector\", with different names from each other and from the banished cards. You can only activate 1 \"Malefic Selector\" per turn.",
+    "release_date": 1584633600,
+    "available_set": [
+        "DUEL OVERLOAD"
+    ],
+    "related_card": [
+        9433350,
+        53063039,
+        1710476,
+        81384993,
+        68721020,
+        16958382,
+        5125629,
+        8310162,
+        48829461,
+        74509280,
+        598988,
+        55343236,
+        36521459,
+        75223115,
+        37115575,
+        44763696,
+        27564031
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

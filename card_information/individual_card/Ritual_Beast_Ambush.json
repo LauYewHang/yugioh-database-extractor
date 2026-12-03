@@ -1,11 +1,13 @@
 {
+    "password": 57815601,
+    "forbidden_limited_status": null,
     "name": "Ritual Beast Ambush",
     "filename": "Ritual_Beast_Ambush",
     "card_text": "Target 1 of your \"Ritual Beast Tamer\" monsters and 1 of your \"Spiritual Beast\" monsters that are banished and/or in your GY; Special Summon them in Defense Position. For the rest of this turn after this card resolves, you cannot Special Summon, except \"Ritual Beast\" monsters. You can only activate 1 \"Ritual Beast Ambush\" per turn.",
     "release_date": "2015-01-16",
     "available_set": [
-        "BATTLES OF LEGEND: TERMINAL REVENGE",
-        "SECRETS OF ETERNITY"
+        "SECRETS OF ETERNITY",
+        "BATTLES OF LEGEND: TERMINAL REVENGE"
     ],
     "related_card": [
         "Ritual Beast Inheritance",

@@ -1,17 +1,19 @@
 {
+    "password": 95178994,
+    "forbidden_limited_status": null,
     "name": "Giant Germ",
     "filename": "Giant_Germ",
     "card_text": "When this card is destroyed by battle and sent to the Graveyard: Inflict 500 damage to your opponent, then you can Special Summon any number of \"Giant Germs\" from your Deck in face-up Attack Position.",
     "release_date": "2002-09-16",
     "available_set": [
+        "SPELL RULER",
         "DARK LEGENDS",
-        "DARK BEGINNING 1",
         "RETRO PACK",
         "CHAMPION PACK GAME FIVE",
+        "DARK BEGINNING 1",
         "SPELL RULER (LC01 25th Anniversary Edition)",
-        "DUELIST LEAGUE 3",
-        "SPELL RULER",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
+        "DUELIST LEAGUE 3"
     ],
     "related_card": [],
     "attribute": "DARK",

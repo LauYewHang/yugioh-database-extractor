@@ -1,0 +1,19 @@
+{
+    "password": 13758665,
+    "forbidden_limited_status": null,
+    "name": "Magician's Left Hand",
+    "filename": "Magician_s_Left_Hand",
+    "card_text": "Negate the effect of your opponent's first Trap Card or effect that resolves each turn while you control a Spellcaster monster, and if you do, destroy that card.",
+    "release_date": 1493913600,
+    "available_set": [
+        "2018 MEGA-TINS MEGA PACK",
+        "THE INFINITY CHASERS",
+        "MAXIMUM CRISIS"
+    ],
+    "related_card": [
+        40252269,
+        73734821
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

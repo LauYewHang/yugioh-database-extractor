@@ -1,11 +1,13 @@
 {
+    "password": 23851033,
+    "forbidden_limited_status": null,
     "name": "Odd-Eyes Gravity Dragon",
     "filename": "Odd_Eyes_Gravity_Dragon",
     "card_text": "You can Ritual Summon this card with \"Odd-Eyes Advent\". When this card is Special Summoned: You can return all Spells and Traps your opponent controls to the hand. Your opponent cannot activate cards or effects in response to this effect's activation. You can only use this effect of \"Odd-Eyes Gravity Dragon\" once per turn. Your opponent must pay 500 LP to activate card effects.",
     "release_date": "2016-01-15",
     "available_set": [
-        "LEGENDARY DRAGON DECKS",
-        "BREAKERS OF SHADOW"
+        "BREAKERS OF SHADOW",
+        "LEGENDARY DRAGON DECKS"
     ],
     "related_card": [
         "Horoscope Sorcerer, the Stargazer Magician",

@@ -1,11 +1,13 @@
 {
+    "password": 45955628,
+    "forbidden_limited_status": null,
     "name": "Catoblepas, Familiar of the Evil Eye",
     "filename": "Catoblepas__Familiar_of_the_Evil_Eye",
     "card_text": "You can target 1 \"Evil Eye\" Spell/Trap you control; once, until the end of the next turn, that card cannot be destroyed by your opponent's card effects. If you control an \"Evil Eye\" monster other than \"Catoblepas, Familiar of the Evil Eye\", while this card is in your GY: You can Special Summon this card, but banish it when it leaves the field. You can only use each effect of \"Catoblepas, Familiar of the Evil Eye\" once per turn.",
     "release_date": "2019-03-22",
     "available_set": [
-        "2020 TIN OF LOST MEMORIES",
-        "THE INFINITY CHASERS"
+        "THE INFINITY CHASERS",
+        "2020 TIN OF LOST MEMORIES"
     ],
     "related_card": [
         "Basilius, Familiar of the Evil Eye",

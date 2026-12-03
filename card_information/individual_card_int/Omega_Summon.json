@@ -1,0 +1,31 @@
+{
+    "password": 47457347,
+    "forbidden_limited_status": null,
+    "name": "Omega Summon",
+    "filename": "Omega_Summon",
+    "card_text": "Target any number of your banished \"Invoked\" monsters with different names; Special Summon them in Defense Position.",
+    "release_date": 1487865600,
+    "available_set": [
+        "FUSION ENFORCERS",
+        "SHADOWS IN VALHALLA"
+    ],
+    "related_card": [
+        97973962,
+        33166263,
+        97300502,
+        70383419,
+        13529466,
+        85908279,
+        80635735,
+        11270236,
+        48791583,
+        38423248,
+        75286621,
+        6772168,
+        12307878,
+        49513164,
+        43989315
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

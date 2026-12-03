@@ -1,0 +1,25 @@
+{
+    "password": 303660,
+    "forbidden_limited_status": null,
+    "name": "Amplifier",
+    "filename": "Amplifier",
+    "card_text": "Equip only to \"Jinzo\". This card's activation and effect cannot be negated. The equipped monster's effect, \"Trap Cards, and their effects on the field, cannot be activated. Negate all Trap effects on the field.\" becomes \"Your opponent cannot activate Trap Cards, or their effects on the field. Negate all Trap effects your opponent controls.\" When this card leaves the field, destroy the equipped monster.",
+    "release_date": 1086019200,
+    "available_set": [
+        "LEGENDARY DUELISTS: RAGE OF RA",
+        "Speed Duel: Battle City Box",
+        "ANCIENT SANCTUARY",
+        "CHAMPION PACK GAME SIX",
+        "DARK REVELATION Volume 2",
+        "SPEED DUEL: STREETS OF BATTLE CITY"
+    ],
+    "related_card": [
+        77585513,
+        40275470,
+        51916032,
+        64659851,
+        65471349
+    ],
+    "spell_trap_type": 1,
+    "icon": 23
+}

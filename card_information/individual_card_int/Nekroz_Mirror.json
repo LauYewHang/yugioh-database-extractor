@@ -1,0 +1,40 @@
+{
+    "password": 14735698,
+    "forbidden_limited_status": null,
+    "name": "Nekroz Mirror",
+    "filename": "Nekroz_Mirror",
+    "card_text": "Can be used to Ritual Summon any \"Nekroz\" Ritual Monster. Tribute monsters from your hand or field, and/or banish \"Nekroz\" monsters from your GY, then Ritual Summon 1 \"Nekroz\" Ritual Monster from your hand whose Level equals the total Levels of those monsters. You can only use this effect of \"Nekroz Mirror\" once per turn. If you control no monsters: You can banish this card and 1 \"Nekroz\" monster from your GY; add 1 \"Nekroz\" Spell from your Deck to your hand.",
+    "release_date": 1423756800,
+    "available_set": [
+        "THE SECRET FORCES",
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "DUEL POWER"
+    ],
+    "related_card": [
+        56827051,
+        51618973,
+        52738610,
+        87003671,
+        53180020,
+        27796375,
+        97211663,
+        50596425,
+        51124303,
+        39468724,
+        26674724,
+        52846880,
+        99185129,
+        88240999,
+        74122412,
+        13408726,
+        21105106,
+        52068432,
+        89463537,
+        25857246,
+        90307777,
+        84388461,
+        20773176
+    ],
+    "spell_trap_type": 1,
+    "icon": 26
+}

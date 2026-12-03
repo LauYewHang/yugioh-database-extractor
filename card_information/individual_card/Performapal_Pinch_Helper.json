@@ -1,12 +1,14 @@
 {
+    "password": 36415522,
+    "forbidden_limited_status": null,
     "name": "Performapal Pinch Helper",
     "filename": "Performapal_Pinch_Helper",
     "card_text": "Once per turn, when an opponent's monster declares a direct attack: You can negate the attack, and if you do, Special Summon 1 \"Performapal\" monster from your Deck, but its effects are negated. When an attack is declared involving a monster you control and an opponent's monster: You can send this card to the Graveyard; you take no battle damage from that battle.",
     "release_date": "2015-05-15",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
         "STARTER DECK YUYA",
-        "CROSSED SOULS"
+        "CROSSED SOULS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Bubble Barrier",

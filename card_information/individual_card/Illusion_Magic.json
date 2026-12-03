@@ -1,14 +1,16 @@
 {
+    "password": 73616671,
+    "forbidden_limited_status": null,
     "name": "Illusion Magic",
     "filename": "Illusion_Magic",
     "card_text": "Tribute 1 Spellcaster monster; add up to 2 copies of \"Dark Magician\" from your Deck and/or GY to your hand. You can only activate 1 \"Illusion Magic\" per turn.",
     "release_date": "2016-08-05",
     "available_set": [
         "THE DARK ILLUSION",
+        "LEGENDARY DUELISTS: MAGICAL HERO",
         "LEGENDARY DUELISTS: SEASON 3",
         "2017 MEGA-TINS MEGA PACK",
-        "LEGENDARY DRAGON DECKS",
-        "LEGENDARY DUELISTS: MAGICAL HERO"
+        "LEGENDARY DRAGON DECKS"
     ],
     "related_card": [
         "Chronicle Sorceress",

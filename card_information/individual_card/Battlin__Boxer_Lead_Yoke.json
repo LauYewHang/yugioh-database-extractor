@@ -1,11 +1,13 @@
 {
+    "password": 23232295,
+    "forbidden_limited_status": null,
     "name": "Battlin' Boxer Lead Yoke",
     "filename": "Battlin__Boxer_Lead_Yoke",
     "card_text": "2 Level 4 \"Battlin' Boxer\" monsters\nIf a \"Battlin' Boxer\" monster(s) you control would be destroyed by battle or card effect, you can detach 1 material from this card instead of destroying 1 of those monsters. If a material(s) is detached from this card: This card gains 800 ATK.",
     "release_date": "2013-05-17",
     "available_set": [
-        "LORD OF THE TACHYON GALAXY",
         "LEGENDARY DUELISTS: SOULBURNING VOLCANO",
+        "LORD OF THE TACHYON GALAXY",
         "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [

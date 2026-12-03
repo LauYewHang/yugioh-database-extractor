@@ -1,0 +1,30 @@
+{
+    "password": 10884847,
+    "forbidden_limited_status": null,
+    "name": "Zenet-Mose Nekhbet",
+    "filename": "Zenet_Mose_Nekhbet",
+    "card_text": "You can Ritual Summon this card with a \"Zenet\" card. Cannot be destroyed by battle, while equipped with an Equip Card. You can only use each of the following effects of \"Zenet-Mose Nekhbet\" once per turn. You can discard this card; add 1 \"Zenet\" card from your GY to your hand, except \"Zenet-Mose Nekhbet\". (Quick Effect): You can Special Summon 1 face-up Normal Monster Card from your Spell & Trap Zone, and if you do, equip this card you control to it as an Equip Spell that gives it 2500 ATK.",
+    "release_date": 1796313600,
+    "available_set": [
+        "GLORIOUS VICTORS"
+    ],
+    "related_card": [
+        45151304,
+        46273941,
+        9762295,
+        73490148,
+        12555008,
+        72278590,
+        10007434,
+        84512726,
+        48940617,
+        47095439
+    ],
+    "attribute": 12,
+    "attack": 2800,
+    "defense": 1500,
+    "monster_type": 2,
+    "monster_card_type": 6,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

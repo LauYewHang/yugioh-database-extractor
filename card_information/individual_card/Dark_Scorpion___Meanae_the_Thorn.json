@@ -1,16 +1,18 @@
 {
+    "password": 74153887,
+    "forbidden_limited_status": null,
     "name": "Dark Scorpion - Meanae the Thorn",
     "filename": "Dark_Scorpion___Meanae_the_Thorn",
     "card_text": "When this card inflicts battle damage to your opponent, you can activate 1 of these effects:\n\u25cfAdd 1 \"Dark Scorpion\" card from your Deck to your hand.\n\u25cfTarget 1 \"Dark Scorpion\" card in your GY; add that target to your hand.",
     "release_date": "2003-12-01",
     "available_set": [
+        "DARK CRISIS",
+        "Speed Duel: Battle City Box",
         "DARK REVELATION Volume 1",
         "DARK CRISIS (LC01 25th Anniversary Edition)",
         "DARK CRISIS (Reprint)",
-        "SPEED DUEL: STREETS OF BATTLE CITY",
-        "Speed Duel: Battle City Box",
         "GOLD SERIES HAUNTED MINE",
-        "DARK CRISIS"
+        "SPEED DUEL: STREETS OF BATTLE CITY"
     ],
     "related_card": [
         "Dark Scorpion - Chick the Yellow",

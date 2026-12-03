@@ -1,0 +1,33 @@
+{
+    "password": 49823708,
+    "forbidden_limited_status": null,
+    "name": "Buster Whelp of the Destruction Swordsman",
+    "filename": "Buster_Whelp_of_the_Destruction_Swordsman",
+    "card_text": "When this card is Normal Summoned: You can add 1 \"Destruction Sword\" card from your Deck to your hand, except \"Buster Whelp of the Destruction Swordsman\". You can only use 1 of the following effects of \"Buster Whelp of the Destruction Swordsman\" per turn, and only once that turn.\n\u25cfYou can Tribute this card; Special Summon 1 \"Buster Blader\" from your hand or GY.\n\u25cfIf this card is in your GY and you control \"Buster Blader\": You can discard 1 \"Destruction Sword\" card; Special Summon this card.",
+    "release_date": 1452787200,
+    "available_set": [
+        "BREAKERS OF SHADOW",
+        "2025 MEGA-PACK TIN"
+    ],
+    "related_card": [
+        78193831,
+        3428069,
+        11790356,
+        15155568,
+        32104431,
+        41940225,
+        76218313,
+        78348934,
+        33280639,
+        47158777,
+        38601126,
+        2602411
+    ],
+    "attribute": 11,
+    "attack": 400,
+    "defense": 300,
+    "monster_type": 1,
+    "monster_card_type": 1026,
+    "level_rank_type": 1,
+    "level_rank_rating": 1
+}

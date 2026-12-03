@@ -1,11 +1,13 @@
 {
+    "password": 60246171,
+    "forbidden_limited_status": null,
     "name": "Soitsu",
     "filename": "Soitsu",
     "card_text": "Apparently totally unreliable, he wonders if he has incredible potential.",
     "release_date": "2005-08-06",
     "available_set": [
-        "DARK REVELATION Volume 4",
-        "CYBERNETIC REVOLUTION"
+        "CYBERNETIC REVOLUTION",
+        "DARK REVELATION Volume 4"
     ],
     "related_card": [
         "Doitsu"

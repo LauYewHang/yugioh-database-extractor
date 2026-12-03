@@ -1,4 +1,6 @@
 {
+    "password": 32566831,
+    "forbidden_limited_status": null,
     "name": "Cards of the Red Stone",
     "filename": "Cards_of_the_Red_Stone",
     "card_text": "Send 1 Level 7 \"Red-Eyes\" monster from your hand to the GY; draw 2 cards, then you can send 1 Level 7 \"Red-Eyes\" monster from your Deck to the GY. You can only activate 1 \"Cards of the Red Stone\" per turn.",
@@ -10,7 +12,7 @@
     ],
     "related_card": [
         "Gearfried the Red-Eyes Iron Knight",
-        "Malefic Red-Eyes Black Dragon (Updated from: Malefic Red-Eyes B. Dragon)",
+        "Malefic Red-Eyes Black Dragon",
         "Meteor Dragon Red-Eyes Impact",
         "Red-Eyes Alternative Black Dragon",
         "Red-Eyes Archfiend of Lightning",

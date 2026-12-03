@@ -1,13 +1,15 @@
 {
+    "password": 18060565,
+    "forbidden_limited_status": null,
     "name": "Dragunity Primus Pilus",
     "filename": "Dragunity_Primus_Pilus",
     "card_text": "When this card is Normal or Special Summoned: You can target 1 Winged Beast \"Dragunity\" monster you control; equip it with 1 Level 3 or lower Dragon \"Dragunity\" monster from your Deck.",
     "release_date": "2011-01-28",
     "available_set": [
-        "DUEL TERMINAL 4",
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
         "HIDDEN ARSENAL CHAPTER 1",
         "DRAGUNITY LEGION STRUCTURE DECK",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Dragon Mastery",

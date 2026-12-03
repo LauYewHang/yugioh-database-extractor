@@ -1,11 +1,13 @@
 {
+    "password": 15936370,
+    "forbidden_limited_status": null,
     "name": "Pandora's Jewelry Box",
     "filename": "Pandora_s_Jewelry_Box",
     "card_text": "While you have no cards in your Extra Deck, draw 2 cards instead of 1 for your normal draw during your Draw Phase.",
     "release_date": "2016-11-04",
     "available_set": [
-        "INVASION: VENGEANCE",
-        "2017 MEGA-TINS MEGA PACK"
+        "2017 MEGA-TINS MEGA PACK",
+        "INVASION: VENGEANCE"
     ],
     "related_card": [],
     "attribute": "DARK",

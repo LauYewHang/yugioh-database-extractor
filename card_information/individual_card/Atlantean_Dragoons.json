@@ -1,13 +1,15 @@
 {
+    "password": 74311226,
+    "forbidden_limited_status": null,
     "name": "Atlantean Dragoons",
     "filename": "Atlantean_Dragoons",
     "card_text": "All your Level 3 or lower Sea Serpent monsters can attack directly. If this card is sent to the GY to activate a WATER monster's effect: Add 1 Sea Serpent monster from your Deck to your hand, except \"Atlantean Dragoons\".",
     "release_date": "2012-10-16",
     "available_set": [
-        "QUARTER CENTURY BONANZA",
         "ASTRAL PACK TWO",
+        "REALM OF THE SEA EMPEROR STRUCTURE DECK",
         "OTS TOURNAMENT PACK 14",
-        "REALM OF THE SEA EMPEROR STRUCTURE DECK"
+        "QUARTER CENTURY BONANZA"
     ],
     "related_card": [
         "Abyss-sting Triaina",

@@ -1,17 +1,19 @@
 {
+    "password": 86066372,
+    "forbidden_limited_status": null,
     "name": "Accesscode Talker",
     "filename": "Accesscode_Talker",
     "card_text": "2+ Effect Monsters\nYour opponent cannot activate cards or effects in response to this card's effect activations. If this card is Link Summoned: You can target 1 Link Monster that was used as its Link Material; this card gains ATK equal to that monster's Link Rating x 1000. You can banish 1 Link Monster from your field or GY; destroy 1 card your opponent controls, also for the rest of this turn, you cannot banish monsters with that same Attribute to activate this effect of \"Accesscode Talker\".",
     "release_date": "2020-05-01",
     "available_set": [
-        "25TH ANNIVERSARY RARITY COLLECTION 2",
-        "BATTLES OF LEGEND: CRYSTAL REVENGE",
-        "THE CHRONICLES DECK: SPIRIT CHARMERS (ALL-FOIL EDITION)",
+        "QUARTER CENTURY STAMPEDE",
         "MAXIMUM GOLD: EL DORADO",
-        "LEGENDARY ARC-V DECKS",
         "2025 MEGA-PACK TIN",
-        "ETERNITY CODE",
-        "QUARTER CENTURY STAMPEDE"
+        "THE CHRONICLES DECK: SPIRIT CHARMERS (ALL-FOIL EDITION)",
+        "BATTLES OF LEGEND: CRYSTAL REVENGE",
+        "LEGENDARY ARC-V DECKS",
+        "25TH ANNIVERSARY RARITY COLLECTION 2",
+        "ETERNITY CODE"
     ],
     "related_card": [
         "Code Exporter",

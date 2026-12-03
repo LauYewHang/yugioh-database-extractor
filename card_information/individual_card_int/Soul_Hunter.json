@@ -1,0 +1,22 @@
+{
+    "password": 72869010,
+    "forbidden_limited_status": null,
+    "name": "Soul Hunter",
+    "filename": "Soul_Hunter",
+    "card_text": "\"Lord of the Lamp\" + \"Invader from Another Dimension\"",
+    "release_date": 1433433600,
+    "available_set": [
+        "ASTRAL PACK SEVEN"
+    ],
+    "related_card": [
+        28450915,
+        99510761
+    ],
+    "attribute": 12,
+    "attack": 2200,
+    "defense": 1800,
+    "monster_type": 3,
+    "monster_card_type": 8,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

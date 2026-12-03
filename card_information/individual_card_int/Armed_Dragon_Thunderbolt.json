@@ -1,0 +1,39 @@
+{
+    "password": 57605303,
+    "forbidden_limited_status": null,
+    "name": "Armed Dragon Thunderbolt",
+    "filename": "Armed_Dragon_Thunderbolt",
+    "card_text": "Target 1 \"Armed Dragon\" monster you control; it gains 1000 ATK for each \"Armed Dragon\" monster in your GY with an equal or lower Level than it and with different names from each other, also for the rest of this turn, your opponent takes no battle damage from its attacks. You can banish this card from your GY, then target 1 \"Armed Dragon\" Spell in your GY; add it to your hand. You can only use 1 \"Armed Dragon Thunderbolt\" effect per turn, and only once that turn.",
+    "release_date": 1612454400,
+    "available_set": [
+        "BLAZING VORTEX",
+        "2022 TIN OF THE PHARAOH'S GODS"
+    ],
+    "related_card": [
+        61606250,
+        75906310,
+        34611551,
+        97091969,
+        59464593,
+        84425220,
+        980973,
+        46384672,
+        73879377,
+        58153103,
+        57030525,
+        21546416,
+        94141712,
+        75220074,
+        31817415,
+        65192027,
+        46221535,
+        49181828,
+        98007437,
+        89189982,
+        75884822,
+        38395123,
+        19153590
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

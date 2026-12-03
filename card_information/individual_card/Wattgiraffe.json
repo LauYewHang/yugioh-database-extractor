@@ -1,12 +1,14 @@
 {
+    "password": 402568,
+    "forbidden_limited_status": null,
     "name": "Wattgiraffe",
     "filename": "Wattgiraffe",
     "card_text": "This card can attack directly. If this card inflicts battle damage to your opponent by a direct attack: Your opponent cannot activate cards or effects until the end of this turn.",
     "release_date": "2010-05-11",
     "available_set": [
         "OTS TOURNAMENT PACK 23",
-        "THE SHINING DARKNESS",
-        "DUEL OVERLOAD"
+        "DUEL OVERLOAD",
+        "THE SHINING DARKNESS"
     ],
     "related_card": [
         "Wattcancel",

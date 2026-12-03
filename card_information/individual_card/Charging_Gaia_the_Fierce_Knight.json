@@ -1,13 +1,15 @@
 {
+    "password": 7841921,
+    "forbidden_limited_status": null,
     "name": "Charging Gaia the Fierce Knight",
     "filename": "Charging_Gaia_the_Fierce_Knight",
     "card_text": "You can Normal Summon this card without Tributing. If this card is Normal Summoned without Tributing, its original ATK becomes 1900. If this card is Tributed: You can add 1 \"Black Luster Soldier\" monster from your Deck to your hand. You can only use this effect of \"Charging Gaia the Fierce Knight\" once per turn.",
     "release_date": "2015-11-06",
     "available_set": [
-        "SPEED DUEL TOURNAMENT PACK 3",
-        "2016 MEGA-TINS MEGA PACK",
         "DIMENSION OF CHAOS",
-        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM"
+        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM",
+        "SPEED DUEL TOURNAMENT PACK 3",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Artillery Catapult Turtle",

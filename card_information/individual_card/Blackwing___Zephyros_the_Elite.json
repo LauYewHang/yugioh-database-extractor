@@ -1,17 +1,19 @@
 {
+    "password": 14785765,
+    "forbidden_limited_status": null,
     "name": "Blackwing - Zephyros the Elite",
     "filename": "Blackwing___Zephyros_the_Elite",
     "card_text": "If this card is in your GY: You can return 1 face-up card you control to the hand; Special Summon this card, and if you do, take 400 damage. You can only use this effect of \"Blackwing - Zephyros the Elite\" once per Duel.",
     "release_date": "2011-05-31",
     "available_set": [
-        "BATTLE PACK 2 WAR OF THE GIANTS",
-        "MAZE OF MEMORIES",
-        "REALM OF LIGHT STRUCTURE DECK",
-        "LEGENDARY DUELISTS: WHITE DRAGON ABYSS",
-        "DUELIST PACK - CROW -",
+        "QUARTER CENTURY STAMPEDE",
         "DUEL OVERLOAD",
+        "BATTLE PACK 2 WAR OF THE GIANTS",
+        "DUELIST PACK - CROW -",
         "BATTLE PACK EPIC DAWN",
-        "QUARTER CENTURY STAMPEDE"
+        "LEGENDARY DUELISTS: WHITE DRAGON ABYSS",
+        "MAZE OF MEMORIES",
+        "REALM OF LIGHT STRUCTURE DECK"
     ],
     "related_card": [
         "Against the Wind",

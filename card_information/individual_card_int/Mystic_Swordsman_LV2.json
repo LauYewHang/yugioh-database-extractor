@@ -1,0 +1,29 @@
+{
+    "password": 47507260,
+    "forbidden_limited_status": null,
+    "name": "Mystic Swordsman LV2",
+    "filename": "Mystic_Swordsman_LV2",
+    "card_text": "At the start of the Damage Step, if this card attacked a face-down Defense Position monster: Destroy that monster. During the End Phase, if this card destroyed a monster by battle this turn: You can send this face-up card to the Graveyard; Special Summon 1 \"Mystic Swordsman LV4\" from your hand or Deck.",
+    "release_date": 1096560000,
+    "available_set": [
+        "DARK REVELATION Volume 3",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
+        "SOUL OF THE DUELIST",
+        "STRUCTURE DECK WARRIOR'S TRIUMPH"
+    ],
+    "related_card": [
+        90500169,
+        61850482,
+        25290459,
+        74591968,
+        19502505,
+        88089103
+    ],
+    "attribute": 15,
+    "attack": 900,
+    "defense": 0,
+    "monster_type": 15,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 2
+}

@@ -1,11 +1,13 @@
 {
+    "password": 96576187,
+    "forbidden_limited_status": null,
     "name": "Weiss, Lightsworn Archfiend",
     "filename": "Weiss__Lightsworn_Archfiend",
     "card_text": "You can place 1 other \"Lightsworn\" card from your hand on top of the Deck; Special Summon this card from your hand, then send the top 2 cards of your Deck to the GY. If this card is sent from the Deck to the GY: You can target 1 \"Lightsworn\" monster in your GY, except \"Weiss, Lightsworn Archfiend\"; Special Summon it. You can only use each effect of \"Weiss, Lightsworn Archfiend\" once per turn.",
     "release_date": "2024-04-26",
     "available_set": [
-        "2025 MEGA-PACK TIN",
-        "LEGACY OF DESTRUCTION"
+        "LEGACY OF DESTRUCTION",
+        "2025 MEGA-PACK TIN"
     ],
     "related_card": [
         "Archfiend Black Skull Dragon",

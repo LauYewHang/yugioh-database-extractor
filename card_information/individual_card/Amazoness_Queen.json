@@ -1,16 +1,18 @@
 {
+    "password": 15951532,
+    "forbidden_limited_status": null,
     "name": "Amazoness Queen",
     "filename": "Amazoness_Queen",
     "card_text": "\"Amazoness\" monsters you control cannot be destroyed by battle.",
     "release_date": "2010-08-17",
     "available_set": [
-        "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "OTS TOURNAMENT PACK 6",
+        "SPEED DUEL: BATTLE CITY FINALS",
         "DUELIST REVOLUTION",
-        "SPEED DUEL: BATTLE CITY FINALS"
+        "SPEED DUEL GX: DUELISTS OF SHADOWS",
+        "OTS TOURNAMENT PACK 6"
     ],
     "related_card": [
-        "Amazoness Archer (Updated from: Amazon Archer)",
+        "Amazoness Archer",
         "Amazoness Archers",
         "Amazoness Augusta",
         "Amazoness Baby Tiger",

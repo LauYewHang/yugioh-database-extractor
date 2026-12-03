@@ -1,13 +1,15 @@
 {
+    "password": 70583986,
+    "forbidden_limited_status": null,
     "name": "Dewloren, Tiger King of the Ice Barrier",
     "filename": "Dewloren__Tiger_King_of_the_Ice_Barrier",
     "card_text": "1 Tuner + 1+ non-Tuner WATER monsters\nYou can target any number of other face-up cards you control; return those targets to the hand, then, this card gains 500 ATK for each card returned to the hand by this effect, until the end of this turn. You can only use this effect of \"Dewloren, Tiger King of the Ice Barrier\" once per turn.",
     "release_date": "2010-05-25",
     "available_set": [
-        "STRUCTURE DECK: FREEZING CHAINS",
-        "HIDDEN ARSENAL 2",
+        "DUEL TERMINAL 2",
         "HIDDEN ARSENAL CHAPTER 1",
-        "DUEL TERMINAL 2"
+        "STRUCTURE DECK: FREEZING CHAINS",
+        "HIDDEN ARSENAL 2"
     ],
     "related_card": [
         "Caravan of the Ice Barrier",

@@ -1,0 +1,42 @@
+{
+    "password": 31588572,
+    "forbidden_limited_status": null,
+    "name": "Unchained Twins - Sarama",
+    "filename": "Unchained_Twins___Sarama",
+    "card_text": "You can target 1 \"Unchained\" card in your GY, except \"Unchained Twins - Sarama\"; Set it to your field, then destroy 1 card you control. If this card on the field is destroyed by card effect, except \"Unchained Twins - Sarama\", or by battle: You can Special Summon 1 \"Unchained\" monster from your hand or Deck, except \"Unchained Twins - Sarama\". You can only use each effect of \"Unchained Twins - Sarama\" once per turn.",
+    "release_date": 1583424000,
+    "available_set": [
+        "ETERNITY CODE",
+        "IGNITION ASSAULT SPECIAL EDITION"
+    ],
+    "related_card": [
+        80801743,
+        1966438,
+        27412542,
+        53417695,
+        67803035,
+        29479265,
+        94014327,
+        93898740,
+        95136979,
+        31531914,
+        24269961,
+        21419436,
+        93084621,
+        89019964,
+        67680512,
+        41165831,
+        88554436,
+        26236560,
+        53624265,
+        68625623,
+        54807656
+    ],
+    "attribute": 12,
+    "attack": 1500,
+    "defense": 1500,
+    "monster_type": 3,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

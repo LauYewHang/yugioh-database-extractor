@@ -1,11 +1,13 @@
 {
+    "password": 87535691,
+    "forbidden_limited_status": null,
     "name": "Superheavy Samurai Drum",
     "filename": "Superheavy_Samurai_Drum",
     "card_text": "If this card on the field is destroyed and sent to the Graveyard: You can target 1 \"Superheavy Samurai\" monster in your Graveyard, except \"Superheavy Samurai Drum\"; Special Summon it. You can only use this effect of \"Superheavy Samurai Drum\" once per turn.",
     "release_date": "2015-11-06",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "DIMENSION OF CHAOS"
+        "DIMENSION OF CHAOS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Superheavy Samurai Battleball",

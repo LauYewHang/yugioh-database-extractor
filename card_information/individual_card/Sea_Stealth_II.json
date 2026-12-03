@@ -1,11 +1,13 @@
 {
+    "password": 58203736,
+    "forbidden_limited_status": null,
     "name": "Sea Stealth II",
     "filename": "Sea_Stealth_II",
     "card_text": "This card's name becomes \"Umi\" while on the field or in the GY. Your opponent cannot target WATER monsters you control with non-WATER monster effects. At the start of the Battle Phase: You can Special Summon from your hand or GY, 1 monster that mentions \"Umi\", or 1 WATER Normal Monster, in Defense Position, but destroy it at the end of the Battle Phase. You can only use this effect of \"Sea Stealth II\" once per turn.",
     "release_date": "2022-06-17",
     "available_set": [
-        "MAGNIFICENT MAESTROS",
-        "LEGENDARY DUELISTS: DUELS FROM THE DEEP"
+        "LEGENDARY DUELISTS: DUELS FROM THE DEEP",
+        "MAGNIFICENT MAESTROS"
     ],
     "related_card": [
         "A Legendary Ocean",

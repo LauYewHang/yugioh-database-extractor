@@ -1,0 +1,17 @@
+{
+    "password": 33784505,
+    "forbidden_limited_status": null,
+    "name": "Jar Robber",
+    "filename": "Jar_Robber",
+    "card_text": "You can only activate this card when \"Pot of Greed\" is activated. Negate the effect of the \"Pot of Greed\" and draw 1 card from your Deck.",
+    "release_date": 1065715200,
+    "available_set": [
+        "MAGICIAN'S FORCE",
+        "DARK REVELATION Volume 1"
+    ],
+    "related_card": [
+        55144522
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

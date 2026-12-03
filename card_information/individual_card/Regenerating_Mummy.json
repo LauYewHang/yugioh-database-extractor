@@ -1,17 +1,19 @@
 {
+    "password": 70821187,
+    "forbidden_limited_status": null,
     "name": "Regenerating Mummy",
     "filename": "Regenerating_Mummy",
     "card_text": "When this card is sent from your hand to your GY by an opponent's card effect: Return this card to the hand.",
     "release_date": "2004-06-01",
     "available_set": [
-        "ANCIENT SANCTUARY",
-        "ZOMBIE WORLD STRUCTURE DECK",
-        "STRUCTURE DECK ZOMBIE MADNESS",
         "Speed Duel: Battle City Box",
+        "GOLD SERIES",
+        "ANCIENT SANCTUARY",
+        "STRUCTURE DECK ZOMBIE MADNESS",
         "GOLD SERIES HAUNTED MINE",
         "DARK REVELATION Volume 2",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "GOLD SERIES"
+        "ZOMBIE WORLD STRUCTURE DECK"
     ],
     "related_card": [],
     "attribute": "DARK",

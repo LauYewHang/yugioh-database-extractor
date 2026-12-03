@@ -1,11 +1,13 @@
 {
+    "password": 6855503,
+    "forbidden_limited_status": null,
     "name": "Masquerade the Blazing Dragon",
     "filename": "Masquerade_the_Blazing_Dragon",
     "card_text": "1 \"Despia\" monster + 1 LIGHT or DARK monster\nWhile you control this Fusion Summoned card, your opponent must pay 600 LP to activate cards or effects. If your opponent controls a Ritual, Fusion, Synchro, Xyz, or Link Monster, while this card is in your GY (Quick Effect): You can Special Summon this card, but banish it when it leaves the field. You can only use this effect of \"Masquerade the Blazing Dragon\" once per turn.",
     "release_date": "2021-11-05",
     "available_set": [
-        "BURST OF DESTINY",
         "25TH ANNIVERSARY RARITY COLLECTION 2",
+        "BURST OF DESTINY",
         "2022 TIN OF THE PHARAOH'S GODS"
     ],
     "related_card": [

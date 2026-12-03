@@ -1,11 +1,13 @@
 {
+    "password": 86825483,
+    "forbidden_limited_status": null,
     "name": "Constellar Belt",
     "filename": "Constellar_Belt",
     "card_text": "The activation of LIGHT monsters' effects cannot be negated.",
     "release_date": "2012-05-08",
     "available_set": [
-        "SPIRIT WARRIORS",
-        "GALACTIC OVERLORD"
+        "GALACTIC OVERLORD",
+        "SPIRIT WARRIORS"
     ],
     "related_card": [
         "Constellar Acubens",

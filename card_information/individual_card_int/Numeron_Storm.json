@@ -1,0 +1,22 @@
+{
+    "password": 20936251,
+    "forbidden_limited_status": null,
+    "name": "Numeron Storm",
+    "filename": "Numeron_Storm",
+    "card_text": "If you control a \"Numerounius\" monster: Destroy as many Spells/Traps your opponent controls as possible (min. 1), and if you do, inflict 1000 damage to your opponent.",
+    "release_date": 1637251200,
+    "available_set": [
+        "MAXIMUM GOLD: EL DORADO"
+    ],
+    "related_card": [
+        15232745,
+        42230449,
+        78625448,
+        4019153,
+        89477759,
+        15862758,
+        41418852
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

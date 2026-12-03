@@ -1,0 +1,32 @@
+{
+    "password": 87778106,
+    "forbidden_limited_status": null,
+    "name": "Recette de Poisson (Fish Recipe)",
+    "filename": "Recette_de_Poisson__Fish_Recipe_",
+    "card_text": "This card can be used to Ritual Summon any \"Nouvelles\" Ritual Monster. You must also Tribute monsters from your hand or field whose total Levels equal or exceed the Level of the Ritual Monster you Ritual Summon. Then, if you Ritual Summoned \"Buerillabaisse de Nouvelles\", you can apply the following effect.\n\u25cfAdd 1 \"Recipe\" Ritual Spell from your Deck or GY to your hand, except \"Recette de Poisson (Fish Recipe)\".",
+    "release_date": 1685635200,
+    "available_set": [
+        "WILD SURVIVORS"
+    ],
+    "related_card": [
+        28306253,
+        88890658,
+        52495649,
+        26223582,
+        29251488,
+        87955518,
+        14283055,
+        53618197,
+        15001940,
+        80811661,
+        61944066,
+        15388353,
+        89016236,
+        46485778,
+        40551410,
+        14166715,
+        41773061
+    ],
+    "spell_trap_type": 1,
+    "icon": 26
+}

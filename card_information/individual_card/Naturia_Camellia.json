@@ -1,11 +1,13 @@
 {
+    "password": 29942771,
+    "forbidden_limited_status": null,
     "name": "Naturia Camellia",
     "filename": "Naturia_Camellia",
     "card_text": "If this card is Normal or Special Summoned: You can send 1 \"Naturia\" card from your Deck to the GY. If you would Tribute a monster(s) to activate a \"Naturia\" monster's effect, you can send the top 2 cards of your Deck to the GY instead. If your opponent Normal or Special Summons a monster (except during the Damage Step): You can Special Summon 1 \"Naturia\" monster from your GY. You can only use each effect of \"Naturia Camellia\" once per turn.",
     "release_date": "2022-10-21",
     "available_set": [
-        "DARKWING BLAST",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "DARKWING BLAST"
     ],
     "related_card": [
         "Barkion's Bark",

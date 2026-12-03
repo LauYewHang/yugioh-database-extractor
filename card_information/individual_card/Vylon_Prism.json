@@ -1,13 +1,15 @@
 {
+    "password": 74064212,
+    "forbidden_limited_status": null,
     "name": "Vylon Prism",
     "filename": "Vylon_Prism",
     "card_text": "If this card is sent from the Monster Card Zone to the Graveyard: You can pay 500 Life Points, then target 1 face-up monster you control; equip this card to that target. If the equipped monster attacks or is attacked: It gains 1000 ATK during the Damage Step only.",
     "release_date": "2012-02-03",
     "available_set": [
-        "REALM OF LIGHT STRUCTURE DECK",
-        "DUEL TERMINAL 6A",
         "HIDDEN ARSENAL 6 OMEGA XYZ",
-        "BATTLE PACK 2 WAR OF THE GIANTS"
+        "BATTLE PACK 2 WAR OF THE GIANTS",
+        "DUEL TERMINAL 6A",
+        "REALM OF LIGHT STRUCTURE DECK"
     ],
     "related_card": [
         "Vylon Alpha",

@@ -1,0 +1,38 @@
+{
+    "password": 74937659,
+    "forbidden_limited_status": null,
+    "name": "Subterror Behemoth Fiendess",
+    "filename": "Subterror_Behemoth_Fiendess",
+    "card_text": "2 Flip monsters\nGains ATK equal to the combined original Levels of the \"Subterror\" monsters used for its Link Summon x 100. During your Main Phase: You can send 1 Flip monster from your Deck to the GY, and if you do, Special Summon 1 monster from your hand in face-down Defense Position to your zone this card points to. You can only use this effect of \"Subterror Behemoth Fiendess\" once per turn. Once per turn, if a monster this card points to is flipped face-up: Add 1 Flip monster from your Deck or GY to your hand.",
+    "release_date": 1508428800,
+    "available_set": [
+        "CIRCUIT BREAK"
+    ],
+    "related_card": [
+        28369508,
+        95218695,
+        1151281,
+        47556396,
+        78202553,
+        65976795,
+        92970404,
+        42713844,
+        21607304,
+        68001309,
+        74762582,
+        74640994,
+        16428514,
+        39581190,
+        68823957,
+        16719140,
+        73575650,
+        5697558
+    ],
+    "attribute": 15,
+    "attack": 2000,
+    "defense": null,
+    "monster_type": 26,
+    "monster_card_type": 8194,
+    "link_rating": 2,
+    "link_arrow": 10
+}

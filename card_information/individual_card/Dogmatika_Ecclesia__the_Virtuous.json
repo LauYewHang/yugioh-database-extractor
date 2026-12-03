@@ -1,15 +1,17 @@
 {
+    "password": 60303688,
+    "forbidden_limited_status": null,
     "name": "Dogmatika Ecclesia, the Virtuous",
     "filename": "Dogmatika_Ecclesia__the_Virtuous",
     "card_text": "Cannot be destroyed by battle with a monster Special Summoned from the Extra Deck. You can only use each of the following effects of \"Dogmatika Ecclesia, the Virtuous\" once per turn. If a monster Special Summoned from the Extra Deck is on the field: You can Special Summon this card from your hand. If this card is Normal or Special Summoned: You can activate this effect; add 1 \"Dogmatika\" card from your Deck to your hand, except \"Dogmatika Ecclesia, the Virtuous\", also you cannot Special Summon from the Extra Deck for the rest of this turn.",
     "release_date": "2020-08-07",
     "available_set": [
-        "OTS TOURNAMENT PACK 18",
-        "THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition) - bonus extra card",
         "25TH ANNIVERSARY RARITY COLLECTION",
-        "RISE OF THE DUELIST",
         "THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)",
-        "2021 TIN OF ANCIENT BATTLES"
+        "OTS TOURNAMENT PACK 18",
+        "2021 TIN OF ANCIENT BATTLES",
+        "THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition) - bonus extra card",
+        "RISE OF THE DUELIST"
     ],
     "related_card": [
         "Alba System Dogmatikalamity",

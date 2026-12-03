@@ -1,0 +1,40 @@
+{
+    "password": 12482652,
+    "forbidden_limited_status": null,
+    "name": "Ojama Green",
+    "filename": "Ojama_Green",
+    "card_text": "He's one of the Ojama Trio. It's said that he butts in by any means necessary. It's also said that when the three are together, something happens.",
+    "release_date": 1070208000,
+    "available_set": [
+        "DARK CRISIS",
+        "DARK REVELATION Volume 1",
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "2-PLAYER STARTER SET",
+        "DARK CRISIS (LC01 25th Anniversary Edition)",
+        "DARK CRISIS (Reprint)",
+        "DUELIST PACK - CHAZZ PRINCETON -"
+    ],
+    "related_card": [
+        64627453,
+        90011152,
+        8251996,
+        14470845,
+        34031284,
+        90140980,
+        40391316,
+        75884822,
+        42517468,
+        37132349,
+        24643836,
+        2390019,
+        38395123,
+        98259197
+    ],
+    "attribute": 11,
+    "attack": 0,
+    "defense": 1000,
+    "monster_type": 11,
+    "monster_card_type": 1,
+    "level_rank_type": 1,
+    "level_rank_rating": 2
+}

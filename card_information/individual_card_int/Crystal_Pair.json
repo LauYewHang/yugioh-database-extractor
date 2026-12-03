@@ -1,0 +1,36 @@
+{
+    "password": 47121070,
+    "forbidden_limited_status": null,
+    "name": "Crystal Pair",
+    "filename": "Crystal_Pair",
+    "card_text": "When a \"Crystal Beast\" monster you control is destroyed by battle and sent to the GY: Place 1 \"Crystal Beast\" monster from your Deck face-up in your Spell & Trap Zone as a Continuous Spell, and if you do, you take no battle damage for the rest of this turn.",
+    "release_date": 1201276800,
+    "available_set": [
+        "STRUCTURE DECK: LEGEND OF THE CRYSTAL BEASTS",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "DUELIST PACK - JESSE ANDERSON -"
+    ],
+    "related_card": [
+        18847598,
+        19963185,
+        45236142,
+        46358784,
+        83575471,
+        71620241,
+        72843899,
+        69937550,
+        32933942,
+        21698716,
+        68215963,
+        36795102,
+        32710364,
+        7093411,
+        95600067,
+        87475570,
+        3574681,
+        63945693,
+        10938846
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

@@ -1,0 +1,30 @@
+{
+    "password": 10007434,
+    "forbidden_limited_status": null,
+    "name": "Zenet Revelator Amenhotep",
+    "filename": "Zenet_Revelator_Amenhotep",
+    "card_text": "If this card is Normal or Special Summoned: You can send it to the GY; show up to 2 Normal Monster Cards from your hand, Deck, face-up field, and/or GY, then Set that many \"Zenet\" Traps from your Deck. You can banish this card from your GY, then target up to 3 Normal Monsters in your GY; shuffle them into the Deck. You can only use each effect of \"Zenet Revelator Amenhotep\" once per turn.",
+    "release_date": 1796313600,
+    "available_set": [
+        "GLORIOUS VICTORS"
+    ],
+    "related_card": [
+        45151304,
+        46273941,
+        9762295,
+        73490148,
+        12555008,
+        72278590,
+        84512726,
+        48940617,
+        10884847,
+        47095439
+    ],
+    "attribute": 11,
+    "attack": 0,
+    "defense": 1500,
+    "monster_type": 2,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

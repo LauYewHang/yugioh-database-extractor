@@ -1,11 +1,13 @@
 {
+    "password": 77841719,
+    "forbidden_limited_status": null,
     "name": "Evilswarm Coppelia",
     "filename": "Evilswarm_Coppelia",
     "card_text": "Cannot be Special Summoned. When this card leaves the field because of your opponent's card (either by battle or by card effect): You can target 1 face-up monster your opponent controls; take control of that target until your next End Phase.",
     "release_date": "2013-02-01",
     "available_set": [
-        "DUEL TERMINAL 7B",
-        "HIDDEN ARSENAL 7 KNIGHT OF STARS"
+        "HIDDEN ARSENAL 7 KNIGHT OF STARS",
+        "DUEL TERMINAL 7B"
     ],
     "related_card": [
         "Evilswarm Bahamut",

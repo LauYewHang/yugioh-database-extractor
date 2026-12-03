@@ -1,0 +1,26 @@
+{
+    "password": 96661780,
+    "forbidden_limited_status": null,
+    "name": "Riryoku Guardian",
+    "filename": "Riryoku_Guardian",
+    "card_text": "If your LP are lower than your opponent's: Target 1 monster you control with \"Gate Guardian\" in its original name; halve your opponent's LP, then that monster gains ATK equal to your opponent's LP. You can banish this card from your GY; add 1 of your \"Sanga of the Thunder\", \"Kazejin\", or \"Suijin\" that is banished or in your Deck to your hand. You can only use each effect of \"Riryoku Guardian\" once per turn.",
+    "release_date": 1678377600,
+    "available_set": [
+        "MAZE OF MEMORIES"
+    ],
+    "related_card": [
+        85489096,
+        26746975,
+        25833572,
+        34904525,
+        97783338,
+        61398234,
+        8505920,
+        62340868,
+        11496832,
+        25955164,
+        98434877
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

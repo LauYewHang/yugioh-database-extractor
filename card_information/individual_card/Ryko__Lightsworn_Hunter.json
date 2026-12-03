@@ -1,19 +1,21 @@
 {
+    "password": 21502796,
+    "forbidden_limited_status": null,
     "name": "Ryko, Lightsworn Hunter",
     "filename": "Ryko__Lightsworn_Hunter",
     "card_text": "FLIP: Apply these effects (simultaneously).\n\u25cfYou can destroy 1 card on the field.\n\u25cfSend the top 3 cards of your Deck to the GY.",
     "release_date": "2008-05-13",
     "available_set": [
-        "TURBO PACK BOOSTER ONE",
-        "25TH ANNIVERSARY RARITY COLLECTION 2",
-        "DRAGONS COLLIDE STRUCTURE DECK",
-        "PREMIUM GOLD",
-        "STARTER DECK - LINK STRIKE -",
-        "REALM OF LIGHT STRUCTURE DECK",
-        "STARTER DECK CODEBREAKER",
+        "LIGHT OF DESTRUCTION",
         "BATTLE PACK EPIC DAWN",
-        "GOLD SERIES 4 PYRAMIDS EDITION",
-        "LIGHT OF DESTRUCTION"
+        "STARTER DECK CODEBREAKER",
+        "TURBO PACK BOOSTER ONE",
+        "PREMIUM GOLD",
+        "DRAGONS COLLIDE STRUCTURE DECK",
+        "STARTER DECK - LINK STRIKE -",
+        "25TH ANNIVERSARY RARITY COLLECTION 2",
+        "REALM OF LIGHT STRUCTURE DECK",
+        "GOLD SERIES 4 PYRAMIDS EDITION"
     ],
     "related_card": [
         "Aurkus, Lightsworn Druid",

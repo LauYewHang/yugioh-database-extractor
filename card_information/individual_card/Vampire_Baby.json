@@ -1,15 +1,17 @@
 {
+    "password": 56387350,
+    "forbidden_limited_status": null,
     "name": "Vampire Baby",
     "filename": "Vampire_Baby",
     "card_text": "At the end of the Battle Phase, if this card destroyed a monster by battle and sent it to the GY this turn: You can Special Summon that monster to your field.",
     "release_date": "2002-10-20",
     "available_set": [
-        "PHARAOH'S SERVANT (LC01 25th Anniversary Edition)",
-        "PHARAOH'S SERVANT",
+        "DUELIST LEAGUE 16",
         "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "DARK BEGINNING 1",
+        "PHARAOH'S SERVANT (LC01 25th Anniversary Edition)",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "DUELIST LEAGUE 16"
+        "PHARAOH'S SERVANT",
+        "DARK BEGINNING 1"
     ],
     "related_card": [
         "Shadow Vampire",

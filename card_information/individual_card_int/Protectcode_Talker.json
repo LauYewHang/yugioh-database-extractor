@@ -1,0 +1,41 @@
+{
+    "password": 58036229,
+    "forbidden_limited_status": 1,
+    "name": "Protectcode Talker",
+    "filename": "Protectcode_Talker",
+    "card_text": "2+ Effect Monsters\nYour opponent cannot target Link-4 or higher monsters you control with card effects, also they cannot be destroyed by battle. If you control a \"Firewall\" Link Monster (Quick Effect): You can banish Link Monsters from your GY whose combined Link Ratings equal exactly 3; Special Summon this card from your GY, but banish it when it leaves the field. You can only use this effect of \"Protectcode Talker\" once per turn.",
+    "release_date": 1683216000,
+    "available_set": [
+        "CYBERSTORM ACCESS"
+    ],
+    "related_card": [
+        37119142,
+        30114823,
+        33750856,
+        75130221,
+        60018643,
+        7403341,
+        34010534,
+        20455229,
+        5043010,
+        68934651,
+        64211118,
+        21637210,
+        21065189,
+        86605184,
+        57940938,
+        16926971,
+        86607583,
+        2347477,
+        70238111,
+        77189532,
+        96380700
+    ],
+    "attribute": 12,
+    "attack": 2300,
+    "defense": null,
+    "monster_type": 27,
+    "monster_card_type": 8194,
+    "link_rating": 3,
+    "link_arrow": 336
+}

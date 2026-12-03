@@ -1,0 +1,39 @@
+{
+    "password": 20001443,
+    "forbidden_limited_status": null,
+    "name": "Swordsoul of Mo Ye",
+    "filename": "Swordsoul_of_Mo_Ye",
+    "card_text": "If this card is Normal or Special Summoned: You can reveal 1 \"Swordsoul\" card or 1 Wyrm monster in your hand; Special Summon 1 \"Swordsoul Token\" (Wyrm/Tuner/WATER/Level 4/ATK 0/DEF 0). While that Token is in the Monster Zone, the player who Summoned it cannot Special Summon from the Extra Deck, except Synchro Monsters. If this card is sent to the GY as Synchro Material: You can draw 1 card. You can only use each effect of \"Swordsoul of Mo Ye\" once per turn.",
+    "release_date": 1636041600,
+    "available_set": [
+        "MAZE OF THE MASTER",
+        "BURST OF DESTINY",
+        "MAGNIFICENT MAVENS"
+    ],
+    "related_card": [
+        55273560,
+        78836195,
+        29884951,
+        14821890,
+        56465981,
+        69248256,
+        56495147,
+        83308376,
+        93850690,
+        47710198,
+        93490856,
+        99137266,
+        96633955,
+        5141117,
+        82489470,
+        62849088,
+        74405783
+    ],
+    "attribute": 13,
+    "attack": 1700,
+    "defense": 1800,
+    "monster_type": 26,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

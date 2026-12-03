@@ -1,13 +1,15 @@
 {
+    "password": 37926346,
+    "forbidden_limited_status": null,
     "name": "Steelswarm Roach",
     "filename": "Steelswarm_Roach",
     "card_text": "2 Level 4 monsters\nWhen a Level 5 or higher monster(s) would be Special Summoned (Quick Effect): You can detach 1 material from this card; negate the Special Summon, and if you do, destroy it.",
     "release_date": "2011-08-16",
     "available_set": [
-        "COLLECTIBLE TIN 2012 WAVE 2.5",
         "GENERATION FORCE",
-        "OTS ULTIMATE TOURNAMENT PACK 1",
-        "QUARTER CENTURY STAMPEDE"
+        "QUARTER CENTURY STAMPEDE",
+        "COLLECTIBLE TIN 2012 WAVE 2.5",
+        "OTS ULTIMATE TOURNAMENT PACK 1"
     ],
     "related_card": [
         "Evilswarm Bahamut",

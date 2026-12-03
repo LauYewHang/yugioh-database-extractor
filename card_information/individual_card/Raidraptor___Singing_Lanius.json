@@ -1,13 +1,15 @@
 {
+    "password": 31314549,
+    "forbidden_limited_status": null,
     "name": "Raidraptor - Singing Lanius",
     "filename": "Raidraptor___Singing_Lanius",
     "card_text": "If you control a face-up Xyz Monster, you can Special Summon this card (from your hand). You can only Special Summon \"Raidraptor - Singing Lanius\" once per turn this way.",
     "release_date": "2015-08-07",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
+        "WING RAIDERS",
         "CLASH OF REBELLIONS",
         "OTS TOURNAMENT PACK 14",
-        "WING RAIDERS"
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Phantom Knights' Rank-Up-Magic Force",

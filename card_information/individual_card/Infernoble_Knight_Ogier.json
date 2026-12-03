@@ -1,11 +1,13 @@
 {
+    "password": 21351206,
+    "forbidden_limited_status": null,
     "name": "Infernoble Knight Ogier",
     "filename": "Infernoble_Knight_Ogier",
     "card_text": "While this card is an Equip Card, the equipped monster cannot be destroyed by card effects. You can only use each of the following effects of \"Infernoble Knight Ogier\" once per turn. If this card is Normal or Special Summoned: You can send 1 \"Noble Arms\" card, or 1 FIRE Warrior monster except \"Infernoble Knight Ogier\", from your Deck to the GY. If this card is in your GY: You can target 1 Warrior monster you control; equip this card to that monster you control.",
     "release_date": "2020-08-07",
     "available_set": [
-        "2021 TIN OF ANCIENT BATTLES",
-        "RISE OF THE DUELIST"
+        "RISE OF THE DUELIST",
+        "2021 TIN OF ANCIENT BATTLES"
     ],
     "related_card": [
         "\"Infernoble Arms - Almace\"",

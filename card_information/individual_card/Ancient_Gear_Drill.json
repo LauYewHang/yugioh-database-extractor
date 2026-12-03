@@ -1,12 +1,14 @@
 {
+    "password": 67829249,
+    "forbidden_limited_status": null,
     "name": "Ancient Gear Drill",
     "filename": "Ancient_Gear_Drill",
     "card_text": "If you control an \"Ancient Gear\" monster: Discard 1 card; Set 1 Spell Card directly from your Deck. This turn, that Spell Card cannot be activated.",
     "release_date": "2006-02-18",
     "available_set": [
-        "STRUCTURE DECK MACHINE RE-VOLT",
         "SHADOW OF INFINITY",
-        "DARK REVELATION Volume 4"
+        "DARK REVELATION Volume 4",
+        "STRUCTURE DECK MACHINE RE-VOLT"
     ],
     "related_card": [
         "Ancient Gear",

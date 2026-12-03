@@ -1,11 +1,13 @@
 {
+    "password": 64202399,
+    "forbidden_limited_status": null,
     "name": "Blue-Eyes Abyss Dragon",
     "filename": "Blue_Eyes_Abyss_Dragon",
     "card_text": "If this card is Special Summoned: You can add 1 Ritual Spell or 1 \"Polymerization\" from your Deck to your hand. During your End Phase: You can add 1 Level 8 or higher Dragon monster from your Deck to your hand. You can banish this card from your GY; all Level 8 or higher Dragon monsters you control gain 1000 ATK. You can only use each effect of \"Blue-Eyes Abyss Dragon\" once per turn, and can only activate them while \"Blue-Eyes White Dragon\" is on your field or in your GY.",
     "release_date": "2021-01-22",
     "available_set": [
-        "MAGNIFICENT MAVENS",
         "LEGENDARY DUELISTS: SEASON 2",
+        "MAGNIFICENT MAVENS",
         "25TH ANNIVERSARY RARITY COLLECTION",
         "STRUCTURE DECK: BLUE-EYES WHITE DESTINY"
     ],

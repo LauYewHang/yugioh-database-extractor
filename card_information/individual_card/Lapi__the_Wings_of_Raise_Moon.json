@@ -1,0 +1,26 @@
+{
+    "password": 47828069,
+    "forbidden_limited_status": null,
+    "name": "Lapi, the Wings of Raise Moon",
+    "filename": "Lapi__the_Wings_of_Raise_Moon",
+    "card_text": "When you draw this card: You can reveal it; Special Summon this card. If this card is Normal or Special Summoned from the hand: You can draw 1 card, also you cannot Special Summon from the Extra Deck for the rest of this turn, except LIGHT Xyz Monsters. You cannot add cards from the Main Deck to your hand the turn you activate this effect, except by drawing them. Once per opponent's turn, you can (Quick Effect): Immediately after this effect resolves, Xyz Summon 1 Rank 7 LIGHT Xyz Monster.",
+    "release_date": "2026-12-04",
+    "available_set": [
+        "GLORIOUS VICTORS"
+    ],
+    "related_card": [
+        "Cielo, the Night Sky of Raise Moon - No More Bets!",
+        "Raise Moon - The City that Never Sleeps",
+        "Stars of Raise Moon",
+        "The Bright Lights of Raise Moon"
+    ],
+    "attribute": "EARTH",
+    "attack": 700,
+    "defense": 2100,
+    "monster_type": "Beast",
+    "monster_card_type": [
+        "Effect"
+    ],
+    "level_rank_type": "Level",
+    "level_rank_rating": 7
+}

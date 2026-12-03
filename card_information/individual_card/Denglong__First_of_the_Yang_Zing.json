@@ -1,11 +1,13 @@
 {
+    "password": 65536818,
+    "forbidden_limited_status": null,
     "name": "Denglong, First of the Yang Zing",
     "filename": "Denglong__First_of_the_Yang_Zing",
     "card_text": "1 Tuner + 1+ non-Tuner monsters\nIf this card is Special Summoned: You can add 1 \"Yang Zing\" card from your Deck to your hand. Once per turn: You can send 1 Wyrm monster from your Deck to the GY; this card's Level becomes the sent monster's. If this face-up card leaves the field: You can Special Summon 1 \"Yang Zing\" monster from your Deck. You can only Special Summon \"Denglong, First of the Yang Zing(s)\" once per turn.",
     "release_date": "2016-11-04",
     "available_set": [
-        "INVASION: VENGEANCE",
-        "2025 MEGA-PACK TIN"
+        "2025 MEGA-PACK TIN",
+        "INVASION: VENGEANCE"
     ],
     "related_card": [
         "Baxia, Brightness of the Yang Zing",

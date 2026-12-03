@@ -1,12 +1,14 @@
 {
+    "password": 52340444,
+    "forbidden_limited_status": "Limited",
     "name": "Sky Striker Mecha - Hornet Drones",
     "filename": "Sky_Striker_Mecha___Hornet_Drones",
     "card_text": "If you control no monsters in your Main Monster Zone: Special Summon 1 \"Sky Striker Ace Token\" (Warrior/DARK/Level 1/ATK 0/DEF 0) in Defense Position, which cannot be Tributed, and if you have 3 or more Spells in your GY when this effect resolves, the Token's ATK/DEF become 1500 instead.",
     "release_date": "2018-05-25",
     "available_set": [
-        "LEGENDARY MODERN DECKS 2026",
-        "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
         "DARK SAVIORS",
+        "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
+        "LEGENDARY MODERN DECKS 2026",
         "Justice Hunters"
     ],
     "related_card": [

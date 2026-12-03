@@ -1,12 +1,14 @@
 {
+    "password": 70458081,
+    "forbidden_limited_status": null,
     "name": "Performapal Thunderhino",
     "filename": "Performapal_Thunderhino",
     "card_text": "Monsters your opponent controls cannot target face-up \"Performapal\" monsters for attacks, except this one. If a \"Performapal\" card(s) you control, except \"Performapal Thunderhino\", would be destroyed by battle or card effect while this card is in your Graveyard, you can banish this card instead.",
     "release_date": "2015-05-15",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
         "STAR PACK BATTLE ROYAL",
-        "CROSSED SOULS"
+        "CROSSED SOULS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Bubble Barrier",

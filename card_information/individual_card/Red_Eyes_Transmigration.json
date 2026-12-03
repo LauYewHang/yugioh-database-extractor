@@ -1,12 +1,14 @@
 {
+    "password": 45410988,
+    "forbidden_limited_status": null,
     "name": "Red-Eyes Transmigration",
     "filename": "Red_Eyes_Transmigration",
     "card_text": "This card is used to Ritual Summon \"Lord of the Red\". You must also Tribute monsters from your hand or field, and/or banish \"Red-Eyes\" monsters from your GY, whose total Levels equal 8 or more.",
     "release_date": "2015-07-17",
     "available_set": [
         "DRAGONS OF LEGEND: THE COMPLETE SERIES",
-        "DRAGONS OF LEGEND 2",
-        "DRAGONS OF LEGEND -UNLEASHED-"
+        "DRAGONS OF LEGEND -UNLEASHED-",
+        "DRAGONS OF LEGEND 2"
     ],
     "related_card": [
         "Archfiend Black Skull Dragon",
@@ -15,7 +17,7 @@
         "Dark Dragon Ritual",
         "Gearfried the Red-Eyes Iron Knight",
         "Lord of the Red",
-        "Malefic Red-Eyes Black Dragon (Updated from: Malefic Red-Eyes B. Dragon)",
+        "Malefic Red-Eyes Black Dragon",
         "Meteor Black Comet Dragon",
         "Meteor Dragon Red-Eyes Impact",
         "Paladin of Dark Dragon",

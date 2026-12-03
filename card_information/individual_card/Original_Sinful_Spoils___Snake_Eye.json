@@ -1,11 +1,13 @@
 {
+    "password": 89023486,
+    "forbidden_limited_status": "Forbidden",
     "name": "Original Sinful Spoils - Snake-Eye",
     "filename": "Original_Sinful_Spoils___Snake_Eye",
     "card_text": "Send 1 other face-up card you control to the GY; Special Summon 1 Level 1 FIRE monster from your hand or Deck. You can banish this card from your GY, then target 1 \"Snake-Eye\" or \"Diabellstar\" monster in your GY; add 1 Level 1 FIRE monster from your Deck to your hand, then place the targeted monster on the bottom of the Deck. You can only use 1 \"Original Sinful Spoils - Snake-Eye\" effect per turn, and only once that turn.",
     "release_date": "2023-10-20",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "AGE OF OVERLORD"
+        "AGE OF OVERLORD",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [
         "Azamina Debtors",

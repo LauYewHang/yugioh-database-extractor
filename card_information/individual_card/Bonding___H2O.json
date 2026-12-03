@@ -1,13 +1,15 @@
 {
+    "password": 45898858,
+    "forbidden_limited_status": null,
     "name": "Bonding - H2O",
     "filename": "Bonding___H2O",
     "card_text": "Tribute 2 \"Hydrogeddon\" and 1 \"Oxygeddon\"; Special Summon 1 \"Water Dragon\" from your hand, Deck, or GY.",
     "release_date": "2005-11-05",
     "available_set": [
-        "DARK REVELATION Volume 4",
-        "ELEMENTAL ENERGY",
         "SPEED DUEL GX: MIDTERM PARADOX",
-        "LEGENDARY DUELISTS"
+        "LEGENDARY DUELISTS",
+        "DARK REVELATION Volume 4",
+        "ELEMENTAL ENERGY"
     ],
     "related_card": [
         "Bonding - D2O",

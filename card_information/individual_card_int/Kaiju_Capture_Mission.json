@@ -1,0 +1,29 @@
+{
+    "password": 81057455,
+    "forbidden_limited_status": null,
+    "name": "Kaiju Capture Mission",
+    "filename": "Kaiju_Capture_Mission",
+    "card_text": "Once per turn, if there are less than 3 Kaiju Counters on this card: You can target 1 \"Kaiju\" monster on the field; change it to face-down Defense Position, then place 1 Kaiju Counter on this card (max. 3). If this card in your possession is destroyed by an opponent's card and sent to your GY: You can draw 2 cards. You can only use this effect of \"Kaiju Capture Mission\" once per turn.",
+    "release_date": 1446739200,
+    "available_set": [
+        "DIMENSION OF CHAOS",
+        "2016 MEGA-TINS MEGA PACK",
+        "BROTHERS OF LEGEND"
+    ],
+    "related_card": [
+        93332803,
+        36956512,
+        55063751,
+        99330325,
+        63941210,
+        29726552,
+        56111151,
+        28674152,
+        84769941,
+        29913783,
+        11163040,
+        48770333
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

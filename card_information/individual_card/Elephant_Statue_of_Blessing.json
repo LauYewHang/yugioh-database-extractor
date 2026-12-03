@@ -1,12 +1,14 @@
 {
+    "password": 85166216,
+    "forbidden_limited_status": null,
     "name": "Elephant Statue of Blessing",
     "filename": "Elephant_Statue_of_Blessing",
     "card_text": "When this card is sent from your hand to your Graveyard by an opponent's card effect: You gain 2000 Life Points.",
     "release_date": "2004-06-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
         "ANCIENT SANCTUARY",
-        "TURBO PACK BOOSTER EIGHT"
+        "TURBO PACK BOOSTER EIGHT",
+        "DARK REVELATION Volume 2"
     ],
     "related_card": [],
     "attribute": "EARTH",

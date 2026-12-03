@@ -1,12 +1,14 @@
 {
+    "password": 25682811,
+    "forbidden_limited_status": null,
     "name": "Dragunity Knight - Barcha",
     "filename": "Dragunity_Knight___Barcha",
     "card_text": "1 Dragon Tuner + 1+ non-Tuner Winged Beast monsters\nWhen this card is Synchro Summoned: You can target any number of Dragon \"Dragunity\" monsters in your GY; equip those Dragon monsters to this card. This card gains 300 ATK for each \"Dragunity\" card equipped to it.",
     "release_date": "2011-01-28",
     "available_set": [
-        "DUEL TERMINAL 4",
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
         "HIDDEN ARSENAL CHAPTER 1",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Dragon Mastery",

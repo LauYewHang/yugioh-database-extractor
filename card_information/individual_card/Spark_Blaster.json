@@ -1,13 +1,15 @@
 {
+    "password": 97362768,
+    "forbidden_limited_status": null,
     "name": "Spark Blaster",
     "filename": "Spark_Blaster",
     "card_text": "Equip only to \"Elemental HERO Sparkman\". During your Main Phase: You can target 1 face-up monster; change the battle position of that target. After you use this effect 3 times, destroy this card.",
     "release_date": "2005-08-06",
     "available_set": [
-        "DARK REVELATION Volume 4",
-        "DUELIST PACK - JADEN YUKI -",
         "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "CYBERNETIC REVOLUTION"
+        "DUELIST PACK - JADEN YUKI -",
+        "CYBERNETIC REVOLUTION",
+        "DARK REVELATION Volume 4"
     ],
     "related_card": [
         "Elemental HERO Sparkman",

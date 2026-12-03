@@ -1,0 +1,43 @@
+{
+    "password": 14816857,
+    "forbidden_limited_status": null,
+    "name": "Tri-Brigade Nervall",
+    "filename": "Tri_Brigade_Nervall",
+    "card_text": "You can banish any number of Beast, Beast-Warrior, and/or Winged Beast monsters in your GY; Special Summon 1 Beast, Beast-Warrior, or Winged Beast Link Monster from your Extra Deck, with Link Rating equal to the number banished, also you can only use Beast, Beast-Warrior, and Winged Beast monsters as Link Material for the rest of this turn. If this card is sent to the GY: You can add 1 \"Tri-Brigade\" monster from your Deck to your hand, except \"Tri-Brigade Nervall\". You can only use each effect of \"Tri-Brigade Nervall\" once per turn.",
+    "release_date": 1604592000,
+    "available_set": [
+        "2021 TIN OF ANCIENT BATTLES",
+        "PHANTOM RAGE",
+        "OTS TOURNAMENT PACK 16"
+    ],
+    "related_card": [
+        34848821,
+        76666602,
+        51097887,
+        10019086,
+        33781156,
+        47163170,
+        26847978,
+        87209160,
+        92269002,
+        50810455,
+        56196385,
+        19096726,
+        86379342,
+        96378317,
+        40975243,
+        10793085,
+        52331012,
+        7889323,
+        99726621,
+        19304410,
+        25908748
+    ],
+    "attribute": 16,
+    "attack": 0,
+    "defense": 2000,
+    "monster_type": 16,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 1
+}

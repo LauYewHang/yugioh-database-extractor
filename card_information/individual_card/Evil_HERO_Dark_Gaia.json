@@ -1,15 +1,17 @@
 {
+    "password": 58332301,
+    "forbidden_limited_status": null,
     "name": "Evil HERO Dark Gaia",
     "filename": "Evil_HERO_Dark_Gaia",
     "card_text": "1 Fiend monster + 1 Rock monster\nMust be Special Summoned with \"Dark Fusion\". The original ATK of this card becomes the combined original ATK of the materials used for its Fusion Summon. When this card declares an attack: You can change all Defense Position monsters your opponent controls to face-up Attack Position. (Flip effects are not activated at this time.)",
     "release_date": "2007-11-14",
     "available_set": [
+        "SPEED DUEL TOURNAMENT PACK 6",
         "DUELIST PACK - JADEN YUKI 3 -",
+        "GLADIATOR'S ASSAULT",
         "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "LEGENDARY DUELISTS: SEASON 3",
-        "SPEED DUEL TOURNAMENT PACK 6",
-        "GLADIATOR'S ASSAULT"
+        "LEGENDARY DUELISTS: SEASON 3"
     ],
     "related_card": [
         "Apparition",

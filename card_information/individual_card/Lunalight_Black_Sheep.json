@@ -1,11 +1,13 @@
 {
+    "password": 11317977,
+    "forbidden_limited_status": null,
     "name": "Lunalight Black Sheep",
     "filename": "Lunalight_Black_Sheep",
     "card_text": "You can discard this card, then activate 1 of these effects;\n\u25cfAdd 1 \"Lunalight\" monster from your GY to your hand, except \"Lunalight Black Sheep\".\n\u25cfAdd 1 \"Polymerization\" from your Deck to your hand.\nIf this card is sent to the GY as material for a Fusion Summon: You can add to your hand, 1 face-up \"Lunalight\" Pendulum Monster from your Extra Deck or 1 \"Lunalight\" monster from your GY, except \"Lunalight Black Sheep\".",
     "release_date": "2016-05-06",
     "available_set": [
-        "SHINING VICTORIES",
         "LEGENDARY ARC-V DECKS",
+        "SHINING VICTORIES",
         "LEGENDARY ARC-V DECKS  - bonus card"
     ],
     "related_card": [

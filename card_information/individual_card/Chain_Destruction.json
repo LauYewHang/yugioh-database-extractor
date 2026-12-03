@@ -1,18 +1,20 @@
 {
+    "password": 1248895,
+    "forbidden_limited_status": null,
     "name": "Chain Destruction",
     "filename": "Chain_Destruction",
     "card_text": "When a monster(s) with 2000 or less ATK is Summoned: Target 1 of them; destroy all cards with that name in its controller's hand and Main Deck.",
     "release_date": "2002-10-20",
     "available_set": [
-        "TOURNAMENT PACK 4",
-        "PHARAOH'S SERVANT (LC01 25th Anniversary Edition)",
-        "PHARAOH'S SERVANT",
         "YUGI'S LEGENDARY DECKS",
-        "STRUCTURE DECK: FIRE KINGS",
+        "TOURNAMENT PACK 4",
+        "RETRO PACK 2",
         "DARK BEGINNING 1",
+        "PHARAOH'S SERVANT (LC01 25th Anniversary Edition)",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
-        "RETRO PACK 2"
+        "PHARAOH'S SERVANT",
+        "STRUCTURE DECK: FIRE KINGS",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
     ],
     "related_card": [],
     "spell_trap_type": "Trap",

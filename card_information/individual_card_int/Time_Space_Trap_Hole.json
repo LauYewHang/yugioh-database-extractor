@@ -1,0 +1,32 @@
+{
+    "password": 2055403,
+    "forbidden_limited_status": null,
+    "name": "Time-Space Trap Hole",
+    "filename": "Time_Space_Trap_Hole",
+    "card_text": "When your opponent Special Summons a monster(s) from the hand or Extra Deck: Shuffle that monster(s) into the Deck, then you lose 1000 LP for each returned monster.",
+    "release_date": 1408032000,
+    "available_set": [
+        "2015 MEGA-TINS MEGA PACK",
+        "DUELIST ALLIANCE",
+        "OTS TOURNAMENT PACK 21",
+        "PREMIUM GOLD: INFINITE GOLD"
+    ],
+    "related_card": [
+        12755462,
+        75294187,
+        75416738,
+        55428242,
+        952523,
+        45803070,
+        88078306,
+        82738277,
+        91812341,
+        28201945,
+        49027020,
+        6511113,
+        73639099,
+        28868394
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

@@ -1,18 +1,20 @@
 {
+    "password": 42941100,
+    "forbidden_limited_status": null,
     "name": "Ojama Yellow",
     "filename": "Ojama_Yellow",
     "card_text": "He's one of the Ojama Trio. It's said that he butts in by any means necessary. It's also said that when the three are together, something happens.",
     "release_date": "2004-03-01",
     "available_set": [
-        "DUEL TERMINAL 1",
+        "INVASION OF CHAOS (LC01 25th Anniversary Edition)",
+        "DUEL TERMINAL - PREVIEW WAVE 2",
         "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "2-PLAYER STARTER SET",
+        "INVASION OF CHAOS",
         "DUEL TERMINAL - PREVIEW WAVE 1",
         "DARK REVELATION Volume 2",
-        "DUEL TERMINAL - PREVIEW WAVE 2",
         "DUELIST PACK - CHAZZ PRINCETON -",
-        "INVASION OF CHAOS",
-        "2-PLAYER STARTER SET",
-        "INVASION OF CHAOS (LC01 25th Anniversary Edition)"
+        "DUEL TERMINAL 1"
     ],
     "related_card": [
         "Ojama Blue",

@@ -1,0 +1,29 @@
+{
+    "password": 28865322,
+    "forbidden_limited_status": null,
+    "name": "Aether, the Evil Empowering Dragon",
+    "filename": "Aether__the_Evil_Empowering_Dragon",
+    "card_text": "When this card is Normal or Special Summoned: You can target 1 monster on the field; banish it.",
+    "release_date": 1472745600,
+    "available_set": [
+        "2016 MEGA-TINS"
+    ],
+    "related_card": [
+        29687169,
+        65472618,
+        92870717,
+        54250060,
+        82176812,
+        56681873,
+        93298460
+    ],
+    "attribute": 12,
+    "attack": 2300,
+    "defense": 1600,
+    "monster_type": 1,
+    "monster_card_type": 4098,
+    "level_rank_type": 1,
+    "level_rank_rating": 6,
+    "pendulum_effect": "Once per turn: You can banish 1 \"Empowered Warrior\" monster from your Graveyard, then target 1 card on the field; destroy it.",
+    "pendulum_scale": 4
+}

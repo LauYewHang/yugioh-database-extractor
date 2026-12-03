@@ -1,12 +1,14 @@
 {
+    "password": 5126490,
+    "forbidden_limited_status": null,
     "name": "Neos Wiseman",
     "filename": "Neos_Wiseman",
     "card_text": "Cannot be Normal Summoned or Set. Must be Special Summoned (from your hand) by sending 1 face-up \"Elemental HERO Neos\" and 1 face-up \"Yubel\" you control to the GY. Cannot be destroyed by card effects. At the end of the Damage Step, if this card battled an opponent's monster: Inflict damage to your opponent equal to that opponent's monster's ATK, also you gain LP equal to that opponent's monster's DEF.",
     "release_date": "2008-11-18",
     "available_set": [
         "CROSSROADS OF CHAOS",
-        "BATTLES OF LEGEND - CHAPTER 1",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK"
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "BATTLES OF LEGEND - CHAPTER 1"
     ],
     "related_card": [
         "Elemental HERO Divine Neos",

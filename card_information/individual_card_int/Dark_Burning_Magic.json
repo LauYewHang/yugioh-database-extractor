@@ -1,0 +1,34 @@
+{
+    "password": 75190122,
+    "forbidden_limited_status": null,
+    "name": "Dark Burning Magic",
+    "filename": "Dark_Burning_Magic",
+    "card_text": "If you control monsters whose original names are \"Dark Magician\" and \"Dark Magician Girl\": Destroy all cards your opponent controls.",
+    "release_date": 1475769600,
+    "available_set": [
+        "QUARTER CENTURY STAMPEDE",
+        "LEGENDARY DECKS II"
+    ],
+    "related_card": [
+        60709218,
+        54878729,
+        41735184,
+        71440209,
+        41350417,
+        46986414,
+        38033121,
+        2501624,
+        59400890,
+        41721210,
+        342673,
+        88570003,
+        12266229,
+        47963370,
+        35191415,
+        7084129,
+        23020408,
+        3078380
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

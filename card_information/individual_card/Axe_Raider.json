@@ -1,16 +1,18 @@
 {
+    "password": 48305365,
+    "forbidden_limited_status": null,
     "name": "Axe Raider",
     "filename": "Axe_Raider",
     "card_text": "An axe-wielding monster of tremendous strength and agility.",
     "release_date": "2002-09-01",
     "available_set": [
         "SPEED DUEL: ATTACK FROM THE DEEP",
-        "LEGENDARY DECKS II",
-        "DARK BEGINNING 2",
-        "TOURNAMENT PACK 1ST SEASON",
         "TOURNAMENT PACK 3RD SEASON",
+        "5D's STARTER DECK 2008",
+        "DARK BEGINNING 2",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "5D's STARTER DECK 2008"
+        "LEGENDARY DECKS II",
+        "TOURNAMENT PACK 1ST SEASON"
     ],
     "related_card": [],
     "attribute": "EARTH",

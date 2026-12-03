@@ -1,0 +1,31 @@
+{
+    "password": 34225426,
+    "forbidden_limited_status": null,
+    "name": "Tearlaments Perlegia",
+    "filename": "Tearlaments_Perlegia",
+    "card_text": "Fusion Monsters and \"Tearlaments\" monsters you control gain 500 ATK. If an Aqua \"Tearlaments\" monster is sent to your GY by card effect (except during the Damage Step): You can send 1 Level 4 or lower Aqua monster from your Deck to the GY, but if you sent a non-\"Tearlaments\" monster to the GY, for the rest of this turn you cannot activate cards, or the effects of cards, with the same name as that sent card. You can only use this effect of \"Tearlaments Perlegia\" once per turn.",
+    "release_date": 1675958400,
+    "available_set": [
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
+        "PHOTON HYPERNOVA"
+    ],
+    "related_card": [
+        77103950,
+        1329620,
+        33878367,
+        37961969,
+        60362066,
+        28226490,
+        4928565,
+        92731385,
+        74078255,
+        38436986,
+        73956664,
+        84330567,
+        572850,
+        6767771,
+        74920585
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

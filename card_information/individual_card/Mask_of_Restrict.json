@@ -1,14 +1,16 @@
 {
+    "password": 29549364,
+    "forbidden_limited_status": null,
     "name": "Mask of Restrict",
     "filename": "Mask_of_Restrict",
     "card_text": "Neither player can Tribute cards.",
     "release_date": "2003-03-01",
     "available_set": [
-        "OTS TOURNAMENT PACK 2",
         "LABYRINTH OF NIGHTMARE",
-        "DARK BEGINNING 1",
         "STRUCTURE DECK: ZOMBIE HORDE",
         "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
+        "DARK BEGINNING 1",
+        "OTS TOURNAMENT PACK 2",
         "RETRO PACK 2"
     ],
     "related_card": [],

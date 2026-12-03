@@ -1,11 +1,13 @@
 {
+    "password": 57731460,
+    "forbidden_limited_status": null,
     "name": "Gladiator Beast Equeste",
     "filename": "Gladiator_Beast_Equeste",
     "card_text": "When this card is Special Summoned by the effect of a \"Gladiator Beast\" monster: Target 1 \"Gladiator Beast\" card in your Graveyard; add that target to your hand. At the end of the Battle Phase, if this card attacked or was attacked: You can shuffle it into the Deck; Special Summon 1 \"Gladiator Beast\" monster from your Deck, except \"Gladiator Beast Equeste\".",
     "release_date": "2008-09-02",
     "available_set": [
-        "THE DUELIST GENESIS",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK"
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "THE DUELIST GENESIS"
     ],
     "related_card": [
         "Colosseum - Cage of the Gladiator Beasts",

@@ -1,14 +1,16 @@
 {
+    "password": 84650463,
+    "forbidden_limited_status": null,
     "name": "Slushy",
     "filename": "Slushy",
     "card_text": "When this card is Normal Summoned: You can send 1 \"Slushy\" from your Deck to the GY. If you have 3 copies of \"Slushy\" total, either banished and/or in your GY (combined): You can banish this card from your GY, then target 1 Level 5 or higher Sea Serpent monster in your GY; Special Summon that target. You can only use this effect of \"Slushy\" once per turn.",
     "release_date": "2012-11-09",
     "available_set": [
+        "QUARTER CENTURY STAMPEDE",
         "SPEED DUEL: ATTACK FROM THE DEEP",
         "SPEED DUEL TOURNAMENT PACK 02",
         "ASTRAL PACK TWO",
-        "ABYSS RISING",
-        "QUARTER CENTURY STAMPEDE"
+        "ABYSS RISING"
     ],
     "related_card": [],
     "attribute": "WATER",

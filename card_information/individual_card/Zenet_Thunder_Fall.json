@@ -1,0 +1,25 @@
+{
+    "password": 48940617,
+    "forbidden_limited_status": null,
+    "name": "Zenet Thunder Fall",
+    "filename": "Zenet_Thunder_Fall",
+    "card_text": "When your opponent activates a Spell/Trap Card and you control a Normal Monster or a \"Zenet\" Ritual Monster: Negate the activation, and if you do, destroy that card. If the total ATK of all Normal Monster Cards you control is more than 3000: You can banish this card from your GY; Set 1 \"Zenet\" Spell/Trap from your Deck or GY, except \"Zenet Thunder Fall\". You can only use each effect of \"Zenet Thunder Fall\" once per turn.",
+    "release_date": "2026-12-04",
+    "available_set": [
+        "GLORIOUS VICTORS"
+    ],
+    "related_card": [
+        "Amduat Zenet",
+        "Pere-Zenet Em Heru",
+        "Return Journey to the Light \"Zenet\"",
+        "Tau-Zenet Adjat",
+        "Zenet Cataract",
+        "Zenet Per Aarkh",
+        "Zenet Revelator Amenhotep",
+        "Zenet Revelator Nefertari",
+        "Zenet-Mose Nekhbet",
+        "Zenet-Nakhte Sphinx"
+    ],
+    "spell_trap_type": "Trap",
+    "icon": "Counter"
+}

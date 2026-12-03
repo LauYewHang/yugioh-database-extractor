@@ -1,12 +1,14 @@
 {
+    "password": 70138455,
+    "forbidden_limited_status": null,
     "name": "Blast Juggler",
     "filename": "Blast_Juggler",
     "card_text": "You can only activate this effect during your Standby Phase. Offer this face-up card as a Tribute to select and destroy 2 face-up monsters with an ATK 1000 or less.",
     "release_date": "2002-06-26",
     "available_set": [
         "METAL RAIDERS",
-        "METAL RAIDERS (LC01 25th Anniversary Edition)",
-        "DARK BEGINNING 1"
+        "DARK BEGINNING 1",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
     ],
     "related_card": [
         "Cyber Saurus"

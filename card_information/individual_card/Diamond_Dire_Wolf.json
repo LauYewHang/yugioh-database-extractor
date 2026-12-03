@@ -1,14 +1,16 @@
 {
+    "password": 95169481,
+    "forbidden_limited_status": null,
     "name": "Diamond Dire Wolf",
     "filename": "Diamond_Dire_Wolf",
     "card_text": "2 Level 4 monsters\nOnce per turn: You can detach 1 material from this card, then target 1 Beast, Beast-Warrior, or Winged Beast monster you control and 1 other card on the field; destroy them.",
     "release_date": "2013-01-25",
     "available_set": [
-        "STRUCTURE DECK: FIRE KINGS",
+        "QUARTER CENTURY STAMPEDE",
         "COLLECTIBLE TIN 2013 WAVE 2",
-        "COSMO BLAZER",
         "BATTLE PACK 3 MONSTER LEAGUE",
-        "QUARTER CENTURY STAMPEDE"
+        "COSMO BLAZER",
+        "STRUCTURE DECK: FIRE KINGS"
     ],
     "related_card": [],
     "attribute": "EARTH",

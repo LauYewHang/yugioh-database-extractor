@@ -1,12 +1,14 @@
 {
+    "password": 24221739,
+    "forbidden_limited_status": null,
     "name": "Protector of the Sanctuary",
     "filename": "Protector_of_the_Sanctuary",
     "card_text": "Your opponent cannot draw cards except during Draw Phases.",
     "release_date": "2004-06-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
+        "ANCIENT SANCTUARY",
         "CHAMPION PACK GAME FIVE",
-        "ANCIENT SANCTUARY"
+        "DARK REVELATION Volume 2"
     ],
     "related_card": [],
     "attribute": "EARTH",

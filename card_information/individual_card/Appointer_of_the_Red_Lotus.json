@@ -1,11 +1,13 @@
 {
+    "password": 43262273,
+    "forbidden_limited_status": "Forbidden",
     "name": "Appointer of the Red Lotus",
     "filename": "Appointer_of_the_Red_Lotus",
     "card_text": "Pay 2000 LP and reveal your entire hand; look at your opponent's hand and banish 1 card from their hand, until your opponent's next End Phase.",
     "release_date": "2009-11-17",
     "available_set": [
-        "STRUCTURE DECK: FREEZING CHAINS",
         "STARDUST OVERDRIVE",
+        "STRUCTURE DECK: FREEZING CHAINS",
         "OTS TOURNAMENT PACK 14"
     ],
     "related_card": [],

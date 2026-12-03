@@ -1,14 +1,16 @@
 {
+    "password": 41442341,
+    "forbidden_limited_status": null,
     "name": "Puppet Master",
     "filename": "Puppet_Master",
     "card_text": "When this card is Tribute Summoned: You can pay 2000 LP, then target 2 Fiend monsters in your GY; Special Summon those targets, but they cannot attack this turn.",
     "release_date": "2008-11-18",
     "available_set": [
+        "STRUCTURE DECK: SACRED BEASTS",
         "CROSSROADS OF CHAOS",
-        "DUEL TERMINAL 5B",
         "SPEED DUEL STARTER DECKS: TWISTED NIGHTMARES",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
-        "STRUCTURE DECK: SACRED BEASTS"
+        "DUEL TERMINAL 5B",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
     ],
     "related_card": [],
     "attribute": "DARK",

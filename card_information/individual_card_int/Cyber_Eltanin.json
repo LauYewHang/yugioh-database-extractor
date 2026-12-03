@@ -1,0 +1,31 @@
+{
+    "password": 33093439,
+    "forbidden_limited_status": null,
+    "name": "Cyber Eltanin",
+    "filename": "Cyber_Eltanin",
+    "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by banishing all LIGHT Machine monsters from your field and GY. This card's ATK/DEF become the number of monsters banished for its Special Summon x 500. If this card is Special Summoned: Send all other face-up monsters on the field to the GY.",
+    "release_date": 1302278400,
+    "available_set": [
+        "BATTLES OF LEGEND: RELENTLESS REVENGE",
+        "CYBER DRAGON REVOLUTION STRUCTURE DECK",
+        "TURBO PACK BOOSTER FIVE",
+        "SHONEN JUMP Promotional Card - March 2010 -",
+        "BATTLES OF LEGEND - CHAPTER 1",
+        "LEGENDARY DRAGON DECKS"
+    ],
+    "related_card": [
+        79875526,
+        32768230,
+        5370235,
+        56100345,
+        63031396,
+        2507443
+    ],
+    "attribute": 11,
+    "attack": "?",
+    "defense": "?",
+    "monster_type": 7,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 10
+}

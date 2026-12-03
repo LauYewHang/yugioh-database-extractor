@@ -1,0 +1,23 @@
+{
+    "password": 70138455,
+    "forbidden_limited_status": null,
+    "name": "Blast Juggler",
+    "filename": "Blast_Juggler",
+    "card_text": "You can only activate this effect during your Standby Phase. Offer this face-up card as a Tribute to select and destroy 2 face-up monsters with an ATK 1000 or less.",
+    "release_date": 1025020800,
+    "available_set": [
+        "METAL RAIDERS",
+        "DARK BEGINNING 1",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
+    ],
+    "related_card": [
+        89112729
+    ],
+    "attribute": 14,
+    "attack": 800,
+    "defense": 900,
+    "monster_type": 7,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

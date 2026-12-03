@@ -1,12 +1,14 @@
 {
+    "password": 80032567,
+    "forbidden_limited_status": null,
     "name": "Jurrac Giganoto",
     "filename": "Jurrac_Giganoto",
     "card_text": "1 Tuner + 1+ non-Tuner Dinosaur monsters\n\"Jurrac\" monsters you control gain 200 ATK for each \"Jurrac\" monster in your GY.",
     "release_date": "2010-05-25",
     "available_set": [
-        "HIDDEN ARSENAL 2",
         "DUEL TERMINAL 2",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "HIDDEN ARSENAL 2"
     ],
     "related_card": [
         "Jurrac Aeolo",

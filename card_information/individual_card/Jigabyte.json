@@ -1,13 +1,15 @@
 {
+    "password": 40894584,
+    "forbidden_limited_status": null,
     "name": "Jigabyte",
     "filename": "Jigabyte",
     "card_text": "You can only control 1 \"Jigabyte\". If you control a Spellcaster monster, you can Special Summon this card (from your hand). When this card is destroyed by battle or card effect and sent to the GY: You can Special Summon 1 monster with 1500 ATK/200 DEF from your Deck, except \"Jigabyte\".",
     "release_date": "2015-01-16",
     "available_set": [
-        "THE CHRONICLES DECK: SPIRIT CHARMERS (ALL-FOIL EDITION)",
         "STRUCTURE DECK: SPIRIT CHARMERS",
-        "SECRETS OF ETERNITY",
-        "MASTER OF PENDULUM STRUCTURE DECK"
+        "THE CHRONICLES DECK: SPIRIT CHARMERS (ALL-FOIL EDITION)",
+        "MASTER OF PENDULUM STRUCTURE DECK",
+        "SECRETS OF ETERNITY"
     ],
     "related_card": [],
     "attribute": "WATER",

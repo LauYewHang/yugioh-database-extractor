@@ -1,11 +1,13 @@
 {
+    "password": 59627393,
+    "forbidden_limited_status": null,
     "name": "Number 105: Battlin' Boxer Star Cestus",
     "filename": "Number_105__Battlin__Boxer_Star_Cestus",
     "card_text": "3 Level 4 monsters\nOnce per Chain, during the Battle Step, if your \"Battlin' Boxer\" monster battles an opponent's monster (Quick Effect): You can detach 1 material from this card; negate the effects of that opponent's monster while it is face-up until the end of this turn, that monster you control cannot be destroyed by that battle, also your opponent takes any battle damage you would have taken from that battle.",
     "release_date": "2013-05-17",
     "available_set": [
-        "LORD OF THE TACHYON GALAXY",
         "LEGENDARY DUELISTS: SOULBURNING VOLCANO",
+        "LORD OF THE TACHYON GALAXY",
         "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [

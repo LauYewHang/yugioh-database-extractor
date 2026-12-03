@@ -1,11 +1,13 @@
 {
+    "password": 13611090,
+    "forbidden_limited_status": null,
     "name": "Majespecter Sonics",
     "filename": "Majespecter_Sonics",
     "card_text": "Target 1 \"Majespecter\" monster you control; until the end of this turn, its ATK and DEF become double its current ATK and DEF, also any battle damage it inflicts to your opponent is halved.",
     "release_date": "2016-01-15",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "BREAKERS OF SHADOW"
+        "BREAKERS OF SHADOW",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Majespecter Cat - Nekomata",

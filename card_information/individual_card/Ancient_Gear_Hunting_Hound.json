@@ -1,11 +1,13 @@
 {
+    "password": 42878636,
+    "forbidden_limited_status": null,
     "name": "Ancient Gear Hunting Hound",
     "filename": "Ancient_Gear_Hunting_Hound",
     "card_text": "If this card is Normal Summoned: Inflict 600 damage to your opponent. If this card attacks, your opponent cannot activate any Spell/Trap Cards until the end of the Damage Step. Once per turn: You can Fusion Summon 1 \"Ancient Gear\" Fusion Monster from your Extra Deck, using monsters from your hand or field as Fusion Materials.",
     "release_date": "2017-02-10",
     "available_set": [
-        "RAGING TEMPEST",
-        "2017 MEGA-TINS MEGA PACK"
+        "2017 MEGA-TINS MEGA PACK",
+        "RAGING TEMPEST"
     ],
     "related_card": [
         "Ancient Gear",

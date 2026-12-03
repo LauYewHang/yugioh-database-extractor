@@ -1,11 +1,13 @@
 {
+    "password": 30276969,
+    "forbidden_limited_status": null,
     "name": "Reese the Ice Mistress",
     "filename": "Reese_the_Ice_Mistress",
     "card_text": "This card cannot be destroyed by battle with a Level 4 or higher monster.",
     "release_date": "2010-01-29",
     "available_set": [
-        "DUEL TERMINAL 1",
         "GOLD SERIES 3",
+        "DUEL TERMINAL 1",
         "REALM OF THE SEA EMPEROR STRUCTURE DECK"
     ],
     "related_card": [],

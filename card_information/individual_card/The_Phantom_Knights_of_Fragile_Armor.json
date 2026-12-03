@@ -1,11 +1,13 @@
 {
+    "password": 36704180,
+    "forbidden_limited_status": null,
     "name": "The Phantom Knights of Fragile Armor",
     "filename": "The_Phantom_Knights_of_Fragile_Armor",
     "card_text": "If a face-up \"The Phantom Knights\" monster(s) you control is destroyed by battle or card effect: You can Special Summon this card from your hand. You can banish this card from your GY and send 1 \"Phantom Knights\" card from your hand to the GY; draw 1 card. You can only use each effect of \"The Phantom Knights of Fragile Armor\" once per turn.",
     "release_date": "2016-02-12",
     "available_set": [
-        "LEGENDARY HERO DECKS",
-        "WING RAIDERS"
+        "WING RAIDERS",
+        "LEGENDARY HERO DECKS"
     ],
     "related_card": [
         "Dark Rebellion Xyz Dragon, Four Heavenly Dragons",

@@ -1,0 +1,26 @@
+{
+    "password": 20394040,
+    "forbidden_limited_status": null,
+    "name": "Lava Battleguard",
+    "filename": "Lava_Battleguard",
+    "card_text": "Gains 500 ATK for each \"Swamp Battleguard\" you control.",
+    "release_date": 1025020800,
+    "available_set": [
+        "METAL RAIDERS",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "STAR PACK ARC-V",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)",
+        "OTS TOURNAMENT PACK 19"
+    ],
+    "related_card": [
+        5577149,
+        40453765
+    ],
+    "attribute": 15,
+    "attack": 1550,
+    "defense": 1800,
+    "monster_type": 15,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 5
+}

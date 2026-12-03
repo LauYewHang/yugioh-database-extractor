@@ -1,11 +1,13 @@
 {
+    "password": 54706054,
+    "forbidden_limited_status": null,
     "name": "The Calibrator",
     "filename": "The_Calibrator",
     "card_text": "This card gains ATK equal to the combined Ranks of all face-up Xyz Monsters your opponent controls x 300.",
     "release_date": "2013-08-09",
     "available_set": [
-        "2014 MEGA-TINS MEGA PACK",
-        "JUDGMENT OF THE LIGHT"
+        "JUDGMENT OF THE LIGHT",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [],
     "attribute": "LIGHT",

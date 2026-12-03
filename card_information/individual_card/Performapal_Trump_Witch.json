@@ -1,13 +1,15 @@
 {
+    "password": 91584698,
+    "forbidden_limited_status": null,
     "name": "Performapal Trump Witch",
     "filename": "Performapal_Trump_Witch",
     "card_text": "You can Tribute this card; add 1 \"Polymerization\" from your Deck or Graveyard to your hand.",
     "release_date": "2015-01-16",
     "available_set": [
         "2015 MEGA-TINS MEGA PACK",
-        "FUSION ENFORCERS",
         "SECRETS OF ETERNITY",
         "STAR PACK ARC-V",
+        "FUSION ENFORCERS",
         "MASTER OF PENDULUM STRUCTURE DECK"
     ],
     "related_card": [

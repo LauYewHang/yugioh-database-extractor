@@ -1,12 +1,14 @@
 {
+    "password": 88686573,
+    "forbidden_limited_status": null,
     "name": "Nimble Angler",
     "filename": "Nimble_Angler",
     "card_text": "If this card is sent from the hand or Deck to the GY: You can Special Summon up to 2 Level 3 or lower \"Nimble\" monsters from your Deck, except \"Nimble Angler\".",
     "release_date": "2012-11-09",
     "available_set": [
-        "ABYSS RISING",
+        "OTS TOURNAMENT PACK 22",
         "MAZE OF MEMORIES",
-        "OTS TOURNAMENT PACK 22"
+        "ABYSS RISING"
     ],
     "related_card": [
         "Nimble Beaver",

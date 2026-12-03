@@ -1,11 +1,13 @@
 {
+    "password": 19733961,
+    "forbidden_limited_status": null,
     "name": "Batteryman C",
     "filename": "Batteryman_C",
     "card_text": "If all \"Batteryman C\"(s) you control are in Attack Position, all Machine-Type monsters you control gain 500 ATK for each \"Batteryman C\" you control. If all \"Batteryman C\"(s) you control are in Defense Position, all Machine-Type monsters you control gain 500 DEF for each \"Batteryman C\" you control.",
     "release_date": "2005-08-06",
     "available_set": [
-        "DARK REVELATION Volume 4",
-        "CYBERNETIC REVOLUTION"
+        "CYBERNETIC REVOLUTION",
+        "DARK REVELATION Volume 4"
     ],
     "related_card": [
         "Battery Charger",

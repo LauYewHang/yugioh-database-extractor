@@ -1,12 +1,14 @@
 {
+    "password": 21076084,
+    "forbidden_limited_status": null,
     "name": "Trickstar Reincarnation",
     "filename": "Trickstar_Reincarnation",
     "card_text": "Banish your opponent's entire hand, and if you do, they draw the same number of cards. You can banish this card from your GY, then target 1 \"Trickstar\" monster in your GY; Special Summon it.",
     "release_date": "2017-08-04",
     "available_set": [
-        "BATTLES OF LEGEND: RELENTLESS REVENGE",
-        "CODE OF THE DUELIST",
         "MAZE OF THE MASTER",
+        "CODE OF THE DUELIST",
+        "BATTLES OF LEGEND: RELENTLESS REVENGE",
         "Gold Series: Maximum Gold"
     ],
     "related_card": [

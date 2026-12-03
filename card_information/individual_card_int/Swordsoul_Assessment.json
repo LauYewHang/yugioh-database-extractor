@@ -1,0 +1,33 @@
+{
+    "password": 78836195,
+    "forbidden_limited_status": null,
+    "name": "Swordsoul Assessment",
+    "filename": "Swordsoul_Assessment",
+    "card_text": "Target 1 face-up monster you control; banish up to 5 \"Swordsoul\" cards and/or Wyrm monsters from your GY, and if you do, that monster gains 300 ATK for each card banished this way. If this card is banished: You can Special Summon 1 \"Swordsoul Token\" (Wyrm/Tuner/WATER/Level 4/ATK 0/DEF 0). While that Token is in the Monster Zone, the player who Summoned it cannot Special Summon monsters from the Extra Deck, except Synchro Monsters. You can only use each effect of \"Swordsoul Assessment\" once per turn.",
+    "release_date": 1636041600,
+    "available_set": [
+        "BURST OF DESTINY",
+        "MAGNIFICENT MAVENS"
+    ],
+    "related_card": [
+        55273560,
+        29884951,
+        14821890,
+        56465981,
+        69248256,
+        20001443,
+        56495147,
+        83308376,
+        93850690,
+        47710198,
+        93490856,
+        99137266,
+        96633955,
+        5141117,
+        82489470,
+        62849088,
+        74405783
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

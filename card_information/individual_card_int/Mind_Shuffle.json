@@ -1,0 +1,26 @@
+{
+    "password": 24749710,
+    "forbidden_limited_status": null,
+    "name": "Mind Shuffle",
+    "filename": "Mind_Shuffle",
+    "card_text": "During either player's turn: You can add 1 monster that mentions \"Light and Darkness Ritual\" from your Deck to your hand, then discard 1 card. You can only use this effect of \"Mind Shuffle\" once per turn. When your opponent activates a card or effect: You can return 1 Level 7 or higher monster you control to the hand; Special Summon 1 monster that mentions \"Light and Darkness Ritual\" from your hand, with a different name than the returned monster, ignoring its Summoning conditions. You cannot activate these effects of \"Mind Shuffle\" in the same Chain.",
+    "release_date": 1783008000,
+    "available_set": [
+        "CHAOS ORIGINS"
+    ],
+    "related_card": [
+        98684220,
+        70405001,
+        97818130,
+        50073633,
+        2372506,
+        75983808,
+        97462632,
+        33599853,
+        44001993,
+        24088928,
+        77456448
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

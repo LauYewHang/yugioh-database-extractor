@@ -1,11 +1,13 @@
 {
+    "password": 54941203,
+    "forbidden_limited_status": null,
     "name": "Tuning Magician",
     "filename": "Tuning_Magician",
     "card_text": "If you have 2 \"Magician\" cards in your Pendulum Zones, while this card is in your hand or Graveyard: You can Special Summon this card, but banish it when it leaves the field. You can only use this effect of \"Tuning Magician\" once per turn. If this card is Normal or Special Summoned: Your opponent gains 400 LP, then you take 400 damage.",
     "release_date": "2016-01-15",
     "available_set": [
-        "PENDULUM EVOLUTION",
-        "BREAKERS OF SHADOW"
+        "BREAKERS OF SHADOW",
+        "PENDULUM EVOLUTION"
     ],
     "related_card": [
         "Acrobatic Magician",

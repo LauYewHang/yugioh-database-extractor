@@ -1,0 +1,24 @@
+{
+    "password": 44487250,
+    "forbidden_limited_status": null,
+    "name": "Xyz Block",
+    "filename": "Xyz_Block",
+    "card_text": "When your opponent activates a monster effect: Detach 1 Xyz Material from a monster you control; negate the activation, and if you do, destroy that monster.",
+    "release_date": 1368720000,
+    "available_set": [
+        "LORD OF THE TACHYON GALAXY",
+        "2014 MEGA-TINS MEGA PACK"
+    ],
+    "related_card": [
+        69852487,
+        35989913,
+        67630394,
+        88917691,
+        87890143,
+        90315086,
+        31398842,
+        43150717
+    ],
+    "spell_trap_type": 2,
+    "icon": 21
+}

@@ -1,0 +1,28 @@
+{
+    "password": 46259438,
+    "forbidden_limited_status": null,
+    "name": "Contract Laundering",
+    "filename": "Contract_Laundering",
+    "card_text": "Destroy as many \"Dark Contract\" cards in your Spell & Trap Zone as possible, and if you do, draw the same number of cards you destroyed, then gain 1000 LP for each card you drew with this effect.",
+    "release_date": 1446739200,
+    "available_set": [
+        "DIMENSION OF CHAOS",
+        "PENDULUM DOMINATION STRUCTURE DECK",
+        "2016 MEGA-TINS MEGA PACK"
+    ],
+    "related_card": [
+        37209439,
+        33814281,
+        54936778,
+        60168186,
+        9030160,
+        46372010,
+        73360025,
+        9765723,
+        45974017,
+        32665564,
+        10833828
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

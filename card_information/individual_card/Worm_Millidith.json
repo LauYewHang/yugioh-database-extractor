@@ -1,11 +1,13 @@
 {
+    "password": 71315423,
+    "forbidden_limited_status": null,
     "name": "Worm Millidith",
     "filename": "Worm_Millidith",
     "card_text": "FLIP: You can equip this card to a monster your opponent controls as an Equip Card. Inflict 400 damage to the controller of the equipped monster during each Standby Phase.",
     "release_date": "2010-05-25",
     "available_set": [
-        "HIDDEN ARSENAL 2",
-        "DUEL TERMINAL 2"
+        "DUEL TERMINAL 2",
+        "HIDDEN ARSENAL 2"
     ],
     "related_card": [
         "Worm Call",

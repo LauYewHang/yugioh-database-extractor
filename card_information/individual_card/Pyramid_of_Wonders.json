@@ -1,4 +1,6 @@
 {
+    "password": 66835946,
+    "forbidden_limited_status": null,
     "name": "Pyramid of Wonders",
     "filename": "Pyramid_of_Wonders",
     "card_text": "All Zombie monsters you control gain 200 ATK for each monster your opponent controls. If exactly 1 Zombie monster you control (and no other cards) would be destroyed, you can send this card to the GY instead.",
@@ -6,10 +8,10 @@
     "available_set": [
         "SECRET SLAYERS",
         "SPEED DUEL: ATTACK FROM THE DEEP",
+        "BATTLE PACK 3 MONSTER LEAGUE",
         "GOLD SERIES HAUNTED MINE",
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
         "THE SHINING DARKNESS",
-        "BATTLE PACK 3 MONSTER LEAGUE"
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK"
     ],
     "related_card": [],
     "spell_trap_type": "Spell",

@@ -1,13 +1,15 @@
 {
+    "password": 46263076,
+    "forbidden_limited_status": null,
     "name": "Earthbound Immortal Ccapac Apu",
     "filename": "Earthbound_Immortal_Ccapac_Apu",
     "card_text": "There can only be 1 \"Earthbound Immortal\" monster on the field. If there is no face-up Field Spell on the field, destroy this card. Your opponent's monsters cannot target this card for attacks. This card can attack directly. If this card destroys an opponent's monster by battle: Inflict damage to your opponent equal to the destroyed monster's original ATK.",
     "release_date": "2009-05-12",
     "available_set": [
         "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "LEGENDARY DUELISTS: SEASON 3",
         "LEGENDARY DUELISTS: IMMORTAL DESTINY",
-        "RAGING BATTLE"
+        "RAGING BATTLE",
+        "LEGENDARY DUELISTS: SEASON 3"
     ],
     "related_card": [
         "Earthbound Fusion",

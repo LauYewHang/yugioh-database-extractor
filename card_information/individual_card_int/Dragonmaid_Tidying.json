@@ -1,0 +1,36 @@
+{
+    "password": 57416183,
+    "forbidden_limited_status": null,
+    "name": "Dragonmaid Tidying",
+    "filename": "Dragonmaid_Tidying",
+    "card_text": "Target 1 Dragon monster you control and 1 card your opponent controls or in their GY; return them to the hand. You can banish this card from your GY; Special Summon 1 \"Dragonmaid\" monster from your hand or GY in Defense Position, but return it to the hand during the End Phase. You can only use 1 \"Dragonmaid Tidying\" effect per turn, and only once that turn.",
+    "release_date": 1596729600,
+    "available_set": [
+        "QUARTER CENTURY STAMPEDE",
+        "RISE OF THE DUELIST",
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "2021 TIN OF ANCIENT BATTLES"
+    ],
+    "related_card": [
+        32600024,
+        12163590,
+        40110009,
+        77515704,
+        76782778,
+        78231355,
+        15848542,
+        49575521,
+        15754711,
+        24799107,
+        42055234,
+        14625090,
+        41232647,
+        16960120,
+        48658295,
+        13171876,
+        40398073,
+        88453933
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

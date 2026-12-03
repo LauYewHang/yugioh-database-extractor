@@ -1,0 +1,23 @@
+{
+    "password": 17008760,
+    "forbidden_limited_status": null,
+    "name": "Materiactor Annulus",
+    "filename": "Materiactor_Annulus",
+    "card_text": "Detach 1 Xyz Material from a monster you control, then if the detached material was sent to your GY, you can Set that card to your field. You can only activate 1 \"Materiactor Annulus\" per turn.",
+    "release_date": 1652976000,
+    "available_set": [
+        "DIMENSION FORCE"
+    ],
+    "related_card": [
+        64767757,
+        72409226,
+        70597485,
+        33008376,
+        38669664,
+        66059345,
+        64911387,
+        57448410
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

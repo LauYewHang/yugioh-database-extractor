@@ -1,12 +1,14 @@
 {
+    "password": 58199906,
+    "forbidden_limited_status": null,
     "name": "Cybernetic Fusion Support",
     "filename": "Cybernetic_Fusion_Support",
     "card_text": "Pay half your LP; once, if you Fusion Summon a Machine Fusion Monster this turn, you can banish monsters from your hand, field, and/or GY as the Fusion Materials. You can only activate 1 \"Cybernetic Fusion Support\" per turn.",
     "release_date": "2015-05-15",
     "available_set": [
+        "CROSSED SOULS",
         "LEGENDARY DRAGON DECKS",
-        "2016 MEGA-TINS MEGA PACK",
-        "CROSSED SOULS"
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Alba-Lenatus the Abyss Dragon",

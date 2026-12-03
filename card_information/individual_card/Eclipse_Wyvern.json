@@ -1,13 +1,15 @@
 {
+    "password": 51858306,
+    "forbidden_limited_status": "Forbidden",
     "name": "Eclipse Wyvern",
     "filename": "Eclipse_Wyvern",
     "card_text": "If this card is sent to the GY: Banish 1 Level 7 or higher LIGHT or DARK Dragon monster from your Deck. If this card is banished from your GY: You can add the monster banished by this card's effect to your hand.",
     "release_date": "2012-02-07",
     "available_set": [
-        "PREMIUM GOLD",
-        "RISE OF THE TRUE DRAGONS STRUCTURE DECK",
+        "QUARTER CENTURY STAMPEDE",
         "DRAGONS COLLIDE STRUCTURE DECK",
-        "QUARTER CENTURY STAMPEDE"
+        "PREMIUM GOLD",
+        "RISE OF THE TRUE DRAGONS STRUCTURE DECK"
     ],
     "related_card": [],
     "attribute": "LIGHT",

@@ -1,13 +1,15 @@
 {
+    "password": 89662401,
+    "forbidden_limited_status": null,
     "name": "Salamangreat Fowl",
     "filename": "Salamangreat_Fowl",
     "card_text": "If a \"Salamangreat\" monster(s), except \"Salamangreat Fowl\" is Normal or Special Summoned to your field (except during the Damage Step): You can Special Summon this card from your hand. You can only use this effect of \"Salamangreat Fowl\" once per turn. You can send 1 \"Salamangreat\" card from your hand or face-up field to the GY, then target 1 Set Spell/Trap your opponent controls; that Set card cannot be activated this turn.",
     "release_date": "2019-02-15",
     "available_set": [
-        "OTS TOURNAMENT PACK 12",
         "LEGENDARY DUELISTS: SOULBURNING VOLCANO",
-        "GHOSTS FROM THE PAST",
-        "STRUCTURE DECK: SOULBURNER"
+        "OTS TOURNAMENT PACK 12",
+        "STRUCTURE DECK: SOULBURNER",
+        "GHOSTS FROM THE PAST"
     ],
     "related_card": [
         "Burning Draw",

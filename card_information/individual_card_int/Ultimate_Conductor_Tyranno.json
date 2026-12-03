@@ -1,0 +1,22 @@
+{
+    "password": 18940556,
+    "forbidden_limited_status": null,
+    "name": "Ultimate Conductor Tyranno",
+    "filename": "Ultimate_Conductor_Tyranno",
+    "card_text": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by banishing 2 Dinosaur monsters from your GY. Once per turn, during the Main Phase (Quick Effect): You can destroy 1 monster in your hand or field, and if you do, change all face-up monsters your opponent controls to face-down Defense Position. This card can attack all monsters your opponent controls, once each. At the start of the Damage Step, if this card attacks a Defense Position monster: You can inflict 1000 damage to your opponent, and if you do, send that Defense Position monster to the GY.",
+    "release_date": 1492099200,
+    "available_set": [
+        "WILD SURVIVORS",
+        "QUARTER CENTURY STAMPEDE",
+        "MAXIMUM GOLD: EL DORADO",
+        "DINOSMASHER\u2019S FURY STRUCTURE DECK"
+    ],
+    "related_card": [],
+    "attribute": 11,
+    "attack": 3500,
+    "defense": 3200,
+    "monster_type": 9,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 10
+}

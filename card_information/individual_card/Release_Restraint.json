@@ -1,14 +1,16 @@
 {
+    "password": 75417459,
+    "forbidden_limited_status": null,
     "name": "Release Restraint",
     "filename": "Release_Restraint",
     "card_text": "Tribute 1 \"Gearfried the Iron Knight\"; Special Summon 1 \"Gearfried the Swordmaster\" from your hand or Deck.",
     "release_date": "2005-03-01",
     "available_set": [
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
         "DARK REVELATION Volume 3",
         "FLAMING ETERNITY",
-        "STRUCTURE DECK WARRIOR'S TRIUMPH",
-        "SPEED DUEL: SCARS OF BATTLE"
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "SPEED DUEL: SCARS OF BATTLE",
+        "STRUCTURE DECK WARRIOR'S TRIUMPH"
     ],
     "related_card": [
         "Gearfried the Iron Knight",

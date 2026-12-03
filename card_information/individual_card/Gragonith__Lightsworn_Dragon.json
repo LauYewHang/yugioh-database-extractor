@@ -1,11 +1,13 @@
 {
+    "password": 21785144,
+    "forbidden_limited_status": null,
     "name": "Gragonith, Lightsworn Dragon",
     "filename": "Gragonith__Lightsworn_Dragon",
     "card_text": "This card gains 300 ATK and DEF for each \"Lightsworn\" monster with a different name in your Graveyard. If this card attacks a Defense Position monster, inflict piercing battle damage to your opponent. During each of your End Phases: Send the top 3 cards of your Deck to the Graveyard.",
     "release_date": "2008-05-13",
     "available_set": [
-        "REALM OF LIGHT STRUCTURE DECK",
         "DRAGONS COLLIDE STRUCTURE DECK",
+        "REALM OF LIGHT STRUCTURE DECK",
         "LIGHT OF DESTRUCTION"
     ],
     "related_card": [

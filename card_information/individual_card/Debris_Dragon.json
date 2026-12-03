@@ -1,19 +1,21 @@
 {
+    "password": 14943837,
+    "forbidden_limited_status": null,
     "name": "Debris Dragon",
     "filename": "Debris_Dragon",
     "card_text": "When this card is Normal Summoned: You can target 1 monster with 500 or less ATK in your GY; Special Summon that target in Attack Position, but negate its effects. Cannot be used as Synchro Material, except for the Synchro Summon of a Dragon monster. The other Synchro Material(s) cannot be Level 4.",
     "release_date": "2009-03-03",
     "available_set": [
+        "STRUCTURE DECK : CYBERSE LINK",
+        "CRIMSON CRISIS",
         "MYSTIC FIGHTERS",
         "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "QUARTER CENTURY BONANZA",
+        "DUELIST PACK - YUSEI 2 -",
         "PREMIUM GOLD: RETURN OF THE BLING",
         "ASTRAL PACK ONE",
+        "QUARTER CENTURY BONANZA",
         "TURBO PACK BOOSTER FOUR",
-        "CRIMSON CRISIS",
-        "DUEL TERMINAL 3",
-        "DUELIST PACK - YUSEI 2 -",
-        "STRUCTURE DECK : CYBERSE LINK"
+        "DUEL TERMINAL 3"
     ],
     "related_card": [],
     "attribute": "WIND",

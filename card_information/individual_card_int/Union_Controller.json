@@ -1,0 +1,34 @@
+{
+    "password": 2133971,
+    "forbidden_limited_status": null,
+    "name": "Union Controller",
+    "filename": "Union_Controller",
+    "card_text": "1 LIGHT Machine monster + \"Y-Yare Head\" or \"Z-Zillion Tank\"\nMust first be Special Summoned (from your Extra Deck) by banishing the above cards you control. If this card is Special Summoned from the Extra Deck: You can add 1 Spell/Trap from your Deck to your hand that mentions \"Union monster\" in its text. You can only use this effect of \"Union Controller\" once per turn. Once per turn, during your Main Phase: You can Special Summon 1 LIGHT Machine Normal or Union monster from your hand.",
+    "release_date": 1741881600,
+    "available_set": [
+        "MAZE OF THE MASTER"
+    ],
+    "related_card": [
+        75926389,
+        8964854,
+        26931058,
+        46181000,
+        72083436,
+        91597389,
+        12524259,
+        38527680,
+        66399653,
+        39778366,
+        95471006,
+        21723081,
+        6355563,
+        33744268
+    ],
+    "attribute": 11,
+    "attack": 2200,
+    "defense": 1900,
+    "monster_type": 7,
+    "monster_card_type": 10,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

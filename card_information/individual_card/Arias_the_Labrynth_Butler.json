@@ -1,12 +1,14 @@
 {
+    "password": 73602965,
+    "forbidden_limited_status": null,
     "name": "Arias the Labrynth Butler",
     "filename": "Arias_the_Labrynth_Butler",
     "card_text": "During the Main Phase (Quick Effect): You can send this card from your hand or field to the GY; Special Summon 1 \"Labrynth\" monster, or Set 1 Normal Trap, from your hand. The Set Normal Trap can be activated this turn. When your opponent activates a card or effect in response to your card or effect activation of a Normal Trap or a \"Labrynth\" card, except \"Arias the Labrynth Butler\" (Quick Effect): You can activate this effect in the GY; Special Summon this card. You can only use each effect of \"Arias the Labrynth Butler\" once per turn.",
     "release_date": "2023-10-20",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
+        "AGE OF OVERLORD",
         "RARITY COLLECTION 5",
-        "AGE OF OVERLORD"
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [
         "Ariane the Labrynth Servant",

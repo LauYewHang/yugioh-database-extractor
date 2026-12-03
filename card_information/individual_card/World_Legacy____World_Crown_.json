@@ -1,12 +1,14 @@
 {
+    "password": 27918365,
+    "forbidden_limited_status": null,
     "name": "World Legacy - \"World Crown\"",
     "filename": "World_Legacy____World_Crown_",
     "card_text": "You can Special Summon this card (from your hand) in Defense Position to your zone a Link Monster points to. You can only Special Summon \"World Legacy - \"World Crown\"\" once per turn this way. When a monster on the field that was Special Summoned from the Extra Deck activates its effect (Quick Effect): You can Tribute this card; negate the activation, and if you do, destroy it. If this Normal Summoned/Set card is Tributed: You can add 1 \"World Legacy\" Spell/Trap from your Deck to your hand. You can only use this effect of \"World Legacy - \"World Crown\"\" once per turn.",
     "release_date": "2018-07-27",
     "available_set": [
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
         "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
-        "CYBERNETIC HORIZON",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "CYBERNETIC HORIZON"
     ],
     "related_card": [
         "Auram the World Chalice Blademaster",

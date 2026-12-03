@@ -1,0 +1,30 @@
+{
+    "password": 67598234,
+    "forbidden_limited_status": null,
+    "name": "Gaia Saber, the Lightning Shadow",
+    "filename": "Gaia_Saber__the_Lightning_Shadow",
+    "card_text": "2+ monsters",
+    "release_date": 1501776000,
+    "available_set": [
+        "BATTLES OF LEGEND: RELENTLESS REVENGE",
+        "CODE OF THE DUELIST",
+        "Duel Devastator"
+    ],
+    "related_card": [
+        53388413,
+        72867001,
+        35037880,
+        53100061,
+        45462306,
+        50604950,
+        8252010,
+        96099959
+    ],
+    "attribute": 15,
+    "attack": 2600,
+    "defense": null,
+    "monster_type": 7,
+    "monster_card_type": 8192,
+    "link_rating": 3,
+    "link_arrow": 84
+}

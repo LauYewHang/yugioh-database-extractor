@@ -1,11 +1,13 @@
 {
+    "password": 16051717,
+    "forbidden_limited_status": null,
     "name": "Assault Blackwing - Raikiri the Rain Shower",
     "filename": "Assault_Blackwing___Raikiri_the_Rain_Shower",
     "card_text": "1 Tuner + 1 or more non-Tuner monsters\nIf this card is Synchro Summoned using a \"Blackwing\" monster as Material, it is treated as a Tuner monster while face-up on the field. Once per turn: You can target cards your opponent controls, up to the number of other \"Blackwing\" monsters you control; destroy them.",
     "release_date": "2015-11-06",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "DIMENSION OF CHAOS"
+        "DIMENSION OF CHAOS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Against the Wind",

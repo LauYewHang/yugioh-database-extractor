@@ -1,0 +1,34 @@
+{
+    "password": 85766789,
+    "forbidden_limited_status": null,
+    "name": "Crystal Boon",
+    "filename": "Crystal_Boon",
+    "card_text": "Special Summon up to 2 \"Crystal Beast\" Monster Cards from your Spell & Trap Zone, and if you do, gain LP equal to their combined original ATK. If a \"Crystal Beast\" card(s) is placed in your Spell & Trap Zone while this card is in your GY, even during the Damage Step: You can banish this card; excavate the top card of your Deck, and if it is a \"Crystal Beast\" monster, either add it to your hand or Special Summon it. Otherwise, send that card to the GY. You can only use this effect of \"Crystal Boon\" once per turn.",
+    "release_date": 1664467200,
+    "available_set": [
+        "STRUCTURE DECK: LEGEND OF THE CRYSTAL BEASTS"
+    ],
+    "related_card": [
+        18847598,
+        19963185,
+        45236142,
+        46358784,
+        83575471,
+        71620241,
+        72843899,
+        69937550,
+        32933942,
+        21698716,
+        68215963,
+        36795102,
+        32710364,
+        7093411,
+        95600067,
+        87475570,
+        3574681,
+        63945693,
+        10938846
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

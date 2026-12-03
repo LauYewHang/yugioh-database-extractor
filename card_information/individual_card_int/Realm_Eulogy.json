@@ -1,0 +1,23 @@
+{
+    "password": 54851325,
+    "forbidden_limited_status": null,
+    "name": "Realm Eulogy",
+    "filename": "Realm_Eulogy",
+    "card_text": "Target 1 monster you control and 1 Effect Monster your opponent controls; destroy that monster you control, and if you do, negate that opponent's monster's effects until the end of this turn, then if \"Visas Starfrost\" is on the field, you can destroy that targeted monster. During your Main Phase, if a \"Veda\" Monster Card is on the field: You can banish this card from your GY; destroy 1 monster you control. You can only use each effect of \"Realm Eulogy\" once per turn.",
+    "release_date": 1697731200,
+    "available_set": [
+        "AGE OF OVERLORD",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
+    ],
+    "related_card": [
+        58019984,
+        7436169,
+        27015862,
+        40785230,
+        821049,
+        14391625,
+        56099748
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

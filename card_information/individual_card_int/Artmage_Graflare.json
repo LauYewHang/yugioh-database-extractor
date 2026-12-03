@@ -1,0 +1,37 @@
+{
+    "password": 60946049,
+    "forbidden_limited_status": null,
+    "name": "Artmage Graflare",
+    "filename": "Artmage_Graflare",
+    "card_text": "The first time this card would be destroyed by battle each turn, it is not destroyed. You can only use each of the following effects of \"Artmage Graflare\" once per turn. If you control an \"Artmage\" card: You can Special Summon this card from your hand, then you can Set 1 \"Artmage\" Spell from your Deck. You can target 1 Spell/Trap your opponent controls; destroy it. This is a Quick Effect if you have 3 or more different Monster Types on your field.",
+    "release_date": 1751558400,
+    "available_set": [
+        "DUELIST'S ADVANCE"
+    ],
+    "related_card": [
+        37279096,
+        48739627,
+        27184601,
+        34541940,
+        44654994,
+        97434754,
+        37517035,
+        21720439,
+        74631897,
+        23599634,
+        17719582,
+        23829452,
+        1122030,
+        74011784,
+        53589300,
+        17473466,
+        36709484
+    ],
+    "attribute": 11,
+    "attack": 2100,
+    "defense": 1500,
+    "monster_type": 1,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 5
+}

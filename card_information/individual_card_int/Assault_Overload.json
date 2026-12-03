@@ -1,0 +1,25 @@
+{
+    "password": 93469007,
+    "forbidden_limited_status": null,
+    "name": "Assault Overload",
+    "filename": "Assault_Overload",
+    "card_text": "Tribute 1 \"/Assault Mode\" monster. Inflict damage to both players equal to its Level x 200.",
+    "release_date": 1236009600,
+    "available_set": [
+        "CRIMSON CRISIS"
+    ],
+    "related_card": [
+        14553285,
+        38898779,
+        50604072,
+        1764972,
+        37169670,
+        23219323,
+        77336644,
+        82323997,
+        61257789,
+        47027714
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

@@ -1,0 +1,32 @@
+{
+    "password": 16471775,
+    "forbidden_limited_status": null,
+    "name": "Ursarctic Departure",
+    "filename": "Ursarctic_Departure",
+    "card_text": "Discard 1 card; add 2 \"Ursarctic\" monsters from your Deck to your hand. If you would Tribute a monster(s) to activate an \"Ursarctic\" monster's effect, except the turn this card was sent to the GY, you can banish this card from your GY instead. You can only use each effect of \"Ursarctic Departure\" once per turn.",
+    "release_date": 1620316800,
+    "available_set": [
+        "ANCIENT\u3000GUARDIANS"
+    ],
+    "related_card": [
+        14959144,
+        33250142,
+        89264428,
+        89771220,
+        80086070,
+        81108658,
+        28715905,
+        54700519,
+        81321206,
+        29537493,
+        55936191,
+        62714453,
+        27693363,
+        15758127,
+        32692693,
+        53087962,
+        53865474
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

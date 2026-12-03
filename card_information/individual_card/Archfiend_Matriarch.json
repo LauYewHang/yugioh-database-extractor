@@ -1,11 +1,13 @@
 {
+    "password": 78744660,
+    "forbidden_limited_status": null,
     "name": "Archfiend Matriarch",
     "filename": "Archfiend_Matriarch",
     "card_text": "You can Ritual Summon this card with \"Throne of the Archfiends\". Must be Ritual Summoned. Unaffected by other monsters' effects while in the Extra Monster Zone. If this card is Ritual Summoned: You can destroy as many Spells/Traps your opponent controls as possible, then if this card is in the Extra Monster Zone, you can banish all Spells/Traps from your opponent's GY. You can only use this effect of \"Archfiend Matriarch\" once per turn.",
     "release_date": "2026-05-08",
     "available_set": [
-        "MAGNIFICENT MONSTERS",
-        "BLAZING DOMINION"
+        "BLAZING DOMINION",
+        "MAGNIFICENT MONSTERS"
     ],
     "related_card": [
         "A Deal with Dark Ruler",

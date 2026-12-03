@@ -1,13 +1,15 @@
 {
+    "password": 95051344,
+    "forbidden_limited_status": null,
     "name": "Eternal Rest",
     "filename": "Eternal_Rest",
     "card_text": "Destroy all monsters equipped with Equip Cards.",
     "release_date": "2002-09-16",
     "available_set": [
+        "SPELL RULER",
         "STARTER DECK JOEY",
         "DARK BEGINNING 1",
         "SPELL RULER (LC01 25th Anniversary Edition)",
-        "SPELL RULER",
         "SPEED DUEL: SCARS OF BATTLE"
     ],
     "related_card": [],

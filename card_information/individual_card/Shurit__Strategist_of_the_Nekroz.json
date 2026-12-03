@@ -1,12 +1,14 @@
 {
+    "password": 90307777,
+    "forbidden_limited_status": null,
     "name": "Shurit, Strategist of the Nekroz",
     "filename": "Shurit__Strategist_of_the_Nekroz",
     "card_text": "If you Ritual Summon exactly 1 \"Nekroz\" Ritual Monster with a card effect that requires use of monsters, this card can be used as the entire requirement. If this card is Tributed by a card effect: You can add 1 Warrior \"Nekroz\" Ritual Monster from your Deck to your hand. You can only use this effect of \"Shurit, Strategist of the Nekroz\" once per turn.",
     "release_date": "2015-02-13",
     "available_set": [
-        "QUARTER CENTURY BONANZA",
+        "DUEL POWER",
         "THE SECRET FORCES",
-        "DUEL POWER"
+        "QUARTER CENTURY BONANZA"
     ],
     "related_card": [
         "Ariel, Priestess of the Nekroz",

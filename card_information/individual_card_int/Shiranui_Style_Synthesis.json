@@ -1,0 +1,28 @@
+{
+    "password": 40005099,
+    "forbidden_limited_status": null,
+    "name": "Shiranui Style Synthesis",
+    "filename": "Shiranui_Style_Synthesis",
+    "card_text": "Once per turn, if you control no monsters: You can send 1 card from your hand to the Graveyard, then activate 1 of these effects.\n\u25cfTarget 1 Zombie-Type monster with 0 DEF in your Graveyard; Special Summon it.\n\u25cfTarget 1 of your banished Zombie-Type monsters with 0 DEF; return it to the Graveyard.\nYou can only activate 1 \"Shiranui Style Synthesis\" per turn.",
+    "release_date": 1452787200,
+    "available_set": [
+        "BREAKERS OF SHADOW",
+        "2016 MEGA-TINS MEGA PACK"
+    ],
+    "related_card": [
+        62219643,
+        13965201,
+        35818851,
+        62038047,
+        94801854,
+        79783880,
+        99423156,
+        78765160,
+        40364916,
+        4333086,
+        59843383,
+        5177985
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

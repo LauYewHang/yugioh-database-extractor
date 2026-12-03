@@ -1,0 +1,35 @@
+{
+    "password": 3137279,
+    "forbidden_limited_status": null,
+    "name": "Ixeep, Omen of the Ghoti",
+    "filename": "Ixeep__Omen_of_the_Ghoti",
+    "card_text": "If a Fish monster(s) is banished (except during the Damage Step): You can Special Summon this card from your hand. During the Standby Phase of the next turn after this card was banished: You can target 1 of your \"Ghoti\" Traps that is banished or in your GY; Set that target. You can only use each effect of \"Ixeep, Omen of the Ghoti\" once per turn.",
+    "release_date": 1666281600,
+    "available_set": [
+        "DARKWING BLAST"
+    ],
+    "related_card": [
+        65910922,
+        46815301,
+        9416697,
+        45792753,
+        38409239,
+        65898344,
+        72309040,
+        2405631,
+        99529628,
+        46037983,
+        26523337,
+        73421698,
+        39522887,
+        8794055,
+        76133574
+    ],
+    "attribute": 13,
+    "attack": 1500,
+    "defense": 0,
+    "monster_type": 8,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

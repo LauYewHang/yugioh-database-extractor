@@ -1,12 +1,14 @@
 {
+    "password": 99510761,
+    "forbidden_limited_status": null,
     "name": "Lord of the Lamp",
     "filename": "Lord_of_the_Lamp",
     "card_text": "This spirit emerges from the mystic lamp and obeys the wishes of its summoner.",
     "release_date": "2004-10-01",
     "available_set": [
-        "HOBBY LEAGUE 1",
+        "ASTRAL PACK SEVEN",
         "DARK BEGINNING 2",
-        "ASTRAL PACK SEVEN"
+        "HOBBY LEAGUE 1"
     ],
     "related_card": [
         "Soul Hunter"

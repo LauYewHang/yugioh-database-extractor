@@ -1,11 +1,13 @@
 {
+    "password": 42551040,
+    "forbidden_limited_status": null,
     "name": "Bujingi Boar",
     "filename": "Bujingi_Boar",
     "card_text": "If you control a \"Bujin\" monster: You can banish this card from your Graveyard, then target 1 face-up Attack Position monster your opponent controls; change it to face-up Defense Position, and if you do, its DEF becomes 0 until the end of this turn.",
     "release_date": "2013-11-08",
     "available_set": [
-        "2014 MEGA-TINS MEGA PACK",
-        "SHADOW SPECTERS"
+        "SHADOW SPECTERS",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Bujin Arasuda",

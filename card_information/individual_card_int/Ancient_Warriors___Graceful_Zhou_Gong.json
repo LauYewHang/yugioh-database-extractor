@@ -1,0 +1,39 @@
+{
+    "password": 77539547,
+    "forbidden_limited_status": null,
+    "name": "Ancient Warriors - Graceful Zhou Gong",
+    "filename": "Ancient_Warriors___Graceful_Zhou_Gong",
+    "card_text": "You can target 1 Continuous Spell/Trap you control; send it to the GY, and if you do, add 1 \"Ancient Warriors\" Spell/Trap from your Deck to your hand. If your other \"Ancient Warriors\" monster's effect is activated (except during the Damage Step): You can target 1 Effect Monster your opponent controls; negate its effects until the end of this turn. You can only use each effect of \"Ancient Warriors - Graceful Zhou Gong\" once per turn.",
+    "release_date": 1580400000,
+    "available_set": [
+        "IGNITION ASSAULT"
+    ],
+    "related_card": [
+        33545259,
+        6438003,
+        13923256,
+        60033398,
+        32422602,
+        76416959,
+        40140448,
+        82791472,
+        79582540,
+        2801664,
+        40428851,
+        65711558,
+        33609093,
+        82255872,
+        45115956,
+        4810585,
+        62528292,
+        58116537,
+        11711438
+    ],
+    "attribute": 13,
+    "attack": 1600,
+    "defense": 1600,
+    "monster_type": 12,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

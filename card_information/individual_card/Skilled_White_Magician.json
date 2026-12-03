@@ -1,18 +1,20 @@
 {
+    "password": 46363422,
+    "forbidden_limited_status": null,
     "name": "Skilled White Magician",
     "filename": "Skilled_White_Magician",
     "card_text": "Each time a Spell Card is activated, place 1 Spell Counter on this card when that Spell resolves (max. 3). You can Tribute this card with 3 Spell Counters on it; Special Summon 1 \"Buster Blader\" from your hand, Deck, or GY.",
     "release_date": "2003-10-10",
     "available_set": [
-        "DARK REVELATION Volume 1",
-        "STARTER DECK YUGI RELOADED",
         "YUGI'S LEGENDARY DECKS",
-        "SPEED DUEL: STREETS OF BATTLE CITY",
+        "BATTLE PACK EPIC DAWN",
         "Speed Duel: Battle City Box",
-        "STRUCTURE DECK : YUGI MUTO",
+        "DARK REVELATION Volume 1",
         "MAGICIAN'S FORCE",
         "TOURNAMENT PACK 7",
-        "BATTLE PACK EPIC DAWN"
+        "STRUCTURE DECK : YUGI MUTO",
+        "STARTER DECK YUGI RELOADED",
+        "SPEED DUEL: STREETS OF BATTLE CITY"
     ],
     "related_card": [
         "Alchemist of Black Spells",

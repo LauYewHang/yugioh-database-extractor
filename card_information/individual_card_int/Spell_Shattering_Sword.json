@@ -1,0 +1,24 @@
+{
+    "password": 77456448,
+    "forbidden_limited_status": null,
+    "name": "Spell Shattering Sword",
+    "filename": "Spell_Shattering_Sword",
+    "card_text": "Activate 1 of these effects;\n\u25cfDestroy all face-up Spells your opponent controls.\n\u25cfTarget 1 face-up monster your opponent controls; show 1 \"Light and Darkness Ritual\" in your hand or GY, then that monster's ATK becomes 0, also its effects are negated.\nIf this card in its owner's possession is destroyed by an opponent's card: You can destroy 1 card in your opponent's hand (at random) or their field. You can only activate 1 \"Spell Shattering Sword\" per turn.",
+    "release_date": 1791475200,
+    "available_set": [
+        "BEYOND THE BRAVE"
+    ],
+    "related_card": [
+        98684220,
+        97818130,
+        50073633,
+        2372506,
+        75983808,
+        97462632,
+        33599853,
+        24749710,
+        24088928
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

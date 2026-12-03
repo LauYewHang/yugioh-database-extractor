@@ -1,20 +1,22 @@
 {
+    "password": 34627841,
+    "forbidden_limited_status": null,
     "name": "Kaibaman",
     "filename": "Kaibaman",
     "card_text": "You can Tribute this card; Special Summon 1 \"Blue-Eyes White Dragon\" from your hand.",
     "release_date": "2005-02-15",
     "available_set": [
-        "DARK LEGENDS",
-        "CHAMPION PACK GAME THREE",
-        "DRAGONS COLLIDE STRUCTURE DECK",
-        "SAGA OF BLUE-EYES WHITE DRAGON STRUCTURE DECK",
-        "LEGENDARY DECKS II",
-        "Yu-Gi-Oh! 7 Trials to Glory - World Championship Tournament 2005 - Bundles",
-        "LEGENDARY DUELISTS: SEASON 2",
-        "RETRO PACK",
         "SPEED DUEL STARTER DECK: DUELISTS OF TOMORROW",
+        "SAGA OF BLUE-EYES WHITE DRAGON STRUCTURE DECK",
+        "Yu-Gi-Oh! 7 Trials to Glory - World Championship Tournament 2005 - Bundles",
         "DARK REVELATION Volume 4",
-        "LEGENDARY COLLECTION KAIBA MEGA PACK"
+        "DARK LEGENDS",
+        "RETRO PACK",
+        "DRAGONS COLLIDE STRUCTURE DECK",
+        "LEGENDARY COLLECTION KAIBA MEGA PACK",
+        "LEGENDARY DUELISTS: SEASON 2",
+        "CHAMPION PACK GAME THREE",
+        "LEGENDARY DECKS II"
     ],
     "related_card": [
         "Blue-Eyes Alternative White Dragon",

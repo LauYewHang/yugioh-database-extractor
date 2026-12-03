@@ -1,0 +1,32 @@
+{
+    "password": 64325438,
+    "forbidden_limited_status": null,
+    "name": "Generaider Boss Room",
+    "filename": "Generaider_Boss_Room",
+    "card_text": "When your opponent activates a card or effect in response to the activation of your \"Generaider\" card or effect: You can discard 1 card; your opponent's activated effect becomes \"each player draws 1 card\". You can only use this effect of \"Generaider Boss Room\" once per turn.",
+    "release_date": 1574352000,
+    "available_set": [
+        "MYSTIC FIGHTERS"
+    ],
+    "related_card": [
+        76382116,
+        40998517,
+        720147,
+        37931734,
+        1942635,
+        75448086,
+        38053381,
+        68199168,
+        75660578,
+        2665273,
+        74615388,
+        94183877,
+        13903402,
+        2881864,
+        49275969,
+        744887,
+        91749600
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

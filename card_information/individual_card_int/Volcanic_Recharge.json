@@ -1,0 +1,33 @@
+{
+    "password": 33725271,
+    "forbidden_limited_status": null,
+    "name": "Volcanic Recharge",
+    "filename": "Volcanic_Recharge",
+    "card_text": "Return up to 3 \"Volcanic\" Monster Cards from your Graveyard to your Deck.",
+    "release_date": 1179244800,
+    "available_set": [
+        "FORCE OF THE BREAKER"
+    ],
+    "related_card": [
+        52198054,
+        11654067,
+        81020140,
+        85250352,
+        66436257,
+        32543380,
+        58143766,
+        46412900,
+        54514594,
+        84138874,
+        63014935,
+        33112041,
+        59805313,
+        76459806,
+        69750546,
+        33365932,
+        17415895,
+        22411609
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

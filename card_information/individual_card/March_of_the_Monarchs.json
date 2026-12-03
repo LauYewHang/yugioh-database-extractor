@@ -1,12 +1,14 @@
 {
+    "password": 19870120,
+    "forbidden_limited_status": null,
     "name": "March of the Monarchs",
     "filename": "March_of_the_Monarchs",
     "card_text": "Tribute Summoned monsters you control cannot be destroyed by card effects, also neither player can target them with card effects. You cannot Special Summon monsters from the Extra Deck.",
     "release_date": "2013-01-25",
     "available_set": [
         "EMPEROR OF DARKNESS STRUCTURE DECK",
-        "COSMO BLAZER",
-        "EGYPTIAN GOD DECK: SLIFER THE SKY DRAGON"
+        "EGYPTIAN GOD DECK: SLIFER THE SKY DRAGON",
+        "COSMO BLAZER"
     ],
     "related_card": [
         "Edea the Heavenly Squire",

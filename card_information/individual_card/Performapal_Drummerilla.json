@@ -1,13 +1,15 @@
 {
+    "password": 70479321,
+    "forbidden_limited_status": null,
     "name": "Performapal Drummerilla",
     "filename": "Performapal_Drummerilla",
     "card_text": "If there are no monsters on the field, you can Normal Summon this card without Tributing. If this card is Normal Summoned without Tributing, its Level becomes 4. Once per turn, when an attack is declared involving a monster you control and an opponent's monster: You can target that monster you control; it gains 600 ATK until the end of the Battle Phase.",
     "release_date": "2015-08-07",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "CLASH OF REBELLIONS",
         "STAR PACK BATTLE ROYAL",
-        "STARTER DECK YUYA"
+        "STARTER DECK YUYA",
+        "CLASH OF REBELLIONS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Bubble Barrier",

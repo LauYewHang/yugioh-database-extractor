@@ -1,0 +1,37 @@
+{
+    "password": 31010081,
+    "forbidden_limited_status": null,
+    "name": "DoomZ Break - Diactorus",
+    "filename": "DoomZ_Break___Diactorus",
+    "card_text": "2 Level 4 monsters\nIf this card is Special Summoned: You can destroy 1 \"DoomZ\" card in your hand or face-up field, then you can destroy 1 monster on the field. If this card is destroyed by card effect while it has a \"DoomZ\" monster or \"Medius the Pure\" as material: You can take 1 Equip Spell from your Deck and either add it to your hand or send it to the GY. You can only use each effect of \"DoomZ Break - Diactorus\" once per turn.",
+    "release_date": 1758816000,
+    "available_set": [
+        "DOOM OF DIMENSIONS"
+    ],
+    "related_card": [
+        37279096,
+        38007649,
+        84054556,
+        68831625,
+        80320877,
+        32442017,
+        28877382,
+        54265980,
+        95626382,
+        92472273,
+        65848113,
+        68231287,
+        43871165,
+        97556336,
+        81650695,
+        36709484,
+        90875418
+    ],
+    "attribute": 16,
+    "attack": 2400,
+    "defense": 0,
+    "monster_type": 7,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 4
+}

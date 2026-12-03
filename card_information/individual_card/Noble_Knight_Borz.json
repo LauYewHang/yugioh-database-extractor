@@ -1,11 +1,13 @@
 {
+    "password": 47120245,
+    "forbidden_limited_status": null,
     "name": "Noble Knight Borz",
     "filename": "Noble_Knight_Borz",
     "card_text": "This card is treated as a Normal Monster while face-up on the field. While equipped with a \"Noble Arms\" Equip Spell, this card becomes an Effect Monster with these effects.\n\u25cfThis card becomes DARK and its Level is increased by 1.\n\u25cfDuring your Main Phase: You can reveal 3 \"Noble Arms\" cards from your Deck, have your opponent randomly add 1 of them to your hand, and send the rest to the GY. You can only use this effect of \"Noble Knight Borz\" once per turn.",
     "release_date": "2013-11-08",
     "available_set": [
-        "NOBLE KNIGHTS OF THE ROUND TABLE BOX SET",
         "OTS TOURNAMENT PACK 22",
+        "NOBLE KNIGHTS OF THE ROUND TABLE BOX SET",
         "SHADOW SPECTERS"
     ],
     "related_card": [

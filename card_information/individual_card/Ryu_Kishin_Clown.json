@@ -1,11 +1,13 @@
 {
+    "password": 42647539,
+    "forbidden_limited_status": null,
     "name": "Ryu-Kishin Clown",
     "filename": "Ryu_Kishin_Clown",
     "card_text": "When this card is Summoned (including Flip Summon and Special Summon), select 1 face-up monster on the field and change its battle position.",
     "release_date": "2003-06-06",
     "available_set": [
-        "SPEED DUEL GX: MIDTERM PARADOX",
-        "LEGACY OF DARKNESS"
+        "LEGACY OF DARKNESS",
+        "SPEED DUEL GX: MIDTERM PARADOX"
     ],
     "related_card": [],
     "attribute": "DARK",

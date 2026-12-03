@@ -1,0 +1,40 @@
+{
+    "password": 12408276,
+    "forbidden_limited_status": null,
+    "name": "Kozmoll Dark Lady",
+    "filename": "Kozmoll_Dark_Lady",
+    "card_text": "(Quick Effect): You can banish this card; Special Summon 1 Level 6 or higher \"Kozmo\" monster from your hand. You can only use this effect of \"Kozmoll Dark Lady\" once per turn. Once per turn, when another monster's effect is activated (Quick Effect): You can pay 1000 LP; negate the activation, and if you do, destroy that monster.",
+    "release_date": 1462464000,
+    "available_set": [
+        "SHINING VICTORIES",
+        "GHOSTS FROM THE PAST"
+    ],
+    "related_card": [
+        55885348,
+        64063868,
+        85991529,
+        37679169,
+        29491334,
+        31061682,
+        20849090,
+        67050396,
+        59496924,
+        82270047,
+        86013171,
+        94454495,
+        1274455,
+        56907986,
+        64280356,
+        90452877,
+        93302695,
+        67237709,
+        12385638
+    ],
+    "attribute": 12,
+    "attack": 2200,
+    "defense": 1800,
+    "monster_type": 21,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 5
+}

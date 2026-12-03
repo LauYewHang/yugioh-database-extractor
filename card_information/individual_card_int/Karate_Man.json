@@ -1,0 +1,23 @@
+{
+    "password": 23289281,
+    "forbidden_limited_status": null,
+    "name": "Karate Man",
+    "filename": "Karate_Man",
+    "card_text": "You can double the original ATK of this card once per turn. If you used this effect, destroy this card during the End Phase.",
+    "release_date": 1032105600,
+    "available_set": [
+        "TOURNAMENT PACK 4",
+        "SPELL RULER",
+        "STARTER DECK JOEY",
+        "DARK BEGINNING 1",
+        "SPELL RULER (LC01 25th Anniversary Edition)"
+    ],
+    "related_card": [],
+    "attribute": 15,
+    "attack": 1000,
+    "defense": 1000,
+    "monster_type": 15,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

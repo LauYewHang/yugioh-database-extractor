@@ -1,11 +1,13 @@
 {
+    "password": 24291651,
+    "forbidden_limited_status": null,
     "name": "Ganbara Knight",
     "filename": "Ganbara_Knight",
     "card_text": "When this face-up Attack Position card is targeted for an attack: You can change it to Defense Position.",
     "release_date": "2011-07-12",
     "available_set": [
-        "STARTER DECK XYZ SYMPHONY",
         "SUPER STARTER V FOR VICTORY",
+        "STARTER DECK XYZ SYMPHONY",
         "STARTER DECK DAWN OF THE XYZ"
     ],
     "related_card": [],

@@ -1,11 +1,13 @@
 {
+    "password": 92065772,
+    "forbidden_limited_status": null,
     "name": "Numbing Grub in the Ice Barrier",
     "filename": "Numbing_Grub_in_the_Ice_Barrier",
     "card_text": "When this card is Normal Summoned, select 1 unused Main Monster Zone. While this card is face-up on the field, that selected Main Monster Zone cannot be used.",
     "release_date": "2010-01-29",
     "available_set": [
-        "DUEL TERMINAL 1",
-        "GOLD SERIES 3"
+        "GOLD SERIES 3",
+        "DUEL TERMINAL 1"
     ],
     "related_card": [
         "Caravan of the Ice Barrier",

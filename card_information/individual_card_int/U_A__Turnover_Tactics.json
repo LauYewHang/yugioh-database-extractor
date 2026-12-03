@@ -1,0 +1,32 @@
+{
+    "password": 61613388,
+    "forbidden_limited_status": null,
+    "name": "U.A. Turnover Tactics",
+    "filename": "U_A__Turnover_Tactics",
+    "card_text": "If you control 2 or more \"U.A.\" monsters with different names: Shuffle as many monsters on the field as possible into the Deck, then Special Summon \"U.A.\" monsters from your Deck that have different names from each other, up to the number of cards shuffled into your Main Deck, but those monsters cannot attack this turn. Then your opponent can Special Summon monsters from their Deck, up to the number of cards shuffled into their Main Deck. You can only activate 1 \"U.A. Turnover Tactics\" per turn.",
+    "release_date": 1421337600,
+    "available_set": [
+        "SECRETS OF ETERNITY"
+    ],
+    "related_card": [
+        34614289,
+        71279983,
+        9485511,
+        12931061,
+        11637481,
+        49936169,
+        48636108,
+        72491806,
+        56421754,
+        70043345,
+        82419869,
+        47021196,
+        98229575,
+        35884610,
+        17264592,
+        43658697,
+        19814508
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

@@ -1,0 +1,38 @@
+{
+    "password": 74694807,
+    "forbidden_limited_status": null,
+    "name": "Re-Fusion",
+    "filename": "Re_Fusion",
+    "card_text": "Activate this card by paying 800 LP, then target 1 Fusion Monster in your GY; Special Summon it and equip it with this card. When this card is destroyed, banish the equipped monster.",
+    "release_date": 1109606400,
+    "available_set": [
+        "SPEED DUEL GX: MIDTERM DESTRUCTION",
+        "DARK REVELATION Volume 3",
+        "FLAMING ETERNITY",
+        "HIDDEN SUMMONERS",
+        "FUSION ENFORCERS"
+    ],
+    "related_card": [
+        3410461,
+        44352516,
+        18438874,
+        82896870,
+        43698897,
+        43331750,
+        35622739,
+        39049051,
+        48048590,
+        43227,
+        25586143,
+        61677004,
+        70369116,
+        89176044,
+        80831721,
+        96227613,
+        15839054,
+        40237839,
+        1948619
+    ],
+    "spell_trap_type": 1,
+    "icon": 23
+}

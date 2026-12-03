@@ -1,11 +1,13 @@
 {
+    "password": 97688360,
+    "forbidden_limited_status": null,
     "name": "Gouki Twistcobra",
     "filename": "Gouki_Twistcobra",
     "card_text": "(Quick Effect): You can Tribute 1 \"Gouki\" monster, then target 1 \"Gouki\" monster you control; it gains ATK equal to the original ATK of the Tributed monster until the end of this turn. If this card is sent from the field to the GY: You can add 1 \"Gouki\" card from your Deck to your hand, except \"Gouki Twistcobra\". You can only use each effect of \"Gouki Twistcobra\" once per turn.",
     "release_date": "2017-08-04",
     "available_set": [
-        "2018 MEGA-TINS MEGA PACK",
         "CODE OF THE DUELIST",
+        "2018 MEGA-TINS MEGA PACK",
         "STAR PACK: VRAINS"
     ],
     "related_card": [

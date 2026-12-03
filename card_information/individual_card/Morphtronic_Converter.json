@@ -1,11 +1,13 @@
 {
+    "password": 90659259,
+    "forbidden_limited_status": null,
     "name": "Morphtronic Converter",
     "filename": "Morphtronic_Converter",
     "card_text": "Target 1 Machine monster you control; apply the following effect depending on its battle position.\n\u25cfAttack Position: Special Summon 1 \"Morphtronic\" monster from your Deck with a different name than that targeted monster, then place that targeted monster on top of the Deck.\n\u25cfDefense Position: Change that targeted monster to Attack Position, and if you do, Special Summon 1 Level 4 or lower Machine monster from your hand.\nYou can only activate 1 \"Morphtronic Converter\" per turn.",
     "release_date": "2022-08-05",
     "available_set": [
-        "POWER OF THE ELEMENTS",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "POWER OF THE ELEMENTS"
     ],
     "related_card": [
         "Double Tool C&D",

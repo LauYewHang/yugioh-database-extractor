@@ -1,11 +1,13 @@
 {
+    "password": 14541657,
+    "forbidden_limited_status": null,
     "name": "Twilight Ninja Shingetsu",
     "filename": "Twilight_Ninja_Shingetsu",
     "card_text": "Monsters your opponent controls cannot target face-up \"Ninja\" monsters for attacks, except this one. Your opponent cannot target face-up \"Ninja\" monsters with card effects, except this one. If this card is destroyed by battle and sent to the Graveyard, or if this card in your possession is destroyed by an opponent's card effect and sent to your Graveyard: You can add 1 \"Ninja\" monster from your Deck to your hand, except \"Twilight Ninja Shingetsu\". You can only use this effect of \"Twilight Ninja Shingetsu\" once per turn.",
     "release_date": "2016-01-15",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "BREAKERS OF SHADOW"
+        "BREAKERS OF SHADOW",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Air Armor Ninja",

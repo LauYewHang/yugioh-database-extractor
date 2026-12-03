@@ -1,0 +1,34 @@
+{
+    "password": 56921677,
+    "forbidden_limited_status": null,
+    "name": "Heraldic Beast Basilisk",
+    "filename": "Heraldic_Beast_Basilisk",
+    "card_text": "After damage calculation: Destroy any opponent's monster that battles this card.",
+    "release_date": 1359043200,
+    "available_set": [
+        "COSMO BLAZER"
+    ],
+    "related_card": [
+        61314842,
+        59048135,
+        84482694,
+        60316373,
+        87255382,
+        82315772,
+        60268386,
+        82293134,
+        97662494,
+        19310321,
+        17536995,
+        84220251,
+        23649496,
+        47387961
+    ],
+    "attribute": 15,
+    "attack": 1000,
+    "defense": 1400,
+    "monster_type": 11,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

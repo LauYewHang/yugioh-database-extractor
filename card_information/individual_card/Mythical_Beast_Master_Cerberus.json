@@ -1,11 +1,13 @@
 {
+    "password": 53842431,
+    "forbidden_limited_status": null,
     "name": "Mythical Beast Master Cerberus",
     "filename": "Mythical_Beast_Master_Cerberus",
     "card_text": "Each time a Spell Card is activated, place 2 Spell Counters on this card when that Spell resolves. Cannot be destroyed by card effects while 4 or more Spell Counters are on your field. Once per turn: You can remove 4 Spell Counters from your field, then target 1 monster your opponent controls; banish it face-up, and if you do, this card gains ATK equal to the banished monster's original ATK until the end of the opponent's turn.",
     "release_date": "2018-02-02",
     "available_set": [
-        "2018 MEGA-TINS MEGA PACK",
         "EXTREME FORCE",
+        "2018 MEGA-TINS MEGA PACK",
         "FISTS OF THE GADGETS"
     ],
     "related_card": [

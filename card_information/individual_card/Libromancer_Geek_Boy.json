@@ -1,12 +1,14 @@
 {
+    "password": 46123974,
+    "forbidden_limited_status": null,
     "name": "Libromancer Geek Boy",
     "filename": "Libromancer_Geek_Boy",
     "card_text": "You can reveal 1 Ritual Monster in your hand: Special Summon this card from your hand. If this card is Special Summoned: You can add 1 \"Libromancer\" Spell from your Deck to your hand. You can only use each effect of \"Libromancer Geek Boy\" once per turn.",
     "release_date": "2022-02-05",
     "available_set": [
-        "BATTLE OF CHAOS",
         "BATTLE OF CHAOS Core Booster Premiere!",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "BATTLE OF CHAOS"
     ],
     "related_card": [
         "Libromancer Agent",

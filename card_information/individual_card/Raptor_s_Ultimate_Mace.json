@@ -1,11 +1,13 @@
 {
+    "password": 87609391,
+    "forbidden_limited_status": null,
     "name": "Raptor's Ultimate Mace",
     "filename": "Raptor_s_Ultimate_Mace",
     "card_text": "Equip only to a \"Raidraptor\" monster. It gains 1000 ATK. When the equipped monster is targeted for an attack by a monster whose ATK is higher than the equipped monster: You can add 1 \"Rank-Up-Magic\" Spell Card from your Deck to your hand, and if you do, you take no battle damage from that battle.",
     "release_date": "2015-11-06",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "DIMENSION OF CHAOS"
+        "DIMENSION OF CHAOS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Hyper Rank-Up-Magic Ultimate Force",

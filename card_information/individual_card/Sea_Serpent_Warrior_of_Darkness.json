@@ -1,13 +1,15 @@
 {
+    "password": 42071342,
+    "forbidden_limited_status": null,
     "name": "Sea Serpent Warrior of Darkness",
     "filename": "Sea_Serpent_Warrior_of_Darkness",
     "card_text": "A warrior who defends the world of the Sea of Darkness. He prides himself on his fighting prowess both on the ground and, of course, in the water.",
     "release_date": "2004-03-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
-        "STRUCTURE DECK FURY FROM THE DEEP",
         "INVASION OF CHAOS (LC01 25th Anniversary Edition)",
-        "INVASION OF CHAOS"
+        "STRUCTURE DECK FURY FROM THE DEEP",
+        "INVASION OF CHAOS",
+        "DARK REVELATION Volume 2"
     ],
     "related_card": [],
     "attribute": "WATER",

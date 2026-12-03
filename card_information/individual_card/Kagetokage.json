@@ -1,13 +1,15 @@
 {
+    "password": 94656263,
+    "forbidden_limited_status": null,
     "name": "Kagetokage",
     "filename": "Kagetokage",
     "card_text": "Cannot be Normal Summoned/Set. Must first be Special Summoned by its own effect. When you Normal Summon a Level 4 monster: You can Special Summon this card from your hand. Cannot be used as Synchro Material.",
     "release_date": "2011-11-15",
     "available_set": [
-        "NUMBER HUNTERS",
         "OTS TOURNAMENT PACK 5",
-        "SUPER STARTER V FOR VICTORY",
         "PHOTON SHOCKWAVE",
+        "NUMBER HUNTERS",
+        "SUPER STARTER V FOR VICTORY",
         "STAR PACK 2013"
     ],
     "related_card": [],

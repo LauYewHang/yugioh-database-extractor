@@ -1,0 +1,35 @@
+{
+    "password": 60203670,
+    "forbidden_limited_status": null,
+    "name": "Gold Pride - Eliminator",
+    "filename": "Gold_Pride___Eliminator",
+    "card_text": "If your LP are lower than your opponent's: You can Special Summon this card from your hand. You can banish 1 other \"Gold Pride\" monster from your hand, face-up field, or GY; Special Summon 1 \"Gold Pride Token\" (Machine/DARK/ATK 0/DEF 0) with the same Level as that banished monster, also this card cannot be used as material for a Fusion, Synchro, Xyz, or Link Summon this turn, except for a \"Gold Pride\" monster. You can only use each effect of \"Gold Pride - Eliminator\" once per turn.",
+    "release_date": 1714060800,
+    "available_set": [
+        "LEGACY OF DESTRUCTION"
+    ],
+    "related_card": [
+        54670997,
+        96305350,
+        65892585,
+        45464587,
+        90164606,
+        23512906,
+        58884063,
+        59900655,
+        27275398,
+        28497830,
+        92003832,
+        22390469,
+        21677871,
+        91286284,
+        95283172
+    ],
+    "attribute": 15,
+    "attack": 1800,
+    "defense": 800,
+    "monster_type": 7,
+    "monster_card_type": 1026,
+    "level_rank_type": 1,
+    "level_rank_rating": 5
+}

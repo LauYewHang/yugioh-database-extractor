@@ -1,0 +1,21 @@
+{
+    "password": 31461282,
+    "forbidden_limited_status": null,
+    "name": "Miracle Stone",
+    "filename": "Miracle_Stone",
+    "card_text": "You can only control 1 \"Miracle Stone\". All Spellcaster monsters you control gain 500 ATK/DEF for each \"Fortune Fairy\" monster you control with different names. Once per turn, when an attack is declared involving your \"Fortune Fairy\" monster: You can draw 1 card.",
+    "release_date": 1562860800,
+    "available_set": [
+        "BATTLES OF LEGEND: HERO'S REVENGE"
+    ],
+    "related_card": [
+        31683874,
+        68078978,
+        32305461,
+        6311717,
+        79890560,
+        5298175
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

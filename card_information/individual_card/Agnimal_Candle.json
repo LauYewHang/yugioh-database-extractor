@@ -1,11 +1,13 @@
 {
+    "password": 13014905,
+    "forbidden_limited_status": null,
     "name": "Agnimal Candle",
     "filename": "Agnimal_Candle",
     "card_text": "If this card is added to your hand, except by drawing it: You can Special Summon this card. You can only use this effect of \"Agnimal Candle\" once per turn. Once per Chain, up to thrice per turn, if a monster is sent to your GY (except during the Damage Step): You can increase or decrease this card's Level by 1.",
     "release_date": "2023-07-28",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "DUELIST NEXUS"
+        "DUELIST NEXUS",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [],
     "attribute": "FIRE",

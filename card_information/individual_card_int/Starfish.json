@@ -1,0 +1,19 @@
+{
+    "password": 44717069,
+    "forbidden_limited_status": null,
+    "name": "Starfish",
+    "filename": "Starfish",
+    "card_text": "Once per turn: You can increase the Levels of all \"Starfish\" you currently control by 1.",
+    "release_date": 1368720000,
+    "available_set": [
+        "LORD OF THE TACHYON GALAXY"
+    ],
+    "related_card": [],
+    "attribute": 13,
+    "attack": 300,
+    "defense": 300,
+    "monster_type": 14,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

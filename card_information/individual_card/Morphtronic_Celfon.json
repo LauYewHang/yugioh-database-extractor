@@ -1,12 +1,14 @@
 {
+    "password": 93542102,
+    "forbidden_limited_status": null,
     "name": "Morphtronic Celfon",
     "filename": "Morphtronic_Celfon",
     "card_text": "\u25cfWhile in Attack Position: Once per turn, you can roll a six-sided die. Reveal cards from top of your Deck equal to the roll and Special Summon 1 Level 4 or lower \"Morphtronic\" monster from among them, ignoring the Summoning conditions. Shuffle the rest into the Deck.\n\u25cfWhile in Defense Position: Once per turn, you can roll a six-sided die. Look at cards from top of your Deck equal to the roll, then return them in the same order.",
     "release_date": "2008-11-18",
     "available_set": [
-        "TURBO PACK BOOSTER THREE",
         "CROSSROADS OF CHAOS",
-        "DUEL TERMINAL 2"
+        "DUEL TERMINAL 2",
+        "TURBO PACK BOOSTER THREE"
     ],
     "related_card": [
         "Double Tool C&D",

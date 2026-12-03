@@ -1,0 +1,36 @@
+{
+    "password": 90179822,
+    "forbidden_limited_status": null,
+    "name": "Despian Comedy",
+    "filename": "Despian_Comedy",
+    "card_text": "When your opponent activates a card or effect that targets a face-up \"Despia\" card(s) you control (Quick Effect): You can discard this card; negate that effect. If this card is in your GY (Quick Effect): You can Tribute 1 Fusion Monster; Special Summon this card. You can only use 1 \"Despian Comedy\" effect per turn, and only once that turn.",
+    "release_date": 1628784000,
+    "available_set": [
+        "GHOSTS FROM THE PAST: THE 2ND HAUNTING",
+        "DAWN OF MAJESTY",
+        "2022 TIN OF THE PHARAOH'S GODS"
+    ],
+    "related_card": [
+        81555617,
+        62962630,
+        6763530,
+        82738008,
+        36637374,
+        99543666,
+        53971455,
+        18666161,
+        72272462,
+        36577931,
+        99456344,
+        24915933,
+        45883110,
+        6855503
+    ],
+    "attribute": 12,
+    "attack": 0,
+    "defense": 2000,
+    "monster_type": 17,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 1
+}

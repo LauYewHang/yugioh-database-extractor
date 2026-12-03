@@ -1,0 +1,31 @@
+{
+    "password": 70389815,
+    "forbidden_limited_status": null,
+    "name": "Amazing Time Ticket",
+    "filename": "Amazing_Time_Ticket",
+    "card_text": "Pay 800 LP; apply this effect, depending whose turn it is.\n\u25cfYour turn: Add 1 \"Amazement\" card from your Deck to your hand.\n\u25cfYour opponent's turn: Set 1 \"Attraction\" Trap directly from your Deck. It can be activated this turn.\nYou can only activate 1 \"Amazing Time Ticket\" per turn.",
+    "release_date": 1622217600,
+    "available_set": [
+        "LIGHTNING OVERDRIVE",
+        "LIGHTNING OVERDRIVE Core Booster Premiere!"
+    ],
+    "related_card": [
+        66984907,
+        92650018,
+        29867611,
+        55262310,
+        36591747,
+        97182396,
+        93473606,
+        31600845,
+        94821366,
+        30829071,
+        22662014,
+        67314110,
+        20989253,
+        33773528,
+        6374519
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

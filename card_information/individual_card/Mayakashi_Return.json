@@ -1,11 +1,13 @@
 {
+    "password": 2364438,
+    "forbidden_limited_status": null,
     "name": "Mayakashi Return",
     "filename": "Mayakashi_Return",
     "card_text": "Take 1 \"Mayakashi\" card from your Deck, except \"Mayakashi Return\", and either add it to your hand or send it to the GY. You can only activate 1 \"Mayakashi Return\" per turn.",
     "release_date": "2018-11-16",
     "available_set": [
-        "MAGNIFICENT MAVENS",
-        "HIDDEN SUMMONERS"
+        "HIDDEN SUMMONERS",
+        "MAGNIFICENT MAVENS"
     ],
     "related_card": [
         "Dakki, the Graceful Mayakashi",

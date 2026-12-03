@@ -1,12 +1,14 @@
 {
+    "password": 29975188,
+    "forbidden_limited_status": null,
     "name": "Cyber Dragon Vier",
     "filename": "Cyber_Dragon_Vier",
     "card_text": "This card's name becomes \"Cyber Dragon\" while on the field or in the GY. If you Normal or Special Summon \"Cyber Dragon\", except during the Damage Step: You can Special Summon this card from your hand in Defense Position. You can only use this effect of \"Cyber Dragon Vier\" once per turn. Each \"Cyber Dragon\" you control gains 500 ATK/DEF.",
     "release_date": "2018-07-27",
     "available_set": [
+        "STRUCTURE DECK: CYBER STRIKE",
         "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
-        "CYBERNETIC HORIZON",
-        "STRUCTURE DECK: CYBER STRIKE"
+        "CYBERNETIC HORIZON"
     ],
     "related_card": [
         "Armored Cybern",

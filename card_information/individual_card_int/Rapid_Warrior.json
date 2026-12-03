@@ -1,0 +1,19 @@
+{
+    "password": 255998,
+    "forbidden_limited_status": null,
+    "name": "Rapid Warrior",
+    "filename": "Rapid_Warrior",
+    "card_text": "During your Main Phase 1, you can activate this card's effect. If you do, it can attack your opponent directly this turn. Other monsters cannot attack during the turn you activate this effect.",
+    "release_date": 1275321600,
+    "available_set": [
+        "5D's STARTER DECK DUELIST TOOLBOX"
+    ],
+    "related_card": [],
+    "attribute": 16,
+    "attack": 1200,
+    "defense": 200,
+    "monster_type": 15,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

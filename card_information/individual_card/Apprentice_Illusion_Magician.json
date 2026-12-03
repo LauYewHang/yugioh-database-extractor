@@ -1,15 +1,17 @@
 {
+    "password": 30603688,
+    "forbidden_limited_status": null,
     "name": "Apprentice Illusion Magician",
     "filename": "Apprentice_Illusion_Magician",
     "card_text": "You can Special Summon this card (from your hand) by discarding 1 card. If this card is Normal or Special Summoned: You can add 1 \"Dark Magician\" from your Deck to your hand. During damage calculation, if your other DARK Spellcaster monster battles an opponent's monster (Quick Effect): You can send this card from your hand or face-up field to the GY; that monster you control gains 2000 ATK/DEF during that damage calculation only.",
     "release_date": "2017-05-01",
     "available_set": [
-        "Shonen Jump Scholastic Edition",
-        "LEGENDARY DUELISTS: SEASON 3",
+        "QUARTER CENTURY STAMPEDE",
         "SHONEN JUMP membership Promotional Card - May 2017 -",
-        "LEGENDARY DRAGON DECKS",
+        "Shonen Jump Scholastic Edition",
         "LEGENDARY DUELISTS: MAGICAL HERO",
-        "QUARTER CENTURY STAMPEDE"
+        "LEGENDARY DUELISTS: SEASON 3",
+        "LEGENDARY DRAGON DECKS"
     ],
     "related_card": [
         "Chronicle Sorceress",

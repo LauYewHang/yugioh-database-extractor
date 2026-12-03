@@ -1,0 +1,26 @@
+{
+    "password": 47605577,
+    "forbidden_limited_status": null,
+    "name": "Squeeze, the New Moon of Raise Moon",
+    "filename": "Squeeze__the_New_Moon_of_Raise_Moon",
+    "card_text": "You cannot add cards from the Main Deck to your hand during the Duel you activate this card's effect, except by drawing them. (Quick Effect): You can discard this card, then activate 1 of these effects (but you can only use each effect of \"Squeeze, the New Moon of Raise Moon\" once per turn);\n\u25cfThis turn, each time a card(s) is added to your opponent's hand, except by drawing it, draw 1 card, also you cannot Special Summon from the Extra Deck until the end of the next turn after this effect resolves, except Rank 7 Xyz Monsters.\n\u25cfDraw 1 card.",
+    "release_date": "2026-12-04",
+    "available_set": [
+        "GLORIOUS VICTORS"
+    ],
+    "related_card": [
+        "Cielo, the Night Sky of Raise Moon - No More Bets!",
+        "Raise Moon - The City that Never Sleeps",
+        "Stars of Raise Moon",
+        "The Bright Lights of Raise Moon"
+    ],
+    "attribute": "WATER",
+    "attack": 700,
+    "defense": 1400,
+    "monster_type": "Aqua",
+    "monster_card_type": [
+        "Effect"
+    ],
+    "level_rank_type": "Level",
+    "level_rank_rating": 7
+}

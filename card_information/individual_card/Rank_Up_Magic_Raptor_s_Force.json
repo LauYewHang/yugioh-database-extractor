@@ -1,11 +1,13 @@
 {
+    "password": 43383478,
+    "forbidden_limited_status": null,
     "name": "Rank-Up-Magic Raptor's Force",
     "filename": "Rank_Up_Magic_Raptor_s_Force",
     "card_text": "If a \"Raidraptor\" Xyz Monster was destroyed and sent to the Graveyard this turn while you controlled it: Target 1 \"Raidraptor\" Xyz Monster in your Graveyard; Special Summon it, then Special Summon from your Extra Deck, 1 \"Raidraptor\" monster that is 1 Rank higher than that monster, by using it as the Xyz Material. (This Special Summon is treated as an Xyz Summon.)",
     "release_date": "2015-08-07",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "CLASH OF REBELLIONS"
+        "CLASH OF REBELLIONS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Barian Untopia",

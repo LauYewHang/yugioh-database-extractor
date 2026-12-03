@@ -1,15 +1,17 @@
 {
+    "password": 40591390,
+    "forbidden_limited_status": null,
     "name": "Destiny HERO - Dreadmaster",
     "filename": "Destiny_HERO___Dreadmaster",
     "card_text": "If this card is Special Summoned by \"Clock Tower Prison\": Destroy all monsters you control, except \"Destiny HERO\" monsters, also, after that, you can Special Summon up to 2 \"Destiny HERO\" monsters from your GY. After this card is Special Summoned, for the rest of this turn, \"Destiny HERO\" monsters you control cannot be destroyed, also you take no battle damage from battles involving them. The ATK/DEF of this card become the combined original ATK of all other \"Destiny HERO\" monsters you control.",
     "release_date": "2006-05-17",
     "available_set": [
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "LEGENDARY HERO DECKS",
-        "ULTIMATE TOURNAMENT PACK 2",
-        "DUELIST PACK - ASTER PHOENIX -",
         "DARK REVELATION Volume 4",
-        "ENEMY OF JUSTICE"
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "ENEMY OF JUSTICE",
+        "DUELIST PACK - ASTER PHOENIX -",
+        "ULTIMATE TOURNAMENT PACK 2"
     ],
     "related_card": [
         "Apparition",

@@ -1,11 +1,13 @@
 {
+    "password": 57036718,
+    "forbidden_limited_status": null,
     "name": "Zubaba Buster",
     "filename": "Zubaba_Buster",
     "card_text": "If this card inflicts battle damage to your opponent, at the end of that Damage Step: Destroy the 1 face-up monster on the field that has the lowest ATK (your choice, if tied), and if you do, this card loses 800 ATK.",
     "release_date": "2013-03-08",
     "available_set": [
-        "ZEXAL COLLECTION TIN",
-        "STAR PACK 2014"
+        "STAR PACK 2014",
+        "ZEXAL COLLECTION TIN"
     ],
     "related_card": [
         "Dodododo Warrior",

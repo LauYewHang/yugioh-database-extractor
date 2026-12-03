@@ -1,11 +1,13 @@
 {
+    "password": 24184846,
+    "forbidden_limited_status": null,
     "name": "Battlin' Boxer Rib Gardna",
     "filename": "Battlin__Boxer_Rib_Gardna",
     "card_text": "During either player's turn: You can banish this card from your hand or Graveyard, then target 1 \"Battlin' Boxer\" monster you control; banish it until your next Standby Phase.",
     "release_date": "2013-11-08",
     "available_set": [
-        "2014 MEGA-TINS MEGA PACK",
-        "SHADOW SPECTERS"
+        "SHADOW SPECTERS",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Battlin' Boxer Big Bandage",

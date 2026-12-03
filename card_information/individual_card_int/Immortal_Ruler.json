@@ -1,0 +1,22 @@
+{
+    "password": 32485518,
+    "forbidden_limited_status": null,
+    "name": "Immortal Ruler",
+    "filename": "Immortal_Ruler",
+    "card_text": "Cannot be Special Summoned. You can Tribute this card, then target 1 \"Zombie World\" in your GY; add that target to your hand.",
+    "release_date": 1242057600,
+    "available_set": [
+        "STRUCTURE DECK: ZOMBIE HORDE",
+        "RAGING BATTLE"
+    ],
+    "related_card": [
+        4064256
+    ],
+    "attribute": 15,
+    "attack": 1800,
+    "defense": 200,
+    "monster_type": 2,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

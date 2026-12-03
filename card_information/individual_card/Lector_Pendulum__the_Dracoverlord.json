@@ -1,12 +1,14 @@
 {
+    "password": 7127502,
+    "forbidden_limited_status": null,
     "name": "Lector Pendulum, the Dracoverlord",
     "filename": "Lector_Pendulum__the_Dracoverlord",
     "card_text": "At the start of the Damage Step, if this card battles a Pendulum Monster: Destroy both that monster and this card.",
     "release_date": "2016-05-06",
     "available_set": [
+        "2017 MEGA-TINS MEGA PACK",
         "SHINING VICTORIES",
-        "PENDULUM EVOLUTION",
-        "2017 MEGA-TINS MEGA PACK"
+        "PENDULUM EVOLUTION"
     ],
     "related_card": [
         "Amorphactor Pain, the Imagination Dracoverlord",

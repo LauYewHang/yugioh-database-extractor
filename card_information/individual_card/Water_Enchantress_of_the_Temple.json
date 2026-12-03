@@ -1,12 +1,14 @@
 {
+    "password": 30680659,
+    "forbidden_limited_status": null,
     "name": "Water Enchantress of the Temple",
     "filename": "Water_Enchantress_of_the_Temple",
     "card_text": "If you control an \"Adventurer Token\": You can Special Summon this card from your hand. You can banish this card from your hand or GY; add 1 \"Rite of Aramesir\" from your Deck or GY to your hand. If you control an \"Adventurer Token\": You can place 1 Field Spell that mentions \"Adventurer Token\" from your Deck face-up in your Field Zone. You can only use each effect of \"Water Enchantress of the Temple\" once per turn.",
     "release_date": "2022-01-28",
     "available_set": [
+        "OTS TOURNAMENT PACK 19",
         "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
         "THE GRAND CREATORS",
-        "OTS TOURNAMENT PACK 19",
         "BATTLES OF LEGEND: MONSTROUS REVENGE"
     ],
     "related_card": [

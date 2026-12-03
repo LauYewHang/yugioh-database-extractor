@@ -1,0 +1,32 @@
+{
+    "password": 38129297,
+    "forbidden_limited_status": null,
+    "name": "Double Interlock",
+    "filename": "Double_Interlock",
+    "card_text": "Activate 1 of these effects (but you can only use each effect of \"Double Interlock\" once per turn);\n\u25cfFusion Summon 1 Fusion Monster from your Extra Deck, by banishing its materials from your GY, including a \"Rokket\" monster.\n\u25cfRitual Summon 1 Ritual Monster from your hand, by banishing monsters from your GY whose total Levels equal or exceed its Level, including a \"Rokket\" monster.",
+    "release_date": 1770307200,
+    "available_set": [
+        "BURST PROTOCOL"
+    ],
+    "related_card": [
+        53266486,
+        80250185,
+        31353051,
+        51548207,
+        26655293,
+        32472237,
+        53481938,
+        67127799,
+        77189532,
+        98937206,
+        25554552,
+        5969957,
+        48355999,
+        68464358,
+        5087128,
+        32476603,
+        3957130
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

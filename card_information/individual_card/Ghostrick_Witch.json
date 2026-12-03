@@ -1,11 +1,13 @@
 {
+    "password": 27491571,
+    "forbidden_limited_status": null,
     "name": "Ghostrick Witch",
     "filename": "Ghostrick_Witch",
     "card_text": "Cannot be Normal Summoned, unless you control a \"Ghostrick\" monster. Once per turn: You can change this card to face-down Defense Position. Once per turn: You can target 1 face-up monster your opponent controls; change it to face-down Defense Position.",
     "release_date": "2013-11-08",
     "available_set": [
-        "2014 MEGA-TINS MEGA PACK",
-        "SHADOW SPECTERS"
+        "SHADOW SPECTERS",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Ghostrick Alucard",

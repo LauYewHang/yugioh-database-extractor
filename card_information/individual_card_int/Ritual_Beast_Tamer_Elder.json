@@ -1,0 +1,43 @@
+{
+    "password": 14513016,
+    "forbidden_limited_status": null,
+    "name": "Ritual Beast Tamer Elder",
+    "filename": "Ritual_Beast_Tamer_Elder",
+    "card_text": "After you Normal Summon this card, you can Normal Summon 1 \"Ritual Beast\" monster during your Main Phase this turn, in addition to your Normal Summon/Set. (You can only gain this effect once per turn.) You can only Special Summon \"Ritual Beast Tamer Elder(s)\" once per turn.",
+    "release_date": 1423756800,
+    "available_set": [
+        "THE SECRET FORCES",
+        "QUARTER CENTURY BONANZA"
+    ],
+    "related_card": [
+        57815601,
+        22501005,
+        8321183,
+        11556339,
+        87118301,
+        40907115,
+        57777714,
+        23166823,
+        86274272,
+        48063985,
+        56655675,
+        58811192,
+        69718652,
+        12678870,
+        96113307,
+        75457624,
+        86396750,
+        49885567,
+        13890468,
+        88123329,
+        23623653,
+        65193366
+    ],
+    "attribute": 16,
+    "attack": 200,
+    "defense": 1000,
+    "monster_type": 21,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 2
+}

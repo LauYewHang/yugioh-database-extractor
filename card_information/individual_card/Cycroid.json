@@ -1,4 +1,6 @@
 {
+    "password": 45945685,
+    "forbidden_limited_status": null,
     "name": "Cycroid",
     "filename": "Cycroid",
     "card_text": "The most lovable and friendly of all the Vehicroids. It can arm itself with training wheels!",
@@ -6,8 +8,8 @@
     "available_set": [
         "STARTER DECK SYRUS TRUESDALE",
         "SPEED DUEL GX: MIDTERM PARADOX",
-        "DARK REVELATION Volume 4",
-        "CYBERNETIC REVOLUTION"
+        "CYBERNETIC REVOLUTION",
+        "DARK REVELATION Volume 4"
     ],
     "related_card": [
         "Ambulanceroid",

@@ -1,0 +1,17 @@
+{
+    "password": 7153114,
+    "forbidden_limited_status": null,
+    "name": "Field Barrier",
+    "filename": "Field_Barrier",
+    "card_text": "Field Spells on the field cannot be destroyed. Neither player can activate a new Field Spell Card. You can only control 1 \"Field Barrier\".",
+    "release_date": 1179244800,
+    "available_set": [
+        "FORCE OF THE BREAKER",
+        "ZOMBIE WORLD STRUCTURE DECK",
+        "STRUCTURE DECK: SACRED BEASTS",
+        "SPELLCASTER'S COMMAND STRUCTURE DECK"
+    ],
+    "related_card": [],
+    "spell_trap_type": 1,
+    "icon": 24
+}

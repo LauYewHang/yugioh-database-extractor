@@ -1,11 +1,13 @@
 {
+    "password": 44928016,
+    "forbidden_limited_status": null,
     "name": "World Carrotweight Champion",
     "filename": "World_Carrotweight_Champion",
     "card_text": "If this card is in your Graveyard: You can send 1 Plant-Type monster from your hand or face-up from your field to the Graveyard, except \"World Carrotweight Champion\"; Special Summon this card. You can only use this effect of \"World Carrotweight Champion\" once per turn.",
     "release_date": "2016-05-06",
     "available_set": [
-        "SHINING VICTORIES",
-        "2017 MEGA-TINS MEGA PACK"
+        "2017 MEGA-TINS MEGA PACK",
+        "SHINING VICTORIES"
     ],
     "related_card": [],
     "attribute": "DARK",

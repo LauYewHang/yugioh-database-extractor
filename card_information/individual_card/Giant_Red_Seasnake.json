@@ -1,12 +1,14 @@
 {
+    "password": 58831685,
+    "forbidden_limited_status": null,
     "name": "Giant Red Seasnake",
     "filename": "Giant_Red_Seasnake",
     "card_text": "A sea-dwelling snake that attacks passing enemies with its sharp teeth.",
     "release_date": "2002-10-01",
     "available_set": [
+        "LEGENDARY COLLECTION KAIBA MEGA PACK",
         "TOURNAMENT PACK 2ND SEASON",
-        "TOURNAMENT PACK 4",
-        "LEGENDARY COLLECTION KAIBA MEGA PACK"
+        "TOURNAMENT PACK 4"
     ],
     "related_card": [],
     "attribute": "WATER",

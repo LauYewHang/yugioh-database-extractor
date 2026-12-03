@@ -1,0 +1,20 @@
+{
+    "password": 10678778,
+    "forbidden_limited_status": null,
+    "name": "Aegaion the Sea Castrum",
+    "filename": "Aegaion_the_Sea_Castrum",
+    "card_text": "2 Level 8 monsters\nDuring either player's turn: You can banish 1 random face-down monster from your opponent's Extra Deck, face-up, and if you do, this card's ATK becomes equal to the banished monster's. During either player's turn: You can detach 1 Xyz Material from this card, then target 1 of your opponent's banished Fusion, Synchro, or Xyz Monsters; return it to the Extra Deck, and if you do, destroy 1 monster your opponent controls with the same monster card type (Fusion, Synchro, or Xyz). You can only use each effect of \"Aegaion the Sea Castrum\" once per turn.",
+    "release_date": 1452787200,
+    "available_set": [
+        "BREAKERS OF SHADOW",
+        "2016 MEGA-TINS MEGA PACK"
+    ],
+    "related_card": [],
+    "attribute": 13,
+    "attack": "?",
+    "defense": 3000,
+    "monster_type": 7,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 8
+}

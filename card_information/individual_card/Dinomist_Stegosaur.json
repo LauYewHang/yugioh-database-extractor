@@ -1,11 +1,13 @@
 {
+    "password": 1580833,
+    "forbidden_limited_status": null,
     "name": "Dinomist Stegosaur",
     "filename": "Dinomist_Stegosaur",
     "card_text": "If another Pendulum Monster you control battles an opponent's monster, after damage calculation: You can destroy those monsters.",
     "release_date": "2016-01-15",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "BREAKERS OF SHADOW"
+        "BREAKERS OF SHADOW",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Dinomic Powerload",

@@ -1,0 +1,39 @@
+{
+    "password": 39581190,
+    "forbidden_limited_status": null,
+    "name": "Subterror Nemesis Archer",
+    "filename": "Subterror_Nemesis_Archer",
+    "card_text": "At the start of the Damage Step, if this card attacks an opponent's face-down Defense Position monster, and you control another \"Subterror\" monster: You can shuffle that opponent's monster into the Deck. If this card on the field is destroyed by battle or card effect and sent to the GY: You can Special Summon 1 \"Subterror\" monster from your Deck in face-up or face-down Defense Position. You can only use each effect of \"Subterror Nemesis Archer\" once per turn.",
+    "release_date": 1478188800,
+    "available_set": [
+        "OTS TOURNAMENT PACK 11",
+        "INVASION: VENGEANCE"
+    ],
+    "related_card": [
+        28369508,
+        95218695,
+        74937659,
+        1151281,
+        47556396,
+        78202553,
+        65976795,
+        92970404,
+        42713844,
+        21607304,
+        68001309,
+        74762582,
+        74640994,
+        16428514,
+        68823957,
+        16719140,
+        73575650,
+        5697558
+    ],
+    "attribute": 15,
+    "attack": 1600,
+    "defense": 1400,
+    "monster_type": 17,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

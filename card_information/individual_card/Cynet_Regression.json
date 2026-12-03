@@ -1,11 +1,13 @@
 {
+    "password": 19943114,
+    "forbidden_limited_status": null,
     "name": "Cynet Regression",
     "filename": "Cynet_Regression",
     "card_text": "If you Special Summon a Link Monster(s): Target 1 card on the field; destroy it, then draw 1 card. You can only activate 1 \"Cynet Regression\" per turn.",
     "release_date": "2018-07-13",
     "available_set": [
-        "GENESIS IMPACT",
-        "STARTER DECK CODEBREAKER"
+        "STARTER DECK CODEBREAKER",
+        "GENESIS IMPACT"
     ],
     "related_card": [
         "Cyberse Reminder",

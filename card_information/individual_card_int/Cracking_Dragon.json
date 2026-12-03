@@ -1,0 +1,21 @@
+{
+    "password": 60349525,
+    "forbidden_limited_status": null,
+    "name": "Cracking Dragon",
+    "filename": "Cracking_Dragon",
+    "card_text": "Cannot be destroyed by battle with a monster with equal or lower Level. When your opponent Normal or Special Summons exactly 1 monster (and no other monsters are Summoned) while this monster is on the field: You can make that monster lose ATK equal to its Level x 200 (until the end of this turn), and if you do, inflict damage to your opponent equal to the ATK lost by this effect.",
+    "release_date": 1501776000,
+    "available_set": [
+        "CODE OF THE DUELIST",
+        "2018 MEGA-TINS MEGA PACK",
+        "STAR PACK: VRAINS"
+    ],
+    "related_card": [],
+    "attribute": 12,
+    "attack": 3000,
+    "defense": 0,
+    "monster_type": 7,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

@@ -1,0 +1,35 @@
+{
+    "password": 48626373,
+    "forbidden_limited_status": 1,
+    "name": "Kashtira Arise-Heart",
+    "filename": "Kashtira_Arise_Heart",
+    "card_text": "3 Level 7 monsters\nOnce per turn, you can also Xyz Summon \"Kashtira Arise-Heart\" by using 1 \"Kashtira\" monster you control, if an effect of \"Kashtira Shangri-Ira\" was successfully activated this turn. (Transfer its materials to this card.) Any card sent to the GY is banished instead. Once per Chain, each time a card(s) is banished: Attach 1 banished card to this card as material. Once per turn (Quick Effect): You can detach 3 materials from this card, then target 1 card on the field; banish it face-down.",
+    "release_date": 1675958400,
+    "available_set": [
+        "PHOTON HYPERNOVA"
+    ],
+    "related_card": [
+        82286798,
+        33925864,
+        69540484,
+        32909498,
+        94392192,
+        8953369,
+        21639276,
+        31149212,
+        73542331,
+        68304193,
+        34447918,
+        2116237,
+        71832012,
+        78534861,
+        4928565
+    ],
+    "attribute": 12,
+    "attack": 3000,
+    "defense": 3000,
+    "monster_type": 7,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 7
+}

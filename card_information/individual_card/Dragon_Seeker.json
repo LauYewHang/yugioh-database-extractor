@@ -1,12 +1,14 @@
 {
+    "password": 28563545,
+    "forbidden_limited_status": null,
     "name": "Dragon Seeker",
     "filename": "Dragon_Seeker",
     "card_text": "When this card is Normal Summoned or Flip Summoned, destroy 1 face-up Dragon-Type monster on the field.",
     "release_date": "2002-10-01",
     "available_set": [
         "TOURNAMENT PACK 2ND SEASON",
-        "TOURNAMENT PACK 4",
-        "DARK BEGINNING 2"
+        "DARK BEGINNING 2",
+        "TOURNAMENT PACK 4"
     ],
     "related_card": [],
     "attribute": "DARK",

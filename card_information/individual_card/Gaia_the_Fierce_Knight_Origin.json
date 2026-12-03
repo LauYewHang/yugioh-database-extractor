@@ -1,11 +1,13 @@
 {
+    "password": 50354944,
+    "forbidden_limited_status": null,
     "name": "Gaia the Fierce Knight Origin",
     "filename": "Gaia_the_Fierce_Knight_Origin",
     "card_text": "This card can be treated as 2 Tributes for the Tribute Summon of a Warrior monster. You can only use each of the following effects of \"Gaia the Fierce Knight Origin\" once per turn. You can send 1 Level 5 or higher monster from your hand to the GY; Special Summon this card from your hand. During the Battle Phase (Quick Effect): You can banish this card from your GY, then target 1 monster on the field whose current ATK is different from its original ATK; its ATK becomes its original ATK.",
     "release_date": "2020-08-01",
     "available_set": [
-        "2021 TIN OF ANCIENT BATTLES",
         "RISE OF THE DUELIST",
+        "2021 TIN OF ANCIENT BATTLES",
         "RISE OF THE DUELIST Core Booster Premiere!"
     ],
     "related_card": [

@@ -1,18 +1,20 @@
 {
+    "password": 62397231,
+    "forbidden_limited_status": null,
     "name": "Hyozanryu",
     "filename": "Hyozanryu",
     "card_text": "A dragon created from a massive diamond that sparkles with blinding light.",
     "release_date": "2002-09-16",
     "available_set": [
         "25TH ANNIVERSARY ULTIMATE KAIBA SET",
-        "DARK LEGENDS",
-        "DARK BEGINNING 1",
-        "GHOSTS FROM THE PAST",
-        "RETRO PACK",
-        "SPEED DUEL GX: MIDTERM PARADOX",
-        "SPELL RULER (LC01 25th Anniversary Edition)",
         "SPELL RULER",
-        "STARTER DECK KAIBA Evolution"
+        "DARK LEGENDS",
+        "RETRO PACK",
+        "STARTER DECK KAIBA Evolution",
+        "SPEED DUEL GX: MIDTERM PARADOX",
+        "GHOSTS FROM THE PAST",
+        "DARK BEGINNING 1",
+        "SPELL RULER (LC01 25th Anniversary Edition)"
     ],
     "related_card": [],
     "attribute": "LIGHT",

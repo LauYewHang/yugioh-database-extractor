@@ -1,13 +1,15 @@
 {
+    "password": 18239909,
+    "forbidden_limited_status": null,
     "name": "Ignister Prominence, the Blasting Dracoslayer",
     "filename": "Ignister_Prominence__the_Blasting_Dracoslayer",
     "card_text": "1 Tuner + 1+ non-Tuner Pendulum Monsters\nOnce per turn: You can target 1 Pendulum Monster on the field or 1 card in the Pendulum Zone; destroy it, and if you do, shuffle 1 card on the field into the Deck. Once per turn: You can Special Summon 1 \"Dracoslayer\" monster from your Deck in Defense Position, but it cannot be used as Synchro Material.",
     "release_date": "2015-08-07",
     "available_set": [
+        "QUARTER CENTURY STAMPEDE",
         "CLASH OF REBELLIONS",
         "PREMIUM GOLD: INFINITE GOLD",
-        "ANCIENT\u3000GUARDIANS",
-        "QUARTER CENTURY STAMPEDE"
+        "ANCIENT\u3000GUARDIANS"
     ],
     "related_card": [
         "Dinomight Powerload, the Dracoslayer",

@@ -1,13 +1,15 @@
 {
+    "password": 51119924,
+    "forbidden_limited_status": null,
     "name": "Puppet Plant",
     "filename": "Puppet_Plant",
     "card_text": "You can discard this card to the GY, then target 1 Warrior or Spellcaster monster your opponent controls; take control of that target until the End Phase.",
     "release_date": "2007-02-28",
     "available_set": [
-        "STRIKE OF NEOS",
         "STARTER DECK KAIBA RELOADED",
         "TURBO PACK BOOSTER FIVE",
-        "OTS TOURNAMENT PACK 24"
+        "OTS TOURNAMENT PACK 24",
+        "STRIKE OF NEOS"
     ],
     "related_card": [],
     "attribute": "EARTH",

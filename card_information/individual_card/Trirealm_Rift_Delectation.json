@@ -1,0 +1,25 @@
+{
+    "password": 96205925,
+    "forbidden_limited_status": null,
+    "name": "Trirealm Rift Delectation",
+    "filename": "Trirealm_Rift_Delectation",
+    "card_text": "Activate this card by banishing (face-down) 5 cards from your GY and/or the top of your Deck. During your Main Phase, you can Normal Summon 1 \"Trirealm Rift\" monster in addition to your Normal Summon/Set (you can only gain this effect once per turn). During your Main Phase: You can banish (face-down) 1 \"Trirealm Rift\" monster you control whose original Level is 4 or lower, and if you do, Special Summon 1 of your face-down banished Level 5 or higher \"Trirealm Rift\" monsters. You can only use this effect of \"Trirealm Rift Delectation\" once per turn.",
+    "release_date": "2026-12-04",
+    "available_set": [
+        "GLORIOUS VICTORS"
+    ],
+    "related_card": [
+        "Trirealm Rift Blaze",
+        "Trirealm Rift Blizzards",
+        "Trirealm Rift Darkness",
+        "Trirealm Rift Gorging Gorge",
+        "Trirealm Rift Havocs",
+        "Trirealm Rift Heavens",
+        "Trirealm Rift Hollows",
+        "Trirealm Rift Savage Storms",
+        "Trirealm Rift Verdict",
+        "Trirealm Rift Vilvortex"
+    ],
+    "spell_trap_type": "Spell",
+    "icon": "Continuous"
+}

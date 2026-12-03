@@ -1,0 +1,27 @@
+{
+    "password": 72892473,
+    "forbidden_limited_status": 2,
+    "name": "Card Destruction",
+    "filename": "Card_Destruction",
+    "card_text": "Both players discard as many cards as possible from their hands, then each player draws the same number of cards they discarded.",
+    "release_date": 1017331200,
+    "available_set": [
+        "GATES OF THE UNDERWORLD STRUCTURE DECK",
+        "STRUCTURE DECK LORD OF THE STORM",
+        "YUGI'S LEGENDARY DECKS",
+        "BATTLES OF LEGEND: GLORIOUS GALLERY",
+        "STARTER DECK YUGI",
+        "STARTER DECK YUGI Evolution",
+        "OTS TOURNAMENT PACK 9",
+        "5D's STARTER DECK DUELIST TOOLBOX",
+        "DARK LEGENDS",
+        "RETRO PACK",
+        "DRAGUNITY LEGION STRUCTURE DECK",
+        "STRUCTURE DECK: DARK WORLD",
+        "ZOMBIE WORLD STRUCTURE DECK",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
+    ],
+    "related_card": [],
+    "spell_trap_type": 1,
+    "icon": 20
+}

@@ -1,0 +1,33 @@
+{
+    "password": 81794107,
+    "forbidden_limited_status": null,
+    "name": "R.B. Lambda Cannon",
+    "filename": "R_B__Lambda_Cannon",
+    "card_text": "If this card is Normal or Special Summoned: You can target 1 \"R.B.\" monster in your GY, except \"R.B. Lambda Cannon\"; add it to your hand. While this card is linked to an \"R.B.\" Link Monster: You can pay 1200 LP; destroy this card, and if you do, look at your opponent's hand, then you can Special Summon 1 monster from it to their field, but negate its effects. You can only use each effect of \"R.B. Lambda Cannon\" once per turn.",
+    "release_date": 1758816000,
+    "available_set": [
+        "DOOM OF DIMENSIONS"
+    ],
+    "related_card": [
+        78710386,
+        33438265,
+        6043161,
+        44573911,
+        17188206,
+        43450363,
+        79859067,
+        16066654,
+        80071619,
+        5109321,
+        32216688,
+        6821579,
+        79436874
+    ],
+    "attribute": 12,
+    "attack": 1200,
+    "defense": 1200,
+    "monster_type": 7,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

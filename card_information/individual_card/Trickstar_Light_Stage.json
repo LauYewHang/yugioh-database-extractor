@@ -1,4 +1,6 @@
 {
+    "password": 35371948,
+    "forbidden_limited_status": null,
     "name": "Trickstar Light Stage",
     "filename": "Trickstar_Light_Stage",
     "card_text": "When this card is activated: You can add 1 \"Trickstar\" monster from your Deck to your hand. Once per turn: You can target 1 Set card in your opponent's Spell & Trap Zone; while this card is in the Field Zone, that Set card cannot be activated until the End Phase, and your opponent must activate it during the End Phase or else send it to the GY. Each time a \"Trickstar\" monster you control inflicts battle or effect damage to your opponent, inflict 200 damage to them.",
@@ -6,8 +8,8 @@
     "available_set": [
         "2018 MEGA-TINS MEGA PACK",
         "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "CODE OF THE DUELIST",
-        "STAR PACK: VRAINS"
+        "STAR PACK: VRAINS",
+        "CODE OF THE DUELIST"
     ],
     "related_card": [
         "Trickstar Aqua Angel",

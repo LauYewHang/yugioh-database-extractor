@@ -1,0 +1,27 @@
+{
+    "password": 41858121,
+    "forbidden_limited_status": null,
+    "name": "Vylon Matter",
+    "filename": "Vylon_Matter",
+    "card_text": "Select 3 Equip Spell Cards in your Graveyard. Return them to the Deck and apply 1 of these effects:\n\u25cfDraw 1 card.\n\u25cfDestroy 1 card your opponent controls.",
+    "release_date": 1297094400,
+    "available_set": [
+        "STORM OF RAGNAROK"
+    ],
+    "related_card": [
+        56768355,
+        55046718,
+        92035412,
+        90592429,
+        168917,
+        74657662,
+        93157004,
+        47228077,
+        65659181,
+        1644289,
+        10712320,
+        84313685
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

@@ -1,11 +1,13 @@
 {
+    "password": 81218874,
+    "forbidden_limited_status": null,
     "name": "Infestation Ripples",
     "filename": "Infestation_Ripples",
     "card_text": "Pay 500 Life Points to target 1 Level 4 or lower \"Steelswarm\" monster in your Graveyard; Special Summon it from the Graveyard.",
     "release_date": "2012-02-03",
     "available_set": [
-        "DUEL TERMINAL 6A",
-        "HIDDEN ARSENAL 6 OMEGA XYZ"
+        "HIDDEN ARSENAL 6 OMEGA XYZ",
+        "DUEL TERMINAL 6A"
     ],
     "related_card": [
         "Evilswarm Ophion",

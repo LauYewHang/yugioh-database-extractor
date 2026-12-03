@@ -1,0 +1,36 @@
+{
+    "password": 99940363,
+    "forbidden_limited_status": null,
+    "name": "Frost Blast of the Monarchs",
+    "filename": "Frost_Blast_of_the_Monarchs",
+    "card_text": "If you control a monster with 2400 or more ATK and 1000 DEF: Target 1 Set card on the field; destroy it. You can banish this card and 1 \"Monarch\" Spell/Trap Card from your Graveyard, then target 1 Set card on the field; destroy it.",
+    "release_date": 1458230400,
+    "available_set": [
+        "PREMIUM GOLD: INFINITE GOLD"
+    ],
+    "related_card": [
+        84171830,
+        95457011,
+        96570609,
+        31596518,
+        23064604,
+        18235309,
+        19870120,
+        59983249,
+        22842126,
+        98552723,
+        61466310,
+        5795980,
+        33609262,
+        67584223,
+        8522996,
+        26822796,
+        48716527,
+        63899196,
+        9283801,
+        79844764,
+        54241725
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

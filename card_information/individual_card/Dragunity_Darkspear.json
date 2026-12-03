@@ -1,13 +1,15 @@
 {
+    "password": 13361027,
+    "forbidden_limited_status": null,
     "name": "Dragunity Darkspear",
     "filename": "Dragunity_Darkspear",
     "card_text": "Once per turn: You can Tribute 1 Dragon \"Dragunity\" monster, then target 1 Level 4 or lower Winged Beast monster in your GY; Special Summon that target.",
     "release_date": "2010-09-25",
     "available_set": [
-        "DUEL TERMINAL 3",
-        "HIDDEN ARSENAL 3",
         "HIDDEN ARSENAL CHAPTER 1",
-        "DRAGUNITY LEGION STRUCTURE DECK"
+        "HIDDEN ARSENAL 3",
+        "DRAGUNITY LEGION STRUCTURE DECK",
+        "DUEL TERMINAL 3"
     ],
     "related_card": [
         "Dragon Mastery",

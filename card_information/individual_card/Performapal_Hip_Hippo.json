@@ -1,12 +1,14 @@
 {
+    "password": 41440148,
+    "forbidden_limited_status": null,
     "name": "Performapal Hip Hippo",
     "filename": "Performapal_Hip_Hippo",
     "card_text": "After you Normal Summon this card, you can Tribute Summon 1 Level 7 or higher monster in face-up Attack Position during your Main Phase this turn, in addition to your Normal Summon/Set. (You can only gain this effect once per turn.)",
     "release_date": "2014-08-15",
     "available_set": [
-        "DUELIST ALLIANCE",
-        "2015 MEGA-TINS MEGA PACK",
         "DUELIST ALLIANCE DELUXE EDITION",
+        "2015 MEGA-TINS MEGA PACK",
+        "DUELIST ALLIANCE",
         "STAR PACK ARC-V",
         "STARTER DECK YUYA"
     ],

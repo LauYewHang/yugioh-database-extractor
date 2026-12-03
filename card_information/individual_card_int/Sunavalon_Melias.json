@@ -1,0 +1,37 @@
+{
+    "password": 44478599,
+    "forbidden_limited_status": null,
+    "name": "Sunavalon Melias",
+    "filename": "Sunavalon_Melias",
+    "card_text": "2+ Plant monsters, including a Link Monster\nIf this card is Link Summoned: You can Special Summon 1 \"Sunseed Genius Loci\" from your GY. This card cannot be targeted for attacks, but does not prevent your opponent from attacking you directly. Once per turn: You can target 1 \"Sunvine\" Link Monster you control that this card points to; this turn, it can attack a number of times each Battle Phase, up to the number of \"Sunavalon\" Link Monsters you currently control.",
+    "release_date": 1622736000,
+    "available_set": [
+        "LIGHTNING OVERDRIVE",
+        "2022 TIN OF THE PHARAOH'S GODS"
+    ],
+    "related_card": [
+        54340229,
+        7984540,
+        39880350,
+        65285459,
+        93896655,
+        92770064,
+        27520594,
+        30013902,
+        66407907,
+        70473293,
+        28168762,
+        65563871,
+        53618293,
+        27946124,
+        53286626,
+        91557476
+    ],
+    "attribute": 15,
+    "attack": 0,
+    "defense": null,
+    "monster_type": 13,
+    "monster_card_type": 8194,
+    "link_rating": 3,
+    "link_arrow": 336
+}

@@ -1,0 +1,16 @@
+{
+    "password": 98596596,
+    "forbidden_limited_status": null,
+    "name": "Graveyard of Wandering Souls",
+    "filename": "Graveyard_of_Wandering_Souls",
+    "card_text": "If this card is already face-up on the field:\n\u25cfIf a monster you control is destroyed by battle and sent to the GY: Special Summon 1 \"Fireball Token\" (Pyro/FIRE/Level 1/ATK 100/DEF 100).\n\u25cfIf a monster(s) in your hand and/or field is sent to the GY by an opponent's card effect: Special Summon as many \"Fireball Tokens\" as possible, up to the number of sent monsters. You can only use this effect of \"Graveyard of Wandering Souls\" once per turn.",
+    "release_date": 1584633600,
+    "available_set": [
+        "DUEL OVERLOAD"
+    ],
+    "related_card": [
+        23116808
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

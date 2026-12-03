@@ -1,11 +1,13 @@
 {
+    "password": 89172051,
+    "forbidden_limited_status": null,
     "name": "Dragunity Legatus",
     "filename": "Dragunity_Legatus",
     "card_text": "If you control \"Dragon Ravine\" or a \"Dragunity\" monster: You can Special Summon this card from your hand. If a \"Dragunity\" Monster Card(s) is in your Spell & Trap Zone: You can target 1 Spell/Trap on the field; destroy it. You can only use each effect of \"Dragunity Legatus\" once per turn.",
     "release_date": "2021-04-16",
     "available_set": [
-        "BATTLES OF LEGEND: GLORIOUS GALLERY",
-        "GHOSTS FROM THE PAST"
+        "GHOSTS FROM THE PAST",
+        "BATTLES OF LEGEND: GLORIOUS GALLERY"
     ],
     "related_card": [
         "Dragon Mastery",

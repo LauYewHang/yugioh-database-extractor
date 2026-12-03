@@ -1,11 +1,13 @@
 {
+    "password": 8910240,
+    "forbidden_limited_status": null,
     "name": "Rose Papillon",
     "filename": "Rose_Papillon",
     "card_text": "During your Main Phase, you can Tribute Summon 1 Level 7 or higher monster in Attack Position in addition to your Normal Summon/Set. (You can only gain this effect once per turn.) While you control another Insect monster, this card can attack directly.",
     "release_date": "2023-10-20",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "AGE OF OVERLORD"
+        "AGE OF OVERLORD",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [],
     "attribute": "WIND",

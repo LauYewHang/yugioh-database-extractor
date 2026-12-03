@@ -1,16 +1,18 @@
 {
+    "password": 12014404,
+    "forbidden_limited_status": null,
     "name": "Gagaga Cowboy",
     "filename": "Gagaga_Cowboy",
     "card_text": "2 Level 4 monsters\nOnce per turn: You can detach 1 Xyz Material from this card; apply this effect, depending on this card's current battle position.\n\u25cfAttack Position: If this card attacks an opponent's monster this turn, it gains 1000 ATK, also the opponent's monster loses 500 ATK, during the Damage Step only.\n\u25cfDefense Position: Inflict 800 damage to your opponent.",
     "release_date": "2012-11-09",
     "available_set": [
-        "ABYSS RISING",
         "QUARTER CENTURY STAMPEDE",
-        "PREMIUM GOLD: INFINITE GOLD",
-        "COLLECTIBLE TIN 2013 WAVE 1",
-        "ASTRAL PACK FIVE",
         "BATTLE PACK 3 MONSTER LEAGUE",
-        "WING RAIDERS"
+        "WING RAIDERS",
+        "COLLECTIBLE TIN 2013 WAVE 1",
+        "ABYSS RISING",
+        "ASTRAL PACK FIVE",
+        "PREMIUM GOLD: INFINITE GOLD"
     ],
     "related_card": [
         "Dodododwarf Gogogoglove",

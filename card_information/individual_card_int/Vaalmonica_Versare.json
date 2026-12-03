@@ -1,0 +1,30 @@
+{
+    "password": 42193638,
+    "forbidden_limited_status": null,
+    "name": "Vaalmonica Versare",
+    "filename": "Vaalmonica_Versare",
+    "card_text": "Apply 1 of these effects. Unless you have a \"Vaalmonica\" card in your Pendulum Zone, your opponent chooses the effect.\n\u25cfGain 500 LP, then you can excavate cards from the top of your Deck until you excavate a \"Vaalmonica\" card, then add that card to your hand, also shuffle the rest into the Deck.\n\u25cfTake 500 damage, then you can send 1 \"Vaalmonica\" card from your Deck to the GY, except \"Vaalmonica Versare\".\nYou can only activate 1 \"Vaalmonica Versare\" per turn.",
+    "release_date": 1700150400,
+    "available_set": [
+        "VALIANT SMASHERS"
+    ],
+    "related_card": [
+        3048768,
+        30432463,
+        76821171,
+        23093373,
+        31971040,
+        98167225,
+        65496951,
+        14972952,
+        4582942,
+        78598237,
+        38491852,
+        5605529,
+        39210885,
+        1340142,
+        2815176
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

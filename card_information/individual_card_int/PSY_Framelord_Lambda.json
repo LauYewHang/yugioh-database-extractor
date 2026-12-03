@@ -1,0 +1,34 @@
+{
+    "password": 8802510,
+    "forbidden_limited_status": null,
+    "name": "PSY-Framelord Lambda",
+    "filename": "PSY_Framelord_Lambda",
+    "card_text": "2 monsters, except Tokens\nYou can activate the effects of \"PSY-Framegear\" monsters in your hand even while you control a monster(s). If a face-up Psychic monster you control is banished face-up while you control this monster (except during the Damage Step): You can activate this effect; during the End Phase of this turn, add 1 \"PSY-Frame\" card from your Deck to your hand. You can only use this effect of \"PSY-Framelord Lambda\" once per turn.",
+    "release_date": 1562860800,
+    "available_set": [
+        "BATTLES OF LEGEND: HERO'S REVENGE",
+        "BATTLES OF LEGEND - CHAPTER 1",
+        "MAXIMUM GOLD: EL DORADO"
+    ],
+    "related_card": [
+        51053997,
+        575512,
+        49036338,
+        43266605,
+        36970611,
+        75425043,
+        2810642,
+        74203495,
+        1697104,
+        38814750,
+        74586817,
+        37192109
+    ],
+    "attribute": 11,
+    "attack": 1700,
+    "defense": null,
+    "monster_type": 21,
+    "monster_card_type": 8194,
+    "link_rating": 2,
+    "link_arrow": 10
+}

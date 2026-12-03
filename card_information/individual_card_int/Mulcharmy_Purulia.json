@@ -1,0 +1,28 @@
+{
+    "password": 84192580,
+    "forbidden_limited_status": null,
+    "name": "Mulcharmy Purulia",
+    "filename": "Mulcharmy_Purulia",
+    "card_text": "If you control no cards (Quick Effect): You can discard this card; apply these effects this turn.\n\u25cfEach time your opponent Normal or Special Summons a monster(s) from the hand, immediately draw 1 card.\n\u25cfOnce, during this End Phase, if the number of cards in your hand is more than the number of cards your opponent controls +6, you must randomly shuffle cards from your hand into the Deck so the number in your hand equals the number your opponent controls +6.\nYou can only activate 1 other \"Mulcharmy\" monster effect, the turn you activate this effect.",
+    "release_date": 1721318400,
+    "available_set": [
+        "Legendary 5D's Decks",
+        "THE INFINITE FORBIDDEN",
+        "2025 MEGA-PACK TIN",
+        "LEGENDARY MODERN DECKS 2026",
+        "MAZE OF THE MASTER",
+        "LEGENDARY ARC-V DECKS",
+        "WINNER'S PACK 2026-2027"
+    ],
+    "related_card": [
+        42141493,
+        87126721
+    ],
+    "attribute": 13,
+    "attack": 100,
+    "defense": 600,
+    "monster_type": 14,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

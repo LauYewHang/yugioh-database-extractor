@@ -1,11 +1,13 @@
 {
+    "password": 63013339,
+    "forbidden_limited_status": null,
     "name": "Sky Striker Ace - Camellia",
     "filename": "Sky_Striker_Ace___Camellia",
     "card_text": "2 Effect Monsters\nMust first be Link Summoned. You can only Special Summon \"Sky Striker Ace - Camellia(s)\" once per turn. Once per turn, if you have 3 or less Spells in your GY: You can send 1 \"Sky Striker\" card from your Deck to the GY. If this card is sent to the GY: You can target 1 monster your opponent controls; Special Summon this card to your opponent's field (but shift control to its owner during the End Phase of this turn), and if you do, send that targeted monster to the GY.",
     "release_date": "2026-03-13",
     "available_set": [
-        "LEGENDARY MODERN DECKS 2026",
-        "LEGENDARY MODERN DECKS 2026 - bonus card"
+        "LEGENDARY MODERN DECKS 2026 - bonus card",
+        "LEGENDARY MODERN DECKS 2026"
     ],
     "related_card": [
         "Aileron",

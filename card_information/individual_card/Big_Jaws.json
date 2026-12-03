@@ -1,13 +1,15 @@
 {
+    "password": 51254277,
+    "forbidden_limited_status": null,
     "name": "Big Jaws",
     "filename": "Big_Jaws",
     "card_text": "At the end of the Battle Phase, if this card attacked: Banish it.",
     "release_date": "2011-08-16",
     "available_set": [
-        "BATTLE PACK EPIC DAWN",
         "GENERATION FORCE",
         "DUEL TERMINAL 7A",
-        "STAR PACK 2013"
+        "STAR PACK 2013",
+        "BATTLE PACK EPIC DAWN"
     ],
     "related_card": [],
     "attribute": "WATER",

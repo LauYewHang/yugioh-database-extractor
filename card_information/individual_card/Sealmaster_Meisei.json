@@ -1,12 +1,14 @@
 {
+    "password": 2468169,
+    "forbidden_limited_status": null,
     "name": "Sealmaster Meisei",
     "filename": "Sealmaster_Meisei",
     "card_text": "One of the few people who has a good command of Talismans. His history is a mystery.",
     "release_date": "2004-06-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
         "ANCIENT SANCTUARY",
-        "SPEED DUEL: STREETS OF BATTLE CITY"
+        "SPEED DUEL: STREETS OF BATTLE CITY",
+        "DARK REVELATION Volume 2"
     ],
     "related_card": [
         "Talisman of Spell Sealing",

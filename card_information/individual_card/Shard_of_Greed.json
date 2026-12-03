@@ -1,16 +1,18 @@
 {
+    "password": 33904024,
+    "forbidden_limited_status": null,
     "name": "Shard of Greed",
     "filename": "Shard_of_Greed",
     "card_text": "Each time you draw a card(s) for your normal draw in your Draw Phase, place 1 Greed Counter on this card. You can send this card with 2 or more Greed Counters to the GY; draw 2 cards.",
     "release_date": "2011-11-15",
     "available_set": [
-        "DEMO PROGRESSION SET 2026",
-        "STARTER DECK YUGI RELOADED",
-        "SPEED DUEL STARTER DECK: DESTINY MASTERS",
-        "SPEED DUEL TOURNAMENT PACK 3",
+        "PHOTON SHOCKWAVE",
         "STARTER DECK KAIBA RELOADED",
         "Event Pack Speed Duel",
-        "PHOTON SHOCKWAVE",
+        "SPEED DUEL STARTER DECK: DESTINY MASTERS",
+        "SPEED DUEL TOURNAMENT PACK 3",
+        "DEMO PROGRESSION SET 2026",
+        "STARTER DECK YUGI RELOADED",
         "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [],

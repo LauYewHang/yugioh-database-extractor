@@ -1,0 +1,23 @@
+{
+    "password": 57319935,
+    "forbidden_limited_status": null,
+    "name": "Xyz Xtreme !!",
+    "filename": "Xyz_Xtreme___",
+    "card_text": "When an Xyz Monster you control is destroyed by battle: Pay 1000 Life Points; you reveal 1 Xyz Monster from the Extra Deck with a Rank less than or equal to that destroyed monster's, and so can your opponent (simultaneously). The player who revealed the monster with lower ATK takes damage equal to the difference between the revealed monsters' ATK's. If the opponent doesn't reveal a monster, inflict damage to your opponent equal to the ATK of your revealed monster.",
+    "release_date": 1352390400,
+    "available_set": [
+        "ABYSS RISING"
+    ],
+    "related_card": [
+        69852487,
+        35989913,
+        67630394,
+        88917691,
+        87890143,
+        90315086,
+        31398842,
+        43150717
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

@@ -1,12 +1,14 @@
 {
+    "password": 93369354,
+    "forbidden_limited_status": "Forbidden",
     "name": "Fishborg Blaster",
     "filename": "Fishborg_Blaster",
     "card_text": "If you control a face-up Level 3 or lower WATER monster: You can discard 1 card; Special Summon this card from your GY. If this card is used as Synchro Material, all other Synchro Materials must be WATER.",
     "release_date": "2009-09-01",
     "available_set": [
+        "TURBO PACK BOOSTER SIX",
         "ANCIENT PROPHECY",
-        "QUARTER CENTURY BONANZA",
-        "TURBO PACK BOOSTER SIX"
+        "QUARTER CENTURY BONANZA"
     ],
     "related_card": [
         "Fishborg Doctor"

@@ -1,11 +1,13 @@
 {
+    "password": 48445393,
+    "forbidden_limited_status": null,
     "name": "Scrapstorm",
     "filename": "Scrapstorm",
     "card_text": "Target 1 \"Scrap\" monster you control; send 1 \"Scrap\" monster from your Deck to the Graveyard, then draw 1 card, then destroy that monster.",
     "release_date": "2010-08-17",
     "available_set": [
-        "ASTRAL PACK FOUR",
-        "DUELIST REVOLUTION"
+        "DUELIST REVOLUTION",
+        "ASTRAL PACK FOUR"
     ],
     "related_card": [
         "Atomic Scrap Dragon",

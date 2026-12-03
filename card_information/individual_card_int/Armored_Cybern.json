@@ -1,0 +1,42 @@
+{
+    "password": 67159705,
+    "forbidden_limited_status": null,
+    "name": "Armored Cybern",
+    "filename": "Armored_Cybern",
+    "card_text": "Once per turn, you can either: Target 1 \"Cyber Dragon\" you control, or 1 Fusion Monster you control that lists \"Cyber Dragon\" as Fusion Material; equip this card to that target, OR: Unequip this card and Special Summon it. Once per turn, while equipped to a monster by this effect: You can target 1 face-up monster on the field; the equipped monster loses exactly 1000 ATK (even if this card leaves the field), and if it does, destroy that target. If the equipped monster would be destroyed by battle or card effect, destroy this card instead.",
+    "release_date": 1202832000,
+    "available_set": [
+        "PHANTOM DARKNESS",
+        "CYBER DRAGON REVOLUTION STRUCTURE DECK",
+        "LEGENDARY DRAGON DECKS",
+        "MACHINA MAYHEM STRUCTURE DECK"
+    ],
+    "related_card": [
+        79875526,
+        79229522,
+        64599569,
+        70095154,
+        23893227,
+        59281922,
+        56364287,
+        1142880,
+        46724542,
+        29975188,
+        5373478,
+        1546123,
+        32768230,
+        74157028,
+        5370235,
+        56100345,
+        63031396,
+        2507443,
+        26439287
+    ],
+    "attribute": 16,
+    "attack": 0,
+    "defense": 2000,
+    "monster_type": 7,
+    "monster_card_type": 258,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

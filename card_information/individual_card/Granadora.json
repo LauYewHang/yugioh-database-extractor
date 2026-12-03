@@ -1,13 +1,15 @@
 {
+    "password": 13944422,
+    "forbidden_limited_status": null,
     "name": "Granadora",
     "filename": "Granadora",
     "card_text": "If this card is Summoned: Gain 1000 LP. If this card is destroyed and sent to the GY: You take 2000 damage.",
     "release_date": "2004-03-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
+        "SPEED DUEL: BATTLE CITY FINALS",
         "INVASION OF CHAOS (LC01 25th Anniversary Edition)",
         "INVASION OF CHAOS",
-        "SPEED DUEL: BATTLE CITY FINALS"
+        "DARK REVELATION Volume 2"
     ],
     "related_card": [],
     "attribute": "WATER",

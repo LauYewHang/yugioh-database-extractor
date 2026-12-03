@@ -1,0 +1,32 @@
+{
+    "password": 96345184,
+    "forbidden_limited_status": null,
+    "name": "Infinity of the Sacred Beasts - Raviel, Lord of Phantasms",
+    "filename": "Infinity_of_the_Sacred_Beasts___Raviel__Lord_of_Phantasms",
+    "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned with the effect of a \"Sacred Beast\" card. You can reveal this card in your hand; add 1 \"Sacred Beast\" monster from your Deck to your hand except \"Infinity of the Sacred Beasts - Raviel, Lord of Phantasms\", then discard 1 card. You can only use this effect of \"Infinity of the Sacred Beasts - Raviel, Lord of Phantasms\" once per turn. Once per turn (Quick Effect): You can Tribute 2 other \"Sacred Beast\" monsters; destroy as many monsters your opponent controls as possible, and if you do, this card gains 1000 ATK for each card destroyed.",
+    "release_date": 1783008000,
+    "available_set": [
+        "CHAOS ORIGINS"
+    ],
+    "related_card": [
+        86132414,
+        53701259,
+        50251045,
+        65861210,
+        23856331,
+        59138498,
+        50147815,
+        38776201,
+        3441553,
+        1259915,
+        22734799,
+        7894706
+    ],
+    "attribute": 12,
+    "attack": 4000,
+    "defense": 4000,
+    "monster_type": 3,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 10
+}

@@ -1,11 +1,13 @@
 {
+    "password": 74891384,
+    "forbidden_limited_status": null,
     "name": "Adamancipator Crystal - Raptite",
     "filename": "Adamancipator_Crystal___Raptite",
     "card_text": "If this card is Special Summoned by the effect of an \"Adamancipator\" card: You can place 1 Rock monster from your hand or GY on top of the Deck. If this card is in your GY: You can target 1 WIND Synchro Monster you control or in your GY; return it to the Extra Deck, and if you do, place this card on top of the Deck. You can only use each effect of \"Adamancipator Crystal - Raptite\" once per turn.",
     "release_date": "2020-04-02",
     "available_set": [
-        "SECRET SLAYERS",
-        "2021 TIN OF ANCIENT BATTLES"
+        "2021 TIN OF ANCIENT BATTLES",
+        "SECRET SLAYERS"
     ],
     "related_card": [
         "Adamancipator Analyzer",

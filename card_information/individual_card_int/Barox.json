@@ -1,0 +1,23 @@
+{
+    "password": 6840573,
+    "forbidden_limited_status": null,
+    "name": "Barox",
+    "filename": "Barox",
+    "card_text": "\"Frenzied Panda\" + \"Ryu-Kishin\"",
+    "release_date": 1366300800,
+    "available_set": [
+        "ASTRAL PACK TWO",
+        "BATTLES OF LEGEND: TERMINAL REVENGE"
+    ],
+    "related_card": [
+        98818516,
+        15303296
+    ],
+    "attribute": 12,
+    "attack": 1380,
+    "defense": 1530,
+    "monster_type": 3,
+    "monster_card_type": 8,
+    "level_rank_type": 1,
+    "level_rank_rating": 5
+}

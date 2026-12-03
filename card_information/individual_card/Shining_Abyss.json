@@ -1,12 +1,14 @@
 {
+    "password": 87303357,
+    "forbidden_limited_status": null,
     "name": "Shining Abyss",
     "filename": "Shining_Abyss",
     "card_text": "This monster employs the powers of both Light and Darkness.",
     "release_date": "2003-03-01",
     "available_set": [
-        "DARK BEGINNING 1",
         "LABYRINTH OF NIGHTMARE",
-        "Speed Duel: Battle City Box"
+        "Speed Duel: Battle City Box",
+        "DARK BEGINNING 1"
     ],
     "related_card": [],
     "attribute": "LIGHT",

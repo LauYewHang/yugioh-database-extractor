@@ -1,0 +1,18 @@
+{
+    "password": 57900671,
+    "forbidden_limited_status": null,
+    "name": "Cynet Rollback",
+    "filename": "Cynet_Rollback",
+    "card_text": "Target 1 of your banished Cyberse monsters; Special Summon it. During your Main Phase, if your LP are 2000 or less: You can banish this card from your GY, then target 2 of your banished Cyberse monsters; add them to your hand. You can only use each effect of \"Cynet Rollback\" once per turn.",
+    "release_date": 1683216000,
+    "available_set": [
+        "CYBERSTORM ACCESS"
+    ],
+    "related_card": [
+        56337500,
+        57940938,
+        2347477
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

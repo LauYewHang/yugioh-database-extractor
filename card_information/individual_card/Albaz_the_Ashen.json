@@ -1,11 +1,13 @@
 {
+    "password": 37683547,
+    "forbidden_limited_status": null,
     "name": "Albaz the Ashen",
     "filename": "Albaz_the_Ashen",
     "card_text": "This card's name becomes \"Fallen of Albaz\" while on the field or in the GY. While a Level 8 Fusion Monster is in your GY, this card gains 200 ATK for each monster in your GY, also your opponent cannot target other monsters you control with card effects. If a monster(s) you control leaves the field by an opponent's card effect, while this card and a Fusion Monster are in your GY (except during the Damage Step): You can Special Summon this card. You can only use this effect of \"Albaz the Ashen\" once per turn.",
     "release_date": "2022-08-05",
     "available_set": [
-        "POWER OF THE ELEMENTS",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "POWER OF THE ELEMENTS"
     ],
     "related_card": [
         "Alba System Dogmatikalamity",

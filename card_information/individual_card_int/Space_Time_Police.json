@@ -1,0 +1,19 @@
+{
+    "password": 47126872,
+    "forbidden_limited_status": null,
+    "name": "Space-Time Police",
+    "filename": "Space_Time_Police",
+    "card_text": "When this card is Special Summoned: Target 1 face-up card your opponent controls; banish that target. When this card leaves the field: Set the card that was banished by this effect to your opponent's side of the field.",
+    "release_date": 1313424000,
+    "available_set": [
+        "GENERATION FORCE"
+    ],
+    "related_card": [],
+    "attribute": 16,
+    "attack": 2300,
+    "defense": 1500,
+    "monster_type": 21,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 5
+}

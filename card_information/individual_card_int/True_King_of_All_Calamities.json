@@ -1,0 +1,41 @@
+{
+    "password": 88581108,
+    "forbidden_limited_status": 1,
+    "name": "True King of All Calamities",
+    "filename": "True_King_of_All_Calamities",
+    "card_text": "2+ Level 9 monsters\nOnce per turn (Quick Effect): You can detach 1 material from this card and declare 1 Attribute; this turn, all face-up monsters on the field become that Attribute, also all monsters in your opponent's possession with that Attribute cannot activate their effects or attack. Monsters that \"True Draco\" and \"True King\" monsters in your hand would destroy with their effects can be chosen from your opponent's field.",
+    "release_date": 1493913600,
+    "available_set": [
+        "MYSTIC FIGHTERS",
+        "MAXIMUM CRISIS"
+    ],
+    "related_card": [
+        58984738,
+        75425320,
+        66092596,
+        13035077,
+        94982447,
+        87765315,
+        22499034,
+        95004025,
+        58205203,
+        94160895,
+        34079868,
+        21377582,
+        12800564,
+        57761191,
+        61529473,
+        49430782,
+        96746083,
+        82321037,
+        30539496,
+        35125879
+    ],
+    "attribute": 12,
+    "attack": 3000,
+    "defense": 3000,
+    "monster_type": 26,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 9
+}

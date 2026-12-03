@@ -1,0 +1,42 @@
+{
+    "password": 26211048,
+    "forbidden_limited_status": null,
+    "name": "Inzektor Exa-Stag",
+    "filename": "Inzektor_Exa_Stag",
+    "card_text": "2 Level 5 Insect monsters\nOnce per turn: You can detach 1 material from this card, then target 1 monster your opponent controls or in their GY; equip that target to this card. This card gains ATK/DEF equal to half the original ATK/DEF of the monster(s) equipped by this effect.",
+    "release_date": 1336406400,
+    "available_set": [
+        "THE GRAND CREATORS",
+        "GALACTIC OVERLORD"
+    ],
+    "related_card": [
+        79155167,
+        51549976,
+        95395761,
+        87973893,
+        21790410,
+        87047074,
+        68184115,
+        38450736,
+        66066482,
+        259314,
+        65844845,
+        94573223,
+        21977828,
+        52601736,
+        69207766,
+        2461031,
+        38643567,
+        16550875,
+        64038662,
+        74854609,
+        97946536
+    ],
+    "attribute": 12,
+    "attack": 800,
+    "defense": 800,
+    "monster_type": 10,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 5
+}

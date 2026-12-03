@@ -1,13 +1,15 @@
 {
+    "password": 75425320,
+    "forbidden_limited_status": null,
     "name": "Disciples of the True Dracophoenix",
     "filename": "Disciples_of_the_True_Dracophoenix",
     "card_text": "You can target 3 \"True Draco\" and/or \"True King\" cards in your GY; shuffle them into the Deck, then draw 1 card. During your Main Phase, you can: Immediately after this effect resolves, Tribute Summon 1 \"True Draco\" or \"True King\" monster face-up. If this card is sent from the Spell & Trap Zone to the GY: You can target 1 Spell/Trap on the field; destroy it. You can only use each effect of \"Disciples of the True Dracophoenix\" once per turn.",
     "release_date": "2017-05-05",
     "available_set": [
         "2018 MEGA-TINS MEGA PACK",
-        "MAXIMUM CRISIS",
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
         "OTS TOURNAMENT PACK 5",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "MAXIMUM CRISIS"
     ],
     "related_card": [
         "Dinomight Knight, the True Dracofighter",

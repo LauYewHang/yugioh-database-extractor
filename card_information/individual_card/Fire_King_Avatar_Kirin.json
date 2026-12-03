@@ -1,11 +1,13 @@
 {
+    "password": 96594609,
+    "forbidden_limited_status": null,
     "name": "Fire King Avatar Kirin",
     "filename": "Fire_King_Avatar_Kirin",
     "card_text": "If a face-up \"Fire King\" monster(s) you control is destroyed by card effect (except during the Damage Step): You can Special Summon this card from your hand. If this card is destroyed and sent to the GY: You can send 1 FIRE monster from your Deck to the GY.",
     "release_date": "2013-02-08",
     "available_set": [
-        "ONSLAUGHT OF THE FIRE KINGS STRUCTURE DECK",
-        "STRUCTURE DECK: FIRE KINGS"
+        "STRUCTURE DECK: FIRE KINGS",
+        "ONSLAUGHT OF THE FIRE KINGS STRUCTURE DECK"
     ],
     "related_card": [
         "Circle of the Fire Kings",

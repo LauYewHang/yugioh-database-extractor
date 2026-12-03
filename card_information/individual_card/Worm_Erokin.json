@@ -1,11 +1,13 @@
 {
+    "password": 14936691,
+    "forbidden_limited_status": null,
     "name": "Worm Erokin",
     "filename": "Worm_Erokin",
     "card_text": "This card cannot be Special Summoned. Once per turn, select 1 face-up Reptile-Type \"Worm\" monster on the field and change it to face-down Defense Position.",
     "release_date": "2009-11-10",
     "available_set": [
-        "DUEL TERMINAL 1",
-        "HIDDEN ARSENAL"
+        "HIDDEN ARSENAL",
+        "DUEL TERMINAL 1"
     ],
     "related_card": [
         "Aztekipede, the Worm Warrior",

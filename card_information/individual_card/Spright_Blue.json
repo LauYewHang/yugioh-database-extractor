@@ -1,13 +1,15 @@
 {
+    "password": 76145933,
+    "forbidden_limited_status": null,
     "name": "Spright Blue",
     "filename": "Spright_Blue",
     "card_text": "If you control a Level/Rank 2 monster, you can Special Summon this card (from your hand). You can only Special Summon \"Spright Blue\" once per turn this way. If this card is Special Summoned: You can add 1 \"Spright\" monster from your Deck to your hand, except \"Spright Blue\". You can only use this effect of \"Spright Blue\" once per turn.",
     "release_date": "2022-08-05",
     "available_set": [
-        "POWER OF THE ELEMENTS",
-        "BATTLES OF LEGEND: TERMINAL REVENGE",
         "RARITY COLLECTION 5",
-        "OTS TOURNAMENT PACK 21"
+        "OTS TOURNAMENT PACK 21",
+        "BATTLES OF LEGEND: TERMINAL REVENGE",
+        "POWER OF THE ELEMENTS"
     ],
     "related_card": [
         "Gigantic Spright",

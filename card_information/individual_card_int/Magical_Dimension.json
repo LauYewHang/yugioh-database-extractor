@@ -1,0 +1,27 @@
+{
+    "password": 28553439,
+    "forbidden_limited_status": null,
+    "name": "Magical Dimension",
+    "filename": "Magical_Dimension",
+    "card_text": "If you control a Spellcaster monster: Target 1 monster you control; Tribute that target, then Special Summon 1 Spellcaster monster from your hand, then you can destroy 1 monster on the field.",
+    "release_date": 1137513600,
+    "available_set": [
+        "CHAMPION PACK GAME TWO",
+        "MAXIMUM GOLD: EL DORADO",
+        "YUGI'S LEGENDARY DECKS",
+        "SPELLCASTER'S COMMAND STRUCTURE DECK",
+        "TURBO PACK BOOSTER TWO",
+        "TURBO PACK BOOSTER SIX",
+        "STRUCTURE DECK: ORDER OF THE SPELLCASTERS",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
+        "STRUCTURE DECK SPELLCASTER'S JUDGMENT",
+        "STARTER DECK YUGI RELOADED",
+        "LEGENDARY DECKS II"
+    ],
+    "related_card": [
+        77683371,
+        22623509
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

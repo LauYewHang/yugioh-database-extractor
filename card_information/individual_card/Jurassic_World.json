@@ -1,11 +1,13 @@
 {
+    "password": 10080320,
+    "forbidden_limited_status": null,
     "name": "Jurassic World",
     "filename": "Jurassic_World",
     "card_text": "All Dinosaur monsters on the field gain 300 ATK/DEF.",
     "release_date": "2006-10-20",
     "available_set": [
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
         "SPEED DUEL GX: MIDTERM DESTRUCTION",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
         "STRUCTURE DECK DINOSAUR'S RAGE"
     ],
     "related_card": [

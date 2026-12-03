@@ -1,0 +1,25 @@
+{
+    "password": 87751584,
+    "forbidden_limited_status": null,
+    "name": "Gatling Dragon",
+    "filename": "Gatling_Dragon",
+    "card_text": "\"Barrel Dragon\" + \"Blowback Dragon\"\nOnce per turn: You can toss a coin 3 times and destroy as many monsters on the field as possible, but not more than the number of heads.",
+    "release_date": 1109606400,
+    "available_set": [
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "FLAMING ETERNITY",
+        "OTS TOURNAMENT PACK 7",
+        "DARK REVELATION Volume 3"
+    ],
+    "related_card": [
+        81480460,
+        25551951
+    ],
+    "attribute": 12,
+    "attack": 2600,
+    "defense": 1200,
+    "monster_type": 7,
+    "monster_card_type": 10,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

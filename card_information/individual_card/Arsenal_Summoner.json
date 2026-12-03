@@ -1,13 +1,15 @@
 {
+    "password": 85489096,
+    "forbidden_limited_status": null,
     "name": "Arsenal Summoner",
     "filename": "Arsenal_Summoner",
     "card_text": "FLIP: Add 1 \"Guardian\" card from your Deck to your hand, except \"Celtic Guardian\", \"Winged Dragon, Guardian of the Fortress #1\", \"Winged Dragon, Guardian of the Fortress #2\", \"Guardian of the Labyrinth\", or \"The Reliable Guardian\".",
     "release_date": "2003-12-01",
     "available_set": [
+        "DARK CRISIS",
         "DARK REVELATION Volume 1",
         "DARK CRISIS (LC01 25th Anniversary Edition)",
         "DARK CRISIS (Reprint)",
-        "DARK CRISIS",
         "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
     ],
     "related_card": [

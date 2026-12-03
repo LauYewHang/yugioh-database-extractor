@@ -1,0 +1,31 @@
+{
+    "password": 75902998,
+    "forbidden_limited_status": null,
+    "name": "Trap Hole of Spikes",
+    "filename": "Trap_Hole_of_Spikes",
+    "card_text": "When an opponent's monster that was Normal or Special Summoned this turn declares an attack: Destroy that attacking monster, and if you do, inflict damage to your opponent equal to half the original ATK of that monster.",
+    "release_date": 1460649600,
+    "available_set": [
+        "SPEED DUEL: BATTLE CITY FINALS",
+        "OTS TOURNAMENT PACK 21",
+        "MILLENNIUM PACK"
+    ],
+    "related_card": [
+        12755462,
+        75294187,
+        75416738,
+        55428242,
+        952523,
+        45803070,
+        88078306,
+        82738277,
+        91812341,
+        28201945,
+        49027020,
+        6511113,
+        73639099,
+        28868394
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

@@ -1,11 +1,13 @@
 {
+    "password": 45458027,
+    "forbidden_limited_status": null,
     "name": "Gearspring Spirit",
     "filename": "Gearspring_Spirit",
     "card_text": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by having only Machine-Type monsters in your Graveyard (min. 1). Once per turn: You can target 1 face-up monster your opponent controls; its ATK becomes 0 until the End Phase.",
     "release_date": "2013-02-01",
     "available_set": [
-        "DUEL TERMINAL 7B",
-        "HIDDEN ARSENAL 7 KNIGHT OF STARS"
+        "HIDDEN ARSENAL 7 KNIGHT OF STARS",
+        "DUEL TERMINAL 7B"
     ],
     "related_card": [],
     "attribute": "DARK",

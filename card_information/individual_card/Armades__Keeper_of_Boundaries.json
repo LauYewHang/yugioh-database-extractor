@@ -1,13 +1,15 @@
 {
+    "password": 88033975,
+    "forbidden_limited_status": null,
     "name": "Armades, Keeper of Boundaries",
     "filename": "Armades__Keeper_of_Boundaries",
     "card_text": "1 Tuner + 1+ non-Tuners\nIf this card battles, your opponent cannot activate cards or effects until the end of the Damage Step.",
     "release_date": "2013-08-09",
     "available_set": [
-        "BATTLES OF LEGEND: GLORIOUS GALLERY",
+        "JUDGMENT OF THE LIGHT",
         "PREMIUM GOLD: RETURN OF THE BLING",
-        "2014 MEGA-TINS MEGA PACK",
-        "JUDGMENT OF THE LIGHT"
+        "BATTLES OF LEGEND: GLORIOUS GALLERY",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [],
     "attribute": "LIGHT",

@@ -1,0 +1,28 @@
+{
+    "password": 4575541,
+    "forbidden_limited_status": null,
+    "name": "Here There Be Dragons",
+    "filename": "Here_There_Be_Dragons",
+    "card_text": "Special Summon 1 \"Dragon Ruler\" monster from your hand, GY, or banishment, then immediately after this effect resolves, you can Xyz Summon 1 \"Dragon Ruler\" Xyz Monster using only \"Dragon Ruler\" monsters you control. During your Main Phase: You can banish this card from your GY, then target any number of your banished \"Dragon Ruler\" monsters with different Attributes; return them to the GY. You can only use 1 \"Here There Be Dragons\" effect per turn, and only once that turn.",
+    "release_date": 1746115200,
+    "available_set": [
+        "ALLIANCE INSIGHT"
+    ],
+    "related_card": [
+        53804307,
+        53797637,
+        4965193,
+        67359907,
+        30350202,
+        89185742,
+        94655777,
+        91020571,
+        90411554,
+        58201062,
+        27415516,
+        89399912,
+        26400609
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

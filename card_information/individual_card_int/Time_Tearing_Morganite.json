@@ -1,0 +1,19 @@
+{
+    "password": 19403423,
+    "forbidden_limited_status": null,
+    "name": "Time-Tearing Morganite",
+    "filename": "Time_Tearing_Morganite",
+    "card_text": "For the rest of this Duel, apply the following effects.\n\u25cfYou cannot activate monster effects in the hand.\n\u25cfDraw 2 cards instead of 1 for your normal draw during your Draw Phase.\n\u25cfYou can conduct 2 Normal Summons/Sets per turn, not just 1.\nYou can banish this card from your GY, then discard 1 \"Time-Tearing Morganite\"; your opponent cannot activate monster effects when you Normal Summon this turn.",
+    "release_date": 1683216000,
+    "available_set": [
+        "CYBERSTORM ACCESS",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
+    ],
+    "related_card": [
+        61822419,
+        29439831,
+        81756619
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

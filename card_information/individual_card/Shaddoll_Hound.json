@@ -1,13 +1,15 @@
 {
+    "password": 52551211,
+    "forbidden_limited_status": null,
     "name": "Shaddoll Hound",
     "filename": "Shaddoll_Hound",
     "card_text": "FLIP: You can target 1 \"Shaddoll\" card in your GY; add it to your hand.\nIf this card is sent to the GY by a card effect: You can target 1 monster on the field; change its battle position. (Flip monsters' effects are not activated at this time, except \"Shaddoll\" monsters'.) You can only use 1 \"Shaddoll Hound\" effect per turn, and only once that turn.",
     "release_date": "2014-09-12",
     "available_set": [
         "DUELIST ALLIANCE DELUXE EDITION",
+        "THE NEW CHALLENGERS",
         "2015 MEGA-TINS MEGA PACK",
-        "STRUCTURE DECK: SHADDOLL SHOWDOWN",
-        "THE NEW CHALLENGERS"
+        "STRUCTURE DECK: SHADDOLL SHOWDOWN"
     ],
     "related_card": [
         "Curse of the Shadow Prison",

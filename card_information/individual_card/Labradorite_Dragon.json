@@ -1,11 +1,14 @@
 {
+    "password": 62514770,
+    "forbidden_limited_status": null,
     "name": "Labradorite Dragon",
     "filename": "Labradorite_Dragon",
     "card_text": "The ancients compared this prized creature to moonlight rippling across water. A bringer of harmony, reminder of past glories, able to soothe the hearts of even the most ambitious men.",
     "release_date": "2013-11-08",
     "available_set": [
+        "SHADOW SPECTERS",
         "STRUCTURE DECK: ROKKET REVOLT",
-        "SHADOW SPECTERS"
+        "GLORIOUS VICTORS"
     ],
     "related_card": [],
     "attribute": "DARK",

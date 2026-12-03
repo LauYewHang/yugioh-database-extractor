@@ -1,0 +1,39 @@
+{
+    "password": 1005587,
+    "forbidden_limited_status": null,
+    "name": "Void Trap Hole",
+    "filename": "Void_Trap_Hole",
+    "card_text": "When your opponent Special Summons a monster(s) with 2000 or more ATK: Negate the effects of 1 of those monsters with 2000 or more ATK, and if you do, destroy it.",
+    "release_date": 1346083200,
+    "available_set": [
+        "QUARTER CENTURY STAMPEDE",
+        "STRUCTURE DECK: BEWARE OF TRAPTRIX",
+        "RETURN OF THE DUELIST",
+        "PREMIUM GOLD: INFINITE GOLD"
+    ],
+    "related_card": [
+        32467459,
+        12755462,
+        82434071,
+        23440231,
+        97051536,
+        75294187,
+        75416738,
+        55428242,
+        952523,
+        45803070,
+        88078306,
+        82738277,
+        91812341,
+        28201945,
+        49027020,
+        6511113,
+        73639099,
+        28868394,
+        31548814,
+        60830240,
+        78748366
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

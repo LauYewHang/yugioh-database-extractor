@@ -1,11 +1,13 @@
 {
+    "password": 45730592,
+    "forbidden_limited_status": null,
     "name": "Adamancipator Resonance",
     "filename": "Adamancipator_Resonance",
     "card_text": "When a monster effect is activated, while you control an \"Adamancipator\" Synchro Monster: Negate the activation, and if you do, destroy it.",
     "release_date": "2020-04-02",
     "available_set": [
-        "SECRET SLAYERS",
-        "2021 TIN OF ANCIENT BATTLES"
+        "2021 TIN OF ANCIENT BATTLES",
+        "SECRET SLAYERS"
     ],
     "related_card": [
         "Adamancipator Analyzer",

@@ -1,11 +1,13 @@
 {
+    "password": 79757784,
+    "forbidden_limited_status": null,
     "name": "Tamtam the Melodious Diva",
     "filename": "Tamtam_the_Melodious_Diva",
     "card_text": "If this card is Special Summoned while you control a \"Melodious\" monster: You can add 1 \"Polymerization\" from your Deck or Graveyard to your hand. If this card is sent to the Graveyard as a Fusion Material for a Fusion Summon: You can target 1 \"Melodious\" monster you control; it loses 500 ATK, and if it does, inflict 500 damage to your opponent.",
     "release_date": "2015-08-07",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "CLASH OF REBELLIONS"
+        "CLASH OF REBELLIONS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "1st Movement Solo",

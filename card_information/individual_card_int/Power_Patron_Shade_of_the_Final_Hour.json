@@ -1,0 +1,37 @@
+{
+    "password": 22404570,
+    "forbidden_limited_status": null,
+    "name": "Power Patron Shade of the Final Hour",
+    "filename": "Power_Patron_Shade_of_the_Final_Hour",
+    "card_text": "Special Summon 1 \"Power Patron\" monster from your hand, face-up Extra Deck, or GY, then you can apply these effects in sequence, based on the number of different card types (Fusion, Synchro, or Xyz) you control.\n\u25cf1+: Banish (face-down) 3 cards from the top of your opponent's Deck.\n\u25cf2+: Banish (face-down) 1 card your opponent controls.\n\u25cf3: Banish (face-down) 1 random card from your opponent's hand.\nYou can only activate 1 \"Power Patron Shade of the Final Hour\" per turn.",
+    "release_date": 1783008000,
+    "available_set": [
+        "CHAOS ORIGINS"
+    ],
+    "related_card": [
+        37279096,
+        90728287,
+        62368221,
+        99753860,
+        36270527,
+        23829452,
+        12375297,
+        10266279,
+        5914858,
+        68231287,
+        43871165,
+        4063756,
+        97556336,
+        53589300,
+        17473466,
+        51669847,
+        81650695,
+        25661743,
+        99311889,
+        31822037,
+        90875418,
+        70488851
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

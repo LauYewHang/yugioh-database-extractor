@@ -1,11 +1,13 @@
 {
+    "password": 32202803,
+    "forbidden_limited_status": null,
     "name": "Bujingi Wolf",
     "filename": "Bujingi_Wolf",
     "card_text": "Other Beast, Beast-Warrior, and Winged Beast-Type monsters you control cannot be destroyed by battle.",
     "release_date": "2013-08-09",
     "available_set": [
-        "2014 MEGA-TINS MEGA PACK",
-        "JUDGMENT OF THE LIGHT"
+        "JUDGMENT OF THE LIGHT",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Bujin Arasuda",

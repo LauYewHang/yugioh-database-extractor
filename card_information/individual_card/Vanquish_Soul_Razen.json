@@ -1,12 +1,14 @@
 {
+    "password": 29302858,
+    "forbidden_limited_status": null,
     "name": "Vanquish Soul Razen",
     "filename": "Vanquish_Soul_Razen",
     "card_text": "If this card is Normal or Special Summoned: You can add 1 non-Warrior \"Vanquish Soul\" monster from your Deck to your hand. (Quick Effect): You can activate 1 of these effects, by revealing monster(s) in your hand with the listed Attribute(s);\n\u25cfFIRE: This card cannot be destroyed by card effects this turn.\n\u25cfFIRE & DARK: Destroy all other monsters in this card's column.\nYou can only use each effect of \"Vanquish Soul Razen\" once per turn, and cannot activate more than 1 in the same Chain.",
     "release_date": "2023-06-02",
     "available_set": [
         "WILD SURVIVORS",
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "RARITY COLLECTION 5"
+        "RARITY COLLECTION 5",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [
         "Rock of the Vanquisher",

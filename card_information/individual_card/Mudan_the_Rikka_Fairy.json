@@ -1,11 +1,13 @@
 {
+    "password": 71002019,
+    "forbidden_limited_status": null,
     "name": "Mudan the Rikka Fairy",
     "filename": "Mudan_the_Rikka_Fairy",
     "card_text": "You can Tribute 1 Plant monster; Special Summon this card from your hand. If this card is Normal Summoned, or Special Summoned by the effect of a Plant monster: You can add 1 \"Rikka\" Spell/Trap from your Deck to your hand. You can only use each effect of \"Mudan the Rikka Fairy\" once per turn.",
     "release_date": "2020-04-02",
     "available_set": [
-        "SECRET SLAYERS",
-        "MAZE OF MEMORIES"
+        "MAZE OF MEMORIES",
+        "SECRET SLAYERS"
     ],
     "related_card": [
         "Cyclamen the Rikka Fairy",

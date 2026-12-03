@@ -1,12 +1,14 @@
 {
+    "password": 32062913,
+    "forbidden_limited_status": null,
     "name": "Mega Ton Magical Cannon",
     "filename": "Mega_Ton_Magical_Cannon",
     "card_text": "Remove 10 Spell Counters from your field; destroy all cards your opponent controls.",
     "release_date": "2003-10-10",
     "available_set": [
+        "MAGICIAN'S FORCE",
         "DARK REVELATION Volume 1",
-        "SPEED DUEL: STREETS OF BATTLE CITY",
-        "MAGICIAN'S FORCE"
+        "SPEED DUEL: STREETS OF BATTLE CITY"
     ],
     "related_card": [
         "Alchemist of Black Spells",

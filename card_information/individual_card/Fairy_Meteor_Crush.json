@@ -1,16 +1,18 @@
 {
+    "password": 97687912,
+    "forbidden_limited_status": null,
     "name": "Fairy Meteor Crush",
     "filename": "Fairy_Meteor_Crush",
     "card_text": "If the equipped monster attacks a Defense Position monster, inflict piercing battle damage to your opponent.",
     "release_date": "2002-10-20",
     "available_set": [
-        "DUEL TERMINAL 1",
-        "PHARAOH'S SERVANT (LC01 25th Anniversary Edition)",
-        "PHARAOH'S SERVANT",
-        "DARK BEGINNING 1",
+        "STARTER DECK KAIBA Evolution",
         "SPEED DUEL GX: MIDTERM PARADOX",
+        "PHARAOH'S SERVANT (LC01 25th Anniversary Edition)",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "STARTER DECK KAIBA Evolution"
+        "DUEL TERMINAL 1",
+        "DARK BEGINNING 1",
+        "PHARAOH'S SERVANT"
     ],
     "related_card": [],
     "spell_trap_type": "Spell",

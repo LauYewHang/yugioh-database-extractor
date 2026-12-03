@@ -1,0 +1,42 @@
+{
+    "password": 48654267,
+    "forbidden_limited_status": null,
+    "name": "Supreme King Z-ARC - Synchro Universe",
+    "filename": "Supreme_King_Z_ARC___Synchro_Universe",
+    "card_text": "1 Tuner + 1+ non-Tuner DARK Pendulum Monsters\nThis card's name becomes \"Supreme King Z-ARC\" while on the field. After damage calculation, if this card destroyed an opponent's monster by battle, OR when this card inflicts battle damage to your opponent: You can Special Summon up to 2 \"Supreme King Dragon\" monsters from your Deck, Extra Deck, and/or GY in Defense Position. If this card in the Monster Zone is destroyed by battle or card effect: You can place this card in your Pendulum Zone.",
+    "release_date": 1714060800,
+    "available_set": [
+        "LEGACY OF DESTRUCTION",
+        "2025 MEGA-PACK TIN"
+    ],
+    "related_card": [
+        76794549,
+        12289247,
+        40456412,
+        6218704,
+        55795155,
+        76840111,
+        92428405,
+        70771599,
+        42160203,
+        69610326,
+        41908872,
+        96733134,
+        43387895,
+        22211622,
+        14513273,
+        96227613,
+        13331639,
+        84869738,
+        82190203
+    ],
+    "attribute": 12,
+    "attack": 4000,
+    "defense": 4000,
+    "monster_type": 1,
+    "monster_card_type": 4114,
+    "level_rank_type": 1,
+    "level_rank_rating": 12,
+    "pendulum_effect": "You can Tribute 1 \"Supreme King Dragon\" or \"Supreme King Gate\" Pendulum Monster; Special Summon this card. You can only use this effect of \"Supreme King Z-ARC - Synchro Universe\" once per turn.",
+    "pendulum_scale": 1
+}

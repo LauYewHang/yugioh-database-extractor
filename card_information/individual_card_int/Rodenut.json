@@ -1,0 +1,19 @@
+{
+    "password": 13478040,
+    "forbidden_limited_status": null,
+    "name": "Rodenut",
+    "filename": "Rodenut",
+    "card_text": "Each time your opponent Special Summons a monster(s), place 1 Nut Counter on this card. You can remove 1 Nut Counter from this card to target 1 monster your opponent controls; destroy that target.",
+    "release_date": 1321286400,
+    "available_set": [
+        "PHOTON SHOCKWAVE"
+    ],
+    "related_card": [],
+    "attribute": 15,
+    "attack": 100,
+    "defense": 100,
+    "monster_type": 11,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 1
+}

@@ -1,12 +1,14 @@
 {
+    "password": 75944053,
+    "forbidden_limited_status": null,
     "name": "Deskbot 003",
     "filename": "Deskbot_003",
     "card_text": "When this card is Normal Summoned: You can Special Summon 1 \"Deskbot\" monster from your Deck, except \"Deskbot 003\". Once per turn (Quick Effect): You can target 1 \"Deskbot\" monster you control; it gains 500 ATK/DEF for each \"Deskbot\" card you currently control, until the end of this turn.",
     "release_date": "2015-01-16",
     "available_set": [
-        "STRUCTURE DECK: MECHANIZED MADNESS",
+        "SECRETS OF ETERNITY",
         "2015 MEGA-TINS MEGA PACK",
-        "SECRETS OF ETERNITY"
+        "STRUCTURE DECK: MECHANIZED MADNESS"
     ],
     "related_card": [
         "Deskbot 001",

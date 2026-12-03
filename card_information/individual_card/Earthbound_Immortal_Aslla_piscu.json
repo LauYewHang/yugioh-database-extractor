@@ -1,4 +1,6 @@
 {
+    "password": 10875327,
+    "forbidden_limited_status": null,
     "name": "Earthbound Immortal Aslla piscu",
     "filename": "Earthbound_Immortal_Aslla_piscu",
     "card_text": "There can only be 1 \"Earthbound Immortal\" monster on the field. If there is no face-up Field Spell on the field, destroy this card. Your opponent's monsters cannot target this card for attacks. This card can attack directly. If this face-up card leaves the field, except by its own effect: Destroy as many face-up monsters your opponent controls as possible, and if you do, inflict 800 damage to your opponent for each monster destroyed.",
@@ -6,9 +8,9 @@
     "available_set": [
         "LEGENDARY COLLECTION 5D's MEGA PACK",
         "MAZE OF MILLENNIA",
+        "EXCLUSIVE TINS 2009",
         "LEGENDARY DUELISTS: SEASON 3",
-        "RAGING BATTLE",
-        "EXCLUSIVE TINS 2009"
+        "RAGING BATTLE"
     ],
     "related_card": [
         "Earthbound Fusion",

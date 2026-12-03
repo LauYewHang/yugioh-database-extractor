@@ -1,11 +1,13 @@
 {
+    "password": 84173492,
+    "forbidden_limited_status": null,
     "name": "Indomitable Fighter Lei Lei",
     "filename": "Indomitable_Fighter_Lei_Lei",
     "card_text": "If this card attacks, it is changed to Defense Position at the end of the Battle Phase. This card's battle position cannot be changed until the end of your next turn, except with a card effect.",
     "release_date": "2005-08-06",
     "available_set": [
-        "DARK REVELATION Volume 4",
-        "CYBERNETIC REVOLUTION"
+        "CYBERNETIC REVOLUTION",
+        "DARK REVELATION Volume 4"
     ],
     "related_card": [
         "Protective Soul Ailin"

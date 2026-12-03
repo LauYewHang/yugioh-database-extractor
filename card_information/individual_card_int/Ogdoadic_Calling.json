@@ -1,0 +1,30 @@
+{
+    "password": 23837054,
+    "forbidden_limited_status": null,
+    "name": "Ogdoadic Calling",
+    "filename": "Ogdoadic_Calling",
+    "card_text": "Special Summon 2 \"Ogdoadic Tokens\" (Reptile/DARK/Level 2/ATK 0/DEF 0), OR if you have 8 or more \"Ogdoadic\" monsters with different names in your GY, you can apply this effect instead.\n\u25cfSpecial Summon 2 Reptile monsters with different names from your GY.\nYou can only activate 1 \"Ogdoadic Calling\" per turn.",
+    "release_date": 1620316800,
+    "available_set": [
+        "ANCIENT\u3000GUARDIANS"
+    ],
+    "related_card": [
+        98787535,
+        61160289,
+        34172284,
+        9400127,
+        62383431,
+        62405028,
+        46518210,
+        36010310,
+        97565997,
+        78789356,
+        96433300,
+        60448701,
+        96203584,
+        24050692,
+        35998832
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

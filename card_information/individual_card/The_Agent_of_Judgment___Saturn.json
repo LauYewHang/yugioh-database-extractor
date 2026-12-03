@@ -1,14 +1,16 @@
 {
+    "password": 91345518,
+    "forbidden_limited_status": null,
     "name": "The Agent of Judgment - Saturn",
     "filename": "The_Agent_of_Judgment___Saturn",
     "card_text": "While your LP are higher than your opponent's: You can Tribute this card; inflict damage to your opponent equal to the difference. You must control \"The Sanctuary in the Sky\" to activate and to resolve this effect. You cannot conduct your Battle Phase the turn you activate this effect.",
     "release_date": "2004-06-01",
     "available_set": [
-        "CHAMPION PACK GAME THREE",
+        "LOST SANCTUARY STRUCTURE DECK",
         "ANCIENT SANCTUARY",
         "DARK REVELATION Volume 2",
-        "LOST SANCTUARY STRUCTURE DECK",
-        "GHOSTS FROM THE PAST: THE 2ND HAUNTING"
+        "GHOSTS FROM THE PAST: THE 2ND HAUNTING",
+        "CHAMPION PACK GAME THREE"
     ],
     "related_card": [
         "Celestial Knightlord Parshath",

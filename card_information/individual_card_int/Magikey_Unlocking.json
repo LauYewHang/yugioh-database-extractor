@@ -1,0 +1,30 @@
+{
+    "password": 98904974,
+    "forbidden_limited_status": null,
+    "name": "Magikey Unlocking",
+    "filename": "Magikey_Unlocking",
+    "card_text": "When your opponent activates a Spell/Trap Card while you control a \"Magikey\" Ritual Monster or a \"Magikey\" monster Special Summoned from the Extra Deck: Negate the activation, and if you do, destroy that card, then you can declare 1 Attribute, and if you do that, for the rest of this turn all face-up monsters your opponent controls become that Attribute. You can only activate 1 \"Magikey Unlocking\" per turn.",
+    "release_date": 1628784000,
+    "available_set": [
+        "DAWN OF MAJESTY",
+        "2022 TIN OF THE PHARAOH'S GODS"
+    ],
+    "related_card": [
+        98234196,
+        54408264,
+        45655875,
+        26988374,
+        71159974,
+        51510279,
+        69522668,
+        40493210,
+        99426088,
+        45877457,
+        19489718,
+        68300121,
+        35815783,
+        15983048
+    ],
+    "spell_trap_type": 2,
+    "icon": 21
+}

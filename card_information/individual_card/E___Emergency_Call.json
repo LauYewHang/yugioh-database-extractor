@@ -1,17 +1,19 @@
 {
+    "password": 213326,
+    "forbidden_limited_status": null,
     "name": "E - Emergency Call",
     "filename": "E___Emergency_Call",
     "card_text": "Add 1 \"Elemental HERO\" monster from your Deck to your hand.",
     "release_date": "2006-05-17",
     "available_set": [
-        "ENEMY OF JUSTICE",
-        "HERO STRIKE STRUCTURE DECK",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "LEGENDARY DUELISTS: SEASON 3",
         "RA YELLOW MEGA PACK",
-        "BATTLES OF LEGEND - CHAPTER 1",
         "DARK REVELATION Volume 4",
-        "DUELIST PACK - JADEN YUKI 2 -"
+        "DUELIST PACK - JADEN YUKI 2 -",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "ENEMY OF JUSTICE",
+        "LEGENDARY DUELISTS: SEASON 3",
+        "BATTLES OF LEGEND - CHAPTER 1",
+        "HERO STRIKE STRUCTURE DECK"
     ],
     "related_card": [
         "Contrast HERO Chaos",

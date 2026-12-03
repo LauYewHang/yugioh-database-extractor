@@ -1,0 +1,25 @@
+{
+    "password": 96864811,
+    "forbidden_limited_status": null,
+    "name": "Forbidden Dress",
+    "filename": "Forbidden_Dress",
+    "card_text": "Target 1 face-up monster on the field; until the end of this turn, that target loses 600 ATK, but cannot be targeted or destroyed by other card effects.",
+    "release_date": 1352390400,
+    "available_set": [
+        "BATTLE PACK 3 MONSTER LEAGUE",
+        "PREMIUM GOLD",
+        "EGYPTIAN GOD DECK: OBELISK THE TORMENTOR",
+        "ABYSS RISING",
+        "DEMO PROGRESSION SET 2026",
+        "LEGENDARY HERO DECKS",
+        "MASTER OF PENDULUM STRUCTURE DECK",
+        "BATTLE PACK 2 WAR OF THE GIANTS"
+    ],
+    "related_card": [
+        44656450,
+        10426067,
+        84031359
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

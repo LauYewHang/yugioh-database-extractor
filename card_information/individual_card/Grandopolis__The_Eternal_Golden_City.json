@@ -1,11 +1,13 @@
 {
+    "password": "Grandopolis, The Eternal Golden City",
+    "forbidden_limited_status": null,
     "name": "Grandopolis, The Eternal Golden City",
     "filename": "Grandopolis__The_Eternal_Golden_City",
     "card_text": "3 Level 8 monsters\nMust be Xyz Summoned and cannot be Special Summoned by other ways. If this card attacks your opponent directly and reduces their Life Points to 0, while it has an Xyz Material attached that was originally Machine-Type, you win the Match.",
     "release_date": "2013-08-11",
     "available_set": [
-        "Yu-Gi-Oh! WORLD CHAMPIONSHIP 2014",
-        "Yu-Gi-Oh! WORLD CHAMPIONSHIP 2013"
+        "Yu-Gi-Oh! WORLD CHAMPIONSHIP 2013",
+        "Yu-Gi-Oh! WORLD CHAMPIONSHIP 2014"
     ],
     "related_card": [],
     "attribute": "LIGHT",

@@ -1,0 +1,23 @@
+{
+    "password": 10493654,
+    "forbidden_limited_status": null,
+    "name": "A.I. Contact",
+    "filename": "A_I__Contact",
+    "card_text": "If \"Ignister A.I.Land\" is in your Field Zone: Reveal 1 \"Ignister A.I.Land\" in your hand; place it on the bottom of the Deck, and if you do, draw 3 cards. You can only activate 1 \"A.I. Contact\" per turn.",
+    "release_date": 1588262400,
+    "available_set": [
+        "2021 TIN OF ANCIENT BATTLES",
+        "ETERNITY CODE"
+    ],
+    "related_card": [
+        22933016,
+        5088741,
+        14146794,
+        88413677,
+        16926971,
+        59054773,
+        16020923
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

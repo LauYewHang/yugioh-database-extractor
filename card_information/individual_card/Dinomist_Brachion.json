@@ -1,11 +1,13 @@
 {
+    "password": 368382,
+    "forbidden_limited_status": null,
     "name": "Dinomist Brachion",
     "filename": "Dinomist_Brachion",
     "card_text": "If you do not control \"Dinomist Brachion\" in your Monster Zone and your opponent controls a monster that has the highest ATK on the field (even if it's tied), you can Special Summon this card (from your hand).",
     "release_date": "2016-01-15",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "BREAKERS OF SHADOW"
+        "BREAKERS OF SHADOW",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Dinomic Powerload",

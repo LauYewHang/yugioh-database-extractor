@@ -1,0 +1,35 @@
+{
+    "password": 80949182,
+    "forbidden_limited_status": null,
+    "name": "Battlewasp - Hama the Conquering Bow",
+    "filename": "Battlewasp___Hama_the_Conquering_Bow",
+    "card_text": "1 Tuner + 1+ non-Tuner monsters\nIf this card was Synchro Summoned using a Synchro Monster as material, it can make a second attack during each Battle Phase. You can only use each of the following effects of \"Battlewasp - Hama the Conquering Bow\" once per turn.\n\u25cfWhen this card inflicts battle damage to your opponent: You can make all monsters your opponent currently controls lose 1000 ATK/DEF.\n\u25cfAt the end of your Battle Phase, if your opponent has not taken any battle damage this Phase: You can inflict 300 damage to your opponent for each \"Battlewasp\" monster in your GY.",
+    "release_date": 1562860800,
+    "available_set": [
+        "BATTLES OF LEGEND: HERO'S REVENGE"
+    ],
+    "related_card": [
+        90161770,
+        27565379,
+        26443791,
+        91283212,
+        35057188,
+        53950487,
+        25221249,
+        65899613,
+        56146300,
+        71456737,
+        28388927,
+        54772065,
+        67441879,
+        89226534,
+        52838896
+    ],
+    "attribute": 16,
+    "attack": 2800,
+    "defense": 2000,
+    "monster_type": 10,
+    "monster_card_type": 18,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

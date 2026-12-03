@@ -1,11 +1,13 @@
 {
+    "password": 65450690,
+    "forbidden_limited_status": null,
     "name": "Ritual Foregone",
     "filename": "Ritual_Foregone",
     "card_text": "Pay 1000 Life Points. Special Summon 1 Ritual Monster from your hand. The Ritual Monster Special Summoned by this effect cannot attack, and is destroyed during the End Phase. Only 1 \"Ritual Foregone\" can be activated per turn.",
     "release_date": "2006-11-15",
     "available_set": [
-        "HIDDEN SUMMONERS",
-        "CYBERDARK IMPACT"
+        "CYBERDARK IMPACT",
+        "HIDDEN SUMMONERS"
     ],
     "related_card": [],
     "spell_trap_type": "Spell",

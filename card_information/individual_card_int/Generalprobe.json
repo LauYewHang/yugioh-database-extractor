@@ -1,0 +1,25 @@
+{
+    "password": 82735249,
+    "forbidden_limited_status": null,
+    "name": "Generalprobe",
+    "filename": "Generalprobe",
+    "card_text": "Each time an effect of a \"Symphonic Warrior\" card is activated, place 1 Symphonic Counter on this card when that effect resolves. You can only use each of the following effects of \"Generalprobe\" once per turn. You can remove 3 Symphonic Counters from your field; add 1 \"Symphonic Warrior\" monster from your Deck to your hand. If you Normal or Special Summon a \"Symphonic Warrior\" monster(s) (except during the Damage Step): You can add 1 \"Symph Amplifire\" from your Deck to your hand.",
+    "release_date": 1652976000,
+    "available_set": [
+        "DIMENSION FORCE"
+    ],
+    "related_card": [
+        75304793,
+        68933343,
+        70204022,
+        94331452,
+        12525049,
+        43210483,
+        5399521,
+        31826057,
+        24070330,
+        49919798
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

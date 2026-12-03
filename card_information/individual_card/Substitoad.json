@@ -1,13 +1,15 @@
 {
+    "password": 20663556,
+    "forbidden_limited_status": "Limited",
     "name": "Substitoad",
     "filename": "Substitoad",
     "card_text": "You can Tribute 1 monster; Special Summon 1 \"Frog\" monster from your Deck. \"Frog\" monsters cannot be destroyed by battle.",
     "release_date": "2008-05-13",
     "available_set": [
-        "BATTLES OF LEGEND: GLORIOUS GALLERY",
-        "QUARTER CENTURY BONANZA",
         "BATTLES OF LEGEND: TERMINAL REVENGE",
-        "LIGHT OF DESTRUCTION"
+        "BATTLES OF LEGEND: GLORIOUS GALLERY",
+        "LIGHT OF DESTRUCTION",
+        "QUARTER CENTURY BONANZA"
     ],
     "related_card": [
         "Beelze Frog",

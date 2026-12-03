@@ -1,13 +1,15 @@
 {
+    "password": 61968753,
+    "forbidden_limited_status": null,
     "name": "Bubble Shuffle",
     "filename": "Bubble_Shuffle",
     "card_text": "Target 1 face-up Attack Position \"Elemental HERO Bubbleman\" you control and 1 face-up Attack Position monster your opponent controls; change both those targets to Defense Position, then Tribute that \"Elemental HERO Bubbleman\", then Special Summon 1 \"Elemental HERO\" monster from your hand.",
     "release_date": "2005-08-06",
     "available_set": [
-        "DARK REVELATION Volume 4",
-        "DUELIST PACK - JADEN YUKI -",
         "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "CYBERNETIC REVOLUTION"
+        "DUELIST PACK - JADEN YUKI -",
+        "CYBERNETIC REVOLUTION",
+        "DARK REVELATION Volume 4"
     ],
     "related_card": [
         "Contrast HERO Chaos",

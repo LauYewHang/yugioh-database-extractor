@@ -1,11 +1,13 @@
 {
+    "password": 86281779,
+    "forbidden_limited_status": null,
     "name": "Gadget Soldier",
     "filename": "Gadget_Soldier",
     "card_text": "A rust-free machine warrior born to battle.",
     "release_date": "2003-03-01",
     "available_set": [
-        "25TH ANNIVERSARY ULTIMATE KAIBA SET",
-        "LABYRINTH OF NIGHTMARE"
+        "LABYRINTH OF NIGHTMARE",
+        "25TH ANNIVERSARY ULTIMATE KAIBA SET"
     ],
     "related_card": [
         "Ancient Gear Gadget",

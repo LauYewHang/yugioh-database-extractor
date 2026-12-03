@@ -1,0 +1,36 @@
+{
+    "password": 11335209,
+    "forbidden_limited_status": null,
+    "name": "Duamutef, Blessing of Horus",
+    "filename": "Duamutef__Blessing_of_Horus",
+    "card_text": "If you control \"King's Sarcophagus\", you can Special Summon this card (from your GY). You can only Special Summon \"Duamutef, Blessing of Horus\" once per turn this way. Gains 1200 ATK/DEF for each \"Horus\" monster you control. If another card(s) you control leaves the field by an opponent's card effect, while this card is in your Monster Zone (except during the Damage Step): You can draw cards equal to the number of monsters with different names in your Main Monster Zone. You can only use this effect of \"Duamutef, Blessing of Horus\" once per turn.",
+    "release_date": 1697212800,
+    "available_set": [
+        "AGE OF OVERLORD Core Booster Premiere!",
+        "AGE OF OVERLORD",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
+        "THE CHRONICLES DECK: SPIRIT CHARMERS (ALL-FOIL EDITION)"
+    ],
+    "related_card": [
+        1490690,
+        66214679,
+        47330808,
+        99307040,
+        75830094,
+        11224103,
+        48229808,
+        9264485,
+        84941194,
+        16528181,
+        36898537,
+        74725513,
+        26984177
+    ],
+    "attribute": 13,
+    "attack": 0,
+    "defense": 0,
+    "monster_type": 11,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

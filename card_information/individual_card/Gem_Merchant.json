@@ -1,12 +1,14 @@
 {
+    "password": 53408006,
+    "forbidden_limited_status": null,
     "name": "Gem-Merchant",
     "filename": "Gem_Merchant",
     "card_text": "During the Damage Step, when an EARTH Normal Monster you control battles (Quick Effect): You can send this card from your hand to the GY; that monster gains 1000 ATK/DEF until the end of this turn.",
     "release_date": "2011-05-29",
     "available_set": [
         "DUEL TERMINAL 5A",
-        "HIDDEN ARSENAL 5 STEELSWARM INVASION",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "HIDDEN ARSENAL 5 STEELSWARM INVASION"
     ],
     "related_card": [
         "Gem-Knight Dispersion",

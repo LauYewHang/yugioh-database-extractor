@@ -1,0 +1,43 @@
+{
+    "password": 66736884,
+    "forbidden_limited_status": null,
+    "name": "Keel, Shipwright Fur Hire",
+    "filename": "Keel__Shipwright_Fur_Hire",
+    "card_text": "2 monsters with different Types\nIf this card is Link Summoned: You can Set 1 Spell/Trap \"Fur Hire\" or 1 \"Fandora, the Flying Furtress\" from your Deck, also you cannot Special Summon for the rest of this turn, except monsters \"Fur Hire\". During your opponent's turn (Quick Effect): You can banish this card from your GY, and if you do, Special Summon 1 monster \"Fur Hire\" from your hand, then if your opponent controls a monster with the highest original ATK on the field (even if tied), you can Special Summon 1 more such monster. You can only use each effect of \"Keel, Shipwright Fur Hire\" once per turn.",
+    "release_date": 1770307200,
+    "available_set": [
+        "BURST PROTOCOL",
+        "MAGNIFICENT MONSTERS"
+    ],
+    "related_card": [
+        93850652,
+        66740005,
+        8728498,
+        94073244,
+        25123713,
+        26162470,
+        64400161,
+        36205132,
+        66023650,
+        59374259,
+        67466547,
+        91405870,
+        38916526,
+        31467949,
+        28004531,
+        47647354,
+        48214588,
+        93738004,
+        20345391,
+        37890974,
+        53557529,
+        1527418
+    ],
+    "attribute": 13,
+    "attack": 1800,
+    "defense": null,
+    "monster_type": 5,
+    "monster_card_type": 8194,
+    "link_rating": 2,
+    "link_arrow": 20
+}

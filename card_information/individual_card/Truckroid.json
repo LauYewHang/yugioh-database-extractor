@@ -1,11 +1,13 @@
 {
+    "password": 61538782,
+    "forbidden_limited_status": null,
     "name": "Truckroid",
     "filename": "Truckroid",
     "card_text": "When this card destroys an opponent's monster by battle and sends it to the Graveyard: Equip the destroyed monster to this card. This card gains ATK equal to the combined ATK of the monsters equipped to it by this effect.",
     "release_date": "2007-11-14",
     "available_set": [
-        "SPEED DUEL GX: MIDTERM PARADOX",
         "GLADIATOR'S ASSAULT",
+        "SPEED DUEL GX: MIDTERM PARADOX",
         "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [

@@ -1,15 +1,17 @@
 {
+    "password": 43237273,
+    "forbidden_limited_status": null,
     "name": "Neo-Spacian Dark Panther",
     "filename": "Neo_Spacian_Dark_Panther",
     "card_text": "Once per turn: You can target 1 face-up monster your opponent controls; until the End Phase, this card's name becomes that monster's original name, also replace this effect with that monster's original effects (if any).",
     "release_date": "2006-08-16",
     "available_set": [
         "BATTLES OF LEGEND: RELENTLESS REVENGE",
+        "SPEED DUEL GX: MIDTERM DESTRUCTION",
+        "DUELIST PACK - JADEN YUKI 2 -",
         "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "CHAMPION PACK GAME EIGHT",
-        "SPEED DUEL GX: MIDTERM DESTRUCTION",
-        "POWER OF THE DUELIST",
-        "DUELIST PACK - JADEN YUKI 2 -"
+        "POWER OF THE DUELIST"
     ],
     "related_card": [
         "Chrysalis Pantail",

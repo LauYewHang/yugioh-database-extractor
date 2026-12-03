@@ -1,11 +1,13 @@
 {
+    "password": 9053187,
+    "forbidden_limited_status": null,
     "name": "Gagagigo the Risen",
     "filename": "Gagagigo_the_Risen",
     "card_text": "3 Level 4 monsters",
     "release_date": "2012-11-09",
     "available_set": [
-        "ABYSS RISING",
-        "DUELIST LEAGUE 17"
+        "DUELIST LEAGUE 17",
+        "ABYSS RISING"
     ],
     "related_card": [],
     "attribute": "WATER",

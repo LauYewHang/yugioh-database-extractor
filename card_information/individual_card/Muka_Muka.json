@@ -1,15 +1,17 @@
 {
+    "password": 46657337,
+    "forbidden_limited_status": null,
     "name": "Muka Muka",
     "filename": "Muka_Muka",
     "card_text": "Gains 300 ATK/DEF for each card in your hand.",
     "release_date": "2002-06-26",
     "available_set": [
-        "METAL RAIDERS",
-        "STARTER DECK PEGASUS",
         "SPEED DUEL: STREETS OF BATTLE CITY",
+        "BATTLE PACK EPIC DAWN",
+        "METAL RAIDERS",
         "DARK BEGINNING 2",
-        "METAL RAIDERS (LC01 25th Anniversary Edition)",
-        "BATTLE PACK EPIC DAWN"
+        "STARTER DECK PEGASUS",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
     ],
     "related_card": [],
     "attribute": "EARTH",

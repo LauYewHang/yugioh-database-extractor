@@ -1,0 +1,27 @@
+{
+    "password": 98022050,
+    "forbidden_limited_status": null,
+    "name": "Animadorned Archosaur",
+    "filename": "Animadorned_Archosaur",
+    "card_text": "If this card is Normal or Special Summoned: You can destroy 1 Dinosaur monster in your hand or face-up field, except \"Animadorned Archosaur\", then add 1 Reptile, Sea Serpent, or Winged Beast monster with the same original Level as that destroyed monster, OR 1 \"Evolution Pill\" Spell, from your Deck to your hand. You can only use this effect of \"Animadorned Archosaur\" once per turn.",
+    "release_date": 1588262400,
+    "available_set": [
+        "SPEED DUEL GX: MIDTERM DESTRUCTION",
+        "2021 TIN OF ANCIENT BATTLES",
+        "ETERNITY CODE",
+        "WILD SURVIVORS"
+    ],
+    "related_card": [
+        23969415,
+        84808313,
+        38179121,
+        22431243
+    ],
+    "attribute": 11,
+    "attack": 0,
+    "defense": 0,
+    "monster_type": 9,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 1
+}

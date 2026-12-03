@@ -1,0 +1,23 @@
+{
+    "password": 46128076,
+    "forbidden_limited_status": null,
+    "name": "Ebon Magician Curran",
+    "filename": "Ebon_Magician_Curran",
+    "card_text": "During your Standby Phase, inflict 300 damage to your opponent for each monster they control.",
+    "release_date": 1123257600,
+    "available_set": [
+        "CYBERNETIC REVOLUTION",
+        "STRUCTURE DECK SPELLCASTER'S JUDGMENT",
+        "DARK REVELATION Volume 4"
+    ],
+    "related_card": [
+        72709014
+    ],
+    "attribute": 12,
+    "attack": 1200,
+    "defense": 0,
+    "monster_type": 18,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 2
+}

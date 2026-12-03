@@ -1,0 +1,35 @@
+{
+    "password": 37256135,
+    "forbidden_limited_status": null,
+    "name": "Melffy Tag",
+    "filename": "Melffy_Tag",
+    "card_text": "Target 1 \"Melffy\" monster in your GY; Special Summon it. You can only activate 1 \"Melffy Tag\" per turn.",
+    "release_date": 1596729600,
+    "available_set": [
+        "RISE OF THE DUELIST",
+        "2021 TIN OF ANCIENT BATTLES"
+    ],
+    "related_card": [
+        53054164,
+        93018428,
+        57523313,
+        25687946,
+        5833929,
+        63644830,
+        76833149,
+        30439101,
+        34800281,
+        82134632,
+        58036097,
+        56401775,
+        20003027,
+        20129614,
+        46955132,
+        76981308,
+        98416533,
+        79561872,
+        81019803
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

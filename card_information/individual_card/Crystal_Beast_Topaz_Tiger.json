@@ -1,17 +1,19 @@
 {
+    "password": 95600067,
+    "forbidden_limited_status": null,
     "name": "Crystal Beast Topaz Tiger",
     "filename": "Crystal_Beast_Topaz_Tiger",
     "card_text": "If this card attacks an opponent's monster, it gains 400 ATK during the Damage Step only. If this face-up card is destroyed in a Monster Zone, you can place it face-up in your Spell & Trap Zone as a Continuous Spell, instead of sending it to the GY.",
     "release_date": "2007-05-16",
     "available_set": [
-        "STRUCTURE DECK: LEGEND OF THE CRYSTAL BEASTS",
+        "RA YELLOW MEGA PACK",
         "SPEED DUEL GX: DUEL ACADEMY BOX",
         "LEGENDARY DUELISTS: SEASON 1",
-        "FORCE OF THE BREAKER",
         "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "RA YELLOW MEGA PACK",
-        "DUELIST PACK - JESSE ANDERSON -",
-        "BATTLES OF LEGEND: CRYSTAL REVENGE"
+        "BATTLES OF LEGEND: CRYSTAL REVENGE",
+        "STRUCTURE DECK: LEGEND OF THE CRYSTAL BEASTS",
+        "FORCE OF THE BREAKER",
+        "DUELIST PACK - JESSE ANDERSON -"
     ],
     "related_card": [
         "Advanced Dark",

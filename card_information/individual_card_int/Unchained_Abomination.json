@@ -1,0 +1,37 @@
+{
+    "password": 29479265,
+    "forbidden_limited_status": null,
+    "name": "Unchained Abomination",
+    "filename": "Unchained_Abomination",
+    "card_text": "2+ monsters, including a Link Monster\nIf a card(s) on the field is destroyed by card effect, except by \"Unchained Abomination\" (except during the Damage Step): You can target 1 card on the field; destroy it. When another monster is destroyed by battle: You can target 1 card on the field; destroy it. During the End Phase: You can target 1 card on the field; destroy it. You can only use each effect of \"Unchained Abomination\" once per turn.",
+    "release_date": 1571932800,
+    "available_set": [
+        "OTS TOURNAMENT PACK 22",
+        "CHAOS IMPACT",
+        "MAGNIFICENT MAESTROS",
+        "2020 TIN OF LOST MEMORIES"
+    ],
+    "related_card": [
+        80801743,
+        27412542,
+        53417695,
+        67803035,
+        93898740,
+        31531914,
+        24269961,
+        21419436,
+        89019964,
+        41165831,
+        26236560,
+        53624265,
+        31588572,
+        54807656
+    ],
+    "attribute": 12,
+    "attack": 3000,
+    "defense": null,
+    "monster_type": 3,
+    "monster_card_type": 8194,
+    "link_rating": 4,
+    "link_arrow": 270
+}

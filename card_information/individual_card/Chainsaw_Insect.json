@@ -1,14 +1,16 @@
 {
+    "password": 77252217,
+    "forbidden_limited_status": null,
     "name": "Chainsaw Insect",
     "filename": "Chainsaw_Insect",
     "card_text": "If this card battled, at the end of the Damage Step: Your opponent draws 1 card.",
     "release_date": "2006-02-18",
     "available_set": [
-        "SPEED DUEL: STREETS OF BATTLE CITY",
+        "BATTLE PACK EPIC DAWN",
         "SHADOW OF INFINITY",
         "DARK REVELATION Volume 4",
         "5D's STARTER DECK DUELIST TOOLBOX",
-        "BATTLE PACK EPIC DAWN"
+        "SPEED DUEL: STREETS OF BATTLE CITY"
     ],
     "related_card": [],
     "attribute": "EARTH",

@@ -1,13 +1,15 @@
 {
+    "password": 87052196,
+    "forbidden_limited_status": null,
     "name": "Tenyi Spirit - Ashuna",
     "filename": "Tenyi_Spirit___Ashuna",
     "card_text": "If you control no Effect Monsters: You can Special Summon this card from your hand. If you control a face-up non-Effect Monster: You can banish this card from your hand or GY; Special Summon 1 \"Tenyi\" monster from your Deck, except \"Tenyi Spirit - Ashuna\", also you cannot Special Summon for the rest of this turn, except Wyrm monsters. You can only use each effect of \"Tenyi Spirit - Ashuna\" once per turn.",
     "release_date": "2019-10-25",
     "available_set": [
-        "CHAOS IMPACT",
-        "GHOSTS FROM THE PAST: THE 2ND HAUNTING",
+        "CROSSOVER BREAKERS",
         "2020 TIN OF LOST MEMORIES",
-        "CROSSOVER BREAKERS"
+        "CHAOS IMPACT",
+        "GHOSTS FROM THE PAST: THE 2ND HAUNTING"
     ],
     "related_card": [
         "Berserker of the Tenyi",

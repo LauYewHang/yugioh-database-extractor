@@ -1,0 +1,29 @@
+{
+    "password": 1269512,
+    "forbidden_limited_status": null,
+    "name": "Full Armored Utopic Ray Lancer",
+    "filename": "Full_Armored_Utopic_Ray_Lancer",
+    "card_text": "3 Level 4 monsters\nOnce per turn, you can also Xyz Summon \"Full Armored Utopic Ray Lancer\" by discarding 1 Spell/Trap and using 1 Rank 4 or lower Xyz Monster you control. (Transfer its materials to this card.) Monsters your opponent controls lose 500 ATK. At the start of the Battle Phase: You can negate the effects of all Attack Position monsters your opponent currently controls. When this attacking card destroys an opponent's monster by battle: You can detach 1 material from this card; it can make a second attack in a row.",
+    "release_date": 1718899200,
+    "available_set": [
+        "BATTLES OF LEGEND: TERMINAL REVENGE"
+    ],
+    "related_card": [
+        35989913,
+        75956913,
+        20285786,
+        87818869,
+        67517351,
+        62829077,
+        32245230,
+        96004535,
+        31123642
+    ],
+    "attribute": 13,
+    "attack": 2500,
+    "defense": 600,
+    "monster_type": 12,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 4
+}

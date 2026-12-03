@@ -1,0 +1,38 @@
+{
+    "password": 95493471,
+    "forbidden_limited_status": null,
+    "name": "Neo Super Quantal Mech King Blaster Magna",
+    "filename": "Neo_Super_Quantal_Mech_King_Blaster_Magna",
+    "card_text": "2+ Effect Monsters including a \"Super Quant\" monster\nThis Link Summoned card cannot be destroyed by your opponent's card effects. Each time a \"Super Quant\" Xyz Monster(s) with a different name from the cards you control is Special Summoned from the Extra Deck to a zone(s) this card points to: Draw 1 card. If a face-up Xyz Monster(s) this card points to is destroyed by battle or an opponent's card effect: You can Special Summon 1 \"Super Quant\" monster from your Deck with the same original Attribute as 1 of those destroyed Xyz Monsters. You can only use this effect of \"Neo Super Quantal Mech King Blaster Magna\" once per turn.",
+    "release_date": 1556812800,
+    "available_set": [
+        "DARK NEOSTORM"
+    ],
+    "related_card": [
+        98349765,
+        72332074,
+        15721392,
+        58753372,
+        66646087,
+        11646785,
+        85252081,
+        57450198,
+        57031794,
+        84025439,
+        10424147,
+        47819246,
+        1825445,
+        92034192,
+        12369277,
+        85374678,
+        59975920,
+        73422829
+    ],
+    "attribute": 11,
+    "attack": 2500,
+    "defense": null,
+    "monster_type": 7,
+    "monster_card_type": 8194,
+    "link_rating": 3,
+    "link_arrow": 14
+}

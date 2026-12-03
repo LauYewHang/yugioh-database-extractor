@@ -1,14 +1,16 @@
 {
+    "password": 68815132,
+    "forbidden_limited_status": null,
     "name": "Harpie Dancer",
     "filename": "Harpie_Dancer",
     "card_text": "You can target 1 WIND monster you control; return it to the hand, then you can Normal Summon 1 WIND monster. You can only use this effect of \"Harpie Dancer\" once per turn. This card's name becomes \"Harpie Lady\" while on the field or in the GY.",
     "release_date": "2013-10-11",
     "available_set": [
         "SPEED DUEL: BATTLE CITY FINALS",
-        "LEGENDARY DUELISTS: SEASON 2",
-        "The Lost Art Promotion",
+        "DUEL POWER",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "DUEL POWER"
+        "LEGENDARY DUELISTS: SEASON 2",
+        "The Lost Art Promotion"
     ],
     "related_card": [
         "Alluring Mirror Split",

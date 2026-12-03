@@ -1,19 +1,21 @@
 {
+    "password": 16404809,
+    "forbidden_limited_status": null,
     "name": "Kuribandit",
     "filename": "Kuribandit",
     "card_text": "During the End Phase, if this card was Normal Summoned this turn: You can Tribute this card; excavate the top 5 cards of your Deck, you can add 1 excavated Spell/Trap to your hand, also send the remaining cards to the GY.",
     "release_date": "2014-04-25",
     "available_set": [
-        "STRUCTURE DECK : LAIR OF DARKNESS",
-        "DRAGONS OF LEGEND",
+        "QUARTER CENTURY STAMPEDE",
         "DRAGONS OF LEGEND: THE COMPLETE SERIES",
-        "STARTER DECK - LINK STRIKE -",
-        "PENDULUM DOMINATION STRUCTURE DECK",
-        "ADVENT CALENDAR 2019",
-        "STRUCTURE DECK: SHADDOLL SHOWDOWN",
         "DARK SAVIORS",
+        "ADVENT CALENDAR 2019",
+        "STRUCTURE DECK : LAIR OF DARKNESS",
         "DRAGONS OF LEGEND -UNLEASHED-",
-        "QUARTER CENTURY STAMPEDE"
+        "STARTER DECK - LINK STRIKE -",
+        "STRUCTURE DECK: SHADDOLL SHOWDOWN",
+        "DRAGONS OF LEGEND",
+        "PENDULUM DOMINATION STRUCTURE DECK"
     ],
     "related_card": [
         "Kuribeh"

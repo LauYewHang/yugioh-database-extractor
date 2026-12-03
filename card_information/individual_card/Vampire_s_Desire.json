@@ -1,12 +1,14 @@
 {
+    "password": 69700783,
+    "forbidden_limited_status": null,
     "name": "Vampire's Desire",
     "filename": "Vampire_s_Desire",
     "card_text": "Activate 1 of these effects.\n\u25cfTarget 1 face-up monster you control; send 1 \"Vampire\" monster from your Deck to the GY with a different Level, and if you do, the targeted monster becomes the Level of that sent monster in the GY, until the end of this turn.\n\u25cfTarget 1 \"Vampire\" monster in your GY; send 1 monster you control to the GY, and if you do, Special Summon the targeted monster.\nYou can only activate 1 \"Vampire's Desire\" per turn.",
     "release_date": "2018-05-25",
     "available_set": [
+        "DARK SAVIORS",
         "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
-        "DARK SAVIORS"
+        "2019 GOLD SARCOPHAGUS TIN MEGA PACK"
     ],
     "related_card": [
         "Crimson Knight Vampire Bram",

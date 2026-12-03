@@ -1,0 +1,25 @@
+{
+    "password": 13032689,
+    "forbidden_limited_status": null,
+    "name": "Xyz Unit",
+    "filename": "Xyz_Unit",
+    "card_text": "Equip only to a face-up Xyz Monster. It gains ATK equal to its Rank x 200. If the equipped monster you control would detach its material to activate its effect: You can detach this card as 1 of the materials.",
+    "release_date": 1336406400,
+    "available_set": [
+        "SUPER STARTER V FOR VICTORY",
+        "OTS TOURNAMENT PACK 13",
+        "GALACTIC OVERLORD"
+    ],
+    "related_card": [
+        69852487,
+        35989913,
+        67630394,
+        88917691,
+        87890143,
+        90315086,
+        31398842,
+        43150717
+    ],
+    "spell_trap_type": 1,
+    "icon": 23
+}

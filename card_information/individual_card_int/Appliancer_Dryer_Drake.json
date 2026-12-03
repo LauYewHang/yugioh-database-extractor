@@ -1,0 +1,32 @@
+{
+    "password": 3507053,
+    "forbidden_limited_status": null,
+    "name": "Appliancer Dryer Drake",
+    "filename": "Appliancer_Dryer_Drake",
+    "card_text": "1 \"Appliancer\" monster\nCannot be used as Link Material the turn it is Link Summoned. This linked card gains 1000 ATK. Once per turn, during your Battle Phase, if this card is co-linked (except during the Damage Step): You can switch the locations of 2 \"Appliancer\" monsters in your Main Monster Zones, including this card, and if you do, the other monster can make a second attack during each Battle Phase this turn. Once per turn, when this card that is not co-linked is targeted for an attack: You can negate that attack.",
+    "release_date": 1595520000,
+    "available_set": [
+        "BATTLES OF LEGEND: ARMAGEDDON"
+    ],
+    "related_card": [
+        5846183,
+        78225596,
+        27157996,
+        41830887,
+        3875465,
+        4729591,
+        77102944,
+        81769387,
+        30996652,
+        78447174,
+        66380357,
+        30118200
+    ],
+    "attribute": 14,
+    "attack": 0,
+    "defense": null,
+    "monster_type": 7,
+    "monster_card_type": 8194,
+    "link_rating": 1,
+    "link_arrow": 512
+}

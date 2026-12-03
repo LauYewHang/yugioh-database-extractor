@@ -1,14 +1,16 @@
 {
+    "password": 8559793,
+    "forbidden_limited_status": null,
     "name": "Raidraptor - Nest",
     "filename": "Raidraptor___Nest",
     "card_text": "If you control 2 or more \"Raidraptor\" monsters: You can add 1 \"Raidraptor\" monster from your Deck or GY to your hand. You can only use this effect of \"Raidraptor - Nest\" once per turn.",
     "release_date": "2015-01-16",
     "available_set": [
         "2015 MEGA-TINS MEGA PACK",
+        "WING RAIDERS",
         "SECRETS OF ETERNITY",
         "STAR PACK ARC-V",
-        "OTS TOURNAMENT PACK 14",
-        "WING RAIDERS"
+        "OTS TOURNAMENT PACK 14"
     ],
     "related_card": [
         "Phantom Knights' Rank-Up-Magic Force",

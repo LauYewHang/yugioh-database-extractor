@@ -1,12 +1,14 @@
 {
+    "password": 40155554,
+    "forbidden_limited_status": null,
     "name": "Ally Mind",
     "filename": "Ally_Mind",
     "card_text": "A high-performance unit developed to enhance the Artificial Intelligence program in Ally of Justice. Loaded with elements collected from a meteor from the Worm Nebula, it allows for high tuning performance, but its true capacity is not yet uncovered.",
     "release_date": "2010-05-25",
     "available_set": [
-        "HIDDEN ARSENAL 2",
+        "DUEL TERMINAL 2",
         "HIDDEN ARSENAL CHAPTER 1",
-        "DUEL TERMINAL 2"
+        "HIDDEN ARSENAL 2"
     ],
     "related_card": [],
     "attribute": "DARK",

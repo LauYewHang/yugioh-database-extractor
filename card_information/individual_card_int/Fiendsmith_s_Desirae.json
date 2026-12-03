@@ -1,0 +1,29 @@
+{
+    "password": 82135803,
+    "forbidden_limited_status": null,
+    "name": "Fiendsmith's Desirae",
+    "filename": "Fiendsmith_s_Desirae",
+    "card_text": "\"Fiendsmith Engraver\" + 2 LIGHT Fiend monsters\n(Quick Effect): You can negate the effects of a number of face-up cards on the field, up to the total Link Rating of Link Monsters equipped to this card, until the end of this turn. If this card is sent to the GY: You can shuffle 1 other LIGHT Fiend monster from your GY into the Deck/Extra Deck, then target 1 card on the field; send it to the GY. You can only use each effect of \"Fiendsmith's Desirae\" once per turn.",
+    "release_date": 1721318400,
+    "available_set": [
+        "QUARTER CENTURY STAMPEDE",
+        "THE INFINITE FORBIDDEN"
+    ],
+    "related_card": [
+        60764609,
+        99989863,
+        26434972,
+        2463794,
+        11464648,
+        35552985,
+        98567237,
+        28803166
+    ],
+    "attribute": 11,
+    "attack": 2800,
+    "defense": 2400,
+    "monster_type": 3,
+    "monster_card_type": 10,
+    "level_rank_type": 1,
+    "level_rank_rating": 9
+}

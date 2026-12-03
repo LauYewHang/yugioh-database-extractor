@@ -1,11 +1,13 @@
 {
+    "password": 89091772,
+    "forbidden_limited_status": null,
     "name": "Superheavy Samurai Magnet",
     "filename": "Superheavy_Samurai_Magnet",
     "card_text": "When this card is Normal Summoned: You can Special Summon 1 Level 4 or lower \"Superheavy Samurai\" monster from your hand, then change this card to Defense Position. Monsters your opponent controls cannot attack any monsters, except this one.",
     "release_date": "2016-01-15",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "BREAKERS OF SHADOW"
+        "BREAKERS OF SHADOW",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Superheavy Samurai Battleball",

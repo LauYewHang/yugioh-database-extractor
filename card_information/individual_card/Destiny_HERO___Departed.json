@@ -1,11 +1,13 @@
 {
+    "password": 39829561,
+    "forbidden_limited_status": null,
     "name": "Destiny HERO - Departed",
     "filename": "Destiny_HERO___Departed",
     "card_text": "During your Standby Phase, if this card is in your Graveyard: Special Summon it in face-up Attack Position to your opponent's side of the field. If this card is destroyed by battle, banish it instead of sending it to the Graveyard. If a card effect would send this card to the Graveyard from the hand or Deck, banish it instead.",
     "release_date": "2008-02-13",
     "available_set": [
-        "PHANTOM DARKNESS",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK"
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "PHANTOM DARKNESS"
     ],
     "related_card": [
         "Apparition",

@@ -1,11 +1,13 @@
 {
+    "password": 63136489,
+    "forbidden_limited_status": null,
     "name": "Chimera Fusion",
     "filename": "Chimera_Fusion",
     "card_text": "During the Main Phase: Fusion Summon 1 Fusion Monster from your Extra Deck, using monsters from your hand or field as material, including a Beast or Fiend monster. During your Main Phase, if this card is in your GY and you have \"Chimera the Flying Mythical Beast\" on your field or in your GY: You can activate 1 of these effects;\n\u25cfAdd this card to your hand.\n\u25cfBanish this card, and if you do, Special Summon both 1 \"Gazelle the King of Mythical Beasts\" and 1 \"Berfomet\" from your Deck and/or GY.\nYou can only use this effect of \"Chimera Fusion\" once per turn.",
     "release_date": "2023-07-28",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "DUELIST NEXUS"
+        "DUELIST NEXUS",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [
         "Alba-Lenatus the Abyss Dragon",

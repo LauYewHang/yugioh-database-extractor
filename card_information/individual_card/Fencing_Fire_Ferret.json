@@ -1,15 +1,17 @@
 {
+    "password": 97396380,
+    "forbidden_limited_status": null,
     "name": "Fencing Fire Ferret",
     "filename": "Fencing_Fire_Ferret",
     "card_text": "If this card is destroyed and sent to the GY: Target 1 face-up monster your opponent controls; destroy that target, and if you do, inflict 500 damage to your opponent.",
     "release_date": "2013-08-09",
     "available_set": [
+        "STRUCTURE DECK: SOULBURNER",
+        "BATTLE PACK 3 MONSTER LEAGUE",
+        "2014 MEGA-TINS MEGA PACK",
         "JUDGMENT OF THE LIGHT",
         "STRUCTURE DECK: FIRE KINGS",
-        "2014 MEGA-TINS MEGA PACK",
-        "MASTER OF PENDULUM STRUCTURE DECK",
-        "BATTLE PACK 3 MONSTER LEAGUE",
-        "STRUCTURE DECK: SOULBURNER"
+        "MASTER OF PENDULUM STRUCTURE DECK"
     ],
     "related_card": [],
     "attribute": "FIRE",

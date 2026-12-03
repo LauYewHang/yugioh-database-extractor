@@ -1,15 +1,17 @@
 {
+    "password": 21007444,
+    "forbidden_limited_status": null,
     "name": "Double-Edged Sword Technique",
     "filename": "Double_Edged_Sword_Technique",
     "card_text": "Target 2 \"Six Samurai\" monsters in your GY; Special Summon those targets in Attack Position. During the End Phase of this turn, destroy them, and if you do, take damage equal to those destroyed monsters' ATK.",
     "release_date": "2007-11-14",
     "available_set": [
-        "GOLD SERIES 2009",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "RA YELLOW MEGA PACK",
         "SPIRIT WARRIORS",
+        "SAMURAI WARLORDS STRUCTURE DECK",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "GLADIATOR'S ASSAULT",
-        "SAMURAI WARLORDS STRUCTURE DECK"
+        "GOLD SERIES 2009"
     ],
     "related_card": [
         "Anarchist Monk of the Six Samurai",

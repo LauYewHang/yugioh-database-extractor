@@ -1,0 +1,31 @@
+{
+    "password": 54772065,
+    "forbidden_limited_status": null,
+    "name": "Battlewasp - Twinbow the Attacker",
+    "filename": "Battlewasp___Twinbow_the_Attacker",
+    "card_text": "During your Main Phase: You can Special Summon this card from your hand, also you cannot Special Summon monsters from the Extra Deck for the rest of this turn, except Insect monsters. You can only use this effect of \"Battlewasp - Twinbow the Attacker\" once per turn. This card can make a second attack during each Battle Phase.",
+    "release_date": 1562860800,
+    "available_set": [
+        "BATTLES OF LEGEND: HERO'S REVENGE"
+    ],
+    "related_card": [
+        90161770,
+        27565379,
+        91283212,
+        53950487,
+        80949182,
+        25221249,
+        71456737,
+        28388927,
+        67441879,
+        89226534,
+        52838896
+    ],
+    "attribute": 16,
+    "attack": 1000,
+    "defense": 500,
+    "monster_type": 10,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

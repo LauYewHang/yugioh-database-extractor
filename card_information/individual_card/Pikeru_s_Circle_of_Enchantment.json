@@ -1,13 +1,15 @@
 {
+    "password": 74270067,
+    "forbidden_limited_status": null,
     "name": "Pikeru's Circle of Enchantment",
     "filename": "Pikeru_s_Circle_of_Enchantment",
     "card_text": "Damage to you from card effects becomes 0 until the end of this turn.",
     "release_date": "2004-12-01",
     "available_set": [
+        "DARK REVELATION Volume 3",
         "SPEED DUEL GX: MIDTERM PARADOX",
-        "RISE OF DESTINY",
         "CHAMPION PACK GAME THREE",
-        "DARK REVELATION Volume 3"
+        "RISE OF DESTINY"
     ],
     "related_card": [],
     "spell_trap_type": "Trap",

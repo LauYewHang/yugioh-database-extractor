@@ -1,13 +1,15 @@
 {
+    "password": 77075360,
+    "forbidden_limited_status": null,
     "name": "Junk Speeder",
     "filename": "Junk_Speeder",
     "card_text": "1 \"Synchron\" Tuner + 1+ non-Tuner monsters\nIf this card is Synchro Summoned: You can Special Summon as many \"Synchron\" Tuners as possible with different Levels from your Deck, in Defense Position. You cannot Special Summon from the Extra Deck, except Synchro Monsters, the turn you activate this effect. When an attack is declared involving this card that was Synchro Summoned this turn and another monster: You can make this card's ATK become double its original ATK until the end of this turn. You can only use each effect of \"Junk Speeder\" once per turn.",
     "release_date": "2018-08-31",
     "available_set": [
-        "25TH ANNIVERSARY RARITY COLLECTION",
+        "Legendary 5D's Decks",
         "OTS TOURNAMENT PACK 13",
         "2018 MEGA-TINS",
-        "Legendary 5D's Decks"
+        "25TH ANNIVERSARY RARITY COLLECTION"
     ],
     "related_card": [
         "Accel Synchron",

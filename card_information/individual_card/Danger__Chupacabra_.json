@@ -1,14 +1,16 @@
 {
+    "password": 16209941,
+    "forbidden_limited_status": null,
     "name": "Danger! Chupacabra!",
     "filename": "Danger__Chupacabra_",
     "card_text": "You can reveal this card in your hand; your opponent randomly chooses 1 card from your entire hand, then you discard the chosen card. Then, if the discarded card was not \"Danger! Chupacabra!\", Special Summon 1 \"Danger! Chupacabra!\" from your hand, and if you do, draw 1 card. If this card is discarded: You can target 1 \"Danger!\" monster in your GY, except \"Danger! Chupacabra!\"; Special Summon it. You can only use this effect of \"Danger! Chupacabra!\" once per turn.",
     "release_date": "2018-07-27",
     "available_set": [
         "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
-        "CYBERNETIC HORIZON",
-        "STRUCTURE DECK: THE CRIMSON KING",
+        "STRUCTURE DECK: SACRED BEASTS",
         "2025 MEGA-PACK TIN",
-        "STRUCTURE DECK: SACRED BEASTS"
+        "STRUCTURE DECK: THE CRIMSON KING",
+        "CYBERNETIC HORIZON"
     ],
     "related_card": [
         "Danger! Bigfoot!",

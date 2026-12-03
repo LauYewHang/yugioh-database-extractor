@@ -1,0 +1,43 @@
+{
+    "password": 54135423,
+    "forbidden_limited_status": null,
+    "name": "Flower Cardian Willow",
+    "filename": "Flower_Cardian_Willow",
+    "card_text": "While you control a Level 10 or lower \"Flower Cardian\" monster: You can Special Summon this card from your hand, also you cannot Normal or Special Summon monsters for the rest of this turn, except \"Flower Cardian\" monsters. Once per turn: You can target 1 \"Flower Cardian\" monster in your GY; shuffle it into your Deck, then draw 1 card.",
+    "release_date": 1471536000,
+    "available_set": [
+        "DRAGONS OF LEGEND: THE COMPLETE SERIES",
+        "DRAGONS OF LEGEND -UNLEASHED-"
+    ],
+    "related_card": [
+        3966653,
+        30382214,
+        5489987,
+        94388754,
+        87460579,
+        42291297,
+        21772453,
+        33541430,
+        80630522,
+        16802689,
+        57261568,
+        81752019,
+        16024176,
+        89818984,
+        17141718,
+        43413875,
+        78785392,
+        30786387,
+        26781870,
+        73271204,
+        16780318,
+        66171432
+    ],
+    "attribute": 12,
+    "attack": 100,
+    "defense": 100,
+    "monster_type": 15,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 11
+}

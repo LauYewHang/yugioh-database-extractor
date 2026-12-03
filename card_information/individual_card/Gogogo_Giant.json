@@ -1,12 +1,14 @@
 {
+    "password": 39695323,
+    "forbidden_limited_status": null,
     "name": "Gogogo Giant",
     "filename": "Gogogo_Giant",
     "card_text": "When this card is Normal Summoned: You can target 1 \"Gogogo\" monster in your GY; Special Summon that target in Defense Position, then change this card to Defense Position. If this card attacks, it is changed to Defense Position at the end of the Battle Phase.",
     "release_date": "2012-01-24",
     "available_set": [
         "STARTER DECK XYZ SYMPHONY",
-        "NUMBER HUNTERS",
         "STAR PACK 2014",
+        "NUMBER HUNTERS",
         "ORDER OF CHAOS",
         "LEGENDARY DUELISTS: MAGICAL HERO"
     ],

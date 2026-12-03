@@ -1,11 +1,13 @@
 {
+    "password": 545781,
+    "forbidden_limited_status": null,
     "name": "Mahaama the Fairy Dragon",
     "filename": "Mahaama_the_Fairy_Dragon",
     "card_text": "During your opponent's turn, when either player takes battle damage: You can Special Summon this card from your hand, then apply 1 of these effects.\n\u25cfGain LP equal to that battle damage.\n\u25cfInflict damage to your opponent equal to that battle damage.",
     "release_date": "2020-11-06",
     "available_set": [
-        "PHANTOM RAGE",
         "2021 TIN OF ANCIENT BATTLES",
+        "PHANTOM RAGE",
         "OTS TOURNAMENT PACK 15"
     ],
     "related_card": [],

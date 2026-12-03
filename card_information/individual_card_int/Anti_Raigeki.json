@@ -1,0 +1,17 @@
+{
+    "password": 42364257,
+    "forbidden_limited_status": null,
+    "name": "Anti Raigeki",
+    "filename": "Anti_Raigeki",
+    "card_text": "When your opponent activates \"Raigeki\": Negate its effect, and if you do, destroy all monsters your opponent controls.",
+    "release_date": 1046448000,
+    "available_set": [
+        "LEGENDARY COLLECTION KAIBA MEGA PACK",
+        "TOURNAMENT PACK 3RD SEASON"
+    ],
+    "related_card": [
+        12580477
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

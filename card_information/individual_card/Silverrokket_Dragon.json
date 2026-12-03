@@ -1,11 +1,13 @@
 {
+    "password": 32476603,
+    "forbidden_limited_status": null,
     "name": "Silverrokket Dragon",
     "filename": "Silverrokket_Dragon",
     "card_text": "When a Link Monster's effect is activated that targets this face-up card on the field (Quick Effect): You can destroy this card, then look at your opponent's Extra Deck and banish 1 card from it. During the End Phase, if this card is in the GY because it was destroyed on the field by battle or card effect and sent there this turn: You can Special Summon 1 \"Rokket\" monster from your Deck, except \"Silverrokket Dragon\". You can only use each effect of \"Silverrokket Dragon\" once per turn.",
     "release_date": "2019-08-16",
     "available_set": [
-        "BATTLES OF LEGEND: GLORIOUS GALLERY",
-        "STRUCTURE DECK: ROKKET REVOLT"
+        "STRUCTURE DECK: ROKKET REVOLT",
+        "BATTLES OF LEGEND: GLORIOUS GALLERY"
     ],
     "related_card": [
         "Absorouter Dragon",

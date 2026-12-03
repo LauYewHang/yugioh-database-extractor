@@ -1,0 +1,23 @@
+{
+    "password": 1412158,
+    "forbidden_limited_status": null,
+    "name": "Super Roboyarou",
+    "filename": "Super_Roboyarou",
+    "card_text": "\"Roboyarou\" + \"Robolady\"\nYou can Special Summon \"Super Robolady\" by returning this card from the field to the Extra Deck. You cannot use this effect during the same turn this monster is Special Summoned. In addition, increase the ATK of this monster by 1000 points during the Damage Step when this monster battles with a monster.",
+    "release_date": 1054828800,
+    "available_set": [
+        "LEGACY OF DARKNESS"
+    ],
+    "related_card": [
+        92421852,
+        38916461,
+        75923050
+    ],
+    "attribute": 15,
+    "attack": 1200,
+    "defense": 500,
+    "monster_type": 7,
+    "monster_card_type": 10,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

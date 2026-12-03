@@ -1,12 +1,14 @@
 {
+    "password": 67951831,
+    "forbidden_limited_status": null,
     "name": "Hero Heart",
     "filename": "Hero_Heart",
     "card_text": "Target 1 face-up \"Elemental HERO\" monster you control; halve its ATK until the end of this turn, but it can attack twice during this turn's Battle Phase.",
     "release_date": "2006-02-18",
     "available_set": [
-        "DARK REVELATION Volume 4",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "SHADOW OF INFINITY",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK"
+        "DARK REVELATION Volume 4"
     ],
     "related_card": [
         "Contrast HERO Chaos",

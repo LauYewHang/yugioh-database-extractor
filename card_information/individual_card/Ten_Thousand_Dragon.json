@@ -1,4 +1,6 @@
 {
+    "password": 10000,
+    "forbidden_limited_status": null,
     "name": "Ten Thousand Dragon",
     "filename": "Ten_Thousand_Dragon",
     "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned by Tributing monsters you control whose combined ATK & DEF is 10,000 or more. If Summoned this way, the ATK/DEF of this card becomes 10,000.",

@@ -1,12 +1,14 @@
 {
+    "password": 76615300,
+    "forbidden_limited_status": null,
     "name": "Hiita the Fire Channeler",
     "filename": "Hiita_the_Fire_Channeler",
     "card_text": "(This card is always treated as a \"Charmer\" card.)\nYou can discard this card and 1 other FIRE monster; add 1 FIRE monster from your Deck to your hand with higher ATK than the other discarded monster, also you cannot activate non-FIRE monster effects for the rest of this turn. When your FIRE monster is destroyed by battle: You can Special Summon this card from your hand. You can only use each effect of \"Hiita the Fire Channeler\" once per turn.",
     "release_date": "2023-07-28",
     "available_set": [
-        "THE CHRONICLES DECK: SPIRIT CHARMERS (ALL-FOIL EDITION)",
+        "DUELIST NEXUS",
         "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "DUELIST NEXUS"
+        "THE CHRONICLES DECK: SPIRIT CHARMERS (ALL-FOIL EDITION)"
     ],
     "related_card": [
         "Aussa the Earth Channeler",

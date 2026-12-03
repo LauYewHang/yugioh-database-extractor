@@ -1,14 +1,16 @@
 {
+    "password": 70050374,
+    "forbidden_limited_status": null,
     "name": "Twin-Barrel Dragon",
     "filename": "Twin_Barrel_Dragon",
     "card_text": "If this card is Summoned: Target 1 card your opponent controls; toss a coin twice, and if the result is 2 heads, destroy it.",
     "release_date": "2008-09-02",
     "available_set": [
-        "SPEED DUEL: STREETS OF BATTLE CITY",
+        "BATTLE PACK EPIC DAWN",
         "Speed Duel: Battle City Box",
         "THE DUELIST GENESIS",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "BATTLE PACK EPIC DAWN"
+        "SPEED DUEL: STREETS OF BATTLE CITY"
     ],
     "related_card": [],
     "attribute": "DARK",

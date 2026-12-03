@@ -1,0 +1,22 @@
+{
+    "password": 47432275,
+    "forbidden_limited_status": null,
+    "name": "Kuribon",
+    "filename": "Kuribon",
+    "card_text": "During damage calculation, if this card is attacked by your opponent's monster: You can activate this effect; you take no battle damage from that battle, your opponent gains LP equal to the attacking monster's ATK, also you return this card to the hand.",
+    "release_date": 1251734400,
+    "available_set": [
+        "OTS TOURNAMENT PACK 28",
+        "ANCIENT PROPHECY",
+        "ADVENT CALENDAR 2019",
+        "DUEL TERMINAL 3"
+    ],
+    "related_card": [],
+    "attribute": 11,
+    "attack": 300,
+    "defense": 200,
+    "monster_type": 17,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 1
+}

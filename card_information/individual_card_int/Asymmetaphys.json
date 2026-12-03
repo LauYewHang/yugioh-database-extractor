@@ -1,0 +1,26 @@
+{
+    "password": 66719533,
+    "forbidden_limited_status": null,
+    "name": "Asymmetaphys",
+    "filename": "Asymmetaphys",
+    "card_text": "Once per turn: You can banish 1 \"Metaphys\" card from your hand, and if you do, draw 1 card. Once per turn, if your \"Metaphys\" card in its owner's possession is banished: Apply this effect depending on whose turn it is.\n\u25cfYour turn: All monsters on the field lose 500 ATK/DEF, except \"Metaphys\" monsters.\n\u25cfOpponent's turn: Change the battle positions of all monsters on the field, except \"Metaphys\" monsters.",
+    "release_date": 1508428800,
+    "available_set": [
+        "CIRCUIT BREAK"
+    ],
+    "related_card": [
+        89189982,
+        54199839,
+        45960523,
+        12196873,
+        52714670,
+        45148985,
+        20720928,
+        36898537,
+        72355272,
+        19476824,
+        18743376
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

@@ -1,13 +1,15 @@
 {
+    "password": 40817915,
+    "forbidden_limited_status": null,
     "name": "Kurivolt",
     "filename": "Kurivolt",
     "card_text": "You can target 1 Xyz Monster that has material; detach 1 material from it, and if you do, Special Summon 1 \"Kurivolt\" from your Deck. Cannot be used as Synchro Material.",
     "release_date": "2012-01-24",
     "available_set": [
+        "ADVENT CALENDAR 2019",
         "NUMBER HUNTERS",
         "DUELIST LEAGUE 15",
         "ORDER OF CHAOS",
-        "ADVENT CALENDAR 2019",
         "STAR PACK 2013"
     ],
     "related_card": [],

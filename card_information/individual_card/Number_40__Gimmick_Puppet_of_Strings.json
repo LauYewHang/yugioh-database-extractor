@@ -1,12 +1,14 @@
 {
+    "password": 75433814,
+    "forbidden_limited_status": "Limited",
     "name": "Number 40: Gimmick Puppet of Strings",
     "filename": "Number_40__Gimmick_Puppet_of_Strings",
     "card_text": "2 Level 8 monsters\nOnce per turn: You can detach 1 material from this card; place 1 String Counter on each face-up monster on the field, except this card. Once per turn, during the next End Phase of the opponent of the player who placed a String Counter(s) by this effect: Destroy the monsters with String Counters, and if you do, inflict 500 damage to your opponent for each monster destroyed.",
     "release_date": "2012-12-25",
     "available_set": [
-        "COLLECTIBLE TIN 2013 WAVE 1",
+        "LEGENDARY DUELISTS: IMMORTAL DESTINY",
         "SHONEN JUMP ALPHA membership Promotional Card - December 2012 -",
-        "LEGENDARY DUELISTS: IMMORTAL DESTINY"
+        "COLLECTIBLE TIN 2013 WAVE 1"
     ],
     "related_card": [
         "Abyss Shark",

@@ -1,13 +1,15 @@
 {
+    "password": 34680482,
+    "forbidden_limited_status": null,
     "name": "Madolche Anjelly",
     "filename": "Madolche_Anjelly",
     "card_text": "You can Tribute this card; Special Summon 1 \"Madolche\" monster from your Deck, and if you do, it cannot be destroyed by battle, but shuffle it into the Deck during the End Phase of your next turn. You can only use this effect of \"Madolche Anjelly\" once per turn. If this card in your possession is destroyed by an opponent's card and sent to your GY: Shuffle this card into the Deck.",
     "release_date": "2014-05-16",
     "available_set": [
-        "PRIMAL ORIGIN",
         "BATTLES OF LEGEND: ARMAGEDDON",
-        "2015 MEGA-TINS MEGA PACK",
-        "QUARTER CENTURY STAMPEDE"
+        "QUARTER CENTURY STAMPEDE",
+        "PRIMAL ORIGIN",
+        "2015 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Madolche Baaple",

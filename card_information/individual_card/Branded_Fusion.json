@@ -1,12 +1,14 @@
 {
+    "password": 44362883,
+    "forbidden_limited_status": "Limited",
     "name": "Branded Fusion",
     "filename": "Branded_Fusion",
     "card_text": "Fusion Summon 1 Fusion Monster that mentions \"Fallen of Albaz\" as material from your Extra Deck, using 2 monsters from your hand, Deck, or field. You cannot Special Summon from the Extra Deck, except Fusion Monsters, the turn you activate this card. You can only activate 1 \"Branded Fusion\" per turn.",
     "release_date": "2022-04-15",
     "available_set": [
         "OTS TOURNAMENT PACK 22",
-        "BATTLES OF LEGEND: TERMINAL REVENGE",
         "THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)",
+        "BATTLES OF LEGEND: TERMINAL REVENGE",
         "STRUCTURE DECK: ALBAZ STRIKE"
     ],
     "related_card": [

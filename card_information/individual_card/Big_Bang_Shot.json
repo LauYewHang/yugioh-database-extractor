@@ -1,16 +1,18 @@
 {
+    "password": 61127349,
+    "forbidden_limited_status": null,
     "name": "Big Bang Shot",
     "filename": "Big_Bang_Shot",
     "card_text": "The equipped monster gains 400 ATK. If the equipped monster attacks a Defense Position monster, inflict piercing Battle Damage to your opponent. When this card leaves the field, banish the equipped monster.",
     "release_date": "2003-10-10",
     "available_set": [
-        "DARK REVELATION Volume 1",
-        "THE DARK EMPEROR STRUCTURE DECK",
-        "RISE OF THE DRAGON LORDS STRUCTURE DECK",
         "CHAMPION PACK GAME TWO",
+        "BATTLE PACK EPIC DAWN",
+        "DARK REVELATION Volume 1",
         "WARRIORS' STRIKE STRUCTURE DECK",
         "MAGICIAN'S FORCE",
-        "BATTLE PACK EPIC DAWN",
+        "THE DARK EMPEROR STRUCTURE DECK",
+        "RISE OF THE DRAGON LORDS STRUCTURE DECK",
         "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [],

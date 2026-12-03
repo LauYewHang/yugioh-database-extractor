@@ -1,0 +1,25 @@
+{
+    "password": 64049762,
+    "forbidden_limited_status": null,
+    "name": "Blitzclique - Breakaway",
+    "filename": "Blitzclique___Breakaway",
+    "card_text": "Activate 1 of these effects;\n\u25cfPlace 1 \"Blitzclique\" Continuous Trap from your Deck, face-up on your field.\n\u25cfReturn 1 Thunder monster you control to the hand, then target 1 card on the field; destroy it.\nIf a card(s) is destroyed by your \"Blitzclique\" card's effect, while this card is in your GY (except during the Damage Step): You can add this card to your hand. You can only use each effect of \"Blitzclique - Breakaway\" once per turn.",
+    "release_date": 1783008000,
+    "available_set": [
+        "CHAOS ORIGINS"
+    ],
+    "related_card": [
+        433377,
+        59921227,
+        30945251,
+        23526128,
+        58916810,
+        11895663,
+        84401954,
+        37654623,
+        22912101,
+        85523502
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

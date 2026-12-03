@@ -1,12 +1,14 @@
 {
+    "password": 36107810,
+    "forbidden_limited_status": null,
     "name": "Night's End Sorcerer",
     "filename": "Night_s_End_Sorcerer",
     "card_text": "When this card is Special Summoned: You can target up to 2 cards in your opponent's Graveyard; banish them.",
     "release_date": "2008-11-18",
     "available_set": [
-        "OTS TOURNAMENT PACK 3",
+        "HIDDEN SUMMONERS",
         "CROSSROADS OF CHAOS",
-        "HIDDEN SUMMONERS"
+        "OTS TOURNAMENT PACK 3"
     ],
     "related_card": [
         "Night's End Administrator"

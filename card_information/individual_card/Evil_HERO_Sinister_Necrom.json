@@ -1,11 +1,13 @@
 {
+    "password": 45659520,
+    "forbidden_limited_status": null,
     "name": "Evil HERO Sinister Necrom",
     "filename": "Evil_HERO_Sinister_Necrom",
     "card_text": "You can banish this card from your GY; Special Summon 1 \"Evil HERO\" monster from your hand or Deck, except \"Evil HERO Sinister Necrom\". You can only use this effect of \"Evil HERO Sinister Necrom\" once per turn.",
     "release_date": "2019-09-27",
     "available_set": [
-        "LEGENDARY DUELISTS: SEASON 3",
         "LEGENDARY DUELISTS: IMMORTAL DESTINY",
+        "LEGENDARY DUELISTS: SEASON 3",
         "OTS TOURNAMENT PACK 27"
     ],
     "related_card": [

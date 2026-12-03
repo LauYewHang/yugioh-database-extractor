@@ -1,15 +1,17 @@
 {
+    "password": 11761845,
+    "forbidden_limited_status": null,
     "name": "Beast of Talwar",
     "filename": "Beast_of_Talwar",
     "card_text": "Only the master of the sword among Fiend-Type monsters is permitted to hold the Talwar.\n\n(This card is always treated as an \"Archfiend\" card.)",
     "release_date": "2002-10-20",
     "available_set": [
-        "PHARAOH'S SERVANT (LC01 25th Anniversary Edition)",
-        "PHARAOH'S SERVANT",
-        "2-PLAYER STARTER DECK YUYA & DECLAN (UK)",
         "Speed Duel: Battle City Box",
-        "STARTER DECK DARK LEGION (US)",
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK"
+        "2-PLAYER STARTER DECK YUYA & DECLAN (UK)",
+        "PHARAOH'S SERVANT (LC01 25th Anniversary Edition)",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "PHARAOH'S SERVANT",
+        "STARTER DECK DARK LEGION (US)"
     ],
     "related_card": [
         "Archfiend Black Skull Dragon",

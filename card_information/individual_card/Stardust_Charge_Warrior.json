@@ -1,13 +1,15 @@
 {
+    "password": 64880894,
+    "forbidden_limited_status": null,
     "name": "Stardust Charge Warrior",
     "filename": "Stardust_Charge_Warrior",
     "card_text": "1 Tuner + 1+ non-Tuner monsters\nWhen this card is Synchro Summoned: You can draw 1 card. You can only use this effect of \"Stardust Charge Warrior\" once per turn. Can attack all Special Summoned monsters your opponent controls, once each.",
     "release_date": "2016-03-18",
     "available_set": [
         "LEGENDARY ARC-V DECKS",
-        "PREMIUM GOLD: INFINITE GOLD",
         "LEGENDARY ARC-V DECKS  - bonus card",
-        "Gold Series: Maximum Gold"
+        "Gold Series: Maximum Gold",
+        "PREMIUM GOLD: INFINITE GOLD"
     ],
     "related_card": [
         "Cosmic Flare",

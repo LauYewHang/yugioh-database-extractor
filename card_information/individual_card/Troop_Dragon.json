@@ -1,11 +1,13 @@
 {
+    "password": 55013285,
+    "forbidden_limited_status": null,
     "name": "Troop Dragon",
     "filename": "Troop_Dragon",
     "card_text": "If this card is destroyed by battle and sent to the GY: Special Summon 1 \"Troop Dragon\" from your Deck.",
     "release_date": "2003-06-06",
     "available_set": [
-        "SPEED DUEL GX: DUELISTS OF SHADOWS",
         "LEGACY OF DARKNESS",
+        "SPEED DUEL GX: DUELISTS OF SHADOWS",
         "DARK BEGINNING 2",
         "SPEED DUEL: SCARS OF BATTLE"
     ],

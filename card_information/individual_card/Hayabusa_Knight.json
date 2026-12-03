@@ -1,16 +1,18 @@
 {
+    "password": 21015833,
+    "forbidden_limited_status": null,
     "name": "Hayabusa Knight",
     "filename": "Hayabusa_Knight",
     "card_text": "This card can make a second attack during each Battle Phase.",
     "release_date": "2002-10-20",
     "available_set": [
         "TOURNAMENT PACK 4",
-        "PHARAOH'S SERVANT (LC01 25th Anniversary Edition)",
-        "PHARAOH'S SERVANT",
+        "5D's STARTER DECK DUELIST TOOLBOX",
         "DEMO DECK",
-        "DARK BEGINNING 1",
+        "PHARAOH'S SERVANT (LC01 25th Anniversary Edition)",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "5D's STARTER DECK DUELIST TOOLBOX"
+        "PHARAOH'S SERVANT",
+        "DARK BEGINNING 1"
     ],
     "related_card": [],
     "attribute": "EARTH",

@@ -1,11 +1,13 @@
 {
+    "password": 32240937,
+    "forbidden_limited_status": null,
     "name": "Ultimate Obedient Fiend",
     "filename": "Ultimate_Obedient_Fiend",
     "card_text": "This card can only attack if this card is the only card on your side of the field and if you also have no cards in your hand. The effects of Effect Monsters that this card destroys are negated.",
     "release_date": "2003-10-10",
     "available_set": [
-        "DARK REVELATION Volume 1",
-        "MAGICIAN'S FORCE"
+        "MAGICIAN'S FORCE",
+        "DARK REVELATION Volume 1"
     ],
     "related_card": [],
     "attribute": "FIRE",

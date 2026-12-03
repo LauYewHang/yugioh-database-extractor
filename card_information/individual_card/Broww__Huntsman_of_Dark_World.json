@@ -1,13 +1,15 @@
 {
+    "password": 79126789,
+    "forbidden_limited_status": null,
     "name": "Broww, Huntsman of Dark World",
     "filename": "Broww__Huntsman_of_Dark_World",
     "card_text": "If this card is discarded to the GY by card effect: Draw 1 card, or, if it was discarded from your hand to your GY by an opponent's card effect, draw 2 cards instead.",
     "release_date": "2005-11-05",
     "available_set": [
-        "STRUCTURE DECK: DARK WORLD",
+        "GATES OF THE UNDERWORLD STRUCTURE DECK",
         "ELEMENTAL ENERGY",
         "DARK REVELATION Volume 4",
-        "GATES OF THE UNDERWORLD STRUCTURE DECK",
+        "STRUCTURE DECK: DARK WORLD",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK"
     ],
     "related_card": [

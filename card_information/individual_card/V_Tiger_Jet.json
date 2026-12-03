@@ -1,13 +1,15 @@
 {
+    "password": 51638941,
+    "forbidden_limited_status": null,
     "name": "V-Tiger Jet",
     "filename": "V_Tiger_Jet",
     "card_text": "This ace fighter is unbeatable in a dogfight. It combines with other monsters to launch an array of encircling attacks.",
     "release_date": "2005-11-05",
     "available_set": [
-        "SPEED DUEL GX: DUEL ACADEMY BOX",
         "ELEMENTAL ENERGY",
-        "DUELIST PACK - CHAZZ PRINCETON -",
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
         "DARK REVELATION Volume 4",
+        "DUELIST PACK - CHAZZ PRINCETON -",
         "LEGENDARY COLLECTION KAIBA MEGA PACK"
     ],
     "related_card": [

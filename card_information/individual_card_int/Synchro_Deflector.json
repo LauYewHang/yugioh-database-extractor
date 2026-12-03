@@ -1,0 +1,42 @@
+{
+    "password": 24545464,
+    "forbidden_limited_status": null,
+    "name": "Synchro Deflector",
+    "filename": "Synchro_Deflector",
+    "card_text": "Activate only when a face-up Synchro Monster you control is selected as an attack target. Negate the attack and destroy 1 monster your opponent controls.",
+    "release_date": 1220284800,
+    "available_set": [
+        "THE DUELIST GENESIS"
+    ],
+    "related_card": [
+        37675907,
+        18711696,
+        97474300,
+        35756798,
+        25148255,
+        91215724,
+        11069680,
+        39520293,
+        77075360,
+        44236692,
+        31006879,
+        20932152,
+        60071928,
+        36736723,
+        57458399,
+        84664085,
+        16449363,
+        63184227,
+        13021682,
+        1003840,
+        23442438,
+        47699948,
+        49415281,
+        43834302,
+        62125438,
+        36643046,
+        96363153
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

@@ -1,12 +1,14 @@
 {
+    "password": 44682448,
+    "forbidden_limited_status": null,
     "name": "Garbage Lord",
     "filename": "Garbage_Lord",
     "card_text": "You can Special Summon this card (from your hand) by paying 2000 Life Points. This card cannot be used as an Xyz Material for an Xyz Summon, except for the Xyz Summon of a DARK monster.",
     "release_date": "2013-01-25",
     "available_set": [
+        "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2",
         "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS",
-        "COSMO BLAZER",
-        "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2"
+        "COSMO BLAZER"
     ],
     "related_card": [
         "Garbage Ogre"

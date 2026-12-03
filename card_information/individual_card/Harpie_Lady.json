@@ -1,16 +1,18 @@
 {
+    "password": 76812113,
+    "forbidden_limited_status": null,
     "name": "Harpie Lady",
     "filename": "Harpie_Lady",
     "card_text": "This human-shaped animal with wings is beautiful to watch but deadly in battle.",
     "release_date": "2002-06-26",
     "available_set": [
-        "DARK LEGENDS",
         "METAL RAIDERS",
-        "DARK BEGINNING 1",
-        "DUELIST PACK - BATTLE CITY -",
+        "DARK LEGENDS",
         "RETRO PACK",
-        "METAL RAIDERS (LC01 25th Anniversary Edition)",
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK"
+        "DUELIST PACK - BATTLE CITY -",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "DARK BEGINNING 1",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
     ],
     "related_card": [
         "Alluring Mirror Split",

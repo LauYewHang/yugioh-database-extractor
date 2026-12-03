@@ -1,0 +1,29 @@
+{
+    "password": 17956906,
+    "forbidden_limited_status": null,
+    "name": "Final Light",
+    "filename": "Final_Light",
+    "card_text": "Pay LP in multiples of 1000, then target 1 \"Valkyrie\" monster in your GY with a different name for every 1000 LP paid; Special Summon them, then your opponent can Special Summon monsters with 2000 or less ATK from their GY, up to the number of monsters you Special Summoned by this effect. You can only activate 1 \"Final Light\" per turn.",
+    "release_date": 1548950400,
+    "available_set": [
+        "2020 TIN OF LOST MEMORIES",
+        "SAVAGE STRIKE"
+    ],
+    "related_card": [
+        39299733,
+        65687442,
+        2204038,
+        19190082,
+        3026686,
+        83705073,
+        66809920,
+        46701379,
+        44163252,
+        97854941,
+        81558967,
+        30411385,
+        45584727
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

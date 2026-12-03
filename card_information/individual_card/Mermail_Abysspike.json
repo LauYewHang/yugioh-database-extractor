@@ -1,12 +1,14 @@
 {
+    "password": 58471134,
+    "forbidden_limited_status": null,
     "name": "Mermail Abysspike",
     "filename": "Mermail_Abysspike",
     "card_text": "When this card is Normal or Special Summoned: You can discard 1 WATER monster to the GY; add 1 Level 3 WATER monster from your Deck to your hand. You can only use this effect of \"Mermail Abysspike\" once per turn.",
     "release_date": "2012-11-09",
     "available_set": [
-        "ASTRAL PACK FIVE",
+        "QUARTER CENTURY STAMPEDE",
         "ABYSS RISING",
-        "QUARTER CENTURY STAMPEDE"
+        "ASTRAL PACK FIVE"
     ],
     "related_card": [
         "Abyss-scale of Cetus",

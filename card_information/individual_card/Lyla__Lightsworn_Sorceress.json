@@ -1,17 +1,19 @@
 {
+    "password": 22624373,
+    "forbidden_limited_status": null,
     "name": "Lyla, Lightsworn Sorceress",
     "filename": "Lyla__Lightsworn_Sorceress",
     "card_text": "You can target 1 Spell/Trap your opponent controls; this card's battle position cannot be changed until the end of your next turn, also change this card you control from face-up Attack Position to face-up Defense Position, and if you do, destroy that target. Once per turn, during your End Phase: Send the top 3 cards of your Deck to the GY.",
     "release_date": "2008-05-13",
     "available_set": [
-        "DRAGONS COLLIDE STRUCTURE DECK",
         "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2",
-        "MASTER OF PENDULUM STRUCTURE DECK",
-        "BATTLES OF LEGEND -LIGHT'S REVENGE-",
-        "REALM OF LIGHT STRUCTURE DECK",
-        "BATTLES OF LEGEND - CHAPTER 1",
+        "LIGHT OF DESTRUCTION",
         "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS",
-        "LIGHT OF DESTRUCTION"
+        "DRAGONS COLLIDE STRUCTURE DECK",
+        "BATTLES OF LEGEND -LIGHT'S REVENGE-",
+        "BATTLES OF LEGEND - CHAPTER 1",
+        "MASTER OF PENDULUM STRUCTURE DECK",
+        "REALM OF LIGHT STRUCTURE DECK"
     ],
     "related_card": [
         "Aurkus, Lightsworn Druid",

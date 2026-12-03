@@ -1,13 +1,15 @@
 {
+    "password": 55424270,
+    "forbidden_limited_status": null,
     "name": "Mythical Beast Cerberus",
     "filename": "Mythical_Beast_Cerberus",
     "card_text": "Each time a Spell Card is activated, place 1 Spell Counter on this card when that Spell resolves. Gains 500 ATK for each Spell Counter on it. At the end of the Battle Phase, if this card battled, remove all Spell Counters on it.",
     "release_date": "2006-01-18",
     "available_set": [
-        "STRUCTURE DECK: ORDER OF THE SPELLCASTERS",
-        "STRUCTURE DECK SPELLCASTER'S JUDGMENT",
         "SPELLCASTER'S COMMAND STRUCTURE DECK",
         "BATTLE PACK 3 MONSTER LEAGUE",
+        "STRUCTURE DECK: ORDER OF THE SPELLCASTERS",
+        "STRUCTURE DECK SPELLCASTER'S JUDGMENT",
         "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [

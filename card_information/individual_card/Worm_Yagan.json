@@ -1,11 +1,13 @@
 {
+    "password": 47111934,
+    "forbidden_limited_status": null,
     "name": "Worm Yagan",
     "filename": "Worm_Yagan",
     "card_text": "If the only monster you control is \"Worm Xex\", you can Special Summon this card from your Graveyard in face-down Defense Position. If you do, remove it from play when it is removed from the field. When this card is flipped face-up, select 1 face-up monster your opponent controls, and return it to it's owner's hand.",
     "release_date": "2010-09-25",
     "available_set": [
-        "DUEL TERMINAL 3",
-        "HIDDEN ARSENAL 3"
+        "HIDDEN ARSENAL 3",
+        "DUEL TERMINAL 3"
     ],
     "related_card": [
         "Worm Call",

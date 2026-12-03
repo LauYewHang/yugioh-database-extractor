@@ -1,0 +1,43 @@
+{
+    "password": 82377606,
+    "forbidden_limited_status": null,
+    "name": "Ally of Justice Unlimiter",
+    "filename": "Ally_of_Justice_Unlimiter",
+    "card_text": "You can Tribute this card, then target 1 \"Ally of Justice\" monster you control; that target's ATK becomes double its original ATK until the end of this turn.",
+    "release_date": 1274716800,
+    "available_set": [
+        "DUEL TERMINAL 2",
+        "HIDDEN ARSENAL CHAPTER 1",
+        "HIDDEN ARSENAL 2"
+    ],
+    "related_card": [
+        26593852,
+        89386122,
+        36629203,
+        8822710,
+        8233522,
+        45586855,
+        9888196,
+        45033006,
+        69461394,
+        25771826,
+        19204398,
+        76650663,
+        45450218,
+        72845813,
+        55982698,
+        52265835,
+        3648368,
+        85876417,
+        71438011,
+        22371016,
+        95621257
+    ],
+    "attribute": 12,
+    "attack": 600,
+    "defense": 200,
+    "monster_type": 7,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 2
+}

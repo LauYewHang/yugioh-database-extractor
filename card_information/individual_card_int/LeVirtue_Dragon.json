@@ -1,0 +1,22 @@
+{
+    "password": 33113958,
+    "forbidden_limited_status": null,
+    "name": "LeVirtue Dragon",
+    "filename": "LeVirtue_Dragon",
+    "card_text": "2 Level 3 monsters\nIf this card is Special Summoned: You can add 1 \"Virtue Stream\" from your Deck to your hand. You can activate 1 of these effects;\n\u25cfDetach 1 material from a monster you control, then add 1 Fish, Sea Serpent, or Aqua monster from your GY to your hand, except \"LeVirtue Dragon\".\n\u25cfTarget 2 Xyz Monsters on the field; attach 1 material from 1 of those monsters to the other.\nYou can only use each effect of \"LeVirtue Dragon\" once per turn.",
+    "release_date": 1728576000,
+    "available_set": [
+        "2025 MEGA-PACK TIN",
+        "RAGE OF THE ABYSS"
+    ],
+    "related_card": [
+        80534031
+    ],
+    "attribute": 13,
+    "attack": 2000,
+    "defense": 0,
+    "monster_type": 5,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 3
+}

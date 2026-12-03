@@ -1,12 +1,14 @@
 {
+    "password": 76067258,
+    "forbidden_limited_status": null,
     "name": "Number 66: Master Key Beetle",
     "filename": "Number_66__Master_Key_Beetle",
     "card_text": "2 Level 4 DARK monsters\nOnce per turn: You can detach 1 Xyz Material from this card, then target 1 card you control, except this card; while this card is face-up on the field, that card(s) cannot be destroyed by card effects. If this face-up card on the field would be destroyed, you can send one of its targets to the Graveyard instead.",
     "release_date": "2013-08-09",
     "available_set": [
-        "2014 MEGA-TINS MEGA PACK",
         "JUDGMENT OF THE LIGHT",
-        "WING RAIDERS"
+        "WING RAIDERS",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Abyss Shark",

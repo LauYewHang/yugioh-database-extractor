@@ -1,15 +1,17 @@
 {
+    "password": 84696266,
+    "forbidden_limited_status": null,
     "name": "Sonic Duck",
     "filename": "Sonic_Duck",
     "card_text": "A duck which can walk at a sonic speed. Sometimes, he cannot deal with his incredible pace and loses control.",
     "release_date": "2003-10-10",
     "available_set": [
-        "DARK REVELATION Volume 1",
-        "SPEED DUEL: ATTACK FROM THE DEEP",
-        "DEMO DECK 2015",
         "STRUCTURE DECK LORD OF THE STORM",
-        "STARTER DECK JADEN YUKI",
-        "MAGICIAN'S FORCE"
+        "DEMO DECK 2015",
+        "SPEED DUEL: ATTACK FROM THE DEEP",
+        "DARK REVELATION Volume 1",
+        "MAGICIAN'S FORCE",
+        "STARTER DECK JADEN YUKI"
     ],
     "related_card": [],
     "attribute": "WIND",

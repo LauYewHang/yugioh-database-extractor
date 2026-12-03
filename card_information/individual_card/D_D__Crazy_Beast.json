@@ -1,11 +1,13 @@
 {
+    "password": 48148828,
+    "forbidden_limited_status": null,
     "name": "D.D. Crazy Beast",
     "filename": "D_D__Crazy_Beast",
     "card_text": "A monster that this card destroys as a result of battle is removed from play.",
     "release_date": "2003-10-10",
     "available_set": [
-        "DARK REVELATION Volume 1",
-        "MAGICIAN'S FORCE"
+        "MAGICIAN'S FORCE",
+        "DARK REVELATION Volume 1"
     ],
     "related_card": [],
     "attribute": "EARTH",

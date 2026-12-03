@@ -1,0 +1,42 @@
+{
+    "password": 54266211,
+    "forbidden_limited_status": null,
+    "name": "Evolsaur Vulcano",
+    "filename": "Evolsaur_Vulcano",
+    "card_text": "When this card is Special Summoned by the effect of an \"Evoltile\" monster: You can target 1 \"Evolsaur\" monster in your Graveyard; Special Summon that target. It cannot declare an attack.",
+    "release_date": 1321286400,
+    "available_set": [
+        "PHOTON SHOCKWAVE"
+    ],
+    "related_card": [
+        88760522,
+        5338223,
+        24362891,
+        74100225,
+        80651316,
+        39672388,
+        17045014,
+        23234094,
+        15171722,
+        16480084,
+        69633792,
+        56240989,
+        91903221,
+        55488859,
+        3283679,
+        13046291,
+        88095331,
+        28877602,
+        89776023,
+        20855340,
+        81873903,
+        78933589
+    ],
+    "attribute": 14,
+    "attack": 1200,
+    "defense": 1000,
+    "monster_type": 9,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

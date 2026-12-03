@@ -1,12 +1,14 @@
 {
+    "password": 88078306,
+    "forbidden_limited_status": null,
     "name": "Traptrix Genlisea",
     "filename": "Traptrix_Genlisea",
     "card_text": "Unaffected by the effects of \"Hole\" Normal Traps. You can Tribute this card; Set 2 \"Hole\" Normal Traps with different names, 1 from your Deck and 1 from your GY, but banish them when they leave the field. You can only use this effect of \"Traptrix Genlisea\" once per turn.",
     "release_date": "2020-03-20",
     "available_set": [
-        "DUEL OVERLOAD",
+        "The Lost Art Promotion 8",
         "STRUCTURE DECK: BEWARE OF TRAPTRIX",
-        "The Lost Art Promotion 8"
+        "DUEL OVERLOAD"
     ],
     "related_card": [
         "Acid Trap Hole",

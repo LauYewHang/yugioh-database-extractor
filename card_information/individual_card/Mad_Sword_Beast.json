@@ -1,19 +1,21 @@
 {
+    "password": 79870141,
+    "forbidden_limited_status": null,
     "name": "Mad Sword Beast",
     "filename": "Mad_Sword_Beast",
     "card_text": "If this card attacks a Defense Position monster, inflict piercing battle damage.",
     "release_date": "2002-10-20",
     "available_set": [
-        "SPEED DUEL TOURNAMENT PACK 7",
-        "PHARAOH'S SERVANT (LC01 25th Anniversary Edition)",
+        "SPEED DUEL STARTER DECKS: ULTIMATE PREDATORS",
         "TOURNAMENT PACK 4",
+        "STRUCTURE DECK DINOSAUR'S RAGE",
+        "STARTER DECK KAIBA Evolution",
+        "PHARAOH'S SERVANT (LC01 25th Anniversary Edition)",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
         "PHARAOH'S SERVANT",
         "DARK BEGINNING 1",
-        "SPEED DUEL STARTER DECKS: ULTIMATE PREDATORS",
-        "STRUCTURE DECK DINOSAUR'S RAGE",
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "STARTER DECK KAIBA Evolution",
-        "RETRO PACK 2"
+        "RETRO PACK 2",
+        "SPEED DUEL TOURNAMENT PACK 7"
     ],
     "related_card": [],
     "attribute": "EARTH",

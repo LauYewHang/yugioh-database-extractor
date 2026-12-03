@@ -1,0 +1,26 @@
+{
+    "password": 95207988,
+    "forbidden_limited_status": null,
+    "name": "Earthbound Resonance",
+    "filename": "Earthbound_Resonance",
+    "card_text": "If a monster(s) that was Special Summoned from the Extra Deck is destroyed by card effect (except during the Damage Step): You can target 1 of them; each player takes damage equal to half its ATK. When your DARK Synchro Monster Special Summoned from the Extra Deck is targeted for an attack: You can target 1 card on the field; destroy it. You can only use each effect of \"Earthbound Resonance\" once per turn.",
+    "release_date": 1718899200,
+    "available_set": [
+        "BATTLES OF LEGEND: TERMINAL REVENGE"
+    ],
+    "related_card": [
+        99599062,
+        5267507,
+        71089030,
+        46939151,
+        19322865,
+        84262395,
+        71101678,
+        8690387,
+        33202303,
+        44094981,
+        45716579
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

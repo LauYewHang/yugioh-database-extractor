@@ -1,14 +1,16 @@
 {
+    "password": 24643836,
+    "forbidden_limited_status": null,
     "name": "Ojamagic",
     "filename": "Ojamagic",
     "card_text": "If this card is sent from the hand or field to the GY: Add 1 each of \"Ojama Green\", \"Ojama Yellow\", and \"Ojama Black\" from your Deck to your hand.",
     "release_date": "2005-11-05",
     "available_set": [
-        "SPEED DUEL GX: DUEL ACADEMY BOX",
         "ELEMENTAL ENERGY",
-        "LEGENDARY DUELISTS: ANCIENT MILLENNIUM",
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "DARK REVELATION Volume 4",
         "DUELIST PACK - CHAZZ PRINCETON -",
-        "DARK REVELATION Volume 4"
+        "LEGENDARY DUELISTS: ANCIENT MILLENNIUM"
     ],
     "related_card": [
         "Ojama Black",

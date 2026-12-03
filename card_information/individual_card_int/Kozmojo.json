@@ -1,0 +1,35 @@
+{
+    "password": 90452877,
+    "forbidden_limited_status": null,
+    "name": "Kozmojo",
+    "filename": "Kozmojo",
+    "card_text": "Target 1 \"Kozmo\" monster you control; destroy it, and if you do, banish 1 card your opponent controls or in their GY. You can only activate 1 \"Kozmojo\" per turn.",
+    "release_date": 1452787200,
+    "available_set": [
+        "GHOSTS FROM THE PAST",
+        "BREAKERS OF SHADOW"
+    ],
+    "related_card": [
+        55885348,
+        64063868,
+        85991529,
+        37679169,
+        29491334,
+        31061682,
+        20849090,
+        67050396,
+        59496924,
+        82270047,
+        86013171,
+        94454495,
+        1274455,
+        56907986,
+        64280356,
+        12408276,
+        93302695,
+        67237709,
+        12385638
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

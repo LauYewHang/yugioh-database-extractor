@@ -1,12 +1,14 @@
 {
+    "password": 12800777,
+    "forbidden_limited_status": null,
     "name": "Garuda the Wind Spirit",
     "filename": "Garuda_the_Wind_Spirit",
     "card_text": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by banishing 1 WIND monster from your GY. Once per turn, during your opponent's End Phase: You can target 1 face-up monster your opponent controls; change that target's battle position.",
     "release_date": "2003-03-01",
     "available_set": [
+        "LABYRINTH OF NIGHTMARE",
         "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "DRAGUNITY LEGION STRUCTURE DECK",
-        "LABYRINTH OF NIGHTMARE"
+        "DRAGUNITY LEGION STRUCTURE DECK"
     ],
     "related_card": [],
     "attribute": "WIND",

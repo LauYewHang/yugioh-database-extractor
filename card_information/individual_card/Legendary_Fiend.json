@@ -1,15 +1,17 @@
 {
+    "password": 99747800,
+    "forbidden_limited_status": null,
     "name": "Legendary Fiend",
     "filename": "Legendary_Fiend",
     "card_text": "Once per turn, during your Standby Phase: This card gains 700 ATK.",
     "release_date": "2008-02-13",
     "available_set": [
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
         "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2",
         "PHANTOM DARKNESS",
-        "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS",
         "SPEED DUEL STARTER DECKS: TWISTED NIGHTMARES",
-        "STRUCTURE DECK - MARIK -"
+        "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS",
+        "STRUCTURE DECK - MARIK -",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK"
     ],
     "related_card": [],
     "attribute": "DARK",

@@ -1,18 +1,20 @@
 {
+    "password": 97021916,
+    "forbidden_limited_status": null,
     "name": "Dark Resonator",
     "filename": "Dark_Resonator",
     "card_text": "The first time this card would be destroyed by battle each turn, it is not destroyed.",
     "release_date": "2008-09-02",
     "available_set": [
-        "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "DUEL TERMINAL 1",
+        "HIGH-SPEED RIDERS",
         "DUELIST PACK - DIMENSIONAL GUARDIANS -",
-        "BATTLE PACK EPIC DAWN",
         "DUEL TERMINAL - PREVIEW WAVE 2",
+        "BATTLE PACK EPIC DAWN",
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "2-PLAYER STARTER SET",
         "STRUCTURE DECK: THE CRIMSON KING",
         "THE DUELIST GENESIS",
-        "2-PLAYER STARTER SET",
-        "HIGH-SPEED RIDERS",
+        "DUEL TERMINAL 1",
         "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [

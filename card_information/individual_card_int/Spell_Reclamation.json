@@ -1,0 +1,14 @@
+{
+    "password": 76137276,
+    "forbidden_limited_status": null,
+    "name": "Spell Reclamation",
+    "filename": "Spell_Reclamation",
+    "card_text": "Discard 1 card and chain this card to a Spell Card you activated. Whenever that Spell Card is sent to the Graveyard, return it to its owner's hand.",
+    "release_date": 1187107200,
+    "available_set": [
+        "TACTICAL EVOLUTION"
+    ],
+    "related_card": [],
+    "spell_trap_type": 2,
+    "icon": 20
+}

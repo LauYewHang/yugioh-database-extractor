@@ -1,11 +1,13 @@
 {
+    "password": 98707192,
+    "forbidden_limited_status": null,
     "name": "Ghostrick Mary",
     "filename": "Ghostrick_Mary",
     "card_text": "Cannot be Normal Summoned, unless you control a \"Ghostrick\" monster. Once per turn: You can change this card to face-down Defense Position. When you take damage: You can discard this card; Special Summon 1 \"Ghostrick\" monster from your Deck in face-down Defense Position. You can only use this effect of \"Ghostrick Mary\" once per turn.",
     "release_date": "2014-01-24",
     "available_set": [
-        "LEGACY OF THE VALIANT",
         "GHOSTS FROM THE PAST: THE 2ND HAUNTING",
+        "LEGACY OF THE VALIANT",
         "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [

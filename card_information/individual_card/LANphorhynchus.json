@@ -1,11 +1,13 @@
 {
+    "password": 77637979,
+    "forbidden_limited_status": null,
     "name": "LANphorhynchus",
     "filename": "LANphorhynchus",
     "card_text": "2 monsters",
     "release_date": "2018-08-10",
     "available_set": [
-        "Duel Devastator",
-        "STRUCTURE DECK: POWERCODE LINK"
+        "STRUCTURE DECK: POWERCODE LINK",
+        "Duel Devastator"
     ],
     "related_card": [],
     "attribute": "LIGHT",

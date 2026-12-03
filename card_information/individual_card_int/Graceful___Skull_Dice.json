@@ -1,0 +1,24 @@
+{
+    "password": 76630812,
+    "forbidden_limited_status": null,
+    "name": "Graceful & Skull Dice",
+    "filename": "Graceful___Skull_Dice",
+    "card_text": "Roll a six-sided die twice, and apply these effects for the rest of this turn.\n\u25cfAll monsters you control that mention \"Dark Time Wizard\" gain ATK/DEF equal to the total x 200.\n\u25cfAll monsters your opponent controls lose ATK/DEF equal to the total x 200.\nIf your opponent Normal or Special Summons a monster(s), while this card is in your GY (except during the Damage Step): You can banish this card, then target 1 of those monsters; roll a six-sided die twice, and if the total was 6 or higher, destroy that monster.",
+    "release_date": 1791475200,
+    "available_set": [
+        "BEYOND THE BRAVE"
+    ],
+    "related_card": [
+        4881365,
+        40235813,
+        76660178,
+        65118318,
+        40275470,
+        17242022,
+        2606417,
+        3129527,
+        77482666
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

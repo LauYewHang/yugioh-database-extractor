@@ -1,11 +1,13 @@
 {
+    "password": 87340664,
+    "forbidden_limited_status": null,
     "name": "Atomic Firefly",
     "filename": "Atomic_Firefly",
     "card_text": "When this face-up card on the field attacks or is attacked and it is destroyed as a result of battle, the player who destroyed it takes 1000 points of damage.",
     "release_date": "2004-06-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
-        "ANCIENT SANCTUARY"
+        "ANCIENT SANCTUARY",
+        "DARK REVELATION Volume 2"
     ],
     "related_card": [],
     "attribute": "LIGHT",

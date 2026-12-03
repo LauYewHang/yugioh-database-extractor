@@ -1,0 +1,37 @@
+{
+    "password": 12800564,
+    "forbidden_limited_status": null,
+    "name": "Master Peace, the True Dracoverlord",
+    "filename": "Master_Peace__the_True_Dracoverlord",
+    "card_text": "Requires 3 Tributes to Normal Summon (cannot be Normal Set). To Tribute Summon this card face-up, you can Tribute Continuous Spells/Traps you control, as well as monsters. You can only use each of the following effects of \"Master Peace, the True Dracoverlord\" once per turn. When your opponent activates a monster effect in their hand or field and you control this Tribute Summoned card (Quick Effect): You can negate the activation, and if you do, destroy that monster. If this Tribute Summoned card is destroyed by battle, or is destroyed by an opponent's card effect while in its owner's Monster Zone: You can activate this effect; your opponent skips their next Main Phase.",
+    "release_date": 1758816000,
+    "available_set": [
+        "DOOM OF DIMENSIONS"
+    ],
+    "related_card": [
+        98287529,
+        58984738,
+        75425320,
+        66092596,
+        14733538,
+        13035077,
+        71817640,
+        94982447,
+        87765315,
+        22499034,
+        95004025,
+        58205203,
+        34079868,
+        61529473,
+        49430782,
+        88581108,
+        35125879
+    ],
+    "attribute": 12,
+    "attack": 2950,
+    "defense": 2950,
+    "monster_type": 26,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 10
+}

@@ -1,13 +1,15 @@
 {
+    "password": 36643046,
+    "forbidden_limited_status": null,
     "name": "Synchron Explorer",
     "filename": "Synchron_Explorer",
     "card_text": "When this card is Normal Summoned: You can target 1 \"Synchron\" monster in your GY; Special Summon that target, but negate its effects.",
     "release_date": "2010-06-01",
     "available_set": [
-        "LEGENDARY COLLECTION 5D's MEGA PACK",
         "SYNCHRON EXTREME STRUCTURE DECK",
-        "5D's STARTER DECK DUELIST TOOLBOX",
-        "LEGENDARY DUELISTS: SYNCHRO STORM"
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "LEGENDARY DUELISTS: SYNCHRO STORM",
+        "5D's STARTER DECK DUELIST TOOLBOX"
     ],
     "related_card": [
         "Accel Synchron",

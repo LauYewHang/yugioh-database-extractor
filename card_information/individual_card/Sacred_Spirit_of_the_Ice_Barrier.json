@@ -1,12 +1,14 @@
 {
+    "password": 44877690,
+    "forbidden_limited_status": null,
     "name": "Sacred Spirit of the Ice Barrier",
     "filename": "Sacred_Spirit_of_the_Ice_Barrier",
     "card_text": "Cannot be Special Summoned. Once per turn, during the End Phase, if this card was Normal Summoned or flipped face-up this turn: Return this card to the hand. If you control another \"Ice Barrier\" monster, this card's End Phase effect instead becomes \"Target 1 monster your opponent controls; return it to the hand\".",
     "release_date": "2011-01-28",
     "available_set": [
-        "DUEL TERMINAL 4",
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
         "HIDDEN ARSENAL CHAPTER 1",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Blizzed, Defender of the Ice Barrier",

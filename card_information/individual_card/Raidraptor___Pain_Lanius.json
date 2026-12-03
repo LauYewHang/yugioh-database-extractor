@@ -1,11 +1,13 @@
 {
+    "password": 46589034,
+    "forbidden_limited_status": null,
     "name": "Raidraptor - Pain Lanius",
     "filename": "Raidraptor___Pain_Lanius",
     "card_text": "Cannot be used as an Xyz Material for an Xyz Summon, except for the Xyz Summon of a Winged Beast-Type monster. If this card is in your hand: You can target 1 \"Raidraptor\" monster you control that has a Level; take damage equal to its ATK or DEF (whichever is lower, but your choice if tied), and if you do, Special Summon this card, and if you do that, this card's Level becomes the current Level of the targeted monster. You can only use this effect of \"Raidraptor - Pain Lanius\" once per turn.",
     "release_date": "2016-05-06",
     "available_set": [
-        "SHINING VICTORIES",
-        "2017 MEGA-TINS MEGA PACK"
+        "2017 MEGA-TINS MEGA PACK",
+        "SHINING VICTORIES"
     ],
     "related_card": [
         "Phantom Knights' Rank-Up-Magic Force",

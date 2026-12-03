@@ -1,0 +1,34 @@
+{
+    "password": 73206827,
+    "forbidden_limited_status": null,
+    "name": "Light Barrier",
+    "filename": "Light_Barrier",
+    "card_text": "Once per turn, during your Standby Phase: Toss a coin. If the result is Tails, the following effects are negated until your next Standby Phase.\n\u25cfWhen you Summon an \"Arcana Force\" monster, choose which effect to apply without tossing a coin.\n\u25cfIf your \"Arcana Force\" monster destroys an opponent's monster by battle: You gain LP equal to the destroyed monster's original ATK.",
+    "release_date": 1210608000,
+    "available_set": [
+        "SPEED DUEL GX: MIDTERM DESTRUCTION",
+        "LIGHT OF DESTRUCTION"
+    ],
+    "related_card": [
+        62892347,
+        12686296,
+        69831560,
+        5861892,
+        8396952,
+        35781051,
+        61175706,
+        3376703,
+        97574404,
+        34568403,
+        60953118,
+        39761418,
+        59712426,
+        97452817,
+        23846921,
+        11819473,
+        76302448,
+        30913809
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

@@ -1,15 +1,17 @@
 {
+    "password": 17132130,
+    "forbidden_limited_status": null,
     "name": "Destiny HERO - Dogma",
     "filename": "Destiny_HERO___Dogma",
     "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by Tributing 3 monsters, including at least 1 \"Destiny HERO\" monster. Once per turn, if you still control this face-up card during your opponent's next Standby Phase after you Special Summoned it this way: Halve your opponent's LP.",
     "release_date": "2006-08-16",
     "available_set": [
+        "DESTINY SOLDIERS",
+        "DUELIST PACK - ASTER PHOENIX -",
         "SPEED DUEL GX: DUEL ACADEMY BOX",
         "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "LEGENDARY HERO DECKS",
-        "DUELIST PACK - ASTER PHOENIX -",
-        "POWER OF THE DUELIST",
-        "DESTINY SOLDIERS"
+        "POWER OF THE DUELIST"
     ],
     "related_card": [
         "Apparition",

@@ -1,17 +1,19 @@
 {
+    "password": 21044178,
+    "forbidden_limited_status": "Forbidden",
     "name": "Abyss Dweller",
     "filename": "Abyss_Dweller",
     "card_text": "2 Level 4 monsters\nWhile this card has a material attached that was originally WATER, all WATER monsters you control gain 500 ATK. Once per turn (Quick Effect): You can detach 1 material from this card; your opponent cannot activate any card effects in their GY this turn.",
     "release_date": "2012-11-09",
     "available_set": [
-        "25TH ANNIVERSARY RARITY COLLECTION 2",
-        "PREMIUM GOLD: INFINITE GOLD",
-        "OTS TOURNAMENT PACK 20",
-        "OTS TOURNAMENT PACK 13",
-        "Duel Devastator",
         "THE SECRET FORCES",
+        "OTS TOURNAMENT PACK 20",
+        "25TH ANNIVERSARY RARITY COLLECTION 2",
+        "Duel Devastator",
+        "ABYSS RISING",
         "CROSSOVER BREAKERS",
-        "ABYSS RISING"
+        "OTS TOURNAMENT PACK 13",
+        "PREMIUM GOLD: INFINITE GOLD"
     ],
     "related_card": [],
     "attribute": "WATER",

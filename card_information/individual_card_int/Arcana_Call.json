@@ -1,0 +1,31 @@
+{
+    "password": 99189322,
+    "forbidden_limited_status": null,
+    "name": "Arcana Call",
+    "filename": "Arcana_Call",
+    "card_text": "Target 1 \"Arcana Force\" monster you control and 1 \"Arcana Force\" monster in either GY; banish the second target from the GY, and if you do, until the End Phase, the first target's effect gained as a result of a coin toss becomes the banished monster's effect for the same coin toss result.",
+    "release_date": 1210608000,
+    "available_set": [
+        "SPEED DUEL GX: MIDTERM DESTRUCTION",
+        "LIGHT OF DESTRUCTION"
+    ],
+    "related_card": [
+        62892347,
+        12686296,
+        69831560,
+        5861892,
+        8396952,
+        35781051,
+        61175706,
+        3376703,
+        97574404,
+        34568403,
+        60953118,
+        39761418,
+        59712426,
+        97452817,
+        23846921
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

@@ -1,11 +1,13 @@
 {
+    "password": 41128647,
+    "forbidden_limited_status": null,
     "name": "Dinomic Powerload",
     "filename": "Dinomic_Powerload",
     "card_text": "All \"Dinomist\" monsters on the field gain 300 ATK and DEF. If a \"Dinomist\" monster you control battles, your opponent cannot activate cards or effects until the end of the Damage Step.",
     "release_date": "2016-01-15",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "BREAKERS OF SHADOW"
+        "BREAKERS OF SHADOW",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Dinomight Powerload, the Dracoslayer",

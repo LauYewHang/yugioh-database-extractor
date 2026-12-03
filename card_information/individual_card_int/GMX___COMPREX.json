@@ -1,0 +1,33 @@
+{
+    "password": 75191028,
+    "forbidden_limited_status": null,
+    "name": "GMX - COMPREX",
+    "filename": "GMX___COMPREX",
+    "card_text": "1 \"GMX\" monster + 2+ Dinosaur monsters\nGains these effects based on the number of Dinosaur monsters used as Fusion Material for this card.\n\u25cf3+: Your opponent cannot target this card with card effects.\n\u25cf4+: Can make up to 3 attacks during each Battle Phase.\n\u25cf5+: Each time your opponent Normal or Special Summons a monster(s), they lose 800 LP.\nOnce per turn, if you excavate a card(s) by a \"GMX\" card effect: You can destroy all other monsters on the field.",
+    "release_date": 1778169600,
+    "available_set": [
+        "BLAZING DOMINION"
+    ],
+    "related_card": [
+        1463589,
+        1595137,
+        56311997,
+        82706696,
+        38984832,
+        18795635,
+        83528184,
+        56034579,
+        74378580,
+        2618725,
+        20049870,
+        39706423,
+        29927283
+    ],
+    "attribute": 12,
+    "attack": 3700,
+    "defense": 2300,
+    "monster_type": 9,
+    "monster_card_type": 10,
+    "level_rank_type": 1,
+    "level_rank_rating": 10
+}

@@ -1,0 +1,35 @@
+{
+    "password": 46083111,
+    "forbidden_limited_status": null,
+    "name": "Krawler Dendrite",
+    "filename": "Krawler_Dendrite",
+    "card_text": "FLIP: You can send 1 monster from your Deck to the GY.\nIf this face-up card in its owner's control leaves the field because of an opponent's card effect: You can Special Summon 2 \"Krawler\" monsters with different names from your Deck in face-down Defense Position, except \"Krawler Dendrite\". You can only use each effect of \"Krawler Dendrite\" once per turn.",
+    "release_date": 1508428800,
+    "available_set": [
+        "CIRCUIT BREAK"
+    ],
+    "related_card": [
+        55838342,
+        62587693,
+        15710054,
+        51205763,
+        10698416,
+        83293307,
+        63526052,
+        88316955,
+        67831115,
+        89320376,
+        31706048,
+        27705190,
+        66393507,
+        92781606,
+        39998992
+    ],
+    "attribute": 15,
+    "attack": 1300,
+    "defense": 600,
+    "monster_type": 10,
+    "monster_card_type": 2050,
+    "level_rank_type": 1,
+    "level_rank_rating": 2
+}

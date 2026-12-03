@@ -1,11 +1,13 @@
 {
+    "password": 66150724,
+    "forbidden_limited_status": null,
     "name": "PenduLuMoon",
     "filename": "PenduLuMoon",
     "card_text": "During your Main Phase: You can add up to 2 face-up Pendulum Monsters from your Extra Deck to your hand, with Levels between the Pendulum Scales of the 2 cards in your Pendulum Zones, also for the rest of this turn, until you Pendulum Summon, you cannot activate monster effects, and the effects of any cards in your Pendulum Zones are negated. You can only use this effect of \"PenduLuMoon\" once per turn.",
     "release_date": "2023-05-05",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "CYBERSTORM ACCESS"
+        "CYBERSTORM ACCESS",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [
         "Amazing Pendulum",

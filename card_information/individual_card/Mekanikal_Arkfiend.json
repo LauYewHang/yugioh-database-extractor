@@ -1,11 +1,13 @@
 {
+    "password": 93715853,
+    "forbidden_limited_status": null,
     "name": "Mekanikal Arkfiend",
     "filename": "Mekanikal_Arkfiend",
     "card_text": "When this card inflicts battle damage to your opponent: You can Special Summon 1 Normal Monster from your hand or Graveyard.",
     "release_date": "2017-02-10",
     "available_set": [
-        "RAGING TEMPEST",
-        "2017 MEGA-TINS MEGA PACK"
+        "2017 MEGA-TINS MEGA PACK",
+        "RAGING TEMPEST"
     ],
     "related_card": [],
     "attribute": "DARK",

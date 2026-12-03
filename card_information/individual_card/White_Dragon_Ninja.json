@@ -1,11 +1,13 @@
 {
+    "password": 99212922,
+    "forbidden_limited_status": null,
     "name": "White Dragon Ninja",
     "filename": "White_Dragon_Ninja",
     "card_text": "Cannot be Special Summoned, except with a \"Ninjitsu Art\" card's effect. Spells/Traps you control cannot be destroyed by card effects.",
     "release_date": "2012-01-24",
     "available_set": [
-        "SHADOWS IN VALHALLA",
         "2025 MEGA-PACK TIN",
+        "SHADOWS IN VALHALLA",
         "ORDER OF CHAOS"
     ],
     "related_card": [

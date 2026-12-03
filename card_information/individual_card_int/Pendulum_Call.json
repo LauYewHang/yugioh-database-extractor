@@ -1,0 +1,43 @@
+{
+    "password": 53208660,
+    "forbidden_limited_status": null,
+    "name": "Pendulum Call",
+    "filename": "Pendulum_Call",
+    "card_text": "Discard 1 card; add 2 \"Magician\" Pendulum Monsters with different names from your Deck to your hand, also, until the end of your opponent's next turn after this card resolves, \"Magician\" cards in your Pendulum Zones cannot be destroyed by card effects. You can only activate 1 \"Pendulum Call\" per turn. You cannot activate this card if you activated a \"Magician\" monster's Pendulum Effect this turn.",
+    "release_date": 1449158400,
+    "available_set": [
+        "MASTER OF PENDULUM STRUCTURE DECK",
+        "PENDULUM EVOLUTION",
+        "MAGNIFICENT MAVENS"
+    ],
+    "related_card": [
+        33656832,
+        48171151,
+        75672051,
+        88757791,
+        49684352,
+        45667991,
+        51531505,
+        15146890,
+        37469904,
+        73941492,
+        1186447,
+        67865534,
+        88935103,
+        14920218,
+        66150724,
+        58092907,
+        19619755,
+        48461764,
+        94415058,
+        14513273,
+        80335817,
+        20409757,
+        11067666,
+        72714461,
+        71692913,
+        17086528
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

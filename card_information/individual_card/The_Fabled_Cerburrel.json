@@ -1,14 +1,16 @@
 {
+    "password": 82888408,
+    "forbidden_limited_status": null,
     "name": "The Fabled Cerburrel",
     "filename": "The_Fabled_Cerburrel",
     "card_text": "If this card is discarded to the GY: Special Summon it.",
     "release_date": "2011-01-28",
     "available_set": [
         "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
-        "REALM OF LIGHT STRUCTURE DECK",
-        "DUEL TERMINAL 4",
+        "STRUCTURE DECK: SACRED BEASTS",
         "HIDDEN ARSENAL CHAPTER 1",
-        "STRUCTURE DECK: SACRED BEASTS"
+        "REALM OF LIGHT STRUCTURE DECK",
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Fabled Andwraith",

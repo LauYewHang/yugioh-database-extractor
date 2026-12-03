@@ -1,0 +1,38 @@
+{
+    "password": 88890658,
+    "forbidden_limited_status": null,
+    "name": "Baelgrill de Nouvelles",
+    "filename": "Baelgrill_de_Nouvelles",
+    "card_text": "You can Ritual Summon this card with a \"Recipe\" card. If this card is Special Summoned: You can negate the effects of all face-up cards your opponent currently controls (until the end of this turn), then, if this card was Special Summoned by the effect of a \"Nouvelles\" monster, you can Tribute as many monsters your opponent controls as possible. (Quick Effect): You can target 1 Attack Position monster your opponent controls; Tribute it, and if you do, Special Summon 1 \"Hungry Burger\" from your hand or Deck. You can only use each effect of \"Baelgrill de Nouvelles\" once per turn.",
+    "release_date": 1685635200,
+    "available_set": [
+        "WILD SURVIVORS"
+    ],
+    "related_card": [
+        28306253,
+        52495649,
+        26223582,
+        29251488,
+        87955518,
+        14283055,
+        53618197,
+        15001940,
+        80811661,
+        30243636,
+        61944066,
+        15388353,
+        89016236,
+        46485778,
+        40551410,
+        87778106,
+        14166715,
+        41773061
+    ],
+    "attribute": 12,
+    "attack": 2400,
+    "defense": 1850,
+    "monster_type": 15,
+    "monster_card_type": 6,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

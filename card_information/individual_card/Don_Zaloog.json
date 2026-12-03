@@ -1,17 +1,19 @@
 {
+    "password": 76922029,
+    "forbidden_limited_status": null,
     "name": "Don Zaloog",
     "filename": "Don_Zaloog",
     "card_text": "When this card inflicts battle damage to your opponent: You can activate 1 of these effects;\n\u25cfDiscard 1 random card from their hand.\n\u25cfSend the top 2 cards of their Deck to the GY.",
     "release_date": "2003-07-18",
     "available_set": [
-        "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "SPEED DUEL: TRIALS OF THE KINGDOM",
         "PHARAONIC GUARDIAN",
+        "The Lost Art Promotion 8",
+        "The Lost Art Promotion 7",
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "GOLD SERIES",
         "DARK BEGINNING 2",
         "GOLD SERIES HAUNTED MINE",
-        "The Lost Art Promotion 8",
-        "SPEED DUEL: TRIALS OF THE KINGDOM",
-        "GOLD SERIES",
-        "The Lost Art Promotion 7",
         "RETRO PACK 2"
     ],
     "related_card": [

@@ -1,12 +1,14 @@
 {
+    "password": 6285791,
+    "forbidden_limited_status": null,
     "name": "The Wicked Worm Beast",
     "filename": "The_Wicked_Worm_Beast",
     "card_text": "Once per turn, during your End Phase: Return this face-up card to the hand.",
     "release_date": "2002-03-29",
     "available_set": [
+        "STARTER DECK KAIBA",
         "25TH ANNIVERSARY ULTIMATE KAIBA SET",
         "DARK BEGINNING 2",
-        "STARTER DECK KAIBA",
         "GOLD SERIES 4 PYRAMIDS EDITION"
     ],
     "related_card": [

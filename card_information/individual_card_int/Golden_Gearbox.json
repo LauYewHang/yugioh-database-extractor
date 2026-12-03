@@ -1,0 +1,42 @@
+{
+    "password": 59156966,
+    "forbidden_limited_status": null,
+    "name": "Golden Gearbox",
+    "filename": "Golden_Gearbox",
+    "card_text": "Select 1 face-up \"Karakuri\" monster on the field. It gains 500 ATK and 1500 DEF, until the End Phase.",
+    "release_date": 1289836800,
+    "available_set": [
+        "STARSTRIKE BLAST"
+    ],
+    "related_card": [
+        85541675,
+        92300891,
+        49296203,
+        39118197,
+        80204957,
+        3693034,
+        2924048,
+        75690317,
+        11699941,
+        16708652,
+        79178930,
+        24621460,
+        30230789,
+        24150026,
+        93724592,
+        50615578,
+        6276588,
+        23874409,
+        22751868,
+        3846170,
+        45688586,
+        66976526,
+        66625883,
+        25904894,
+        33184236,
+        70271583,
+        83831356
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

@@ -1,11 +1,13 @@
 {
+    "password": 53589300,
+    "forbidden_limited_status": null,
     "name": "Nerva the Power Patron of Creation",
     "filename": "Nerva_the_Power_Patron_of_Creation",
     "card_text": "3 \"Artmage\" monsters\nMust first be either Fusion Summoned, or Special Summoned (from your Extra Deck) in Defense Position by Tributing 3 monsters with different Types. You can only Special Summon \"Nerva the Power Patron of Creation(s)\" once per turn. While a card is in the Field Zone, this card cannot be destroyed by card effects. Once per turn, when you activate an \"Artmage\" monster's effect (Quick Effect): You can make the activated effect become \"Destroy all cards your opponent controls\".",
     "release_date": "2025-07-04",
     "available_set": [
-        "DUELIST'S ADVANCE",
-        "MAGNIFICENT MAESTROS"
+        "MAGNIFICENT MAESTROS",
+        "DUELIST'S ADVANCE"
     ],
     "related_card": [
         "Ars Magna \"Citrinitas\"",

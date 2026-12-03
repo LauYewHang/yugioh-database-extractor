@@ -1,12 +1,14 @@
 {
+    "password": 24040093,
+    "forbidden_limited_status": null,
     "name": "Fabled Grimro",
     "filename": "Fabled_Grimro",
     "card_text": "If you control a \"Fabled\" monster: You can send this card from your hand to the GY; add 1 \"Fabled\" monster from your Deck to your hand, except \"Fabled Grimro\".",
     "release_date": "2010-05-25",
     "available_set": [
         "GOLD SERIES HAUNTED MINE",
-        "HIDDEN ARSENAL 2",
         "HIDDEN ARSENAL CHAPTER 1",
+        "HIDDEN ARSENAL 2",
         "DUEL TERMINAL 2"
     ],
     "related_card": [

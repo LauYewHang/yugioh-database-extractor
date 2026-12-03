@@ -1,0 +1,22 @@
+{
+    "password": 38737148,
+    "forbidden_limited_status": null,
+    "name": "Lightray Daedalus",
+    "filename": "Lightray_Daedalus",
+    "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by having 4 or more LIGHT monsters in your Graveyard, and cannot be Special Summoned by other ways. Once per turn: You can target 1 Field Spell Card and 2 other cards on the field; destroy them.",
+    "release_date": 1336406400,
+    "available_set": [
+        "GALACTIC OVERLORD",
+        "REALM OF LIGHT STRUCTURE DECK"
+    ],
+    "related_card": [
+        38391684
+    ],
+    "attribute": 11,
+    "attack": 2600,
+    "defense": 1500,
+    "monster_type": 5,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 7
+}

@@ -1,13 +1,15 @@
 {
+    "password": 53325667,
+    "forbidden_limited_status": null,
     "name": "Garden Rose Maiden",
     "filename": "Garden_Rose_Maiden",
     "card_text": "1 Tuner + 1+ non-Tuner monsters\nIf this card is Special Summoned: You can add 1 \"Black Garden\" from your Deck or GY to your hand. You can banish this card from your GY, then target 1 \"Rose Dragon\" monster or 1 Dragon Synchro Monster in your GY; Special Summon it. You can only use each effect of \"Garden Rose Maiden\" once per turn.",
     "release_date": "2019-01-11",
     "available_set": [
-        "LEGENDARY DUELISTS: SEASON 2",
         "DOOM OF DIMENSIONS",
-        "LEGENDARY DUELISTS: SISTERS OF THE ROSE",
-        "Legendary 5D's Decks"
+        "LEGENDARY DUELISTS: SEASON 2",
+        "Legendary 5D's Decks",
+        "LEGENDARY DUELISTS: SISTERS OF THE ROSE"
     ],
     "related_card": [
         "Black Garden",

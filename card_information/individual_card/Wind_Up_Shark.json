@@ -1,12 +1,14 @@
 {
+    "password": 25484449,
+    "forbidden_limited_status": null,
     "name": "Wind-Up Shark",
     "filename": "Wind_Up_Shark",
     "card_text": "When a \"Wind-Up\" monster is Normal or Special Summoned to your side of the field: You can Special Summon this card from your hand. Once per turn: You can activate 1 of these effects.\n\u25cfIncrease this card's Level by 1, until the End Phase.\n\u25cfReduce this card's Level by 1, until the End Phase.",
     "release_date": "2012-01-24",
     "available_set": [
+        "QUARTER CENTURY STAMPEDE",
         "COSMO BLAZER SPECIAL EDITION",
-        "ORDER OF CHAOS",
-        "QUARTER CENTURY STAMPEDE"
+        "ORDER OF CHAOS"
     ],
     "related_card": [
         "Hydrojet Shark",

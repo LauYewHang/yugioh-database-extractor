@@ -1,0 +1,34 @@
+{
+    "password": 21576077,
+    "forbidden_limited_status": null,
+    "name": "Drytron Eclipse",
+    "filename": "Drytron_Eclipse",
+    "card_text": "Target 1 \"Drytron\" monster in your GY; add it to your hand. During your Main Phase, except the turn this card was sent to the GY: You can banish this card from your GY, then target 1 \"Drytron\" monster you control; it gains 2000 ATK until the end of your opponent's turn. You can only use each effect of \"Drytron Eclipse\" once per turn.",
+    "release_date": 1606924800,
+    "available_set": [
+        "GENESIS IMPACT"
+    ],
+    "related_card": [
+        97148796,
+        57970721,
+        33543890,
+        22420202,
+        58793369,
+        60037599,
+        56863746,
+        69815951,
+        95209656,
+        84965420,
+        1174075,
+        94187078,
+        22435424,
+        96026108,
+        22398665,
+        24166324,
+        14959144,
+        33250142,
+        89771220
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

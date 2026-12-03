@@ -1,0 +1,24 @@
+{
+    "password": 32086564,
+    "forbidden_limited_status": null,
+    "name": "Xyz Tribalrivals",
+    "filename": "Xyz_Tribalrivals",
+    "card_text": "Face-up Xyz Monsters on the field with 2 or more materials cannot be destroyed by card effects. After damage calculation, if your Xyz Monster battled an opponent's monster while this card is already face-up in your Spell & Trap Zone: Destroy that opponent's monster. That Xyz Monster must have 2 or more materials attached to activate and to resolve this effect.",
+    "release_date": 1359043200,
+    "available_set": [
+        "COSMO BLAZER",
+        "AMAZING DEFENDERS"
+    ],
+    "related_card": [
+        69852487,
+        35989913,
+        67630394,
+        88917691,
+        87890143,
+        90315086,
+        31398842,
+        43150717
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

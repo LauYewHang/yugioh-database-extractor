@@ -1,15 +1,17 @@
 {
+    "password": 29021114,
+    "forbidden_limited_status": null,
     "name": "Silver Gadget",
     "filename": "Silver_Gadget",
     "card_text": "When this card is Normal or Special Summoned: You can Special Summon 1 Level 4 Machine monster from your hand. If this card is destroyed by battle or card effect: You can Special Summon 1 Level 4 \"Gadget\" monster from your Deck, except \"Silver Gadget\". You can only use 1 \"Silver Gadget\" effect per turn, and only once that turn.",
     "release_date": "2016-07-22",
     "available_set": [
-        "DEMO PROGRESSION SET 2026",
-        "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS MOVIE PACK GOLD EDITION",
         "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS MOVIE PACK",
         "DUEL POWER",
+        "FISTS OF THE GADGETS",
+        "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS MOVIE PACK GOLD EDITION",
         "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS MOVIE PACK SECRET EDITION",
-        "FISTS OF THE GADGETS"
+        "DEMO PROGRESSION SET 2026"
     ],
     "related_card": [
         "Ancient Gear Gadget",

@@ -1,12 +1,14 @@
 {
+    "password": 93023479,
+    "forbidden_limited_status": null,
     "name": "Gravekeeper's Recruiter",
     "filename": "Gravekeeper_s_Recruiter",
     "card_text": "If this card you control is sent to your GY: Add 1 \"Gravekeeper's\" monster with 1500 or less DEF from your Deck to your hand.",
     "release_date": "2010-11-16",
     "available_set": [
-        "SPEED DUEL STARTER DECK: DESTINY MASTERS",
         "SPEED DUEL: BATTLE CITY FINALS",
         "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "SPEED DUEL STARTER DECK: DESTINY MASTERS",
         "STARSTRIKE BLAST",
         "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
     ],

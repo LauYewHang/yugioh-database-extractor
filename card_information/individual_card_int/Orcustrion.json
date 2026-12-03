@@ -1,0 +1,38 @@
+{
+    "password": 3134857,
+    "forbidden_limited_status": null,
+    "name": "Orcustrion",
+    "filename": "Orcustrion",
+    "card_text": "2+ Effect Monsters, including an \"Orcust\" monster\nThis linked card cannot be destroyed by battle or card effects. You can target 3 of your banished Machine monsters; shuffle them into the Deck, and if you do, the ATK/DEF of any linked monster(s) your opponent currently controls become 0, also their effects are negated. You can only use this effect of \"Orcustrion\" once per turn.",
+    "release_date": 1539878400,
+    "available_set": [
+        "SOUL FUSION"
+    ],
+    "related_card": [
+        93854893,
+        74820316,
+        30741503,
+        48835607,
+        69811710,
+        76145142,
+        94046012,
+        703897,
+        21441617,
+        57835716,
+        4055337,
+        29666221,
+        90351981,
+        55051920,
+        62834295,
+        47171541,
+        26845680,
+        93920420
+    ],
+    "attribute": 12,
+    "attack": 3000,
+    "defense": null,
+    "monster_type": 7,
+    "monster_card_type": 8194,
+    "link_rating": 4,
+    "link_arrow": 774
+}

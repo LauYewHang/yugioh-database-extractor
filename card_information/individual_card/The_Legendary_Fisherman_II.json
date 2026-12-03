@@ -1,15 +1,17 @@
 {
+    "password": 19801646,
+    "forbidden_limited_status": null,
     "name": "The Legendary Fisherman II",
     "filename": "The_Legendary_Fisherman_II",
     "card_text": "This card's name becomes \"The Legendary Fisherman\" while on the field or in the GY. While \"Umi\" is on the field, this card is unaffected by other monsters' effects. If this face-up card is destroyed by battle, or leaves the field because of an opponent's card effect while its owner controls it: You can add 1 Level 7 WATER monster from your Deck to your hand.",
     "release_date": "2017-09-08",
     "available_set": [
-        "LEGENDARY DUELISTS: SEASON 1",
-        "SPEED DUEL: STREETS OF BATTLE CITY",
-        "SPEED DUEL TOURNAMENT PACK 4",
         "SPEED DUEL: TRIALS OF THE KINGDOM",
+        "LEGENDARY DUELISTS: DUELS FROM THE DEEP",
         "LEGENDARY DUELISTS",
-        "LEGENDARY DUELISTS: DUELS FROM THE DEEP"
+        "LEGENDARY DUELISTS: SEASON 1",
+        "SPEED DUEL TOURNAMENT PACK 4",
+        "SPEED DUEL: STREETS OF BATTLE CITY"
     ],
     "related_card": [
         "A Legendary Ocean",

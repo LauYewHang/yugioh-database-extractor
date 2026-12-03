@@ -1,12 +1,14 @@
 {
+    "password": 9264485,
+    "forbidden_limited_status": null,
     "name": "Horus' Servant",
     "filename": "Horus__Servant",
     "card_text": "Your opponent cannot target face-up \"Horus the Black Flame Dragon\" monsters with Spells, Traps, or card effects.",
     "release_date": "2004-10-01",
     "available_set": [
         "DARK REVELATION Volume 3",
-        "SOUL OF THE DUELIST",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
+        "SOUL OF THE DUELIST"
     ],
     "related_card": [
         "Canopic Protector",

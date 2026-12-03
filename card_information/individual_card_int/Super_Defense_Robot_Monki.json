@@ -1,0 +1,25 @@
+{
+    "password": 71880877,
+    "forbidden_limited_status": null,
+    "name": "Super Defense Robot Monki",
+    "filename": "Super_Defense_Robot_Monki",
+    "card_text": "When this card is Normal Summoned: You can Special Summon 1 \"Super Defense Robot\" monster or \"Orbital 7\" from your hand. Once per turn: You can banish 1 Machine-Type monster from your Graveyard, then target 1 \"Super Defense Robot\" monster or \"Orbital 7\" in your Graveyard; add that target to your hand.",
+    "release_date": 1375977600,
+    "available_set": [
+        "JUDGMENT OF THE LIGHT",
+        "2014 MEGA-TINS MEGA PACK"
+    ],
+    "related_card": [
+        77799846,
+        71071546,
+        45496268,
+        8091563
+    ],
+    "attribute": 15,
+    "attack": 800,
+    "defense": 1200,
+    "monster_type": 7,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

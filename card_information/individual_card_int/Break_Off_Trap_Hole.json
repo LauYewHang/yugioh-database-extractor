@@ -1,0 +1,31 @@
+{
+    "password": 56526564,
+    "forbidden_limited_status": null,
+    "name": "Break Off Trap Hole",
+    "filename": "Break_Off_Trap_Hole",
+    "card_text": "When a Link Monster is Link Summoned: Destroy all monsters on the field that are not linked.",
+    "release_date": 1501776000,
+    "available_set": [
+        "CODE OF THE DUELIST",
+        "2018 MEGA-TINS MEGA PACK",
+        "STRUCTURE DECK: SOULBURNER"
+    ],
+    "related_card": [
+        12755462,
+        75294187,
+        75416738,
+        55428242,
+        952523,
+        45803070,
+        88078306,
+        82738277,
+        91812341,
+        28201945,
+        49027020,
+        6511113,
+        73639099,
+        28868394
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

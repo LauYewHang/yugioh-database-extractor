@@ -1,0 +1,37 @@
+{
+    "password": 82016179,
+    "forbidden_limited_status": null,
+    "name": "Sylvan Charity",
+    "filename": "Sylvan_Charity",
+    "card_text": "Draw 3 cards, then, if you have a \"Sylvan\" card in your hand, reveal 2 cards from your hand including at least 1 \"Sylvan\" card, then place them on the top of the Deck in any order. Otherwise, reveal your entire hand, then place it on the top of the Deck in any order. You can only activate 1 \"Sylvan Charity\" per turn.",
+    "release_date": 1400169600,
+    "available_set": [
+        "PRIMAL ORIGIN",
+        "PREMIUM GOLD: RETURN OF THE BLING",
+        "2015 MEGA-TINS MEGA PACK"
+    ],
+    "related_card": [
+        10406322,
+        70222318,
+        95239444,
+        11682713,
+        91650245,
+        10753491,
+        21903613,
+        62434031,
+        99429730,
+        25824484,
+        99641328,
+        73136204,
+        36046926,
+        47077318,
+        63257623,
+        33909817,
+        20579538,
+        10530913,
+        47741109,
+        49838105
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

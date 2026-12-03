@@ -1,0 +1,31 @@
+{
+    "password": 80621422,
+    "forbidden_limited_status": null,
+    "name": "Emblem of the Plunder Patroll",
+    "filename": "Emblem_of_the_Plunder_Patroll",
+    "card_text": "Equip only to a \"Plunder Patroll\" monster. It gains 500 ATK, also your opponent cannot target it with card effects. You can send this equipped card to the GY; Special Summon 1 \"Plunder Patroll\" monster from your Extra Deck with the same Attribute as a monster on the field or in the GY, then take the monster that was equipped with this card, and equip it to that Special Summoned monster as an Equip Spell with this effect.\n\u25cfThe equipped monster gains 500 ATK.\nYou can only use this effect of \"Emblem of the Plunder Patroll\" once per turn.",
+    "release_date": 1588262400,
+    "available_set": [
+        "ETERNITY CODE",
+        "BATTLES OF LEGEND: CRYSTAL REVENGE"
+    ],
+    "related_card": [
+        67647362,
+        91642007,
+        55349375,
+        81344070,
+        20426176,
+        43004235,
+        44227727,
+        93031067,
+        94253655,
+        85969517,
+        18832779,
+        20248754,
+        17016131,
+        68769900,
+        31374201
+    ],
+    "spell_trap_type": 1,
+    "icon": 23
+}

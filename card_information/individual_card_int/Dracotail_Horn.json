@@ -1,0 +1,28 @@
+{
+    "password": 69932023,
+    "forbidden_limited_status": null,
+    "name": "Dracotail Horn",
+    "filename": "Dracotail_Horn",
+    "card_text": "Target 1 Attack Position monster on the field; return it to the hand/Extra Deck, then you can place 1 \"Dracotail\" card from your GY or banishment on the bottom of the Deck, except \"Dracotail Horn\", then draw 1 card. You can only activate 1 \"Dracotail Horn\" per turn.",
+    "release_date": 1753977600,
+    "available_set": [
+        "Justice Hunters"
+    ],
+    "related_card": [
+        33760966,
+        1498449,
+        5431722,
+        79755671,
+        75003700,
+        7375867,
+        44482554,
+        84477320,
+        42125140,
+        80208225,
+        70871153,
+        6153210,
+        32548318
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

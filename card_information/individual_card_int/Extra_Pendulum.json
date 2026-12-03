@@ -1,0 +1,18 @@
+{
+    "password": 58308221,
+    "forbidden_limited_status": null,
+    "name": "Extra Pendulum",
+    "filename": "Extra_Pendulum",
+    "card_text": "During your Main Phase this turn, you can conduct 1 Pendulum Summon of a monster(s) from your Extra Deck in addition to your Pendulum Summon. (You can only gain this effect once per turn.)",
+    "release_date": 1652976000,
+    "available_set": [
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "DIMENSION FORCE"
+    ],
+    "related_card": [
+        37469904,
+        66150724
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

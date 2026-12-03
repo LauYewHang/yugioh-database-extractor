@@ -1,11 +1,13 @@
 {
+    "password": 79210531,
+    "forbidden_limited_status": null,
     "name": "Tellarknight Lyran",
     "filename": "Tellarknight_Lyran",
     "card_text": "(This card is always treated as a \"Constellar\" card.)\nIf a \"tellarknight\" or \"Constellar\" monster is Normal Summoned to your field, except \"Tellarknight Lyran\" (except during the Damage Step): You can Special Summon this card from your hand. If this card is Summoned: You can add 1 \"tellarknight\" Spell from your Deck to your hand. You can only use each effect of \"Tellarknight Lyran\" once per turn.",
     "release_date": "2023-05-05",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "CYBERSTORM ACCESS"
+        "CYBERSTORM ACCESS",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [
         "Constellar Acubens",

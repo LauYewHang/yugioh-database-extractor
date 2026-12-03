@@ -1,17 +1,19 @@
 {
+    "password": 81985784,
+    "forbidden_limited_status": null,
     "name": "Des Feral Imp",
     "filename": "Des_Feral_Imp",
     "card_text": "FLIP: Target 1 card in your GY; shuffle that target into the Deck.",
     "release_date": "2003-12-01",
     "available_set": [
         "25TH ANNIVERSARY ULTIMATE KAIBA SET",
-        "DARK CRISIS (LC01 25th Anniversary Edition)",
-        "DARK REVELATION Volume 1",
-        "DARK CRISIS (Reprint)",
-        "STRUCTURE DECK : SETO KAIBA",
         "SPEED DUEL: BATTLE CITY FINALS",
+        "DARK CRISIS",
+        "DARK REVELATION Volume 1",
         "STARTER DECK KAIBA RELOADED",
-        "DARK CRISIS"
+        "STRUCTURE DECK : SETO KAIBA",
+        "DARK CRISIS (LC01 25th Anniversary Edition)",
+        "DARK CRISIS (Reprint)"
     ],
     "related_card": [],
     "attribute": "DARK",

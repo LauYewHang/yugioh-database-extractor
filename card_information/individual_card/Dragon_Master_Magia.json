@@ -1,12 +1,14 @@
 {
+    "password": 12381100,
+    "forbidden_limited_status": null,
     "name": "Dragon Master Magia",
     "filename": "Dragon_Master_Magia",
     "card_text": "\"Blue-Eyes Ultimate Dragon\" or 3 \"Blue-Eyes\" monsters + 1 \"Chaos\" or \"Black Luster Soldier\" Ritual Monster\nMust be Fusion Summoned. When your opponent activates a card or effect (Quick Effect): You can negate the activation, and if you do, destroy that card. You can only use this effect of \"Dragon Master Magia\" in response to each card type (Monster, Spell, or Trap) once per turn. If this face-up card in its owner's control leaves the field because of an opponent's card: You can Special Summon 1 \"Blue-Eyes\" monster or 1 \"Chaos\" or \"Black Luster Soldier\" Ritual Monster from your Extra Deck or GY.",
     "release_date": "2024-06-21",
     "available_set": [
+        "QUARTER CENTURY STAMPEDE",
         "BATTLES OF LEGEND: GLORIOUS GALLERY",
-        "BATTLES OF LEGEND: TERMINAL REVENGE",
-        "QUARTER CENTURY STAMPEDE"
+        "BATTLES OF LEGEND: TERMINAL REVENGE"
     ],
     "related_card": [
         "Blue-Eyes Abyss Dragon",

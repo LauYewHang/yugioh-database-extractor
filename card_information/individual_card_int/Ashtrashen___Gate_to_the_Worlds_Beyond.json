@@ -1,0 +1,24 @@
+{
+    "password": 2906939,
+    "forbidden_limited_status": null,
+    "name": "Ashtrashen - Gate to the Worlds Beyond",
+    "filename": "Ashtrashen___Gate_to_the_Worlds_Beyond",
+    "card_text": "You can target any number of face-down cards you control; add \"Ashtra\" cards from your Deck to your hand, except Field Spells, each with a different name, equal to the number of those face-down cards, then send those face-down cards to the GY. If you control an \"Ashtra\" monster and a face-down card, and either player Sets a card: You can target 1 card on the field; return it to the hand. You can only use each effect of \"Ashtrashen - Gate to the Worlds Beyond\" once per turn.",
+    "release_date": 1791475200,
+    "available_set": [
+        "BEYOND THE BRAVE"
+    ],
+    "related_card": [
+        38331244,
+        37839434,
+        91444835,
+        64455720,
+        17020474,
+        43419178,
+        65325949,
+        38114652,
+        1710647
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

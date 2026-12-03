@@ -1,14 +1,16 @@
 {
+    "password": 83986578,
+    "forbidden_limited_status": null,
     "name": "King Tiger Wanghu",
     "filename": "King_Tiger_Wanghu",
     "card_text": "If a monster(s) with 1400 or less ATK is Normal or Special Summoned while you control this card: Destroy those monsters with 1400 or less ATK. This card must be face-up on the field to activate and to resolve this effect.",
     "release_date": "2003-07-18",
     "available_set": [
         "OTS TOURNAMENT PACK 24",
-        "CHAMPION PACK GAME ONE",
         "PHARAONIC GUARDIAN",
+        "BATTLE PACK EPIC DAWN",
         "DARK BEGINNING 2",
-        "BATTLE PACK EPIC DAWN"
+        "CHAMPION PACK GAME ONE"
     ],
     "related_card": [],
     "attribute": "EARTH",

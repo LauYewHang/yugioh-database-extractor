@@ -1,11 +1,13 @@
 {
+    "password": 89743495,
+    "forbidden_limited_status": null,
     "name": "Mathmech Division",
     "filename": "Mathmech_Division",
     "card_text": "You can Tribute 1 Cyberse monster you control in the Extra Monster Zone; Special Summon up to 1 Level 4 Cyberse monster each from your hand and GY. If this card is sent to the GY: You can target 1 face-up monster on the field; its ATK becomes halved until the end of this turn. You can only use each effect of \"Mathmech Division\" once per turn.",
     "release_date": "2019-11-22",
     "available_set": [
-        "MYSTIC FIGHTERS",
-        "ULTIMATE TOURNAMENT PACK 2"
+        "ULTIMATE TOURNAMENT PACK 2",
+        "MYSTIC FIGHTERS"
     ],
     "related_card": [
         "Geomathmech Final Sigma",

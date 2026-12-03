@@ -1,11 +1,13 @@
 {
+    "password": 93723936,
+    "forbidden_limited_status": null,
     "name": "Scourge of the White Forest",
     "filename": "Scourge_of_the_White_Forest",
     "card_text": "Tribute 1 Synchro Monster, then target 1 face-up card on the field; negate its effects (until the end of this turn), then if you Tributed a \"White Forest\" Synchro Monster to activate this effect, you can Special Summon 1 Illusion monster from your GY. If this card is sent to the GY to activate a monster effect: You can Set this card. You can only use each effect of \"Scourge of the White Forest\" once per turn.",
     "release_date": "2024-10-11",
     "available_set": [
-        "RAGE OF THE ABYSS",
-        "2025 MEGA-PACK TIN"
+        "2025 MEGA-PACK TIN",
+        "RAGE OF THE ABYSS"
     ],
     "related_card": [
         "Astellar of the White Forest",

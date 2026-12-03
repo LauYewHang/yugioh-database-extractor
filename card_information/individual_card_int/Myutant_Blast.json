@@ -1,0 +1,29 @@
+{
+    "password": 79072916,
+    "forbidden_limited_status": null,
+    "name": "Myutant Blast",
+    "filename": "Myutant_Blast",
+    "card_text": "Equip only to a Level 8 or higher \"Myutant\" monster you control. At the start of the Damage Step, if the equipped monster attacks an opponent's Special Summoned monster: You can banish that opponent's monster. While this card is equipped to a monster: You can banish this card; send the monster this card was equipped to the GY, and if you do, Special Summon 1 Level 8 \"Myutant\" monster with a different original Attribute from your hand or Deck. You can only use this effect of \"Myutant Blast\" once per turn.",
+    "release_date": 1604592000,
+    "available_set": [
+        "PHANTOM RAGE"
+    ],
+    "related_card": [
+        7574904,
+        34695290,
+        5466615,
+        31855260,
+        34572613,
+        60967717,
+        42577802,
+        43709490,
+        62201847,
+        61089209,
+        26561172,
+        8200556,
+        79194594,
+        6182103
+    ],
+    "spell_trap_type": 1,
+    "icon": 23
+}

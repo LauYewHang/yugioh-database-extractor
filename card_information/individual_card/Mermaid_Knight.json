@@ -1,12 +1,14 @@
 {
+    "password": 24435369,
+    "forbidden_limited_status": null,
     "name": "Mermaid Knight",
     "filename": "Mermaid_Knight",
     "card_text": "As long as \"Umi\" remains face-up on the field, this card can attack twice during the same Battle Phase.",
     "release_date": "2004-06-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
         "ANCIENT SANCTUARY",
-        "STRUCTURE DECK FURY FROM THE DEEP"
+        "STRUCTURE DECK FURY FROM THE DEEP",
+        "DARK REVELATION Volume 2"
     ],
     "related_card": [
         "A Legendary Ocean",

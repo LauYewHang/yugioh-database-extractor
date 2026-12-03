@@ -1,13 +1,15 @@
 {
+    "password": 15394083,
+    "forbidden_limited_status": null,
     "name": "Tanngrisnir of the Nordic Beasts",
     "filename": "Tanngrisnir_of_the_Nordic_Beasts",
     "card_text": "If this card is destroyed by battle and sent to the GY: Special Summon 2 \"Nordic Beast Tokens\" (Beast/EARTH/Level 3/ATK 0/DEF 0).",
     "release_date": "2011-02-08",
     "available_set": [
-        "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "LEGENDARY HERO DECKS",
         "STORM OF RAGNAROK",
         "BATTLE PACK EPIC DAWN",
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "LEGENDARY HERO DECKS",
         "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [

@@ -1,12 +1,14 @@
 {
+    "password": 44505297,
+    "forbidden_limited_status": null,
     "name": "Inzektor Exa-Beetle",
     "filename": "Inzektor_Exa_Beetle",
     "card_text": "2 Level 6 monsters\nWhen this card is Xyz Summoned: You can target 1 monster in either GY; equip that target to this card. This card gains ATK/DEF equal to half the original ATK/DEF of the monster equipped by this effect. Once per turn: You can detach 1 material from this card, then target 1 face-up card on each field; send those targets to the GY.",
     "release_date": "2012-01-24",
     "available_set": [
-        "BROTHERS OF LEGEND",
+        "ORDER OF CHAOS",
         "THE GRAND CREATORS",
-        "ORDER OF CHAOS"
+        "BROTHERS OF LEGEND"
     ],
     "related_card": [
         "Armor Blast",

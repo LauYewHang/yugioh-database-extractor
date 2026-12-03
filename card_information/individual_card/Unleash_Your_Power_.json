@@ -1,11 +1,13 @@
 {
+    "password": 73567374,
+    "forbidden_limited_status": null,
     "name": "Unleash Your Power!",
     "filename": "Unleash_Your_Power_",
     "card_text": "All Gemini monsters that were on your side of the field when this card was activated are treated as Effect Monsters, and gain their effect(s). During the End Phase of this turn, Set all monsters affected by this card's effect.",
     "release_date": "2008-02-13",
     "available_set": [
-        "WARRIORS' STRIKE STRUCTURE DECK",
-        "PHANTOM DARKNESS"
+        "PHANTOM DARKNESS",
+        "WARRIORS' STRIKE STRUCTURE DECK"
     ],
     "related_card": [
         "Geminize Lord Golknight"

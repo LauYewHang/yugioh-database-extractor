@@ -1,0 +1,43 @@
+{
+    "password": 93368494,
+    "forbidden_limited_status": null,
+    "name": "Mayosenju Daibak",
+    "filename": "Mayosenju_Daibak",
+    "card_text": "Cannot be Special Summoned, except by Pendulum Summon. This card's Pendulum Summon cannot be negated. If this card is Normal or Special Summoned: You can target up to 2 cards on the field; return them to the hand. Once per turn, during the End Phase, if this card was Special Summoned this turn: Return it to the hand.",
+    "release_date": 1423756800,
+    "available_set": [
+        "STAR PACK BATTLE ROYAL",
+        "THE SECRET FORCES"
+    ],
+    "related_card": [
+        62681049,
+        21364070,
+        27918963,
+        79861914,
+        85970321,
+        65247798,
+        92246806,
+        28630501,
+        23740893,
+        49249907,
+        39853199,
+        61884774,
+        69838592,
+        58981727,
+        65025250,
+        91420254,
+        25244515,
+        54880296,
+        54903668,
+        10612222
+    ],
+    "attribute": 16,
+    "attack": 3000,
+    "defense": 300,
+    "monster_type": 11,
+    "monster_card_type": 4098,
+    "level_rank_type": 1,
+    "level_rank_rating": 10,
+    "pendulum_effect": "When a \"Yosenju\" monster you control declares an attack: You can have that attacking monster gain 300 ATK until the end of the Battle Phase.",
+    "pendulum_scale": 7
+}

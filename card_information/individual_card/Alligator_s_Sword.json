@@ -1,15 +1,17 @@
 {
+    "password": 64428736,
+    "forbidden_limited_status": null,
     "name": "Alligator's Sword",
     "filename": "Alligator_s_Sword",
     "card_text": "ey, dis mighty lissard man can swing his sword so fast, dat it's more dan da speed a sound!",
     "release_date": "2010-08-14",
     "available_set": [
-        "WORLD CHAMPIONSHIP 2010 CARD PACK",
-        "SPEED DUEL: STREETS OF BATTLE CITY",
-        "LEGENDARY DECKS II",
         "SPEED DUEL STARTER DECK: DUELISTS OF TOMORROW",
+        "SPEED DUEL: STREETS OF BATTLE CITY",
+        "WORLD CHAMPIONSHIP 2010 CARD PACK",
+        "TURBO PACK BOOSTER EIGHT",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "TURBO PACK BOOSTER EIGHT"
+        "LEGENDARY DECKS II"
     ],
     "related_card": [
         "Alligator's Sword Dragon"

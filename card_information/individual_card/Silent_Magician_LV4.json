@@ -1,15 +1,17 @@
 {
+    "password": 73665146,
+    "forbidden_limited_status": null,
     "name": "Silent Magician LV4",
     "filename": "Silent_Magician_LV4",
     "card_text": "Each time your opponent draws a card(s), place 1 Spell Counter on this card (max. 5). This card gains 500 ATK for each Spell Counter on it. During the Standby Phase of your next turn after the 5th Spell Counter is placed on this card: You can send this face-up card with 5 Spell Counters on it to the Graveyard; Special Summon 1 \"Silent Magician LV8\" from your hand or Deck.",
     "release_date": "2005-08-30",
     "available_set": [
-        "Yu-Gi-Oh! NIGHTMARE TROUBADOUR Bundles",
-        "CHAMPION PACK GAME EIGHT",
         "YUGI'S LEGENDARY DECKS",
-        "LEGENDARY DECKS II",
+        "Yu-Gi-Oh! NIGHTMARE TROUBADOUR Bundles",
+        "DUELIST PACK - RIVALS OF THE PHARAOH -",
         "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
-        "DUELIST PACK - RIVALS OF THE PHARAOH -"
+        "CHAMPION PACK GAME EIGHT",
+        "LEGENDARY DECKS II"
     ],
     "related_card": [
         "Alchemist of Black Spells",

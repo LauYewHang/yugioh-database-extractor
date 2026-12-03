@@ -1,0 +1,23 @@
+{
+    "password": 30532390,
+    "forbidden_limited_status": null,
+    "name": "Sky Scout",
+    "filename": "Sky_Scout",
+    "card_text": "With eyes like a hawk and a flying speed exceeding Mach 5, this monster is a master of the sky.",
+    "release_date": 1035043200,
+    "available_set": [
+        "STARTER DECK JOEY",
+        "ASTRAL PACK TWO",
+        "PHARAOH'S SERVANT (LC01 25th Anniversary Edition)",
+        "PHARAOH'S SERVANT",
+        "DARK BEGINNING 1"
+    ],
+    "related_card": [],
+    "attribute": 16,
+    "attack": 1800,
+    "defense": 600,
+    "monster_type": 16,
+    "monster_card_type": 1,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

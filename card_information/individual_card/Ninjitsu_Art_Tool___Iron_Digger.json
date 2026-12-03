@@ -1,11 +1,13 @@
 {
+    "password": 32939238,
+    "forbidden_limited_status": null,
     "name": "Ninjitsu Art Tool - Iron Digger",
     "filename": "Ninjitsu_Art_Tool___Iron_Digger",
     "card_text": "The equipped monster gains 500 ATK, also it is treated as a \"Ninja\" monster. You can only use each of the following effects of \"Ninjitsu Art Tool - Iron Digger\" once per turn. You can banish 1 \"Ninja\" monster from your GY, then target 1 card on the field; destroy it. If this card is sent from the field to the GY: You can target 1 of your banished \"Ninja\" monsters; add it to your hand or Special Summon it in face-down Defense Position.",
     "release_date": "2022-10-21",
     "available_set": [
-        "DARKWING BLAST",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "DARKWING BLAST"
     ],
     "related_card": [
         "Air Armor Ninja",

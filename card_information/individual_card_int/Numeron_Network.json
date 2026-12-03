@@ -1,0 +1,29 @@
+{
+    "password": 41418852,
+    "forbidden_limited_status": null,
+    "name": "Numeron Network",
+    "filename": "Numeron_Network",
+    "card_text": "During your Main Phase, send 1 \"Numeron\" Normal Spell Card that meets its activation conditions from your Deck to the GY; this effect becomes that Spell's effect when that card is activated. You can only use this effect of \"Numeron Network\" once per turn. \"Numeron\" Xyz Monsters you control can activate effects without detaching material(s).",
+    "release_date": 1595520000,
+    "available_set": [
+        "BATTLES OF LEGEND: ARMAGEDDON",
+        "MAXIMUM GOLD: EL DORADO"
+    ],
+    "related_card": [
+        57314798,
+        15232745,
+        42230449,
+        78625448,
+        4019153,
+        79747096,
+        77402960,
+        41850466,
+        46382143,
+        20936251,
+        42352091,
+        71345905,
+        48333324
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

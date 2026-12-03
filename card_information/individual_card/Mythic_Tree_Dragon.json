@@ -1,11 +1,13 @@
 {
+    "password": 50457953,
+    "forbidden_limited_status": null,
     "name": "Mythic Tree Dragon",
     "filename": "Mythic_Tree_Dragon",
     "card_text": "Once per turn: You can target 1 WATER Dragon-Type monster you control; this card's Level becomes the current Level of that monster.",
     "release_date": "2013-11-08",
     "available_set": [
-        "2014 MEGA-TINS MEGA PACK",
-        "SHADOW SPECTERS"
+        "SHADOW SPECTERS",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [],
     "attribute": "EARTH",

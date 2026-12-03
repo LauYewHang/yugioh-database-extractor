@@ -1,11 +1,13 @@
 {
+    "password": 55737443,
+    "forbidden_limited_status": null,
     "name": "Exxod, Master of The Guard",
     "filename": "Exxod__Master_of_The_Guard",
     "card_text": "This card cannot be Normal Summoned or Set. This card cannot be Special Summoned except by Tributing 1 \"sphinx\" monster. Each time an EARTH monster is Flip Summoned while this card remains face-up on the field, inflict 1000 damage to your opponent.",
     "release_date": "2006-05-15",
     "available_set": [
-        "WORLD CHAMPIONSHIP 2010 CARD PACK",
-        "STRUCTURE DECK INVINCIBLE FORTRESS"
+        "STRUCTURE DECK INVINCIBLE FORTRESS",
+        "WORLD CHAMPIONSHIP 2010 CARD PACK"
     ],
     "related_card": [
         "Andro Sphinx",
@@ -18,7 +20,8 @@
         "Sphinx of the Cycle",
         "Sphinx Teleia",
         "Theinen the Great Sphinx",
-        "Triamid Sphinx"
+        "Triamid Sphinx",
+        "Zenet-Nakhte Sphinx"
     ],
     "attribute": "EARTH",
     "attack": 0,

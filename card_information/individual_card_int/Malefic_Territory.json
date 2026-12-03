@@ -1,0 +1,32 @@
+{
+    "password": 75223115,
+    "forbidden_limited_status": null,
+    "name": "Malefic Territory",
+    "filename": "Malefic_Territory",
+    "card_text": "When this card is activated: You can activate 1 \"Malefic World\" from your Deck. While that card is in the Field Zone, neither player can target a card(s) in the Field Zone with card effects. The \"Malefic\" monster effect, \"There can only be 1 face-up \"Malefic\" monster on the field\" becomes \"There can only be 1 face-up \"Malefic\" monster on the field with the same name\". During the Battle Phase, negate the effects of face-up \"Malefic\" monsters on the field.",
+    "release_date": 1584633600,
+    "available_set": [
+        "DUEL OVERLOAD"
+    ],
+    "related_card": [
+        9433350,
+        53063039,
+        1710476,
+        81384993,
+        68721020,
+        16958382,
+        5125629,
+        8310162,
+        48829461,
+        74509280,
+        598988,
+        55343236,
+        18378992,
+        36521459,
+        37115575,
+        44763696,
+        27564031
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

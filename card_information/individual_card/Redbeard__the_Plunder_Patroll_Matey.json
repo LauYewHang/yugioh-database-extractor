@@ -1,11 +1,13 @@
 {
+    "password": 68769900,
+    "forbidden_limited_status": null,
     "name": "Redbeard, the Plunder Patroll Matey",
     "filename": "Redbeard__the_Plunder_Patroll_Matey",
     "card_text": "During your opponent's turn (Quick Effect): You can Special Summon 1 \"Plunder Patroll\" monster from your Extra Deck with the same Attribute as a monster your opponent controls or is in their GY, and if you do, equip this card you control to it. If this card is sent from the hand or Monster Zone to the GY: You can target 1 \"Plunder Patroll\" monster you control, except \"Redbeard, the Plunder Patroll Matey\"; equip this card to it. You can only use each effect of \"Redbeard, the Plunder Patroll Matey\" once per turn.",
     "release_date": "2020-01-31",
     "available_set": [
-        "IGNITION ASSAULT",
-        "GHOSTS FROM THE PAST: THE 2ND HAUNTING"
+        "GHOSTS FROM THE PAST: THE 2ND HAUNTING",
+        "IGNITION ASSAULT"
     ],
     "related_card": [
         "Blackbeard, the Plunder Patroll Captain",

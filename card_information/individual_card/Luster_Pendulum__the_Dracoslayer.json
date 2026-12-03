@@ -1,13 +1,15 @@
 {
+    "password": 92746535,
+    "forbidden_limited_status": null,
     "name": "Luster Pendulum, the Dracoslayer",
     "filename": "Luster_Pendulum__the_Dracoslayer",
     "card_text": "Cannot Special Summon Fusion, Synchro, or Xyz Monsters using this card as material, except \"Dracoslayer\" monsters.",
     "release_date": "2015-08-07",
     "available_set": [
+        "QUARTER CENTURY STAMPEDE",
         "CLASH OF REBELLIONS",
         "PREMIUM GOLD: INFINITE GOLD",
-        "ANCIENT\u3000GUARDIANS",
-        "QUARTER CENTURY STAMPEDE"
+        "ANCIENT\u3000GUARDIANS"
     ],
     "related_card": [
         "Dinomight Powerload, the Dracoslayer",

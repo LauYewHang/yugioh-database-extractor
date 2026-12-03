@@ -1,14 +1,16 @@
 {
+    "password": 72855441,
+    "forbidden_limited_status": null,
     "name": "Protector with Eyes of Blue",
     "filename": "Protector_with_Eyes_of_Blue",
     "card_text": "When this card is Normal Summoned: You can Special Summon 1 Level 1 LIGHT Tuner from your hand. You can target 1 Effect Monster you control; send it to the GY, and if you do, Special Summon 1 \"Blue-Eyes\" monster from your hand. You can only use this effect of \"Protector with Eyes of Blue\" once per turn.",
     "release_date": "2016-05-06",
     "available_set": [
-        "SHINING VICTORIES",
-        "LEGENDARY DECKS II",
         "2017 MEGA-TINS MEGA PACK",
+        "SHINING VICTORIES",
+        "LEGENDARY COLLECTION KAIBA MEGA PACK",
         "LEGENDARY DUELISTS: SEASON 2",
-        "LEGENDARY COLLECTION KAIBA MEGA PACK"
+        "LEGENDARY DECKS II"
     ],
     "related_card": [
         "Blue-Eyes Abyss Dragon",

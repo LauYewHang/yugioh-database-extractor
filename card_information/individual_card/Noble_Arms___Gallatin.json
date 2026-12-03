@@ -1,12 +1,14 @@
 {
+    "password": 14745409,
+    "forbidden_limited_status": null,
     "name": "Noble Arms - Gallatin",
     "filename": "Noble_Arms___Gallatin",
     "card_text": "You can only control 1 \"Noble Arms - Gallatin\". Equip only to a Warrior-Type monster. It gains 1000 ATK. During each of your Standby Phases, it loses 200 ATK. If this face-up card on the field is destroyed and sent to the Graveyard: You can target 1 Warrior-Type \"Noble Knight\" monster you control; equip this card to that target. You can only use this effect of \"Noble Arms - Gallatin\" once per turn.",
     "release_date": "2012-08-28",
     "available_set": [
         "NOBLE KNIGHTS OF THE ROUND TABLE BOX SET",
-        "ASTRAL PACK THREE",
-        "RETURN OF THE DUELIST"
+        "RETURN OF THE DUELIST",
+        "ASTRAL PACK THREE"
     ],
     "related_card": [
         "Artorigus, King of the Noble Knights",

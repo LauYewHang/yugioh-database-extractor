@@ -1,12 +1,14 @@
 {
+    "password": 50259460,
+    "forbidden_limited_status": null,
     "name": "Versago the Destroyer",
     "filename": "Versago_the_Destroyer",
     "card_text": "This card can be used as a substitute for any 1 Fusion Material mentioned by name on the Fusion Monster Card, but the other material(s) must be correct.",
     "release_date": "2002-09-01",
     "available_set": [
         "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "TOURNAMENT PACK 1ST SEASON",
         "TOURNAMENT PACK 5",
+        "TOURNAMENT PACK 1ST SEASON",
         "GOLD SERIES 4 PYRAMIDS EDITION"
     ],
     "related_card": [],

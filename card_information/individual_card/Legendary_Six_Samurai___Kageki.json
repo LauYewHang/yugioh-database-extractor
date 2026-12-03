@@ -1,12 +1,14 @@
 {
+    "password": 2511717,
+    "forbidden_limited_status": null,
     "name": "Legendary Six Samurai - Kageki",
     "filename": "Legendary_Six_Samurai___Kageki",
     "card_text": "When this card is Normal Summoned: You can Special Summon 1 Level 4 or lower \"Six Samurai\" monster from your hand. While you control a \"Six Samurai\" monster with a different name, this card gains 1500 ATK.",
     "release_date": "2011-02-08",
     "available_set": [
-        "SPIRIT WARRIORS",
         "SAMURAI WARLORDS STRUCTURE DECK",
-        "STORM OF RAGNAROK"
+        "STORM OF RAGNAROK",
+        "SPIRIT WARRIORS"
     ],
     "related_card": [
         "Anarchist Monk of the Six Samurai",

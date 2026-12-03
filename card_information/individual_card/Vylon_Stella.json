@@ -1,11 +1,13 @@
 {
+    "password": 38679204,
+    "forbidden_limited_status": null,
     "name": "Vylon Stella",
     "filename": "Vylon_Stella",
     "card_text": "If this card is sent from the Monster Card Zone to the Graveyard: You can pay 500 Life Points, then target 1 face-up monster you control; equip this card to that target. At the end of the Damage Step, if the equipped monster battled an opponent's monster: Destroy that opponent's monster.",
     "release_date": "2012-02-03",
     "available_set": [
-        "DUEL TERMINAL 6A",
         "HIDDEN ARSENAL 6 OMEGA XYZ",
+        "DUEL TERMINAL 6A",
         "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [

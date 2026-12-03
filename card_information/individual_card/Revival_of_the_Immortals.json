@@ -1,12 +1,14 @@
 {
+    "password": 39967326,
+    "forbidden_limited_status": null,
     "name": "Revival of the Immortals",
     "filename": "Revival_of_the_Immortals",
     "card_text": "Target 1 \"Earthbound Immortal\" monster in your GY; Special Summon it, but it cannot declare an attack this turn, also your opponent takes no battle damage from attacks involving it.",
     "release_date": "2009-09-01",
     "available_set": [
+        "ANCIENT PROPHECY",
         "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "LEGENDARY DUELISTS: SEASON 3",
-        "ANCIENT PROPHECY"
+        "LEGENDARY DUELISTS: SEASON 3"
     ],
     "related_card": [
         "Earthbound Immortal Aslla piscu",

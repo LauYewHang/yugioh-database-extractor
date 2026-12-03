@@ -1,11 +1,13 @@
 {
+    "password": 35803249,
+    "forbidden_limited_status": null,
     "name": "Jinzo - Lord",
     "filename": "Jinzo___Lord",
     "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by sending 1 face-up \"Jinzo\" you control to the GY. Trap Cards, and their effects on the field, cannot be activated. Negate all Trap effects on the field. Once per turn: You can destroy as many face-up Traps on the field as possible, and if you do, inflict 300 damage to your opponent for each card destroyed.",
     "release_date": "2008-05-13",
     "available_set": [
-        "SPEED DUEL: STREETS OF BATTLE CITY",
         "LEGENDARY DUELISTS: RAGE OF RA",
+        "SPEED DUEL: STREETS OF BATTLE CITY",
         "LIGHT OF DESTRUCTION"
     ],
     "related_card": [

@@ -1,12 +1,14 @@
 {
+    "password": 84257639,
+    "forbidden_limited_status": null,
     "name": "Dian Keto the Cure Master",
     "filename": "Dian_Keto_the_Cure_Master",
     "card_text": "Increase your Life Points by 1000 points.",
     "release_date": "2002-03-29",
     "available_set": [
-        "STARTER DECK JOEY",
         "STARTER DECK PEGASUS",
         "STARTER DECK YUGI Evolution",
+        "STARTER DECK JOEY",
         "STARTER DECK YUGI"
     ],
     "related_card": [],

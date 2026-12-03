@@ -1,11 +1,13 @@
 {
+    "password": 87890143,
+    "forbidden_limited_status": null,
     "name": "Generation Force",
     "filename": "Generation_Force",
     "card_text": "If you control an Xyz Monster: Add 1 \"Xyz\" card from your Deck to your hand.",
     "release_date": "2012-08-28",
     "available_set": [
-        "OTS TOURNAMENT PACK 30",
-        "RETURN OF THE DUELIST"
+        "RETURN OF THE DUELIST",
+        "OTS TOURNAMENT PACK 30"
     ],
     "related_card": [
         "Arc Rebellion Xyz Dragon",

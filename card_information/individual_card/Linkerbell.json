@@ -1,11 +1,13 @@
 {
+    "password": 54635100,
+    "forbidden_limited_status": null,
     "name": "Linkerbell",
     "filename": "Linkerbell",
     "card_text": "2 monsters\nYou cannot Link Summon this card unless you have at least 3 more cards in your Extra Deck than your opponent's.",
     "release_date": "2020-08-07",
     "available_set": [
-        "2021 TIN OF ANCIENT BATTLES",
-        "RISE OF THE DUELIST"
+        "RISE OF THE DUELIST",
+        "2021 TIN OF ANCIENT BATTLES"
     ],
     "related_card": [],
     "attribute": "EARTH",

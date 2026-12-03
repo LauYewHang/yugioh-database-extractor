@@ -1,13 +1,15 @@
 {
+    "password": 7802006,
+    "forbidden_limited_status": null,
     "name": "Magical Plant Mandragola",
     "filename": "Magical_Plant_Mandragola",
     "card_text": "FLIP: Place 1 Spell Counter on each face-up card on the field that you can place a Spell Counter on.",
     "release_date": "2003-10-10",
     "available_set": [
-        "SPELLCASTER'S COMMAND STRUCTURE DECK",
-        "DARK REVELATION Volume 1",
         "MAGICIAN'S FORCE",
-        "SPEED DUEL: SCARS OF BATTLE"
+        "DARK REVELATION Volume 1",
+        "SPEED DUEL: SCARS OF BATTLE",
+        "SPELLCASTER'S COMMAND STRUCTURE DECK"
     ],
     "related_card": [
         "Alchemist of Black Spells",

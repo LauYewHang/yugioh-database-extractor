@@ -1,13 +1,15 @@
 {
+    "password": 4376658,
+    "forbidden_limited_status": null,
     "name": "Familiar-Possessed - Hiita",
     "filename": "Familiar_Possessed___Hiita",
     "card_text": "You can Special Summon this card (from your hand or Deck) by sending 1 face-up \"Hiita the Fire Charmer\" and 1 face-up FIRE monster you control to the GY. If this card Special Summoned by its effect attacks a Defense Position monster, inflict piercing battle damage to your opponent.",
     "release_date": "2005-11-05",
     "available_set": [
-        "THE CHRONICLES DECK: SPIRIT CHARMERS (ALL-FOIL EDITION)",
-        "ELEMENTAL ENERGY",
         "STRUCTURE DECK: SPIRIT CHARMERS",
-        "DARK REVELATION Volume 4"
+        "THE CHRONICLES DECK: SPIRIT CHARMERS (ALL-FOIL EDITION)",
+        "DARK REVELATION Volume 4",
+        "ELEMENTAL ENERGY"
     ],
     "related_card": [
         "Aussa the Earth Charmer, Immovable",

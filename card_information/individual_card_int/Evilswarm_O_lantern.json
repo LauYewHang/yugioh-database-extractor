@@ -1,0 +1,30 @@
+{
+    "password": 72429240,
+    "forbidden_limited_status": null,
+    "name": "Evilswarm O'lantern",
+    "filename": "Evilswarm_O_lantern",
+    "card_text": "You can Tribute this card, then target 1 face-up monster your opponent controls; destroy that target.",
+    "release_date": 1348761600,
+    "available_set": [
+        "HIDDEN ARSENAL 7 KNIGHT OF STARS",
+        "DUEL TERMINAL 7A",
+        "BATTLE PACK 3 MONSTER LEAGUE"
+    ],
+    "related_card": [
+        36757171,
+        79785958,
+        4756629,
+        91279700,
+        35419032,
+        27541267,
+        90934570,
+        61888819
+    ],
+    "attribute": 12,
+    "attack": 1650,
+    "defense": 1250,
+    "monster_type": 4,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

@@ -1,0 +1,37 @@
+{
+    "password": 80086070,
+    "forbidden_limited_status": null,
+    "name": "Ursarctic Grand Chariot",
+    "filename": "Ursarctic_Grand_Chariot",
+    "card_text": "Cannot be Synchro Summoned. Must be Special Summoned (from your Extra Deck) by sending 2 monsters you control with a Level difference of 7 to the GY (1 Level 8 or higher Tuner and 1 non-Tuner Synchro Monster). If this card is Special Summoned: You can target up to 2 other cards on the field; destroy them. Once per turn, when a card or effect is activated that targets an \"Ursarctic\" card you control (Quick Effect): You can Tribute 1 monster from your hand or field; negate the activation.",
+    "release_date": 1620316800,
+    "available_set": [
+        "ANCIENT\u3000GUARDIANS"
+    ],
+    "related_card": [
+        14959144,
+        33250142,
+        89264428,
+        16471775,
+        89771220,
+        81108658,
+        28715905,
+        54700519,
+        81321206,
+        29537493,
+        55936191,
+        62714453,
+        27693363,
+        15758127,
+        32692693,
+        53087962,
+        53865474
+    ],
+    "attribute": 13,
+    "attack": 2700,
+    "defense": 700,
+    "monster_type": 12,
+    "monster_card_type": 18,
+    "level_rank_type": 1,
+    "level_rank_rating": 7
+}

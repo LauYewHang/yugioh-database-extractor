@@ -1,0 +1,40 @@
+{
+    "password": 35334193,
+    "forbidden_limited_status": null,
+    "name": "S-Force Justify",
+    "filename": "S_Force_Justify",
+    "card_text": "3 Effect Monsters, including an \"S-Force\" monster\nYou cannot Summon/Set monsters to a zone(s) this card points to. (Quick Effect): You can target 1 face-up Effect Monster your opponent controls; negate its effects until the end of this turn, then you can move that opponent's monster to their Monster Zone this card points to. You can only use this effect of \"S-Force Justify\" once per turn. At the start of the Damage Step, if this card attacks: You can banish all monsters this card points to.",
+    "release_date": 1612454400,
+    "available_set": [
+        "BLAZING VORTEX",
+        "OTS ULTIMATE TOURNAMENT PACK 1"
+    ],
+    "related_card": [
+        23377425,
+        55049722,
+        65479980,
+        91864689,
+        21368442,
+        27383719,
+        4611341,
+        67216732,
+        20515672,
+        99199231,
+        95974848,
+        58363151,
+        58589739,
+        22180094,
+        53782828,
+        69761020,
+        19951423,
+        82977464,
+        11642993
+    ],
+    "attribute": 11,
+    "attack": 2600,
+    "defense": null,
+    "monster_type": 27,
+    "monster_card_type": 8194,
+    "link_rating": 3,
+    "link_arrow": 896
+}

@@ -1,11 +1,13 @@
 {
+    "password": 88757791,
+    "forbidden_limited_status": null,
     "name": "Dharma-Eye Magician",
     "filename": "Dharma_Eye_Magician",
     "card_text": "While this Pendulum Summoned card is on the field, \"Magician\" Pendulum Monsters you control cannot be destroyed by your opponent's card effects during the turn this card was Pendulum Summoned.",
     "release_date": "2016-01-15",
     "available_set": [
-        "PENDULUM EVOLUTION",
-        "BREAKERS OF SHADOW"
+        "BREAKERS OF SHADOW",
+        "PENDULUM EVOLUTION"
     ],
     "related_card": [
         "Acrobatic Magician",

@@ -1,0 +1,36 @@
+{
+    "password": 78231355,
+    "forbidden_limited_status": null,
+    "name": "Dragonmaid Hospitality",
+    "filename": "Dragonmaid_Hospitality",
+    "card_text": "Special Summon 1 \"Dragonmaid\" monster from your hand or GY in Defense Position, then, you can send 1 \"Dragonmaid\" monster with the same Attribute, but a different Level, from your Deck to the GY. You can only activate 1 \"Dragonmaid Hospitality\" per turn.",
+    "release_date": 1574352000,
+    "available_set": [
+        "MYSTIC FIGHTERS",
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "MAXIMUM GOLD: EL DORADO",
+        "QUARTER CENTURY BONANZA"
+    ],
+    "related_card": [
+        32600024,
+        12163590,
+        40110009,
+        77515704,
+        76782778,
+        15848542,
+        49575521,
+        15754711,
+        24799107,
+        57416183,
+        42055234,
+        14625090,
+        41232647,
+        16960120,
+        48658295,
+        13171876,
+        40398073,
+        88453933
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

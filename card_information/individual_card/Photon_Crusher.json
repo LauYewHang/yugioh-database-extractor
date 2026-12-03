@@ -1,12 +1,14 @@
 {
+    "password": 1362589,
+    "forbidden_limited_status": null,
     "name": "Photon Crusher",
     "filename": "Photon_Crusher",
     "card_text": "If this card attacks, it is changed to Defense Position at the end of the Damage Step.",
     "release_date": "2012-01-24",
     "available_set": [
-        "ORDER OF CHAOS",
         "LEGENDARY DUELISTS: WHITE DRAGON ABYSS",
-        "STAR PACK 2014"
+        "STAR PACK 2014",
+        "ORDER OF CHAOS"
     ],
     "related_card": [
         "Accellight",

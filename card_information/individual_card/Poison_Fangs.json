@@ -1,11 +1,13 @@
 {
+    "password": 76539047,
+    "forbidden_limited_status": null,
     "name": "Poison Fangs",
     "filename": "Poison_Fangs",
     "card_text": "Each time a Beast-Type monster inflicts Battle Damage to your opponent, inflict 500 damage to your opponent.",
     "release_date": "2005-03-01",
     "available_set": [
-        "FLAMING ETERNITY",
-        "DARK REVELATION Volume 3"
+        "DARK REVELATION Volume 3",
+        "FLAMING ETERNITY"
     ],
     "related_card": [],
     "spell_trap_type": "Spell",

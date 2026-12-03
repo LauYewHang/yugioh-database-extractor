@@ -1,0 +1,30 @@
+{
+    "password": 14972952,
+    "forbidden_limited_status": null,
+    "name": "Vaalmonica Ereditare",
+    "filename": "Vaalmonica_Ereditare",
+    "card_text": "When a Spell/Trap Card, or monster effect, is activated while you control a \"Vaalmonica\" Link Monster: Negate the activation, and if you do, destroy that card. You can banish this card from your GY; shuffle into the Deck, \"Vaalmonica\" cards from your face-up Extra Deck, GY, and/or banishment, except \"Vaalmonica Ereditare\", up to the number of Resonance Counters on your field, then you can draw 1 card for every 3 cards shuffled. You can only use 1 \"Vaalmonica Ereditare\" effect per turn, and only once that turn.",
+    "release_date": 1728576000,
+    "available_set": [
+        "RAGE OF THE ABYSS"
+    ],
+    "related_card": [
+        3048768,
+        30432463,
+        76821171,
+        23093373,
+        31971040,
+        98167225,
+        65496951,
+        4582942,
+        78598237,
+        38491852,
+        5605529,
+        42193638,
+        39210885,
+        1340142,
+        2815176
+    ],
+    "spell_trap_type": 2,
+    "icon": 21
+}

@@ -1,11 +1,13 @@
 {
+    "password": 78391364,
+    "forbidden_limited_status": null,
     "name": "Superheavy Samurai Scales",
     "filename": "Superheavy_Samurai_Scales",
     "card_text": "If your opponent controls 2 or more monsters and you control no monsters, you can Special Summon this card (from your hand). If this card is Normal or Special Summoned: You can target 1 Level 4 or lower \"Superheavy Samurai\" monster in your Graveyard, except \"Superheavy Samurai Scales\"; Special Summon it in Defense Position. You can only use this effect of \"Superheavy Samurai Scales\" once per turn.",
     "release_date": "2014-11-07",
     "available_set": [
-        "2015 MEGA-TINS MEGA PACK",
-        "THE NEW CHALLENGERS"
+        "THE NEW CHALLENGERS",
+        "2015 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Superheavy Samurai Battleball",

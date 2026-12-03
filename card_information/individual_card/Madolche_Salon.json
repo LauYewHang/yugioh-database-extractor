@@ -1,11 +1,13 @@
 {
+    "password": 71348837,
+    "forbidden_limited_status": null,
     "name": "Madolche Salon",
     "filename": "Madolche_Salon",
     "card_text": "During your Main Phase, you can Normal Summon 1 \"Madolche\" monster in addition to your Normal Summon/Set. (You can only gain this effect once per turn.) If another \"Madolche\" card(s) you control or in your GY is added to your hand or shuffled into your Main Deck by a card effect: Set 1 \"Madolche\" Spell/Trap directly from your Deck, except \"Madolche Salon\". You can only use this effect of \"Madolche Salon\" once per turn.",
     "release_date": "2020-05-01",
     "available_set": [
-        "QUARTER CENTURY BONANZA",
-        "ETERNITY CODE"
+        "ETERNITY CODE",
+        "QUARTER CENTURY BONANZA"
     ],
     "related_card": [
         "Madolche Anjelly",

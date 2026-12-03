@@ -1,4 +1,6 @@
 {
+    "password": 77778835,
+    "forbidden_limited_status": null,
     "name": "Hysteric Party",
     "filename": "Hysteric_Party",
     "card_text": "Activate this card by discarding 1 card; Special Summon as many copies of \"Harpie Lady\" as possible from your GY. When this face-up card leaves the field, destroy those monsters.",
@@ -6,10 +8,10 @@
     "available_set": [
         "STRUCTURE DECK LORD OF THE STORM",
         "SPEED DUEL: BATTLE CITY FINALS",
-        "LEGENDARY DUELISTS: SEASON 2",
+        "ASTRAL PACK TWO",
         "DUELIST PACK - BATTLE CITY -",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "ASTRAL PACK TWO"
+        "LEGENDARY DUELISTS: SEASON 2"
     ],
     "related_card": [
         "Cyber Harpie Lady",

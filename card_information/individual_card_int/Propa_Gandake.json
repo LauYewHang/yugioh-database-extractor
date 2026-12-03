@@ -1,0 +1,20 @@
+{
+    "password": 61681816,
+    "forbidden_limited_status": null,
+    "name": "Propa Gandake",
+    "filename": "Propa_Gandake",
+    "card_text": "Once per turn, if you control a monster(s) whose original Type is Beast, Insect, Plant, or Rock: You can declare 1 of those Types you control; this card becomes that declared Type. If this card has applied this effect, also apply the following effects while it remains in the Monster Zone.\n\u25cfAll face-up monsters on the field become the same Type as this card.\n\u25cfMonsters on the field with this card's Type cannot be targeted by either player using the effects of monsters your opponent controls with that same Type.",
+    "release_date": 1659628800,
+    "available_set": [
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "POWER OF THE ELEMENTS"
+    ],
+    "related_card": [],
+    "attribute": 15,
+    "attack": 500,
+    "defense": 2000,
+    "monster_type": 21,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

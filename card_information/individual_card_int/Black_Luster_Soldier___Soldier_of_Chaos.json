@@ -1,0 +1,36 @@
+{
+    "password": 49202162,
+    "forbidden_limited_status": null,
+    "name": "Black Luster Soldier - Soldier of Chaos",
+    "filename": "Black_Luster_Soldier___Soldier_of_Chaos",
+    "card_text": "3 monsters with different names\nIf this card was Link Summoned using a Level 7 or higher monster(s) as material, your opponent cannot target it with card effects, also it cannot be destroyed by your opponent's card effects. When this card destroys an opponent's monster by battle: You can activate 1 of these effects;\n\u25cfThis card gains 1500 ATK.\n\u25cfThis card can make a second attack during the Battle Phase of your next turn.\n\u25cfBanish 1 card on the field.",
+    "release_date": 1562860800,
+    "available_set": [
+        "BATTLES OF LEGEND: HERO'S REVENGE",
+        "OTS TOURNAMENT PACK 17",
+        "MAGNIFICENT MAVENS",
+        "GHOSTS FROM THE PAST",
+        "BATTLES OF LEGEND - CHAPTER 1"
+    ],
+    "related_card": [
+        29904964,
+        6628343,
+        32360466,
+        7841921,
+        38695361,
+        32013448,
+        40089744,
+        73694478,
+        14094090,
+        799183,
+        79234734,
+        45948430
+    ],
+    "attribute": 15,
+    "attack": 3000,
+    "defense": null,
+    "monster_type": 15,
+    "monster_card_type": 8194,
+    "link_rating": 3,
+    "link_arrow": 266
+}

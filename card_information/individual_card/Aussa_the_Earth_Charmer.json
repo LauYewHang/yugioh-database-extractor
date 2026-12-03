@@ -1,4 +1,6 @@
 {
+    "password": 37970940,
+    "forbidden_limited_status": null,
     "name": "Aussa the Earth Charmer",
     "filename": "Aussa_the_Earth_Charmer",
     "card_text": "FLIP: Target 1 EARTH monster your opponent controls; take control of that monster while this card is face-up on the field.",
@@ -6,8 +8,8 @@
     "available_set": [
         "STRUCTURE DECK: SPIRIT CHARMERS",
         "DUEL TERMINAL 5A",
-        "DARK REVELATION Volume 3",
         "THE LOST MILLENNIUM",
+        "DARK REVELATION Volume 3",
         "THE CHRONICLES DECK: SPIRIT CHARMERS (ALL-FOIL EDITION)",
         "THE CHRONICLES DECK: SPIRIT CHARMERS (ALL-FOIL EDITION) - bonus extra card"
     ],

@@ -1,14 +1,16 @@
 {
+    "password": 10817524,
+    "forbidden_limited_status": null,
     "name": "First of the Dragons",
     "filename": "First_of_the_Dragons",
     "card_text": "2 Normal Monsters\nMust be Fusion Summoned and cannot be Special Summoned by other ways. You can only control 1 \"First of the Dragons\". This card cannot be destroyed by battle, except by battle with a Normal Monster, and is unaffected by other monsters' effects.",
     "release_date": "2014-11-07",
     "available_set": [
-        "THE NEW CHALLENGERS SUPER EDITION",
         "2015 MEGA-TINS MEGA PACK",
-        "LEGENDARY DECKS II",
+        "THE NEW CHALLENGERS SUPER EDITION",
+        "Advanced Demo Deck Extra Pack",
         "THE NEW CHALLENGERS",
-        "Advanced Demo Deck Extra Pack"
+        "LEGENDARY DECKS II"
     ],
     "related_card": [],
     "attribute": "DARK",

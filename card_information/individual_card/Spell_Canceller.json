@@ -1,15 +1,17 @@
 {
+    "password": 84636823,
+    "forbidden_limited_status": "Forbidden",
     "name": "Spell Canceller",
     "filename": "Spell_Canceller",
     "card_text": "Spell Cards, and their effects on the field, cannot be activated. Negate all Spell effects on the field.",
     "release_date": "2003-10-10",
     "available_set": [
-        "DARK REVELATION Volume 1",
-        "SPEED DUEL: STREETS OF BATTLE CITY",
-        "Speed Duel: Battle City Box",
         "Duel Devastator",
+        "Speed Duel: Battle City Box",
+        "DARK REVELATION Volume 1",
+        "2025 MEGA-PACK TIN",
         "MAGICIAN'S FORCE",
-        "2025 MEGA-PACK TIN"
+        "SPEED DUEL: STREETS OF BATTLE CITY"
     ],
     "related_card": [],
     "attribute": "WIND",

@@ -1,0 +1,40 @@
+{
+    "password": 2204038,
+    "forbidden_limited_status": null,
+    "name": "Valkyrie Brunhilde",
+    "filename": "Valkyrie_Brunhilde",
+    "card_text": "Unaffected by your opponent's Spell effects. Gains 500 ATK for each monster your opponent controls. When an opponent's monster declares an attack: You can have this card lose exactly 1000 DEF, and if you do, your \"Valkyrie\" monsters cannot be destroyed by battle this turn.",
+    "release_date": 1534435200,
+    "available_set": [
+        "SHADOWS IN VALHALLA"
+    ],
+    "related_card": [
+        43341600,
+        17956906,
+        39299733,
+        38576155,
+        91969909,
+        64961254,
+        18478530,
+        92182447,
+        72083436,
+        65687442,
+        19190082,
+        3026686,
+        83705073,
+        66809920,
+        46701379,
+        44163252,
+        97854941,
+        81558967,
+        30411385,
+        45584727
+    ],
+    "attribute": 11,
+    "attack": 1800,
+    "defense": 2000,
+    "monster_type": 17,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 7
+}

@@ -1,12 +1,14 @@
 {
+    "password": 12986778,
+    "forbidden_limited_status": null,
     "name": "Boon of the Meklord Emperor",
     "filename": "Boon_of_the_Meklord_Emperor",
     "card_text": "If the only face-up monsters on the field are 2 \"Meklord\" monsters: Draw 2 cards. You cannot conduct your Battle Phase the turn you activate this card.",
     "release_date": "2011-05-10",
     "available_set": [
+        "LEGENDARY DUELISTS: RAGE OF RA",
         "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "EXTREME VICTORY",
-        "LEGENDARY DUELISTS: RAGE OF RA"
+        "EXTREME VICTORY"
     ],
     "related_card": [
         "Chaos Infinity",

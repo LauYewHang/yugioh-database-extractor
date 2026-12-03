@@ -1,0 +1,35 @@
+{
+    "password": 65124425,
+    "forbidden_limited_status": null,
+    "name": "Vessel for the Dragon Cycle",
+    "filename": "Vessel_for_the_Dragon_Cycle",
+    "card_text": "Send 1 Wyrm monster from your Deck to the GY, then if you control a face-up non-Effect Monster, you can add from your Deck to your hand 1 \"Tenyi\" monster with a different name from the monster sent to the GY. You can only activate 1 \"Vessel for the Dragon Cycle\" per turn.",
+    "release_date": 1564156800,
+    "available_set": [
+        "MAZE OF THE MASTER",
+        "RISING RAMPAGE",
+        "OTS TOURNAMENT PACK 17",
+        "2020 TIN OF LOST MEMORIES"
+    ],
+    "related_card": [
+        5402805,
+        5041348,
+        23935886,
+        21834870,
+        39730727,
+        32519092,
+        78917791,
+        98159737,
+        87052196,
+        60942444,
+        73121813,
+        97036149,
+        38030232,
+        24557335,
+        52854600,
+        23431858,
+        77946022
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

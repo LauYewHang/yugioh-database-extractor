@@ -1,17 +1,19 @@
 {
+    "password": 45467446,
+    "forbidden_limited_status": null,
     "name": "Dragon Spirit of White",
     "filename": "Dragon_Spirit_of_White",
     "card_text": "(This card is always treated as a \"Blue-Eyes\" card.)\nThis card is treated as a Normal Monster while in the hand or GY. When this card is Normal or Special Summoned: You can target 1 Spell/Trap your opponent controls; banish it. If your opponent controls a monster (Quick Effect): You can Tribute this card; Special Summon 1 \"Blue-Eyes White Dragon\" from your hand.",
     "release_date": "2016-05-06",
     "available_set": [
-        "DEMO PROGRESSION SET 2026",
-        "SHINING VICTORIES",
-        "LEGENDARY DECKS II",
+        "QUARTER CENTURY STAMPEDE",
         "2017 MEGA-TINS MEGA PACK",
-        "LEGENDARY DUELISTS: SEASON 2",
-        "LEGENDARY COLLECTION KAIBA MEGA PACK",
+        "SHINING VICTORIES",
         "STRUCTURE DECK: BLUE-EYES WHITE DESTINY",
-        "QUARTER CENTURY STAMPEDE"
+        "LEGENDARY COLLECTION KAIBA MEGA PACK",
+        "DEMO PROGRESSION SET 2026",
+        "LEGENDARY DUELISTS: SEASON 2",
+        "LEGENDARY DECKS II"
     ],
     "related_card": [
         "Beacon of White",

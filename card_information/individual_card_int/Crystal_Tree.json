@@ -1,0 +1,39 @@
+{
+    "password": 47408488,
+    "forbidden_limited_status": null,
+    "name": "Crystal Tree",
+    "filename": "Crystal_Tree",
+    "card_text": "Each time a \"Crystal Beast\" monster(s) is placed in either player's Spell & Trap Zone, place 1 Crystal Counter on this card. You can send this card to the GY; take a number of \"Crystal Beast\" monsters from your Deck equal to the number of Crystal Counters that were on this card, and place them face-up in your Spell & Trap Zone as Continuous Spells.",
+    "release_date": 1201276800,
+    "available_set": [
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "LEGENDARY DUELISTS: SEASON 1",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "STRUCTURE DECK: LEGEND OF THE CRYSTAL BEASTS",
+        "DUELIST PACK - JESSE ANDERSON -",
+        "LEGENDARY DUELISTS: ANCIENT MILLENNIUM"
+    ],
+    "related_card": [
+        18847598,
+        19963185,
+        45236142,
+        46358784,
+        83575471,
+        71620241,
+        72843899,
+        69937550,
+        32933942,
+        21698716,
+        68215963,
+        36795102,
+        32710364,
+        7093411,
+        95600067,
+        87475570,
+        3574681,
+        63945693,
+        10938846
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

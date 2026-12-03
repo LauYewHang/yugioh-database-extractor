@@ -1,11 +1,13 @@
 {
+    "password": 45078193,
+    "forbidden_limited_status": null,
     "name": "Cyberdark Cannon",
     "filename": "Cyberdark_Cannon",
     "card_text": "If this card is sent to the GY while equipped to a monster: You can draw 1 card. You can only use each of the following effects of \"Cyberdark Cannon\" once per turn.\n\u25cfYou can discard this card; add 1 Machine \"Cyberdark\" monster from your Deck to your hand.\n\u25cfDuring damage calculation, if a monster equipped with this card battles: You can send 1 monster from your Deck to the GY.",
     "release_date": "2017-09-08",
     "available_set": [
-        "LEGENDARY DUELISTS: SEASON 1",
         "SPEED DUEL GX: MIDTERM DESTRUCTION",
+        "LEGENDARY DUELISTS: SEASON 1",
         "STRUCTURE DECK: CYBER STRIKE",
         "LEGENDARY DUELISTS"
     ],

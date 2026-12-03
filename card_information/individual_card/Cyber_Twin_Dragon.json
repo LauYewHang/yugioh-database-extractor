@@ -1,16 +1,18 @@
 {
+    "password": 74157028,
+    "forbidden_limited_status": null,
     "name": "Cyber Twin Dragon",
     "filename": "Cyber_Twin_Dragon",
     "card_text": "\"Cyber Dragon\" + \"Cyber Dragon\"\nA Fusion Summon of this card can only be done with the above Fusion Materials. This card can make a second attack during each Battle Phase.",
     "release_date": "2005-08-06",
     "available_set": [
         "CYBER DRAGON REVOLUTION STRUCTURE DECK",
+        "DARK REVELATION Volume 4",
+        "LEGENDARY DUELISTS: WHITE DRAGON ABYSS",
         "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "CYBERNETIC REVOLUTION",
-        "DUELIST PACK - ZANE TRUESDALE -",
         "LEGENDARY DRAGON DECKS",
-        "LEGENDARY DUELISTS: WHITE DRAGON ABYSS",
-        "DARK REVELATION Volume 4",
+        "DUELIST PACK - ZANE TRUESDALE -",
         "DUEL TERMINAL 3"
     ],
     "related_card": [

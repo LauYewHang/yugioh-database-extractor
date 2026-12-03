@@ -1,14 +1,16 @@
 {
+    "password": 11443677,
+    "forbidden_limited_status": null,
     "name": "Blue-Eyes Tyrant Dragon",
     "filename": "Blue_Eyes_Tyrant_Dragon",
     "card_text": "\"Blue-Eyes White Dragon\" + 1 Dragon monster\nMust first be either Fusion Summoned, or Special Summoned from your Extra Deck by Tributing 1 \"Blue-Eyes White Dragon\" equipped with a Fusion Monster. Unaffected by Trap Cards or effects. Can attack all monsters your opponent controls, once each. Once per turn, at the end of the Damage Step, if this card battled: You can target 1 Trap in your GY; Set it.",
     "release_date": "2022-02-11",
     "available_set": [
         "LIMITED PACK WORLD CHAMPIONSHIP 2025",
+        "2025 MEGA-PACK TIN",
         "BATTLE OF CHAOS",
         "STRUCTURE DECK: BLUE-EYES WHITE DESTINY",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
-        "2025 MEGA-PACK TIN"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
     ],
     "related_card": [
         "Beacon of White",

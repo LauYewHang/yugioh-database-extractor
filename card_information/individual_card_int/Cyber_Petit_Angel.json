@@ -1,0 +1,36 @@
+{
+    "password": 76103404,
+    "forbidden_limited_status": null,
+    "name": "Cyber Petit Angel",
+    "filename": "Cyber_Petit_Angel",
+    "card_text": "If this card is Summoned: You can add 1 \"Cyber Angel\" monster or \"Machine Angel Ritual\" from your Deck to your hand. You can only use this effect of \"Cyber Petit Angel\" once per turn.",
+    "release_date": 1471536000,
+    "available_set": [
+        "LEGENDARY DUELISTS: SISTERS OF THE ROSE",
+        "DRAGONS OF LEGEND: THE COMPLETE SERIES",
+        "DUELIST PACK - DIMENSIONAL GUARDIANS -",
+        "DRAGONS OF LEGEND -UNLEASHED-"
+    ],
+    "related_card": [
+        79875526,
+        77235086,
+        39618799,
+        3629090,
+        91668401,
+        99427357,
+        78316184,
+        32768230,
+        5370235,
+        56100345,
+        63031396,
+        39996157,
+        2507443
+    ],
+    "attribute": 11,
+    "attack": 300,
+    "defense": 200,
+    "monster_type": 17,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 2
+}

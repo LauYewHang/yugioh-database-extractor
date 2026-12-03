@@ -1,15 +1,17 @@
 {
+    "password": 85306040,
+    "forbidden_limited_status": null,
     "name": "Goblin Elite Attack Force",
     "filename": "Goblin_Elite_Attack_Force",
     "card_text": "If this card attacks, it is changed to Defense Position at the end of the Battle Phase, and its battle position cannot be changed until the end of your next turn.",
     "release_date": "2005-08-06",
     "available_set": [
-        "BATTLE PACK 3 MONSTER LEAGUE",
-        "2-PLAYER STARTER DECK YUYA & DECLAN (UK)",
-        "STARTER DECK DARK LEGION (US)",
-        "DARK REVELATION Volume 4",
-        "CYBERNETIC REVOLUTION",
         "BATTLE PACK EPIC DAWN",
+        "BATTLE PACK 3 MONSTER LEAGUE",
+        "DARK REVELATION Volume 4",
+        "2-PLAYER STARTER DECK YUYA & DECLAN (UK)",
+        "CYBERNETIC REVOLUTION",
+        "STARTER DECK DARK LEGION (US)",
         "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [

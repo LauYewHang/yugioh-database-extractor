@@ -1,11 +1,13 @@
 {
+    "password": 81344637,
+    "forbidden_limited_status": null,
     "name": "Basilius, Familiar of the Evil Eye",
     "filename": "Basilius__Familiar_of_the_Evil_Eye",
     "card_text": "If you control an \"Evil Eye\" monster, you can Special Summon this card (from your hand). You can only Special Summon \"Basilius, Familiar of the Evil Eye\" once per turn this way. During your Main Phase: You can send 1 \"Evil Eye\" Spell/Trap from your Deck to the GY. You can only use this effect of \"Basilius, Familiar of the Evil Eye\" once per turn.",
     "release_date": "2019-03-22",
     "available_set": [
-        "2020 TIN OF LOST MEMORIES",
-        "THE INFINITY CHASERS"
+        "THE INFINITY CHASERS",
+        "2020 TIN OF LOST MEMORIES"
     ],
     "related_card": [
         "Basiltrice, Familiar of the Evil Eye",

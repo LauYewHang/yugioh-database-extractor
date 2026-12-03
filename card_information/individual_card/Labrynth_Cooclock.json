@@ -1,11 +1,13 @@
 {
+    "password": 2511,
+    "forbidden_limited_status": null,
     "name": "Labrynth Cooclock",
     "filename": "Labrynth_Cooclock",
     "card_text": "(Quick Effect): You can discard this card; this turn, you can activate 1 Normal Trap Card that was Set this turn, if you control a \"Labrynth\" monster. If a card(s) is sent from your hand to the GY to activate your Normal Trap Card or your \"Labrynth\" card or effect, except \"Labrynth Cooclock\", while this card is in your GY (except during the Damage Step): You can add this card to your hand, or Special Summon it. You can only use each effect of \"Labrynth Cooclock\" once per turn.",
     "release_date": "2022-08-26",
     "available_set": [
-        "OTS TOURNAMENT PACK 23",
         "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "OTS TOURNAMENT PACK 23",
         "TACTICAL MASTERS"
     ],
     "related_card": [

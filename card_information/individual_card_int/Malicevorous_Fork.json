@@ -1,0 +1,23 @@
+{
+    "password": 61791132,
+    "forbidden_limited_status": null,
+    "name": "Malicevorous Fork",
+    "filename": "Malicevorous_Fork",
+    "card_text": "You can send 1 other Fiend-Type monster from your hand to the Graveyard; Special Summon this card from your hand.",
+    "release_date": 1383840000,
+    "available_set": [
+        "SHADOW SPECTERS",
+        "2014 MEGA-TINS MEGA PACK"
+    ],
+    "related_card": [
+        98780137,
+        35307484
+    ],
+    "attribute": 12,
+    "attack": 400,
+    "defense": 400,
+    "monster_type": 3,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 2
+}

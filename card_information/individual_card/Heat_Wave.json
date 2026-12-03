@@ -1,12 +1,14 @@
 {
+    "password": 45141013,
+    "forbidden_limited_status": null,
     "name": "Heat Wave",
     "filename": "Heat_Wave",
     "card_text": "At the start of your Main Phase 1: Neither player can Normal or Special Summon Effect Monsters, until your next Draw Phase.",
     "release_date": "2010-11-16",
     "available_set": [
-        "QUARTER CENTURY BONANZA",
-        "OTS ULTIMATE TOURNAMENT PACK 1",
         "SPEED DUEL STARTER DECKS: ULTIMATE PREDATORS",
+        "OTS ULTIMATE TOURNAMENT PACK 1",
+        "QUARTER CENTURY BONANZA",
         "SPEED DUEL TOURNAMENT PACK 5",
         "STARSTRIKE BLAST"
     ],

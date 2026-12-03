@@ -1,0 +1,35 @@
+{
+    "password": 91646304,
+    "forbidden_limited_status": null,
+    "name": "Crusadia Arboria",
+    "filename": "Crusadia_Arboria",
+    "card_text": "You can Special Summon this card (from your hand) in Defense Position to your zone a Link Monster points to. You can only Special Summon \"Crusadia Arboria\" once per turn this way. If a \"Crusadia\" monster(s) you control would be destroyed by battle or card effect, you can banish this card from your field or GY instead. You can only use this effect of \"Crusadia Arboria\" once per turn.",
+    "release_date": 1532620800,
+    "available_set": [
+        "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
+        "CYBERNETIC HORIZON"
+    ],
+    "related_card": [
+        54525057,
+        45002991,
+        55838342,
+        28031913,
+        72228247,
+        81524756,
+        96434581,
+        55241609,
+        9617996,
+        69039982,
+        39528955,
+        87497553,
+        55312487,
+        21887175
+    ],
+    "attribute": 13,
+    "attack": 800,
+    "defense": 1800,
+    "monster_type": 15,
+    "monster_card_type": 1026,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

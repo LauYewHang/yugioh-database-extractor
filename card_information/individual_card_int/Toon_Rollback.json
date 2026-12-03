@@ -1,0 +1,23 @@
+{
+    "password": 70560957,
+    "forbidden_limited_status": null,
+    "name": "Toon Rollback",
+    "filename": "Toon_Rollback",
+    "card_text": "Target 1 Toon monster you control; it can make a second attack during each Battle Phase this turn.",
+    "release_date": 1437062400,
+    "available_set": [
+        "DRAGONS OF LEGEND: THE COMPLETE SERIES",
+        "SPEED DUEL STARTER DECK: DESTINY MASTERS",
+        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM",
+        "DRAGONS OF LEGEND 2"
+    ],
+    "related_card": [
+        8915275,
+        45536531,
+        34298391,
+        21296502,
+        89997728
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

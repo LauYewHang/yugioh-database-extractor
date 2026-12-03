@@ -1,11 +1,13 @@
 {
+    "password": 87473172,
+    "forbidden_limited_status": null,
     "name": "Firebird",
     "filename": "Firebird",
     "card_text": "Each time a Winged Beast-Type monster(s) on your side of the field is destroyed, this card gains 500 ATK.",
     "release_date": "2005-03-01",
     "available_set": [
-        "FLAMING ETERNITY",
-        "DARK REVELATION Volume 3"
+        "DARK REVELATION Volume 3",
+        "FLAMING ETERNITY"
     ],
     "related_card": [],
     "attribute": "FIRE",

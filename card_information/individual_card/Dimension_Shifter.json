@@ -1,14 +1,16 @@
 {
+    "password": 91800273,
+    "forbidden_limited_status": "Forbidden",
     "name": "Dimension Shifter",
     "filename": "Dimension_Shifter",
     "card_text": "If you have no cards in your GY (Quick Effect): You can send this card from your hand to the GY; until the end of the next turn, any card sent to the GY is banished instead.",
     "release_date": "2019-08-30",
     "available_set": [
-        "STRUCTURE DECK: LEGEND OF THE CRYSTAL BEASTS",
+        "2022 TIN OF THE PHARAOH'S GODS",
         "25TH ANNIVERSARY RARITY COLLECTION",
         "2019 GOLD SARCOPHAGUS TIN",
-        "RARITY COLLECTION 5",
-        "2022 TIN OF THE PHARAOH'S GODS"
+        "STRUCTURE DECK: LEGEND OF THE CRYSTAL BEASTS",
+        "RARITY COLLECTION 5"
     ],
     "related_card": [],
     "attribute": "DARK",

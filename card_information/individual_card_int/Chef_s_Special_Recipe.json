@@ -1,0 +1,29 @@
+{
+    "password": 87955518,
+    "forbidden_limited_status": null,
+    "name": "Chef's Special Recipe",
+    "filename": "Chef_s_Special_Recipe",
+    "card_text": "When a Spell/Trap Card, or monster effect, is activated while you control a \"Nouvelles\" Ritual Monster: Negate the activation, then you can destroy that card if you control a monster that was Special Summoned by the effect of a \"Nouvelles\" monster. If you Special Summon \"Hungry Burger\": You can banish this card from your GY; Tribute as many monsters your opponent controls as possible. You can only use each effect of \"Chef's Special Recipe\" once per turn.",
+    "release_date": 1685635200,
+    "available_set": [
+        "WILD SURVIVORS"
+    ],
+    "related_card": [
+        28306253,
+        88890658,
+        52495649,
+        26223582,
+        29251488,
+        14283055,
+        53618197,
+        15001940,
+        30243636,
+        61944066,
+        15388353,
+        89016236,
+        46485778,
+        87778106
+    ],
+    "spell_trap_type": 2,
+    "icon": 21
+}

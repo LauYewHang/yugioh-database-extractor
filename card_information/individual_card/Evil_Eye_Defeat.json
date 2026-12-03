@@ -1,11 +1,13 @@
 {
+    "password": 6494106,
+    "forbidden_limited_status": null,
     "name": "Evil Eye Defeat",
     "filename": "Evil_Eye_Defeat",
     "card_text": "If you control an \"Evil Eye\" monster: Target 1 monster on the field, or up to 2 instead if \"Evil Eye of Selene\" is in your Spell & Trap Zone; return them to the hand. You can only activate 1 \"Evil Eye Defeat\" per turn.",
     "release_date": "2019-03-22",
     "available_set": [
-        "2020 TIN OF LOST MEMORIES",
-        "THE INFINITY CHASERS"
+        "THE INFINITY CHASERS",
+        "2020 TIN OF LOST MEMORIES"
     ],
     "related_card": [
         "Basilius, Familiar of the Evil Eye",

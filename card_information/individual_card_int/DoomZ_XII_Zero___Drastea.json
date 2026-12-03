@@ -1,0 +1,36 @@
+{
+    "password": 92472273,
+    "forbidden_limited_status": null,
+    "name": "DoomZ XII Zero - Drastea",
+    "filename": "DoomZ_XII_Zero___Drastea",
+    "card_text": "You can target 1 \"DoomZ\" card you control; destroy it, and if you do, Special Summon this card from your hand, then you can equip 1 Equip Spell from your Deck to this card. While this card is equipped with an Equip Card (Quick Effect): You can Special Summon 1 WIND Machine Xyz Monster from your Extra Deck with the same Rank as this card's Level, and if you do, attach this card and its Equip Cards to that monster (this is treated as an Xyz Summon). You can only use each effect of \"DoomZ XII Zero - Drastea\" once per turn.",
+    "release_date": 1758816000,
+    "available_set": [
+        "DOOM OF DIMENSIONS",
+        "MAGNIFICENT MAESTROS"
+    ],
+    "related_card": [
+        37279096,
+        31010081,
+        38007649,
+        84054556,
+        68831625,
+        80320877,
+        32442017,
+        28877382,
+        54265980,
+        95626382,
+        65848113,
+        68231287,
+        43871165,
+        81650695,
+        36709484
+    ],
+    "attribute": 12,
+    "attack": 2400,
+    "defense": 1500,
+    "monster_type": 1,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

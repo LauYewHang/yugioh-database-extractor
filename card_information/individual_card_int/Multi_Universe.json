@@ -1,0 +1,17 @@
+{
+    "password": 885016,
+    "forbidden_limited_status": null,
+    "name": "Multi-Universe",
+    "filename": "Multi_Universe",
+    "card_text": "Activate only if you do not control a face-up card in your Field Zone. You can target 1 Field Spell that is banished or in either GY; destroy this card, and if you do, place that targeted card face-up in your Field Zone. You can only use this effect of \"Multi-Universe\" once per turn. If a card(s) in the Field Zone would be destroyed by card effect, you can banish this card from your GY instead.",
+    "release_date": 1714060800,
+    "available_set": [
+        "LEGACY OF DESTRUCTION",
+        "2025 MEGA-PACK TIN"
+    ],
+    "related_card": [
+        37006702
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

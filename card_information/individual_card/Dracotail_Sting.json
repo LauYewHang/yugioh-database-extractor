@@ -1,11 +1,13 @@
 {
+    "password": 80208225,
+    "forbidden_limited_status": null,
     "name": "Dracotail Sting",
     "filename": "Dracotail_Sting",
     "card_text": "Target 1 monster and/or 1 Spell/Trap in your opponent's GY; banish them, then you can place 1 \"Dracotail\" card from your GY or banishment on the bottom of your Deck, except \"Dracotail Sting\", then draw 1 card. You can only activate 1 \"Dracotail Sting\" per turn.",
     "release_date": "2025-09-26",
     "available_set": [
-        "BATTLES OF LEGEND: GLORIOUS GALLERY",
-        "DOOM OF DIMENSIONS"
+        "DOOM OF DIMENSIONS",
+        "BATTLES OF LEGEND: GLORIOUS GALLERY"
     ],
     "related_card": [
         "Dracotail Arthalion",

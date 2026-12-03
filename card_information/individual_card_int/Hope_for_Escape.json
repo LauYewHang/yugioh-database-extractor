@@ -1,0 +1,15 @@
+{
+    "password": 80036543,
+    "forbidden_limited_status": null,
+    "name": "Hope for Escape",
+    "filename": "Hope_for_Escape",
+    "card_text": "If your opponent's LP is at least 1000 higher than yours: Pay 1000 LP; draw 1 card for every 2000 points difference between your LP and your opponent's.",
+    "release_date": 1297094400,
+    "available_set": [
+        "STORM OF RAGNAROK",
+        "PENDULUM DOMINATION STRUCTURE DECK"
+    ],
+    "related_card": [],
+    "spell_trap_type": 2,
+    "icon": 20
+}

@@ -1,11 +1,13 @@
 {
+    "password": 62007535,
+    "forbidden_limited_status": null,
     "name": "Steelswarm Longhorn",
     "filename": "Steelswarm_Longhorn",
     "card_text": "Once per turn, if this card was Tribute Summoned by Tributing a \"Steelswarm\" monster(s): You can pay 1000 Life Points to target 1 monster on the field; destroy that target.",
     "release_date": "2012-02-03",
     "available_set": [
-        "DUEL TERMINAL 6A",
-        "HIDDEN ARSENAL 6 OMEGA XYZ"
+        "HIDDEN ARSENAL 6 OMEGA XYZ",
+        "DUEL TERMINAL 6A"
     ],
     "related_card": [
         "Evilswarm Bahamut",

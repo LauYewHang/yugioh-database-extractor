@@ -1,16 +1,18 @@
 {
+    "password": 95943058,
+    "forbidden_limited_status": null,
     "name": "Evil HERO Infernal Gainer",
     "filename": "Evil_HERO_Infernal_Gainer",
     "card_text": "During your Main Phase 1: You can banish this card from the field, then target 1 Fiend monster you control; that target can make a second attack during each Battle Phase while you control it face-up. Once per turn, during your second Standby Phase after this card was banished to activate this effect: Special Summon this card in Attack Position.",
     "release_date": "2007-11-14",
     "available_set": [
+        "BATTLE PACK 3 MONSTER LEAGUE",
         "DUELIST PACK - JADEN YUKI 3 -",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "LEGENDARY DUELISTS: SEASON 3",
         "GLADIATOR'S ASSAULT",
         "LEGENDARY DUELISTS: IMMORTAL DESTINY",
-        "BATTLE PACK 3 MONSTER LEAGUE"
+        "SPEED DUEL GX: DUELISTS OF SHADOWS",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "LEGENDARY DUELISTS: SEASON 3"
     ],
     "related_card": [
         "Apparition",

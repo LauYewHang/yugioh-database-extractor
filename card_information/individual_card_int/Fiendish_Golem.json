@@ -1,0 +1,43 @@
+{
+    "password": 24662957,
+    "forbidden_limited_status": null,
+    "name": "Fiendish Golem",
+    "filename": "Fiendish_Golem",
+    "card_text": "Target 1 monster on the field with 2000 or more ATK; banish it (until the End Phase of the next turn), then if you activated this card while you controlled \"Red Dragon Archfiend\" or a Synchro Monster that mentions it, you can Set 1 \"Fiendish Chain\" directly from your Deck or GY.",
+    "release_date": 1695312000,
+    "available_set": [
+        "STRUCTURE DECK: THE CRIMSON KING"
+    ],
+    "related_card": [
+        51779204,
+        46001505,
+        99398682,
+        24566654,
+        98173209,
+        83445539,
+        5267507,
+        56838842,
+        50078509,
+        17269895,
+        67030233,
+        19434243,
+        2542230,
+        70902743,
+        92936364,
+        77336644,
+        87614611,
+        97489701,
+        65541655,
+        18634367,
+        50056656,
+        50215517,
+        80666118,
+        87451661,
+        69533836,
+        62991792,
+        67809530,
+        98396890
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

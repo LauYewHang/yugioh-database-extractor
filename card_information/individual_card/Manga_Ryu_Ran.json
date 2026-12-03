@@ -1,18 +1,20 @@
 {
+    "password": 38369349,
+    "forbidden_limited_status": null,
     "name": "Manga Ryu-Ran",
     "filename": "Manga_Ryu_Ran",
     "card_text": "(This card is always treated as a \"Toon\" card.)\nCannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by Tributing 2 monsters, while you control \"Toon World\". Cannot attack the turn it is Special Summoned. You must pay 500 LP to declare an attack with this monster. If \"Toon World\" on the field is destroyed, destroy this card. Can attack your opponent directly, unless they control a Toon monster, in which case this card must target a Toon monster for its attacks.",
     "release_date": "2002-09-16",
     "available_set": [
+        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM",
+        "SPELL RULER",
         "DARK LEGENDS",
+        "RETRO PACK",
         "LEGENDARY DUELISTS: SEASON 1",
         "STARTER DECK PEGASUS",
         "DARK BEGINNING 1",
-        "RETRO PACK",
         "SPELL RULER (LC01 25th Anniversary Edition)",
-        "SPELL RULER",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
-        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM"
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
     ],
     "related_card": [
         "Animimicat",

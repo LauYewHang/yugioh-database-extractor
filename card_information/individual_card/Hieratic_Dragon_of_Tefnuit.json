@@ -1,4 +1,6 @@
 {
+    "password": 77901552,
+    "forbidden_limited_status": null,
     "name": "Hieratic Dragon of Tefnuit",
     "filename": "Hieratic_Dragon_of_Tefnuit",
     "card_text": "If only your opponent controls a monster, you can Special Summon this card (from your hand). Cannot attack during the turn it is Special Summoned this way. When this card is Tributed: Special Summon 1 Dragon Normal Monster from your hand, Deck, or GY, and make its ATK/DEF 0.",
@@ -6,9 +8,9 @@
     "available_set": [
         "SAGA OF BLUE-EYES WHITE DRAGON STRUCTURE DECK",
         "ASTRAL PACK ONE",
-        "GHOSTS FROM THE PAST",
         "GALACTIC OVERLORD",
-        "DUEL POWER"
+        "DUEL POWER",
+        "GHOSTS FROM THE PAST"
     ],
     "related_card": [
         "Hieratic Dragon of Asar",

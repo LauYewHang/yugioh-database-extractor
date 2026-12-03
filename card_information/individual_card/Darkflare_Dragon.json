@@ -1,12 +1,14 @@
 {
+    "password": 25460258,
+    "forbidden_limited_status": null,
     "name": "Darkflare Dragon",
     "filename": "Darkflare_Dragon",
     "card_text": "You can Special Summon this card (from your hand) by banishing 1 LIGHT and 1 DARK monster from your GY. Once per turn: You can send 1 Dragon monster from your hand and 1 Dragon monster from your Deck to the GY, then target 1 card in either GY; banish that target.",
     "release_date": "2012-02-07",
     "available_set": [
         "TOON CHAOS",
-        "PREMIUM GOLD",
-        "DRAGONS COLLIDE STRUCTURE DECK"
+        "DRAGONS COLLIDE STRUCTURE DECK",
+        "PREMIUM GOLD"
     ],
     "related_card": [],
     "attribute": "DARK",

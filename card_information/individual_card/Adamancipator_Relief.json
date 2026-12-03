@@ -1,11 +1,13 @@
 {
+    "password": 9341993,
+    "forbidden_limited_status": null,
     "name": "Adamancipator Relief",
     "filename": "Adamancipator_Relief",
     "card_text": "Tribute any number of \"Adamancipator\" monsters, then target cards on the field equal to that number +1; destroy them.",
     "release_date": "2020-04-02",
     "available_set": [
-        "SECRET SLAYERS",
-        "2021 TIN OF ANCIENT BATTLES"
+        "2021 TIN OF ANCIENT BATTLES",
+        "SECRET SLAYERS"
     ],
     "related_card": [
         "Adamancipator Analyzer",

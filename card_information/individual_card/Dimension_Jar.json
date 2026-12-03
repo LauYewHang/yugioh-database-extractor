@@ -1,11 +1,13 @@
 {
+    "password": 73414375,
+    "forbidden_limited_status": null,
     "name": "Dimension Jar",
     "filename": "Dimension_Jar",
     "card_text": "FLIP: Both players can remove from play up to 3 monsters from their opponent's Graveyard.",
     "release_date": "2003-10-10",
     "available_set": [
-        "DARK REVELATION Volume 1",
-        "MAGICIAN'S FORCE"
+        "MAGICIAN'S FORCE",
+        "DARK REVELATION Volume 1"
     ],
     "related_card": [],
     "attribute": "DARK",

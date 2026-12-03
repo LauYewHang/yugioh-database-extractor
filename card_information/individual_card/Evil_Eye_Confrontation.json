@@ -1,11 +1,13 @@
 {
+    "password": 43011492,
+    "forbidden_limited_status": null,
     "name": "Evil Eye Confrontation",
     "filename": "Evil_Eye_Confrontation",
     "card_text": "If you control an \"Evil Eye\" monster: Target 1 Spell/Trap your opponent controls; destroy it, and if you do, and \"Evil Eye of Selene\" is in your Spell & Trap Zone, banish that destroyed card. You can only activate 1 \"Evil Eye Confrontation\" per turn.",
     "release_date": "2019-03-22",
     "available_set": [
-        "2020 TIN OF LOST MEMORIES",
-        "THE INFINITY CHASERS"
+        "THE INFINITY CHASERS",
+        "2020 TIN OF LOST MEMORIES"
     ],
     "related_card": [
         "Basilius, Familiar of the Evil Eye",

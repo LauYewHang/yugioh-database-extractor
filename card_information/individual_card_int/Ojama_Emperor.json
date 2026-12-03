@@ -1,0 +1,37 @@
+{
+    "password": 34031284,
+    "forbidden_limited_status": null,
+    "name": "Ojama Emperor",
+    "filename": "Ojama_Emperor",
+    "card_text": "3 Beast monsters, including an \"Ojama\" monster\nWhile \"Ojama Country\" is in a Field Zone, this card gains 3000 ATK, also it cannot be destroyed by card effects. Your opponent takes any battle damage you would have taken from attacks on this card, instead. You can target 1 non-Link \"Ojama\" monster in your GY; Special Summon it, also for the rest of this turn, you cannot Special Summon monsters from the Extra Deck, except Fusion Monsters. You can only use this effect of \"Ojama Emperor\" once per turn.",
+    "release_date": 1584633600,
+    "available_set": [
+        "DUEL OVERLOAD"
+    ],
+    "related_card": [
+        79335209,
+        64627453,
+        90011152,
+        8251996,
+        14470845,
+        12482652,
+        90140980,
+        40391316,
+        75884822,
+        42517468,
+        37132349,
+        29843091,
+        42941100,
+        24643836,
+        2390019,
+        38395123,
+        98259197
+    ],
+    "attribute": 11,
+    "attack": 0,
+    "defense": null,
+    "monster_type": 11,
+    "monster_card_type": 8194,
+    "link_rating": 3,
+    "link_arrow": 14
+}

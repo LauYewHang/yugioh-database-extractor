@@ -1,0 +1,32 @@
+{
+    "password": 37931734,
+    "forbidden_limited_status": null,
+    "name": "Generaider Boss Fight",
+    "filename": "Generaider_Boss_Fight",
+    "card_text": "Activate 1 \"Generaider\" Field Spell directly from your Deck or GY, then your opponent draws 1 card. You can only activate 1 \"Generaider Boss Fight\" per turn.",
+    "release_date": 1574352000,
+    "available_set": [
+        "MYSTIC FIGHTERS"
+    ],
+    "related_card": [
+        76382116,
+        40998517,
+        720147,
+        1942635,
+        75448086,
+        64325438,
+        38053381,
+        68199168,
+        75660578,
+        2665273,
+        74615388,
+        94183877,
+        13903402,
+        2881864,
+        49275969,
+        744887,
+        91749600
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

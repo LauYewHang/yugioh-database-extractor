@@ -1,12 +1,14 @@
 {
+    "password": 86682165,
+    "forbidden_limited_status": null,
     "name": "Icejade Gymir Aegirine",
     "filename": "Icejade_Gymir_Aegirine",
     "card_text": "1 WATER Tuner + 1+ non-Tuner monsters\n(Quick Effect): You can activate this effect; face-up monsters you control cannot be destroyed, or banished, by your opponent's card effects this turn. Then, if you activated this effect in response to your opponent's card or effect activation, and your opponent has a card(s) with that name on their field and/or GY, you can banish those cards. If a card(s) is banished by your opponent's card effect, while this card is in your GY (except during the Damage Step): You can Special Summon this card. You can only use each effect of \"Icejade Gymir Aegirine\" once per turn.",
     "release_date": "2023-02-10",
     "available_set": [
         "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "PHOTON HYPERNOVA",
-        "BATTLES OF LEGEND: TERMINAL REVENGE"
+        "BATTLES OF LEGEND: TERMINAL REVENGE",
+        "PHOTON HYPERNOVA"
     ],
     "related_card": [
         "Icejade Acti",

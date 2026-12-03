@@ -1,0 +1,18 @@
+{
+    "password": 53656677,
+    "forbidden_limited_status": null,
+    "name": "Power Frame",
+    "filename": "Power_Frame",
+    "card_text": "When a face-up monster you control is targeted for an attack by a monster with a higher ATK: Target the attack target; negate that attack, and if you do, equip this card to that target. The equipped monster gains ATK equal to the difference between its ATK and the ATK of its attacker when this card resolves.",
+    "release_date": 1273507200,
+    "available_set": [
+        "DUELIST PACK - YUSEI 3 -",
+        "BATTLE PACK EPIC DAWN",
+        "2-PLAYER STARTER SET",
+        "THE SHINING DARKNESS",
+        "BATTLE PACK 2 WAR OF THE GIANTS"
+    ],
+    "related_card": [],
+    "spell_trap_type": 2,
+    "icon": 20
+}

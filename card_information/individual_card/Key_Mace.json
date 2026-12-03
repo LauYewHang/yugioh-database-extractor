@@ -1,11 +1,13 @@
 {
+    "password": 1929294,
+    "forbidden_limited_status": null,
     "name": "Key Mace",
     "filename": "Key_Mace",
     "card_text": "Enemies' hearts will melt at the sight of this small fairy's cuteness.",
     "release_date": "2010-08-14",
     "available_set": [
-        "WORLD CHAMPIONSHIP 2010 CARD PACK",
-        "TURBO PACK BOOSTER FOUR"
+        "TURBO PACK BOOSTER FOUR",
+        "WORLD CHAMPIONSHIP 2010 CARD PACK"
     ],
     "related_card": [],
     "attribute": "LIGHT",

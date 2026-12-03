@@ -1,13 +1,15 @@
 {
+    "password": 57143342,
+    "forbidden_limited_status": null,
     "name": "Cir, Malebranche of the Burning Abyss",
     "filename": "Cir__Malebranche_of_the_Burning_Abyss",
     "card_text": "If you control a monster that is not a \"Burning Abyss\" monster, destroy this card. You can only use 1 of these effects of \"Cir, Malebranche of the Burning Abyss\" per turn, and only once that turn.\n\u25cfIf you control no Spells/Traps: You can Special Summon this card from your hand.\n\u25cfIf this card is sent to the GY: You can target 1 \"Burning Abyss\" monster in your GY, except \"Cir, Malebranche of the Burning Abyss\"; Special Summon it.",
     "release_date": "2014-08-15",
     "available_set": [
-        "BATTLES OF LEGEND: GLORIOUS GALLERY",
-        "PREMIUM GOLD: INFINITE GOLD",
         "DUELIST ALLIANCE",
-        "QUARTER CENTURY STAMPEDE"
+        "QUARTER CENTURY STAMPEDE",
+        "BATTLES OF LEGEND: GLORIOUS GALLERY",
+        "PREMIUM GOLD: INFINITE GOLD"
     ],
     "related_card": [
         "Alich, Malebranche of the Burning Abyss",

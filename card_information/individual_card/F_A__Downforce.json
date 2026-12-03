@@ -1,11 +1,13 @@
 {
+    "password": 66322203,
+    "forbidden_limited_status": null,
     "name": "F.A. Downforce",
     "filename": "F_A__Downforce",
     "card_text": "Target 1 \"F.A.\" monster you control; increase its Level by 2 until the end of this turn. During your Main Phase, except the turn this card was sent to the GY: You can banish this card from your GY, then target 1 \"F.A.\" monster you control; increase its Level by 2 until the end of this turn. You can only use each effect of \"F.A. Downforce\" once per turn.",
     "release_date": "2017-08-04",
     "available_set": [
-        "2018 MEGA-TINS MEGA PACK",
-        "CODE OF THE DUELIST"
+        "CODE OF THE DUELIST",
+        "2018 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "F.A. Auto Navigator",

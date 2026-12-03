@@ -1,11 +1,13 @@
 {
+    "password": 97623219,
+    "forbidden_limited_status": null,
     "name": "Element Valkyrie",
     "filename": "Element_Valkyrie",
     "card_text": "(This card is not treated as a \"Valkyrie\" card.)\nThis monster gets the following effect(s) while there is a monster(s) with the following Attribute(s) on the field:\n\u25cfFIRE: This card gains 500 ATK.\n\u25cfWATER: Control of this card cannot switch.",
     "release_date": "2005-03-01",
     "available_set": [
-        "FLAMING ETERNITY",
-        "DARK REVELATION Volume 3"
+        "DARK REVELATION Volume 3",
+        "FLAMING ETERNITY"
     ],
     "related_card": [],
     "attribute": "LIGHT",

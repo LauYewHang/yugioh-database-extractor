@@ -1,12 +1,14 @@
 {
+    "password": 35818851,
+    "forbidden_limited_status": null,
     "name": "Shiranui Samurai",
     "filename": "Shiranui_Samurai",
     "card_text": "During either player's turn: You can banish 1 Zombie-Type monster from your Graveyard; this card gains 600 ATK, and if it does, banish any monster that battled this card, after damage calculation. These effects last until the end of this turn. If this card is banished: You can target 1 \"Shiranui\" monster in your Graveyard, except \"Shiranui Samurai\"; add it to your hand. You can only use each effect of \"Shiranui Samurai\" once per turn.",
     "release_date": "2016-01-15",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
+        "HIDDEN SUMMONERS",
         "BREAKERS OF SHADOW",
-        "HIDDEN SUMMONERS"
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Ghost Meets Girl - A Masterful Mayakashi Shiranui Saga",

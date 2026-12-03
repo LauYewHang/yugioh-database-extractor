@@ -1,11 +1,13 @@
 {
+    "password": 58016954,
+    "forbidden_limited_status": null,
     "name": "Shaddoll Zefranaga",
     "filename": "Shaddoll_Zefranaga",
     "card_text": "If this card is Pendulum Summoned or sent to the GY: You can target 1 card in either player's Pendulum Zone; return it to the hand. You must have a \"Zefra\" card in your Pendulum Zone to activate and to resolve this effect. You can only use this effect of \"Shaddoll Zefranaga\" once per turn.",
     "release_date": "2015-05-15",
     "available_set": [
-        "STRUCTURE DECK: SHADDOLL SHOWDOWN",
-        "CROSSED SOULS"
+        "CROSSED SOULS",
+        "STRUCTURE DECK: SHADDOLL SHOWDOWN"
     ],
     "related_card": [
         "Chosen of Zefra",

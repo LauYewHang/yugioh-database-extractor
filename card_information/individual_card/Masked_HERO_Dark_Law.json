@@ -1,15 +1,17 @@
 {
+    "password": 58481572,
+    "forbidden_limited_status": null,
     "name": "Masked HERO Dark Law",
     "filename": "Masked_HERO_Dark_Law",
     "card_text": "Must be Special Summoned by \"Mask Change\". Any card sent to your opponent's GY is banished instead. Once per turn, if your opponent adds a card(s) from their Deck to their hand (except during the Draw Phase or the Damage Step): You can banish 1 random card from your opponent's hand.",
     "release_date": "2015-01-30",
     "available_set": [
-        "HERO STRIKE STRUCTURE DECK",
-        "LEGENDARY HERO DECKS",
-        "MAZE OF MUERTOS",
+        "DUELIST SAGA",
         "25TH ANNIVERSARY RARITY COLLECTION",
+        "MAZE OF MUERTOS",
         "OTS TOURNAMENT PACK 1",
-        "DUELIST SAGA"
+        "LEGENDARY HERO DECKS",
+        "HERO STRIKE STRUCTURE DECK"
     ],
     "related_card": [
         "Apparition",

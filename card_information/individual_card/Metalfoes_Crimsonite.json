@@ -1,12 +1,14 @@
 {
+    "password": 54401832,
+    "forbidden_limited_status": null,
     "name": "Metalfoes Crimsonite",
     "filename": "Metalfoes_Crimsonite",
     "card_text": "1 \"Metalfoes\" monster + 2 monsters with 3000 or less ATK",
     "release_date": "2016-08-05",
     "available_set": [
+        "2017 MEGA-TINS MEGA PACK",
         "THE DARK ILLUSION",
-        "PENDULUM EVOLUTION",
-        "2017 MEGA-TINS MEGA PACK"
+        "PENDULUM EVOLUTION"
     ],
     "related_card": [
         "Fullmetalfoes Alkahest",

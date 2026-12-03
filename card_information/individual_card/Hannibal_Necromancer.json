@@ -1,13 +1,15 @@
 {
+    "password": 5640330,
+    "forbidden_limited_status": null,
     "name": "Hannibal Necromancer",
     "filename": "Hannibal_Necromancer",
     "card_text": "If this card is Normal Summoned: Place 1 Spell Counter on it (max. 1). You can remove 1 Spell Counter from this card, then target 1 face-up Trap on the field; destroy that target.",
     "release_date": "2008-03-12",
     "available_set": [
-        "SPELLCASTER'S COMMAND STRUCTURE DECK",
+        "Speed Duel: Battle City Box",
         "PHANTOM DARKNESS SPECIAL EDITION",
         "SPEED DUEL: STREETS OF BATTLE CITY",
-        "Speed Duel: Battle City Box"
+        "SPELLCASTER'S COMMAND STRUCTURE DECK"
     ],
     "related_card": [
         "Alchemist of Black Spells",

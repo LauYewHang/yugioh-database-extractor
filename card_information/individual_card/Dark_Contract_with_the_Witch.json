@@ -1,12 +1,14 @@
 {
+    "password": 9765723,
+    "forbidden_limited_status": null,
     "name": "Dark Contract with the Witch",
     "filename": "Dark_Contract_with_the_Witch",
     "card_text": "You can send 1 \"D/D\" or \"Dark Contract\" card from your hand to the Graveyard, then target 1 card on the field; destroy it. You can only use this effect of \"Dark Contract with the Witch\" once per turn. All Fiend-Type monsters you control gain 1000 ATK during your opponent's turn only. Once per turn, during your Standby Phase: Take 1000 damage.",
     "release_date": "2015-11-06",
     "available_set": [
+        "DIMENSION OF CHAOS",
         "PENDULUM DOMINATION STRUCTURE DECK",
-        "2016 MEGA-TINS MEGA PACK",
-        "DIMENSION OF CHAOS"
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Contract Laundering",

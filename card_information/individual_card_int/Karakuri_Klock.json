@@ -1,0 +1,42 @@
+{
+    "password": 79178930,
+    "forbidden_limited_status": null,
+    "name": "Karakuri Klock",
+    "filename": "Karakuri_Klock",
+    "card_text": "Activate only when a face-up Defense Position \"Karakuri\" monster is selected as an attack target. Destroy all face-up monsters your opponent controls.",
+    "release_date": 1289836800,
+    "available_set": [
+        "STARSTRIKE BLAST"
+    ],
+    "related_card": [
+        59156966,
+        85541675,
+        92300891,
+        49296203,
+        39118197,
+        80204957,
+        3693034,
+        2924048,
+        75690317,
+        11699941,
+        16708652,
+        24621460,
+        30230789,
+        24150026,
+        93724592,
+        50615578,
+        6276588,
+        23874409,
+        22751868,
+        3846170,
+        45688586,
+        66976526,
+        66625883,
+        25904894,
+        33184236,
+        70271583,
+        83831356
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

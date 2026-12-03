@@ -1,13 +1,15 @@
 {
+    "password": 57835716,
+    "forbidden_limited_status": null,
     "name": "Orcust Harp Horror",
     "filename": "Orcust_Harp_Horror",
     "card_text": "You can banish this card from your GY; Special Summon 1 \"Orcust\" monster from your Deck, except \"Orcust Harp Horror\", also you cannot Special Summon for the rest of this turn, except DARK monsters. You can only use this effect of \"Orcust Harp Horror\" once per turn.",
     "release_date": "2018-10-19",
     "available_set": [
-        "OTS TOURNAMENT PACK 11",
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
         "BATTLES OF LEGEND: TERMINAL REVENGE",
-        "SOUL FUSION",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "OTS TOURNAMENT PACK 11",
+        "SOUL FUSION"
     ],
     "related_card": [
         "Dingirsu, the Orcust of the Evening Star",

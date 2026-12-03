@@ -1,17 +1,19 @@
 {
+    "password": 90790253,
+    "forbidden_limited_status": null,
     "name": "Little-Winguard",
     "filename": "Little_Winguard",
     "card_text": "Once per turn, during your End Phase: You can change the battle position of this card.",
     "release_date": "2003-12-01",
     "available_set": [
+        "SPEED DUEL STARTER DECK: DUELISTS OF TOMORROW",
+        "SPEED DUEL: STREETS OF BATTLE CITY",
+        "DARK CRISIS",
         "DARK REVELATION Volume 1",
         "DARK CRISIS (LC01 25th Anniversary Edition)",
         "DARK CRISIS (Reprint)",
-        "SPEED DUEL: STREETS OF BATTLE CITY",
-        "DARK CRISIS",
-        "SPEED DUEL STARTER DECK: DUELISTS OF TOMORROW",
-        "STARTER DECK JADEN YUKI",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "STARTER DECK JADEN YUKI",
         "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [],

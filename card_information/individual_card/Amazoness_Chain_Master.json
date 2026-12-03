@@ -1,17 +1,19 @@
 {
+    "password": 29654737,
+    "forbidden_limited_status": null,
     "name": "Amazoness Chain Master",
     "filename": "Amazoness_Chain_Master",
     "card_text": "When this card is destroyed by battle and sent to the GY: You can pay 1500 LP; look at your opponent's hand, then add 1 monster from their hand to your hand.",
     "release_date": "2005-05-28",
     "available_set": [
-        "DARK LEGENDS",
-        "DUEL TERMINAL 7A",
-        "GOLD SERIES 3",
-        "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "SPEED DUEL: BATTLE CITY FINALS",
-        "RETRO PACK",
         "SPEED DUEL STARTER DECK: DUELISTS OF TOMORROW",
-        "THE LOST MILLENNIUM Sneak Peek"
+        "SPEED DUEL: BATTLE CITY FINALS",
+        "GOLD SERIES 3",
+        "DARK LEGENDS",
+        "RETRO PACK",
+        "SPEED DUEL GX: DUELISTS OF SHADOWS",
+        "THE LOST MILLENNIUM Sneak Peek",
+        "DUEL TERMINAL 7A"
     ],
     "related_card": [
         "Amazoness Archers",

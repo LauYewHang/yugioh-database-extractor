@@ -1,11 +1,13 @@
 {
+    "password": 34566435,
+    "forbidden_limited_status": null,
     "name": "Edge Imp Frightfuloid",
     "filename": "Edge_Imp_Frightfuloid",
     "card_text": "(This card is always treated as a \"Frightfur\" card.)\nYou can target 1 \"Frightfur\" Fusion Monster you control or in your Graveyard; this card's ATK and DEF each become equal to the original ATK and DEF of that monster, until the end of this turn. You can only use this effect of \"Edge Imp Frightfuloid\" once per turn.",
     "release_date": "2015-05-15",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "CROSSED SOULS"
+        "CROSSED SOULS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Dangerous Frightfur Nightmary",

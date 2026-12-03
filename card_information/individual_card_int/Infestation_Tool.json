@@ -1,0 +1,32 @@
+{
+    "password": 27207573,
+    "forbidden_limited_status": null,
+    "name": "Infestation Tool",
+    "filename": "Infestation_Tool",
+    "card_text": "Send 1 \"Steelswarm\" monster from your Deck to the Graveyard to target 1 face-up \"Steelswarm\" monster you control; it gains 800 ATK until the End Phase.",
+    "release_date": 1328198400,
+    "available_set": [
+        "HIDDEN ARSENAL 6 OMEGA XYZ",
+        "DUEL TERMINAL 6A"
+    ],
+    "related_card": [
+        91279700,
+        53116300,
+        84488827,
+        54338958,
+        26722601,
+        62729173,
+        58494728,
+        94092230,
+        62007535,
+        85505315,
+        22009013,
+        61888819,
+        37926346,
+        90727556,
+        99214782,
+        35618486
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

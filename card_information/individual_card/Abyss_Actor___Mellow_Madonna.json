@@ -1,11 +1,13 @@
 {
+    "password": 78310590,
+    "forbidden_limited_status": null,
     "name": "Abyss Actor - Mellow Madonna",
     "filename": "Abyss_Actor___Mellow_Madonna",
     "card_text": "Gains 100 ATK for each \"Abyss Script\" Spell in your GY. You can only use each of the following effects of \"Abyss Actor - Mellow Madonna\" once per turn.\n\u25cfWhen a Pendulum Monster you control is destroyed by battle: You can Special Summon this card from your hand.\n\u25cfIf an \"Abyss Script\" Spell Card or effect is activated: You can Special Summon 1 Level 4 or lower \"Abyss Actor\" Pendulum Monster from your Deck, but return it to the hand during the End Phase.",
     "release_date": "2018-09-28",
     "available_set": [
-        "LEGENDARY DUELISTS: SEASON 2",
-        "LEGENDARY DUELISTS: WHITE DRAGON ABYSS"
+        "LEGENDARY DUELISTS: WHITE DRAGON ABYSS",
+        "LEGENDARY DUELISTS: SEASON 2"
     ],
     "related_card": [
         "Abyss Actor - Comic Relief",

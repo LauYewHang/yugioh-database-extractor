@@ -1,0 +1,40 @@
+{
+    "password": 54514594,
+    "forbidden_limited_status": null,
+    "name": "Volcanic Hammerer",
+    "filename": "Volcanic_Hammerer",
+    "card_text": "Once per turn, during your Main Phase: You can inflict damage to your opponent equal to the number of \"Volcanic\" monsters in your GY x 200. This card cannot attack the turn you activate this effect.",
+    "release_date": 1179244800,
+    "available_set": [
+        "FORCE OF THE BREAKER",
+        "LEGENDARY DUELISTS: SOULBURNING VOLCANO",
+        "SPEED DUEL GX: DUEL ACADEMY BOX"
+    ],
+    "related_card": [
+        52198054,
+        11654067,
+        81020140,
+        85250352,
+        66436257,
+        32543380,
+        58143766,
+        46412900,
+        84138874,
+        63014935,
+        33112041,
+        33725271,
+        59805313,
+        76459806,
+        69750546,
+        33365932,
+        17415895,
+        22411609
+    ],
+    "attribute": 14,
+    "attack": 2400,
+    "defense": 1500,
+    "monster_type": 4,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 5
+}

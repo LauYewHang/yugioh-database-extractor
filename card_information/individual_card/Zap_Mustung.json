@@ -1,12 +1,14 @@
 {
+    "password": 29951323,
+    "forbidden_limited_status": null,
     "name": "Zap Mustung",
     "filename": "Zap_Mustung",
     "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned by card effect during your Main Phase 1, and cannot be Special Summoned if you have Special Summoned this turn. The first two times this card would be destroyed by battle each turn, it is not destroyed. Each turn, the turn player can only Special Summon a number of times up to their number of attacks conducted (and reached the Damage Step) this turn.",
     "release_date": "2016-08-05",
     "available_set": [
-        "BATTLES OF LEGEND: GLORIOUS GALLERY",
+        "2017 MEGA-TINS MEGA PACK",
         "THE DARK ILLUSION",
-        "2017 MEGA-TINS MEGA PACK"
+        "BATTLES OF LEGEND: GLORIOUS GALLERY"
     ],
     "related_card": [],
     "attribute": "LIGHT",

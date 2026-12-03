@@ -1,0 +1,17 @@
+{
+    "password": 58990631,
+    "forbidden_limited_status": null,
+    "name": "Automatic Laser",
+    "filename": "Automatic_Laser",
+    "card_text": "When your opponent Normal or Special Summons a monster(s) with 1000 or more ATK, reveal 1 \"Iron Core of Koa'ki Meiru\" in your hand to activate this card. Destroy that Summoned monster(s).",
+    "release_date": 1242057600,
+    "available_set": [
+        "RAGING BATTLE"
+    ],
+    "related_card": [
+        36623431,
+        80839052
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

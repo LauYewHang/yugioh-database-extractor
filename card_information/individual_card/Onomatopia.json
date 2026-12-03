@@ -1,11 +1,13 @@
 {
+    "password": 26493435,
+    "forbidden_limited_status": null,
     "name": "Onomatopia",
     "filename": "Onomatopia",
     "card_text": "Each time a \"Utopia\" monster(s) is Special Summoned to your field, place 1 Hi-Five the Sky Counter on this card. Monsters you control gain 200 ATK/DEF for each Hi-Five the Sky Counter on this card. Once per turn: You can remove 2 Hi-Five the Sky Counters from this card; Special Summon 1 \"Zubaba\", \"Gagaga\", \"Gogogo\", or \"Dododo\" monster from your Deck.",
     "release_date": "2015-04-17",
     "available_set": [
-        "WORLD SUPERSTARS",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "WORLD SUPERSTARS"
     ],
     "related_card": [
         "Astraltopia",

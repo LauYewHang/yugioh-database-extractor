@@ -1,12 +1,14 @@
 {
+    "password": 20450925,
+    "forbidden_limited_status": null,
     "name": "Hanewata",
     "filename": "Hanewata",
     "card_text": "(Quick Effect): You can discard this card; you take no effect damage this turn.",
     "release_date": "2008-11-18",
     "available_set": [
-        "CROSSROADS OF CHAOS",
         "DUELIST LEAGUE 2",
         "LOST SANCTUARY STRUCTURE DECK",
+        "CROSSROADS OF CHAOS",
         "STRUCTURE DECK WAVE OF LIGHT",
         "ASTRAL PACK FIVE"
     ],

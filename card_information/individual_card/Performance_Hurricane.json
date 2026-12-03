@@ -1,11 +1,13 @@
 {
+    "password": 46066477,
+    "forbidden_limited_status": null,
     "name": "Performance Hurricane",
     "filename": "Performance_Hurricane",
     "card_text": "Target cards your opponent controls, up to the number of \"Performapal\" monsters you control; return them to the hand. You can only activate 1 \"Performance Hurricane\" per turn.",
     "release_date": "2016-01-15",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "BREAKERS OF SHADOW"
+        "BREAKERS OF SHADOW",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Performapal Ballad",

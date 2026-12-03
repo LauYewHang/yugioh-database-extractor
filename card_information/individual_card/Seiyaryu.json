@@ -1,14 +1,16 @@
 {
+    "password": 6740720,
+    "forbidden_limited_status": null,
     "name": "Seiyaryu",
     "filename": "Seiyaryu",
     "card_text": "A mystical dragon that burns away the unworthy with its mystic flames.",
     "release_date": "2002-03-19",
     "available_set": [
         "Yu-Gi-Oh! Dark Duel Stories Bundles",
-        "GHOSTS FROM THE PAST",
         "TURBO PACK BOOSTER SEVEN",
-        "Yu-Gi-Oh! WORLD CHAMPIONSHIP 2006",
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK"
+        "GHOSTS FROM THE PAST",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "Yu-Gi-Oh! WORLD CHAMPIONSHIP 2006"
     ],
     "related_card": [],
     "attribute": "LIGHT",

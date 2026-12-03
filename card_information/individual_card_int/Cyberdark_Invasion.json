@@ -1,0 +1,34 @@
+{
+    "password": 1157683,
+    "forbidden_limited_status": null,
+    "name": "Cyberdark Invasion",
+    "filename": "Cyberdark_Invasion",
+    "card_text": "Once per turn: You can activate 1 of these effects;\n\u25cfTarget 1 \"Cyberdark\" Effect Monster you control; equip 1 Dragon or Machine monster from either GY to it as an Equip Spell that gives it 1000 ATK.\n\u25cfSend 1 Equip Card you control equipped to a Machine monster to the GY; destroy 1 card your opponent controls.\nYou can only use each effect of \"Cyberdark Invasion\" once per turn.",
+    "release_date": 1634227200,
+    "available_set": [
+        "STRUCTURE DECK: CYBER STRIKE"
+    ],
+    "related_card": [
+        79875526,
+        23893227,
+        32768230,
+        45078193,
+        5370235,
+        82562802,
+        40418351,
+        77625948,
+        37542782,
+        41230939,
+        80033124,
+        44352516,
+        3019642,
+        64753988,
+        56100345,
+        18967507,
+        63031396,
+        82428674,
+        2507443
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

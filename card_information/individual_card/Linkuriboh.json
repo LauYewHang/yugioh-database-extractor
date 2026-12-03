@@ -1,15 +1,17 @@
 {
+    "password": 41999284,
+    "forbidden_limited_status": "Limited",
     "name": "Linkuriboh",
     "filename": "Linkuriboh",
     "card_text": "1 Level 1 monster\nWhen an opponent's monster declares an attack: You can Tribute this card; change that opponent's monster's ATK to 0, until the end of this turn. If this card is in your GY (Quick Effect): You can Tribute 1 Level 1 monster; Special Summon this card. You can only use this effect of \"Linkuriboh\" once per turn.",
     "release_date": "2018-02-02",
     "available_set": [
-        "Gold Series: Maximum Gold",
+        "QUARTER CENTURY STAMPEDE",
         "ADVENT CALENDAR 2019",
-        "SHONEN JUMP membership Promotional Card - February 2018 -",
-        "DUEL POWER",
         "STARTER DECK CODEBREAKER",
-        "QUARTER CENTURY STAMPEDE"
+        "DUEL POWER",
+        "SHONEN JUMP membership Promotional Card - February 2018 -",
+        "Gold Series: Maximum Gold"
     ],
     "related_card": [
         "Generation Next",

@@ -1,11 +1,13 @@
 {
+    "password": 99721536,
+    "forbidden_limited_status": null,
     "name": "Dokurorider",
     "filename": "Dokurorider",
     "card_text": "You can Ritual Summon this card with \"Revival of Dokurorider\".",
     "release_date": "2002-10-01",
     "available_set": [
-        "TOURNAMENT PACK 2ND SEASON",
-        "Speed Duel: Battle City Box"
+        "Speed Duel: Battle City Box",
+        "TOURNAMENT PACK 2ND SEASON"
     ],
     "related_card": [
         "Revival of Dokurorider"

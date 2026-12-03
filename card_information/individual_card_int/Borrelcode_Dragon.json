@@ -1,0 +1,37 @@
+{
+    "password": 67288539,
+    "forbidden_limited_status": null,
+    "name": "Borrelcode Dragon",
+    "filename": "Borrelcode_Dragon",
+    "card_text": "2+ Effect Monsters\nThis card cannot be destroyed by card effects while a Link Monster points to it. You can only use each of the following effects of \"Borrelcode Dragon\" once per turn. At the start of the Damage Step, if this card that was Link Summoned using 3 monsters as material battles an opponent's monster: You can destroy all monsters on the field. You can banish this card from your GY; banish 1 DARK monster with 3000 or more ATK from the field, and if you do, Special Summon 1 \"Topologic\" monster from your Extra Deck or GY.",
+    "release_date": 1636041600,
+    "available_set": [
+        "2025 MEGA-PACK TIN",
+        "BURST OF DESTINY"
+    ],
+    "related_card": [
+        36092504,
+        62753201,
+        87607094,
+        30131474,
+        6247535,
+        7987191,
+        66452432,
+        90011273,
+        20419926,
+        73341839,
+        77189532,
+        30064423,
+        5821478,
+        22593417,
+        72529749,
+        66403530
+    ],
+    "attribute": 12,
+    "attack": 2500,
+    "defense": null,
+    "monster_type": 1,
+    "monster_card_type": 8194,
+    "link_rating": 3,
+    "link_arrow": 266
+}

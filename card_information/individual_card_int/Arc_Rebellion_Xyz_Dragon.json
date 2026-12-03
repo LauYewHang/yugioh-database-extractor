@@ -1,0 +1,43 @@
+{
+    "password": 64276752,
+    "forbidden_limited_status": null,
+    "name": "Arc Rebellion Xyz Dragon",
+    "filename": "Arc_Rebellion_Xyz_Dragon",
+    "card_text": "3 Level 5 monsters\nThis Xyz Summoned card cannot be destroyed by card effects. You can detach 1 material from this card; this card gains ATK equal to the total original ATK of all other monsters on the field, then, if this card has a DARK Xyz Monster as material, negate the effects of all other face-up monsters on the field. After this effect resolves, you cannot declare attacks with other monsters for the rest of this turn. You can only use this effect of \"Arc Rebellion Xyz Dragon\" once per turn.",
+    "release_date": 1604592000,
+    "available_set": [
+        "LEGENDARY ARC-V DECKS",
+        "PHANTOM RAGE",
+        "2021 TIN OF ANCIENT BATTLES",
+        "BATTLES OF LEGEND: GLORIOUS GALLERY"
+    ],
+    "related_card": [
+        69852487,
+        76794549,
+        75672051,
+        12289247,
+        35989913,
+        67630394,
+        88917691,
+        87890143,
+        90315086,
+        98452268,
+        88504133,
+        28781003,
+        13486638,
+        76840111,
+        92428405,
+        14513273,
+        78449284,
+        62104532,
+        31398842,
+        43150717
+    ],
+    "attribute": 12,
+    "attack": 3000,
+    "defense": 2500,
+    "monster_type": 1,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 5
+}

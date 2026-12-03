@@ -1,14 +1,16 @@
 {
+    "password": 46820049,
+    "forbidden_limited_status": null,
     "name": "Mefist the Infernal General",
     "filename": "Mefist_the_Infernal_General",
     "card_text": "If this card attacks a Defense Position monster, inflict piercing battle damage. If this card inflicts battle damage to your opponent: Make your opponent discard 1 random card.",
     "release_date": "2003-12-01",
     "available_set": [
-        "DARK REVELATION Volume 1",
-        "DARK CRISIS (LC01 25th Anniversary Edition)",
-        "DARK CRISIS (Reprint)",
         "DARK CRISIS",
-        "SPEED DUEL STARTER DECKS: TWISTED NIGHTMARES"
+        "DARK REVELATION Volume 1",
+        "SPEED DUEL STARTER DECKS: TWISTED NIGHTMARES",
+        "DARK CRISIS (LC01 25th Anniversary Edition)",
+        "DARK CRISIS (Reprint)"
     ],
     "related_card": [],
     "attribute": "DARK",

@@ -1,11 +1,13 @@
 {
+    "password": 48700891,
+    "forbidden_limited_status": null,
     "name": "Memory Crusher",
     "filename": "Memory_Crusher",
     "card_text": "If this card successfully attacks directly, inflict 100 damage to your opponent for each card in their Extra Deck.",
     "release_date": "2006-02-18",
     "available_set": [
-        "CHAMPION PACK GAME SEVEN",
         "SHADOW OF INFINITY",
+        "CHAMPION PACK GAME SEVEN",
         "DARK REVELATION Volume 4"
     ],
     "related_card": [],

@@ -1,0 +1,31 @@
+{
+    "password": 37104630,
+    "forbidden_limited_status": null,
+    "name": "Atlantean Heavy Infantry",
+    "filename": "Atlantean_Heavy_Infantry",
+    "card_text": "During your Main Phase, you can Normal Summon 1 Level 4 or lower Sea Serpent monster in addition to your Normal Summon/Set. (You can only gain this effect once per turn.) If this card is sent to the GY to activate a WATER monster's effect: Target 1 face-up card your opponent controls; destroy that target.",
+    "release_date": 1350316800,
+    "available_set": [
+        "MAZE OF THE MASTER",
+        "QUARTER CENTURY STAMPEDE",
+        "ASTRAL PACK TWO",
+        "REALM OF THE SEA EMPEROR STRUCTURE DECK"
+    ],
+    "related_card": [
+        81878201,
+        17080584,
+        706925,
+        69385019,
+        53085623,
+        21565445,
+        60517697,
+        99193444
+    ],
+    "attribute": 13,
+    "attack": 0,
+    "defense": 1600,
+    "monster_type": 5,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 2
+}

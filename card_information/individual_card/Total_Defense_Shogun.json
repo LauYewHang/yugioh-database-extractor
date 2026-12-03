@@ -1,12 +1,14 @@
 {
+    "password": 75372290,
+    "forbidden_limited_status": null,
     "name": "Total Defense Shogun",
     "filename": "Total_Defense_Shogun",
     "card_text": "If this card is Normal or Flip Summoned: Change it to Defense Position. This card can attack while in face-up Defense Position. If it does, apply its ATK for damage calculation.",
     "release_date": "2004-09-01",
     "available_set": [
+        "SPEED DUEL: BATTLE CITY FINALS",
         "DARK BEGINNING 2",
-        "COLLECTIBLE TIN SERIES 1",
-        "SPEED DUEL: BATTLE CITY FINALS"
+        "COLLECTIBLE TIN SERIES 1"
     ],
     "related_card": [],
     "attribute": "DARK",

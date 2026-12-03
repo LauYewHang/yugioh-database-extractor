@@ -1,13 +1,15 @@
 {
+    "password": 87523462,
+    "forbidden_limited_status": null,
     "name": "Winged Sage Falcos",
     "filename": "Winged_Sage_Falcos",
     "card_text": "When this card destroys an opponent's face-up Attack Position monster by battle and sends it to their Graveyard: You can place that monster on top of their Deck.",
     "release_date": "2003-07-18",
     "available_set": [
-        "DARK REVELATION Volume 1",
         "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2",
-        "PHARAONIC GUARDIAN",
         "TOURNAMENT PACK 5",
+        "PHARAONIC GUARDIAN",
+        "DARK REVELATION Volume 1",
         "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS"
     ],
     "related_card": [],

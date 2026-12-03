@@ -1,0 +1,31 @@
+{
+    "password": 47095439,
+    "forbidden_limited_status": null,
+    "name": "Zenet-Nakhte Sphinx",
+    "filename": "Zenet_Nakhte_Sphinx",
+    "card_text": "You can Ritual Summon this card with a \"Zenet\" card. Unaffected by your opponent's activated effects, while equipped with an Equip Card. You can only use each of the following effects of \"Zenet-Nakhte Sphinx\" once per turn. You can discard this card; add 1 \"Zenet\" card from your Deck to your hand, except \"Zenet-Nakhte Sphinx\". (Quick Effect): You can send 1 face-up Normal Monster Card you control to the GY; change as many monsters your opponent controls as possible to face-down Defense Position, then you can Special Summon 1 Normal Monster from your GY.",
+    "release_date": 1796313600,
+    "available_set": [
+        "GLORIOUS VICTORS"
+    ],
+    "related_card": [
+        45151304,
+        55737443,
+        46273941,
+        9762295,
+        73490148,
+        12555008,
+        72278590,
+        10007434,
+        84512726,
+        48940617,
+        10884847
+    ],
+    "attribute": 12,
+    "attack": 5000,
+    "defense": 2500,
+    "monster_type": 2,
+    "monster_card_type": 6,
+    "level_rank_type": 1,
+    "level_rank_rating": 12
+}

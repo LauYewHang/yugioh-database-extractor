@@ -1,0 +1,29 @@
+{
+    "password": 38265153,
+    "forbidden_limited_status": null,
+    "name": "Cyber Energy Shock",
+    "filename": "Cyber_Energy_Shock",
+    "card_text": "If you control \"Jinzo\": Target 1 card on the field; destroy it, then, if it was a Trap, you can apply 1 of these effects.\n\u25cfNegate the effects of 1 face-up card on the field until the end of this turn.\n\u25cfAll \"Jinzo\" you control gain 800 ATK.\nYou can only activate 1 \"Cyber Energy Shock\" per turn.",
+    "release_date": 1600963200,
+    "available_set": [
+        "LEGENDARY DUELISTS: RAGE OF RA",
+        "SPEED DUEL: STREETS OF BATTLE CITY"
+    ],
+    "related_card": [
+        79875526,
+        23893227,
+        32768230,
+        5370235,
+        56100345,
+        63031396,
+        82428674,
+        77585513,
+        40275470,
+        51916032,
+        64659851,
+        2507443,
+        65471349
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

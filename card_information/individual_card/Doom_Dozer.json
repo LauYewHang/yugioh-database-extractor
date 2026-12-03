@@ -1,14 +1,16 @@
 {
+    "password": 76039636,
+    "forbidden_limited_status": null,
     "name": "Doom Dozer",
     "filename": "Doom_Dozer",
     "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by banishing 2 Insect monsters from your GY. If this card inflicts battle damage to your opponent: Send the top card of their Deck to the GY.",
     "release_date": "2006-02-18",
     "available_set": [
-        "MAGNIFICENT MAVENS",
-        "SHADOW OF INFINITY",
-        "DARK REVELATION Volume 4",
         "DUELIST LEAGUE 14",
-        "GOLD SERIES"
+        "DARK REVELATION Volume 4",
+        "GOLD SERIES",
+        "SHADOW OF INFINITY",
+        "MAGNIFICENT MAVENS"
     ],
     "related_card": [],
     "attribute": "EARTH",

@@ -1,11 +1,13 @@
 {
+    "password": 79777187,
+    "forbidden_limited_status": null,
     "name": "Bubble Barrier",
     "filename": "Bubble_Barrier",
     "card_text": "Each \"Performapal\" and \"Performage\" monster you control cannot be destroyed by battle or card effect once per turn. You take no battle damage from attacks involving \"Performapal\" and \"Performage\" monsters you control.",
     "release_date": "2015-08-07",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "CLASH OF REBELLIONS"
+        "CLASH OF REBELLIONS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Performage Ball Balancer",

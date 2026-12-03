@@ -1,13 +1,15 @@
 {
+    "password": 91405870,
+    "forbidden_limited_status": null,
     "name": "Mayhem Fur Hire",
     "filename": "Mayhem_Fur_Hire",
     "card_text": "Target 1 monster \"Fur Hire\" in your GY; Special Summon it in Defense Position. You can only activate 1 \"Mayhem Fur Hire\" per turn.",
     "release_date": "2018-05-25",
     "available_set": [
-        "BATTLES OF LEGEND: GLORIOUS GALLERY",
+        "DARK SAVIORS",
         "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
         "MAZE OF MUERTOS",
-        "DARK SAVIORS"
+        "BATTLES OF LEGEND: GLORIOUS GALLERY"
     ],
     "related_card": [
         "Beat, Bladesman Fur Hire",

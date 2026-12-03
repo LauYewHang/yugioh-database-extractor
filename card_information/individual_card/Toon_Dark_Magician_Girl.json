@@ -1,17 +1,19 @@
 {
+    "password": 90960358,
+    "forbidden_limited_status": null,
     "name": "Toon Dark Magician Girl",
     "filename": "Toon_Dark_Magician_Girl",
     "card_text": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by Tributing 1 monster, while you control \"Toon World\". If \"Toon World\" on the field is destroyed, destroy this card. Can attack your opponent directly, unless they control a Toon monster, in which case this card must target a Toon monster for its attacks. Gains 300 ATK for every \"Dark Magician\" or \"Magician of Black Chaos\" in the GYs.",
     "release_date": "2006-10-28",
     "available_set": [
+        "MAGNIFICENT MAESTROS",
+        "DUEL POWER",
         "LEGENDARY DUELISTS: SEASON 1",
-        "SHONEN JUMP Promotional Card - December 2006 -",
         "PHARAOH TOUR 2006",
         "DUELIST PACK - BATTLE CITY -",
-        "GOLD SERIES 4 PYRAMIDS EDITION",
-        "DUEL POWER",
+        "SHONEN JUMP Promotional Card - December 2006 -",
         "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
-        "MAGNIFICENT MAESTROS"
+        "GOLD SERIES 4 PYRAMIDS EDITION"
     ],
     "related_card": [
         "Animimicat",

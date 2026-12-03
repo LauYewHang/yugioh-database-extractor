@@ -1,11 +1,13 @@
 {
+    "password": 81992475,
+    "forbidden_limited_status": null,
     "name": "Barbar, Malebranche of the Burning Abyss",
     "filename": "Barbar__Malebranche_of_the_Burning_Abyss",
     "card_text": "If you control a monster that is not a \"Burning Abyss\" monster, destroy this card. You can only use 1 of these effects of \"Barbar, Malebranche of the Burning Abyss\" per turn, and only once that turn.\n\u25cfIf you control no Spell/Trap Cards: You can Special Summon this card from your hand.\n\u25cfIf this card is sent to the Graveyard: You can target up to 3 \"Burning Abyss\" cards in your Graveyard, except \"Barbar, Malebranche of the Burning Abyss\"; banish them, and if you do, inflict 300 damage to your opponent for each.",
     "release_date": "2015-05-15",
     "available_set": [
-        "PREMIUM GOLD: INFINITE GOLD",
-        "CROSSED SOULS"
+        "CROSSED SOULS",
+        "PREMIUM GOLD: INFINITE GOLD"
     ],
     "related_card": [
         "Alich, Malebranche of the Burning Abyss",

@@ -1,0 +1,26 @@
+{
+    "password": 27268998,
+    "forbidden_limited_status": null,
+    "name": "Metalzoa X",
+    "filename": "Metalzoa_X",
+    "card_text": "Cannot be Normal Summoned/Set. Must first be Special Summoned with \"Max Metalmorph\" that was activated by Tributing a Level 5 or higher Fiend monster. You can reveal this card in your hand; Set 1 \"Metalmorph\" Trap from your Deck, and if you do, shuffle this card into the Deck. You can only use this effect of \"Metalzoa X\" once per turn. Twice per turn, when your opponent activates a monster effect, or Spell Card or effect (Quick Effect): You can target 1 face-up monster your opponent controls; destroy it.",
+    "release_date": 1728576000,
+    "available_set": [
+        "RAGE OF THE ABYSS"
+    ],
+    "related_card": [
+        91152455,
+        94661166,
+        89812483,
+        68540058,
+        12503902,
+        15216188
+    ],
+    "attribute": 12,
+    "attack": 3000,
+    "defense": 2300,
+    "monster_type": 7,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

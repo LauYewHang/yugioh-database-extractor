@@ -1,16 +1,18 @@
 {
+    "password": 97642679,
+    "forbidden_limited_status": null,
     "name": "Dark Master - Zorc",
     "filename": "Dark_Master___Zorc",
     "card_text": "You can Ritual Summon this card with \"Contract with the Dark Master\". Once per turn: You can roll a six-sided die, then destroy all monsters your opponent controls if you roll 1 or 2, destroy 1 monster your opponent controls if you roll 3, 4 or 5, or destroy all monsters you control if you roll 6.",
     "release_date": "2003-12-01",
     "available_set": [
+        "CHAMPION PACK GAME TWO",
+        "MILLENNIUM PACK",
+        "DARK CRISIS",
         "DARK REVELATION Volume 1",
         "DARK CRISIS (LC01 25th Anniversary Edition)",
         "DARK CRISIS (Reprint)",
-        "CHAMPION PACK GAME TWO",
-        "DARK CRISIS",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
-        "MILLENNIUM PACK"
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
     ],
     "related_card": [
         "Contract with the Dark Master"

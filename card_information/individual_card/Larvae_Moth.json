@@ -1,12 +1,14 @@
 {
+    "password": 87756343,
+    "forbidden_limited_status": null,
     "name": "Larvae Moth",
     "filename": "Larvae_Moth",
     "card_text": "This monster cannot be Normal Summoned or Set. This card can only be Special Summoned by offering \"Petit Moth\" as a Tribute on the 2nd of your turns after \"Petit Moth\" has been equipped with \"Cocoon of Evolution\".",
     "release_date": "2002-06-26",
     "available_set": [
         "METAL RAIDERS",
-        "METAL RAIDERS (LC01 25th Anniversary Edition)",
-        "DARK BEGINNING 1"
+        "DARK BEGINNING 1",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
     ],
     "related_card": [
         "Cocoon of Evolution",

@@ -1,4 +1,6 @@
 {
+    "password": 70344351,
+    "forbidden_limited_status": null,
     "name": "Riryoku Field",
     "filename": "Riryoku_Field",
     "card_text": "When a Spell Card that targets exactly 1 monster on the field (and no other cards) is activated: Negate the activation, and if you do, destroy it.",
@@ -6,10 +8,10 @@
     "available_set": [
         "LABYRINTH OF NIGHTMARE",
         "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2",
-        "DARK BEGINNING 2",
         "Speed Duel: Battle City Box",
-        "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS",
-        "STARTER DECK KAIBA Evolution"
+        "DARK BEGINNING 2",
+        "STARTER DECK KAIBA Evolution",
+        "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS"
     ],
     "related_card": [],
     "spell_trap_type": "Trap",

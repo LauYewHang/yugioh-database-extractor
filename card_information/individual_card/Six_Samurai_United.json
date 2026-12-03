@@ -1,15 +1,17 @@
 {
+    "password": 72345736,
+    "forbidden_limited_status": null,
     "name": "Six Samurai United",
     "filename": "Six_Samurai_United",
     "card_text": "Each time a \"Six Samurai\" monster(s) is Normal or Special Summoned, place 1 Bushido Counter on this card (max. 2). You can send this card to the GY; draw 1 card for each Bushido Counter on this card.",
     "release_date": "2008-02-13",
     "available_set": [
-        "GOLD SERIES 2009",
-        "QUARTER CENTURY BONANZA",
-        "TURBO PACK BOOSTER FIVE",
-        "PHANTOM DARKNESS",
         "SPIRIT WARRIORS",
-        "SAMURAI WARLORDS STRUCTURE DECK"
+        "PHANTOM DARKNESS",
+        "TURBO PACK BOOSTER FIVE",
+        "SAMURAI WARLORDS STRUCTURE DECK",
+        "QUARTER CENTURY BONANZA",
+        "GOLD SERIES 2009"
     ],
     "related_card": [
         "Anarchist Monk of the Six Samurai",

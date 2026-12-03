@@ -1,13 +1,15 @@
 {
+    "password": 4334811,
+    "forbidden_limited_status": null,
     "name": "Scrap Recycler",
     "filename": "Scrap_Recycler",
     "card_text": "When this card is Normal or Special Summoned: You can send 1 Machine monster from your Deck to the GY. Once per turn: You can shuffle 2 Level 4 EARTH Machine monsters from your GY into the Deck; draw 1 card.",
     "release_date": "2010-02-23",
     "available_set": [
-        "STRUCTURE DECK: MECHANIZED MADNESS",
-        "MACHINA MAYHEM STRUCTURE DECK",
         "FISTS OF THE GADGETS",
-        "Gold Series: Maximum Gold"
+        "STRUCTURE DECK: MECHANIZED MADNESS",
+        "Gold Series: Maximum Gold",
+        "MACHINA MAYHEM STRUCTURE DECK"
     ],
     "related_card": [
         "Atomic Scrap Dragon",

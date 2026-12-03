@@ -1,0 +1,34 @@
+{
+    "password": 84903021,
+    "forbidden_limited_status": null,
+    "name": "War Rock Mammud",
+    "filename": "War_Rock_Mammud",
+    "card_text": "If you control no monsters, or all monsters you control are Warrior monsters, you can Normal Summon this card without Tributing. If your EARTH Warrior monster battles, after damage calculation: You can target 1 Spell/Trap your opponent controls; destroy it, then all \"War Rock\" monsters you currently control gain 200 ATK until the end of your opponent's turn. You can only use this effect of \"War Rock Mammud\" once per turn.",
+    "release_date": 1622736000,
+    "available_set": [
+        "LIGHTNING OVERDRIVE"
+    ],
+    "related_card": [
+        18558867,
+        46660187,
+        47882774,
+        83286340,
+        19771459,
+        19275188,
+        81613061,
+        10497636,
+        45943516,
+        71331215,
+        46169154,
+        72554862,
+        83880473,
+        47504322
+    ],
+    "attribute": 15,
+    "attack": 2000,
+    "defense": 2000,
+    "monster_type": 15,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 5
+}

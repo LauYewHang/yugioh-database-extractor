@@ -1,12 +1,14 @@
 {
+    "password": 40542825,
+    "forbidden_limited_status": null,
     "name": "Familiar-Possessed - Lyna",
     "filename": "Familiar_Possessed___Lyna",
     "card_text": "You can Special Summon this card (from your hand or Deck) by sending 1 face-up \"Lyna the Light Charmer\" you control and 1 face-up LIGHT monster you control to the GY. When Summoned this way: You can add 1 Spellcaster monster with 1500 DEF from your Deck to your hand, except \"Familiar-Possessed - Lyna\". If this card Special Summoned by its own effect attacks a Defense Position monster, inflict piercing battle damage.",
     "release_date": "2017-05-05",
     "available_set": [
         "2018 MEGA-TINS MEGA PACK",
-        "MAXIMUM CRISIS",
-        "MAXIMUM GOLD: EL DORADO"
+        "MAXIMUM GOLD: EL DORADO",
+        "MAXIMUM CRISIS"
     ],
     "related_card": [
         "Aussa the Earth Charmer, Immovable",

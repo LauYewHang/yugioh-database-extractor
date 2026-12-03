@@ -1,11 +1,13 @@
 {
+    "password": 71858682,
+    "forbidden_limited_status": null,
     "name": "Centur-Ion Auxila",
     "filename": "Centur_Ion_Auxila",
     "card_text": "1 Tuner + 1+ non-Tuner monsters\nFace-up cards in your Spell & Trap Zone cannot be destroyed by card effects. You can only use each of the following effects of \"Centur-Ion Auxila\" once per turn. If this card is Special Summoned: You can add 1 \"Centur-Ion\" card from your Deck to your hand. During the End Phase: You can place 1 of your non-Synchro \"Centur-Ion\" monsters that is banished or in your GY, in your Spell & Trap Zone as a face-up Continuous Trap.",
     "release_date": "2024-04-26",
     "available_set": [
-        "2025 MEGA-PACK TIN",
-        "LEGACY OF DESTRUCTION"
+        "LEGACY OF DESTRUCTION",
+        "2025 MEGA-PACK TIN"
     ],
     "related_card": [
         "Centur-Ion Atrii",

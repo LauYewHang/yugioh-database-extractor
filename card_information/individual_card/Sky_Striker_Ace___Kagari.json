@@ -1,16 +1,18 @@
 {
+    "password": 63288573,
+    "forbidden_limited_status": null,
     "name": "Sky Striker Ace - Kagari",
     "filename": "Sky_Striker_Ace___Kagari",
     "card_text": "1 non-FIRE \"Sky Striker Ace\" monster\nIf this card is Special Summoned: You can target 1 \"Sky Striker\" Spell in your GY; add it to your hand. Gains 100 ATK for each Spell in your GY. You can only Special Summon \"Sky Striker Ace - Kagari(s)\" once per turn.",
     "release_date": "2018-05-25",
     "available_set": [
-        "LEGENDARY MODERN DECKS 2026",
-        "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
-        "MAGNIFICENT MAVENS",
         "DARK SAVIORS",
-        "Gold Series: Maximum Gold",
+        "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
+        "DUEL OVERLOAD",
         "OTS TOURNAMENT PACK 8",
-        "DUEL OVERLOAD"
+        "LEGENDARY MODERN DECKS 2026",
+        "MAGNIFICENT MAVENS",
+        "Gold Series: Maximum Gold"
     ],
     "related_card": [
         "Aileron",

@@ -1,11 +1,13 @@
 {
+    "password": 74640994,
+    "forbidden_limited_status": null,
     "name": "Subterror Final Battle",
     "filename": "Subterror_Final_Battle",
     "card_text": "Activate 1 of these effects, also, after that, Set this card face-down instead of sending it to the GY.\n\u25cfChange 1 Set \"Subterror\" monster on the field to face-up Attack or Defense Position.\n\u25cfChange 1 face-up \"Subterror\" monster on the field to face-down Defense Position.\n\u25cfATK/DEF of 1 \"Subterror\" monster on the field become equal to its combined original ATK/DEF until the end of this turn.\n\u25cfThis turn, activated effects of \"Subterror\" cards cannot be negated.",
     "release_date": "2017-05-05",
     "available_set": [
-        "MAXIMUM CRISIS",
-        "FISTS OF THE GADGETS"
+        "FISTS OF THE GADGETS",
+        "MAXIMUM CRISIS"
     ],
     "related_card": [
         "Subterror Behemoth Burrowing",

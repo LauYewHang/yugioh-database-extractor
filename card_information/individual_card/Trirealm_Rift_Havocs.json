@@ -1,0 +1,32 @@
+{
+    "password": 61033809,
+    "forbidden_limited_status": null,
+    "name": "Trirealm Rift Havocs",
+    "filename": "Trirealm_Rift_Havocs",
+    "card_text": "If this card is Normal or Special Summoned: Banish (face-down) 5 cards from the top of your Deck. You can reveal this card in your hand; banish this card (face-down), and if you do, add 1 of your face-down banished \"Trirealm Rift\" cards to your hand, except a Level 5 monster. You can only use this effect of \"Trirealm Rift Havocs\" once per turn. Once per turn, when your opponent activates a monster effect (Quick Effect): You can shuffle 1 of your face-down banished \"Trirealm Rift\" monsters with the same Attribute as that monster into the Deck, and if you do, negate that activation.",
+    "release_date": "2026-12-04",
+    "available_set": [
+        "GLORIOUS VICTORS"
+    ],
+    "related_card": [
+        "Trirealm Rift Blaze",
+        "Trirealm Rift Blizzards",
+        "Trirealm Rift Darkness",
+        "Trirealm Rift Delectation",
+        "Trirealm Rift Gorging Gorge",
+        "Trirealm Rift Heavens",
+        "Trirealm Rift Hollows",
+        "Trirealm Rift Savage Storms",
+        "Trirealm Rift Verdict",
+        "Trirealm Rift Vilvortex"
+    ],
+    "attribute": "LIGHT",
+    "attack": 1000,
+    "defense": 2500,
+    "monster_type": "Psychic",
+    "monster_card_type": [
+        "Effect"
+    ],
+    "level_rank_type": "Level",
+    "level_rank_rating": 5
+}

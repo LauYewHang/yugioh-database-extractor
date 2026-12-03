@@ -1,13 +1,15 @@
 {
+    "password": 32919136,
+    "forbidden_limited_status": null,
     "name": "Falling Down",
     "filename": "Falling_Down",
     "card_text": "Activate this card by targeting an opponent's monster; equip this card to it. Take control of it. Destroy this card unless you control an \"Archfiend\" card. During each of your opponent's Standby Phases: You take 800 damage.",
     "release_date": "2003-12-01",
     "available_set": [
+        "DARK CRISIS",
         "DARK REVELATION Volume 1",
         "DARK CRISIS (LC01 25th Anniversary Edition)",
         "DARK CRISIS (Reprint)",
-        "DARK CRISIS",
         "ASTRAL PACK THREE"
     ],
     "related_card": [

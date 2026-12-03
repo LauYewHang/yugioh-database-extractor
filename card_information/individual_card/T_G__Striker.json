@@ -1,12 +1,14 @@
 {
+    "password": 1315120,
+    "forbidden_limited_status": null,
     "name": "T.G. Striker",
     "filename": "T_G__Striker",
     "card_text": "If only your opponent controls a monster, you can Special Summon this card (from your hand). Once per turn, during the End Phase, if this card is in the GY because it was destroyed on the field and sent there this turn: You can add 1 \"T.G.\" monster from your Deck to your hand, except \"T.G. Striker\".",
     "release_date": "2011-05-10",
     "available_set": [
         "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "OTS TOURNAMENT PACK 9",
-        "EXTREME VICTORY"
+        "EXTREME VICTORY",
+        "OTS TOURNAMENT PACK 9"
     ],
     "related_card": [
         "Shooting Star Dragon T.G. EX",

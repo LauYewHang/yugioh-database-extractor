@@ -1,4 +1,6 @@
 {
+    "password": 18803791,
+    "forbidden_limited_status": null,
     "name": "Dark Dragon Ritual",
     "filename": "Dark_Dragon_Ritual",
     "card_text": "This card is used to Ritual Summon \"Paladin of Dark Dragon\". You must also Tribute monsters from your hand or field whose total Levels equal 4 or more. During your Main Phase, except the turn this card was sent to the GY: You can banish this card from your GY; add 1 \"Red-Eyes\" Spell/Trap from your Deck to your hand.",
@@ -9,7 +11,7 @@
     ],
     "related_card": [
         "Gearfried the Red-Eyes Iron Knight",
-        "Malefic Red-Eyes Black Dragon (Updated from: Malefic Red-Eyes B. Dragon)",
+        "Malefic Red-Eyes Black Dragon",
         "Meteor Dragon Red-Eyes Impact",
         "Paladin of Dark Dragon",
         "Red-Eyes Alternative Black Dragon",

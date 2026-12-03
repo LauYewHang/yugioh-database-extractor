@@ -1,0 +1,19 @@
+{
+    "password": 85255550,
+    "forbidden_limited_status": null,
+    "name": "Swordsman from a Distant Land",
+    "filename": "Swordsman_from_a_Distant_Land",
+    "card_text": "If this card attacked an opponent's monster, after damage calculation: Destroy that monster during the 5th End Phase after the attack.",
+    "release_date": 1390492800,
+    "available_set": [
+        "LEGACY OF THE VALIANT"
+    ],
+    "related_card": [],
+    "attribute": 15,
+    "attack": 250,
+    "defense": 250,
+    "monster_type": 15,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 1
+}

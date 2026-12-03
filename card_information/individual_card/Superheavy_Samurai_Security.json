@@ -1,11 +1,13 @@
 {
+    "password": 5182107,
+    "forbidden_limited_status": null,
     "name": "Superheavy Samurai Security",
     "filename": "Superheavy_Samurai_Security",
     "card_text": "If this card is Normal or Special Summoned: You can add 1 face-up Machine Pendulum Monster from your Extra Deck to your hand. If you have no Spells/Traps in your GY: You can Tribute this card; Special Summon 1 EARTH Machine monster with 1500 or less ATK from your hand or GY, except \"Superheavy Samurai Security\". You can only use each effect of \"Superheavy Samurai Security\" once per turn.",
     "release_date": "2023-07-28",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "DUELIST NEXUS"
+        "DUELIST NEXUS",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [
         "Superheavy Samurai Battleball",

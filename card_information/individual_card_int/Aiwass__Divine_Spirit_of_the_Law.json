@@ -1,0 +1,38 @@
+{
+    "password": 84288367,
+    "forbidden_limited_status": null,
+    "name": "Aiwass, Divine Spirit of the Law",
+    "filename": "Aiwass__Divine_Spirit_of_the_Law",
+    "card_text": "You can banish this card from your hand or field; add 1 \"Aleister\" monster from your Deck to your hand, then if this effect was activated on the field, immediately after this effect resolves, you can Normal Summon 1 Spellcaster monster. If a face-up Fusion Monster(s) you control is sent to the GY, except by battle, while this card is in your GY (except during the Damage Step): You can Special Summon this card, then you can Fusion Summon 1 \"Invoked\" monster from your Extra Deck, using monsters from your hand or field. You can only use each effect of \"Aiwass, Divine Spirit of the Law\" once per turn.",
+    "release_date": 1783008000,
+    "available_set": [
+        "CHAOS ORIGINS"
+    ],
+    "related_card": [
+        86120751,
+        97973962,
+        57294268,
+        33166263,
+        97300502,
+        70383419,
+        13529466,
+        85908279,
+        80635735,
+        11270236,
+        48791583,
+        38423248,
+        75286621,
+        6772168,
+        12307878,
+        49513164,
+        43989315,
+        63926180
+    ],
+    "attribute": 16,
+    "attack": 2000,
+    "defense": 2800,
+    "monster_type": 3,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

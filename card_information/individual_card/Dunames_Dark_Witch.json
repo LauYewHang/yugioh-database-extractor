@@ -1,13 +1,15 @@
 {
+    "password": 12493482,
+    "forbidden_limited_status": null,
     "name": "Dunames Dark Witch",
     "filename": "Dunames_Dark_Witch",
     "card_text": "Even when all odds are against this brave fairy, she will press onwards in battle and never retreat.",
     "release_date": "2006-04-28",
     "available_set": [
-        "TOURNAMENT PACK 8",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "TURBO PACK BOOSTER FOUR",
-        "Speed Duel: Battle City Box"
+        "TOURNAMENT PACK 8",
+        "Speed Duel: Battle City Box",
+        "TURBO PACK BOOSTER FOUR"
     ],
     "related_card": [],
     "attribute": "LIGHT",

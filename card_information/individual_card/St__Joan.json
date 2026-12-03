@@ -1,14 +1,16 @@
 {
+    "password": 21175632,
+    "forbidden_limited_status": null,
     "name": "St. Joan",
     "filename": "St__Joan",
     "card_text": "\"The Forgiving Maiden\" + \"Darklord Marie\"",
     "release_date": "2003-03-01",
     "available_set": [
-        "DARK BEGINNING 1",
-        "LABYRINTH OF NIGHTMARE"
+        "LABYRINTH OF NIGHTMARE",
+        "DARK BEGINNING 1"
     ],
     "related_card": [
-        "Darklord Marie (Updated from: Marie the Fallen One)",
+        "Darklord Marie",
         "The Forgiving Maiden"
     ],
     "attribute": "LIGHT",

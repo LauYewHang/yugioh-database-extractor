@@ -1,12 +1,14 @@
 {
+    "password": 76647978,
+    "forbidden_limited_status": null,
     "name": "Ultra Polymerization",
     "filename": "Ultra_Polymerization",
     "card_text": "Pay 2000 LP; Fusion Summon 1 Fusion Monster from your Extra Deck, using 2 monsters you control as Fusion Materials. Neither player can activate cards or effects in response to this card's activation. You can banish this card from your GY, then target 1 Fusion Monster that was Fusion Summoned with this card's effect; Special Summon all the Fusion Materials used for its Fusion Summon from your GY, but change their ATK/DEF to 0, also they have their effects negated.",
     "release_date": "2017-05-05",
     "available_set": [
+        "HIDDEN SUMMONERS",
         "2018 MEGA-TINS MEGA PACK",
-        "MAXIMUM CRISIS",
-        "HIDDEN SUMMONERS"
+        "MAXIMUM CRISIS"
     ],
     "related_card": [
         "Alba-Lenatus the Abyss Dragon",

@@ -1,12 +1,14 @@
 {
+    "password": 86520461,
+    "forbidden_limited_status": null,
     "name": "Fossil Warrior Skull Bone",
     "filename": "Fossil_Warrior_Skull_Bone",
     "card_text": "1 Rock monster + 1 Level 4 or lower monster\nMust first be Special Summoned with \"Fossil Fusion\". This card can make up to 2 attacks on monsters during each Battle Phase. You can banish this card from your GY; add 1 \"Time Stream\" from your Deck to your hand. You can only use this effect of \"Fossil Warrior Skull Bone\" once per turn.",
     "release_date": "2020-07-24",
     "available_set": [
         "SPEED DUEL GX: MIDTERM DESTRUCTION",
-        "BATTLES OF LEGEND: ARMAGEDDON",
-        "BATTLES OF LEGEND - CHAPTER 1"
+        "BATTLES OF LEGEND - CHAPTER 1",
+        "BATTLES OF LEGEND: ARMAGEDDON"
     ],
     "related_card": [
         "Flint Cragger",

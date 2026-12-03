@@ -1,17 +1,19 @@
 {
+    "password": 48092532,
+    "forbidden_limited_status": null,
     "name": "D.D. Survivor",
     "filename": "D_D__Survivor",
     "card_text": "During the End Phase, if this card was banished while face-up on your field, this turn: Special Summon this banished card. This effect can only activate once per turn.",
     "release_date": "2005-06-01",
     "available_set": [
-        "THE DARK EMPEROR STRUCTURE DECK",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "DARK REVELATION Volume 3",
+        "CHAMPION PACK GAME FOUR",
+        "RA YELLOW MEGA PACK",
         "THE LOST MILLENNIUM",
         "SPEED DUEL TOURNAMENT PACK 6",
-        "RA YELLOW MEGA PACK",
-        "CHAMPION PACK GAME FOUR"
+        "DARK REVELATION Volume 3",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "SPEED DUEL GX: DUELISTS OF SHADOWS",
+        "THE DARK EMPEROR STRUCTURE DECK"
     ],
     "related_card": [],
     "attribute": "DARK",

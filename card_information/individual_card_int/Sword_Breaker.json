@@ -1,0 +1,19 @@
+{
+    "password": 64689404,
+    "forbidden_limited_status": null,
+    "name": "Sword Breaker",
+    "filename": "Sword_Breaker",
+    "card_text": "2 Level 6 monsters\nOnce per turn: You can detach 1 Xyz Material from this card to declare 1 Monster Type; this card gains the following effect. At the start of the Damage Step, if this card battles a monster of a Type that has been declared: Destroy that monster.",
+    "release_date": 1346083200,
+    "available_set": [
+        "RETURN OF THE DUELIST"
+    ],
+    "related_card": [],
+    "attribute": 15,
+    "attack": 2700,
+    "defense": 1000,
+    "monster_type": 15,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 6
+}

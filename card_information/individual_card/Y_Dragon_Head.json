@@ -1,17 +1,19 @@
 {
+    "password": 65622692,
+    "forbidden_limited_status": null,
     "name": "Y-Dragon Head",
     "filename": "Y_Dragon_Head",
     "card_text": "Once per turn, you can either: Target 1 \"X-Head Cannon\" you control; equip this card to that target, OR: Unequip this card and Special Summon it. A monster equipped with this card gains 400 ATK/DEF, also if the equipped monster would be destroyed by battle or card effect, destroy this card instead.",
     "release_date": "2003-10-10",
     "available_set": [
         "25TH ANNIVERSARY ULTIMATE KAIBA SET",
+        "SPEED DUEL: BATTLE CITY FINALS",
+        "Speed Duel: Battle City Box",
         "DARK REVELATION Volume 1",
         "STRUCTURE DECK : SETO KAIBA",
-        "Speed Duel: Battle City Box",
-        "SPEED DUEL: BATTLE CITY FINALS",
         "DUELIST PACK - CHAZZ PRINCETON -",
-        "LEGENDARY COLLECTION KAIBA MEGA PACK",
         "MAGICIAN'S FORCE",
+        "LEGENDARY COLLECTION KAIBA MEGA PACK",
         "DUELIST PACK - KAIBA -"
     ],
     "related_card": [

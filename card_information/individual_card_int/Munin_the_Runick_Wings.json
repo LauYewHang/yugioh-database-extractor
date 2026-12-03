@@ -1,0 +1,35 @@
+{
+    "password": 92385016,
+    "forbidden_limited_status": null,
+    "name": "Munin the Runick Wings",
+    "filename": "Munin_the_Runick_Wings",
+    "card_text": "2 \"Runick\" monsters\nIf this card is Special Summoned from the Extra Deck: You can discard 1 card; add 1 \"Runick\" Continuous Spell from your Deck to your hand. When your opponent activates a card or effect that targets a \"Runick\" card(s) you control or a Set card(s) you control (Quick Effect): You can banish this card you control; negate the activation, and if you do, destroy that card. Once per turn, during the End Phase: Gain 1000 LP.",
+    "release_date": 1661443200,
+    "available_set": [
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "TACTICAL MASTERS"
+    ],
+    "related_card": [
+        47219274,
+        28373620,
+        55990317,
+        29595202,
+        94445733,
+        66712905,
+        68957034,
+        92107604,
+        30430448,
+        20618850,
+        67835547,
+        93229151,
+        31562086,
+        74659582
+    ],
+    "attribute": 11,
+    "attack": 0,
+    "defense": 2000,
+    "monster_type": 17,
+    "monster_card_type": 10,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

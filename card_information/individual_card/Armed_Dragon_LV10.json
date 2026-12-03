@@ -1,15 +1,17 @@
 {
+    "password": 59464593,
+    "forbidden_limited_status": null,
     "name": "Armed Dragon LV10",
     "filename": "Armed_Dragon_LV10",
     "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by Tributing 1 \"Armed Dragon LV7\". You can send 1 card from your hand to the GY; destroy all face-up monsters your opponent controls.",
     "release_date": "2006-02-08",
     "available_set": [
+        "DUELIST PACK - CHAZZ PRINCETON -",
         "SPEED DUEL GX: DUELISTS OF SHADOWS",
         "MAZE OF MUERTOS",
         "GHOSTS FROM THE PAST",
         "OTS TOURNAMENT PACK 15",
-        "DUEL TERMINAL 5B",
-        "DUELIST PACK - CHAZZ PRINCETON -"
+        "DUEL TERMINAL 5B"
     ],
     "related_card": [
         "Armed Dragon Blitz",

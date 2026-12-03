@@ -1,11 +1,13 @@
 {
+    "password": 40666140,
+    "forbidden_limited_status": null,
     "name": "Ljosalf of the Nordic Alfar",
     "filename": "Ljosalf_of_the_Nordic_Alfar",
     "card_text": "When this card is Normal Summoned: You can target 1 face-up monster you control, except this card; Special Summon 1 \"Nordic\" monster from your hand with a Level less than or equal to that face-up monster's Level.",
     "release_date": "2011-02-08",
     "available_set": [
-        "LEGENDARY HERO DECKS",
         "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "LEGENDARY HERO DECKS",
         "STORM OF RAGNAROK"
     ],
     "related_card": [

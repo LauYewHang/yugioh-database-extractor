@@ -1,11 +1,13 @@
 {
+    "password": 71734607,
+    "forbidden_limited_status": null,
     "name": "Rikka Petal",
     "filename": "Rikka_Petal",
     "card_text": "During your Main Phase: You can take 1 \"Rikka\" monster from your Deck, except \"Rikka Petal\", and either add it to your hand or send it to the GY, also you cannot Special Summon for the rest of this turn, except Plant monsters. During your opponent's End Phase, while this card is in your GY, if you control no monsters or all monsters you control are Plant monsters: You can Special Summon this card. You can only use each effect of \"Rikka Petal\" once per turn.",
     "release_date": "2020-04-02",
     "available_set": [
-        "SECRET SLAYERS",
-        "MAZE OF MEMORIES"
+        "MAZE OF MEMORIES",
+        "SECRET SLAYERS"
     ],
     "related_card": [
         "Cyclamen the Rikka Fairy",

@@ -1,11 +1,13 @@
 {
+    "password": 67273917,
+    "forbidden_limited_status": null,
     "name": "Igknight Cavalier",
     "filename": "Igknight_Cavalier",
     "card_text": "The vaunted weapons of this pink Igknight have inflicted as much damage to her enemies as to her own troops, but she gets results so very few complain.",
     "release_date": "2015-11-06",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "DIMENSION OF CHAOS"
+        "DIMENSION OF CHAOS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Igknight Burst",

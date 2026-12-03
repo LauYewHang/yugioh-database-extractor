@@ -1,12 +1,14 @@
 {
+    "password": 25857246,
+    "forbidden_limited_status": null,
     "name": "Nekroz of Valkyrus",
     "filename": "Nekroz_of_Valkyrus",
     "card_text": "You can Ritual Summon this card with any \"Nekroz\" Ritual Spell. Must be Ritual Summoned, without using any Level 8 monsters. You can only use each of these effects of \"Nekroz of Valkyrus\" once per turn.\n\u25cfWhen an opponent's monster declares an attack: You can banish 1 \"Nekroz\" card from your GY and discard this card; negate the attack, then end the Battle Phase.\n\u25cfDuring your Main Phase: You can Tribute up to 2 monsters from your hand and/or field, and if you do, draw the same number of cards you Tributed.",
     "release_date": "2015-02-13",
     "available_set": [
-        "QUARTER CENTURY BONANZA",
+        "DUEL POWER",
         "THE SECRET FORCES",
-        "DUEL POWER"
+        "QUARTER CENTURY BONANZA"
     ],
     "related_card": [
         "Ariel, Priestess of the Nekroz",

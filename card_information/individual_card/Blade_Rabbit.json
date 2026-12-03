@@ -1,11 +1,13 @@
 {
+    "password": 58268433,
+    "forbidden_limited_status": null,
     "name": "Blade Rabbit",
     "filename": "Blade_Rabbit",
     "card_text": "When this card is changed from Attack Position to face-up Defense Position, destroy 1 monster on your opponent's side of the field.",
     "release_date": "2005-03-01",
     "available_set": [
-        "FLAMING ETERNITY",
-        "DARK REVELATION Volume 3"
+        "DARK REVELATION Volume 3",
+        "FLAMING ETERNITY"
     ],
     "related_card": [],
     "attribute": "EARTH",

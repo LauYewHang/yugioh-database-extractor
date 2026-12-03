@@ -1,0 +1,32 @@
+{
+    "password": 75448086,
+    "forbidden_limited_status": null,
+    "name": "Generaider Boss Quest",
+    "filename": "Generaider_Boss_Quest",
+    "card_text": "Reveal 1 \"Generaider\" monster in your hand, and if you do, add up to 2 \"Generaider\" Spells/Traps with different names from each other from your Deck to your hand, except \"Generaider Boss Quest\". Then place the revealed card on the bottom of your Deck. You can only activate 1 \"Generaider Boss Quest\" per turn.",
+    "release_date": 1574352000,
+    "available_set": [
+        "MYSTIC FIGHTERS"
+    ],
+    "related_card": [
+        76382116,
+        40998517,
+        720147,
+        37931734,
+        1942635,
+        64325438,
+        38053381,
+        68199168,
+        75660578,
+        2665273,
+        74615388,
+        94183877,
+        13903402,
+        2881864,
+        49275969,
+        744887,
+        91749600
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

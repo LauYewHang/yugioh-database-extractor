@@ -1,12 +1,14 @@
 {
+    "password": 50088247,
+    "forbidden_limited_status": null,
     "name": "Prior of the Ice Barrier",
     "filename": "Prior_of_the_Ice_Barrier",
     "card_text": "If you control an \"Ice Barrier\" monster, you can Special Summon this card (from your hand). You cannot Special Summon any Level 5 or higher monsters the turn you Summon this way. You can Tribute this card, then target 1 \"Ice Barrier\" monster in your GY, except \"Prior of the Ice Barrier\"; Special Summon that target.",
     "release_date": "2011-11-15",
     "available_set": [
         "STRUCTURE DECK: FREEZING CHAINS",
-        "PHOTON SHOCKWAVE",
-        "MAGNIFICENT MAESTROS"
+        "MAGNIFICENT MAESTROS",
+        "PHOTON SHOCKWAVE"
     ],
     "related_card": [
         "Blizzed, Defender of the Ice Barrier",

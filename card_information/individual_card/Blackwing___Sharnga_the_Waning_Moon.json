@@ -1,11 +1,13 @@
 {
+    "password": 54594017,
+    "forbidden_limited_status": null,
     "name": "Blackwing - Sharnga the Waning Moon",
     "filename": "Blackwing___Sharnga_the_Waning_Moon",
     "card_text": "If a monster with 2000 or more ATK is on the field, you can Special Summon this card (from your hand). You can only Special Summon \"Blackwing - Sharnga the Waning Moon\" once per turn this way. If you control a \"Blackwing\" Synchro Monster (Quick Effect): You can banish this card from your GY, then target 1 face-up card your opponent controls; destroy it. You can only use this effect of \"Blackwing - Sharnga the Waning Moon\" once per Duel.",
     "release_date": "2023-06-23",
     "available_set": [
-        "BATTLES OF LEGEND: MONSTROUS REVENGE",
-        "Legendary 5D's Decks"
+        "Legendary 5D's Decks",
+        "BATTLES OF LEGEND: MONSTROUS REVENGE"
     ],
     "related_card": [
         "Against the Wind",

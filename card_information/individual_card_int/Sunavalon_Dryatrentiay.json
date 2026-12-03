@@ -1,0 +1,34 @@
+{
+    "password": 92770064,
+    "forbidden_limited_status": null,
+    "name": "Sunavalon Dryatrentiay",
+    "filename": "Sunavalon_Dryatrentiay",
+    "card_text": "2+ Link Monsters\nIf this card is Link Summoned: You can add 1 \"Sunavalon\" Spell/Trap from your Deck to your hand. This card cannot be destroyed by your opponent's card effects, and cannot be targeted for attacks, but does not prevent your opponent from attacking you directly. Once per turn: You can Tribute 1 Link Monster this card points to; destroy any number of cards your opponent controls, up to that monster's Link Rating.",
+    "release_date": 1618502400,
+    "available_set": [
+        "GHOSTS FROM THE PAST"
+    ],
+    "related_card": [
+        54340229,
+        7984540,
+        39880350,
+        65285459,
+        93896655,
+        44478599,
+        30013902,
+        66407907,
+        28168762,
+        65563871,
+        53618293,
+        27946124,
+        53286626,
+        91557476
+    ],
+    "attribute": 15,
+    "attack": 0,
+    "defense": null,
+    "monster_type": 13,
+    "monster_card_type": 8194,
+    "link_rating": 4,
+    "link_arrow": 270
+}

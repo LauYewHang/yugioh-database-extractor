@@ -1,14 +1,16 @@
 {
+    "password": 65422840,
+    "forbidden_limited_status": null,
     "name": "Shutendoji",
     "filename": "Shutendoji",
     "card_text": "Once per turn: You can activate 1 of these effects.\n\u25cfBanish 2 Zombie monsters from your GY; draw 1 card.\n\u25cfTarget 1 of your banished Zombie monsters; place that target on the top of your Deck.",
     "release_date": "2009-11-17",
     "available_set": [
-        "STARDUST OVERDRIVE",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "RA YELLOW MEGA PACK",
+        "BATTLE PACK 3 MONSTER LEAGUE",
         "STRUCTURE DECK: ZOMBIE HORDE",
-        "BATTLE PACK 3 MONSTER LEAGUE"
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "STARDUST OVERDRIVE"
     ],
     "related_card": [],
     "attribute": "EARTH",

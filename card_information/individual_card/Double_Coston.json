@@ -1,17 +1,19 @@
 {
+    "password": 44436472,
+    "forbidden_limited_status": null,
     "name": "Double Coston",
     "filename": "Double_Coston",
     "card_text": "This card can be treated as 2 Tributes for the Tribute Summon of a DARK monster.",
     "release_date": "2004-06-01",
     "available_set": [
         "ANCIENT SANCTUARY",
-        "STARTER DECK YUGI RELOADED",
-        "SPEED DUEL: STREETS OF BATTLE CITY",
+        "CHAMPION PACK GAME FIVE",
         "STRUCTURE DECK ZOMBIE MADNESS",
         "SPEED DUEL STARTER DECK: DESTINY MASTERS",
-        "GOLD SERIES HAUNTED MINE",
         "DARK REVELATION Volume 2",
-        "CHAMPION PACK GAME FIVE"
+        "GOLD SERIES HAUNTED MINE",
+        "STARTER DECK YUGI RELOADED",
+        "SPEED DUEL: STREETS OF BATTLE CITY"
     ],
     "related_card": [],
     "attribute": "DARK",

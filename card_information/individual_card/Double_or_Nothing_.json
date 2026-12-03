@@ -1,13 +1,15 @@
 {
+    "password": 94770493,
+    "forbidden_limited_status": null,
     "name": "Double or Nothing!",
     "filename": "Double_or_Nothing_",
     "card_text": "When a monster's attack is negated: Target that monster; it can make a second attack during this Battle Phase, and if it does, its ATK is doubled during the Damage Step only.",
     "release_date": "2011-08-16",
     "available_set": [
         "GENERATION FORCE",
-        "DUEL POWER",
+        "QUARTER CENTURY STAMPEDE",
         "SUPER STARTER V FOR VICTORY",
-        "QUARTER CENTURY STAMPEDE"
+        "DUEL POWER"
     ],
     "related_card": [
         "Number 39: Utopia Double"

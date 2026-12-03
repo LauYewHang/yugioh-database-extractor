@@ -1,18 +1,20 @@
 {
+    "password": 93717133,
+    "forbidden_limited_status": null,
     "name": "Galaxy-Eyes Photon Dragon",
     "filename": "Galaxy_Eyes_Photon_Dragon",
     "card_text": "You can Special Summon this card (from your hand) by Tributing 2 monsters with 2000 or more ATK. During the Battle Step, if this card battles an opponent's monster (Quick Effect): You can target that opponent's monster; banish both this card from the field and that target. Return those banished monsters to the field at the end of the Battle Phase, and if you banished an Xyz Monster, this card gains 500 ATK for each material it had when it was banished.",
     "release_date": "2011-11-01",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING HEROES",
-        "PREMIUM GOLD",
-        "BATTLES OF LEGEND: MONSTER MAYHEM",
-        "LEGENDARY DUELISTS: SEASON 2",
+        "QUARTER CENTURY STAMPEDE",
         "PHOTON SHOCKWAVE",
+        "PREMIUM GOLD",
         "LEGENDARY DUELISTS: WHITE DRAGON ABYSS",
-        "STAR PACK 2013",
         "COLLECTIBLE TIN 2011 WAVE 2",
-        "QUARTER CENTURY STAMPEDE"
+        "25TH ANNIVERSARY TIN: DUELING HEROES",
+        "LEGENDARY DUELISTS: SEASON 2",
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "STAR PACK 2013"
     ],
     "related_card": [
         "Accellight",

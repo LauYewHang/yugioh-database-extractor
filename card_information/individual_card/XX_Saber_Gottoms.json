@@ -1,13 +1,15 @@
 {
+    "password": 52352005,
+    "forbidden_limited_status": "Forbidden",
     "name": "XX-Saber Gottoms",
     "filename": "XX_Saber_Gottoms",
     "card_text": "1 Tuner + 1+ EARTH monsters\nYou can Tribute 1 \"X-Saber\" monster; discard 1 random card from your opponent's hand.",
     "release_date": "2009-09-01",
     "available_set": [
+        "ANCIENT PROPHECY",
         "EXCLUSIVE TINS 2009",
         "LEGENDARY MODERN DECKS 2026",
-        "QUARTER CENTURY BONANZA",
-        "ANCIENT PROPHECY"
+        "QUARTER CENTURY BONANZA"
     ],
     "related_card": [
         "At One With the Sword",

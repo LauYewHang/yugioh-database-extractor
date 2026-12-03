@@ -1,11 +1,13 @@
 {
+    "password": 8594079,
+    "forbidden_limited_status": null,
     "name": "Jurrac Brachis",
     "filename": "Jurrac_Brachis",
     "card_text": "While another face-up \"Jurrac\" monster is on the field, this card cannot be destroyed by battle.",
     "release_date": "2010-09-25",
     "available_set": [
-        "DUEL TERMINAL 3",
-        "HIDDEN ARSENAL 3"
+        "HIDDEN ARSENAL 3",
+        "DUEL TERMINAL 3"
     ],
     "related_card": [
         "Jurrac Aeolo",

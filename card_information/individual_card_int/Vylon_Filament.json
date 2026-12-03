@@ -1,0 +1,40 @@
+{
+    "password": 90592429,
+    "forbidden_limited_status": null,
+    "name": "Vylon Filament",
+    "filename": "Vylon_Filament",
+    "card_text": "Equip only to a \"Vylon\" monster. If the equipped monster attacks, your opponent cannot activate any Spell/Trap Cards until the end of the Damage Step. If this face-up card on the field is sent to the Graveyard: You can add 1 \"Vylon\" Spell Card from your Deck to your hand.",
+    "release_date": 1313424000,
+    "available_set": [
+        "GENERATION FORCE"
+    ],
+    "related_card": [
+        56768355,
+        13220032,
+        55046718,
+        41431329,
+        45215453,
+        39987164,
+        92035412,
+        75779210,
+        168917,
+        74657662,
+        41858121,
+        5237827,
+        93157004,
+        47228077,
+        65659181,
+        74064212,
+        1644289,
+        48370501,
+        40619741,
+        75886890,
+        38679204,
+        10712320,
+        84313685,
+        1281505,
+        87836938
+    ],
+    "spell_trap_type": 1,
+    "icon": 23
+}

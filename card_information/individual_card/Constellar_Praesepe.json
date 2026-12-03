@@ -1,11 +1,13 @@
 {
+    "password": 2091298,
+    "forbidden_limited_status": null,
     "name": "Constellar Praesepe",
     "filename": "Constellar_Praesepe",
     "card_text": "2 Level 4 \"Constellar\" monsters\nOnce per turn, during the Damage Step of either player's turn, when a \"Constellar\" monster you control is attacking or being attacked: You can detach 1 Xyz Material from this card; that monster gains 1000 ATK, until the End Phase.",
     "release_date": "2013-02-01",
     "available_set": [
-        "DUEL TERMINAL 7B",
-        "HIDDEN ARSENAL 7 KNIGHT OF STARS"
+        "HIDDEN ARSENAL 7 KNIGHT OF STARS",
+        "DUEL TERMINAL 7B"
     ],
     "related_card": [
         "Constellar Acubens",

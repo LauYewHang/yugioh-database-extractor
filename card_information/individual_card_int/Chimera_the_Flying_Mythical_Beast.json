@@ -1,0 +1,36 @@
+{
+    "password": 4796100,
+    "forbidden_limited_status": null,
+    "name": "Chimera the Flying Mythical Beast",
+    "filename": "Chimera_the_Flying_Mythical_Beast",
+    "card_text": "\"Gazelle the King of Mythical Beasts\" + \"Berfomet\"\n(This card is always treated as a \"Phantom Beast\" card.)\nWhen this card is destroyed: You can target 1 \"Berfomet\" or 1 \"Gazelle the King of Mythical Beasts\" in your GY; Special Summon that target.",
+    "release_date": 1266249600,
+    "available_set": [
+        "YUGI'S LEGENDARY DECKS",
+        "Speed Duel: Battle City Box",
+        "ABSOLUTE POWERFORCE",
+        "MAZE OF MILLENNIA",
+        "STRUCTURE DECK : YUGI MUTO",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
+    ],
+    "related_card": [
+        77207191,
+        69601012,
+        63136489,
+        38264974,
+        1769875,
+        92565383,
+        5818798,
+        28954097,
+        71181155,
+        70969517,
+        34961968
+    ],
+    "attribute": 16,
+    "attack": 2100,
+    "defense": 1800,
+    "monster_type": 11,
+    "monster_card_type": 10,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

@@ -1,18 +1,20 @@
 {
+    "password": 59793705,
+    "forbidden_limited_status": null,
     "name": "Elemental HERO Bladedge",
     "filename": "Elemental_HERO_Bladedge",
     "card_text": "If this card attacks a Defense Position monster, inflict piercing battle damage.",
     "release_date": "2005-11-05",
     "available_set": [
-        "STARTER DECK 2006",
-        "SPEED DUEL GX: DUEL ACADEMY BOX",
-        "HERO STRIKE STRUCTURE DECK",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "ELEMENTAL ENERGY",
-        "SPEED DUEL GX: MIDTERM PARADOX",
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
         "DARK REVELATION Volume 4",
+        "STARTER DECK 2006",
+        "DUELIST PACK - JADEN YUKI 2 -",
+        "SPEED DUEL GX: MIDTERM PARADOX",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "STARTER DECK JADEN YUKI",
-        "DUELIST PACK - JADEN YUKI 2 -"
+        "HERO STRIKE STRUCTURE DECK"
     ],
     "related_card": [
         "A Hero Lives",

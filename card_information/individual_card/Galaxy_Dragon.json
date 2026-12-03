@@ -1,11 +1,13 @@
 {
+    "password": 9024367,
+    "forbidden_limited_status": null,
     "name": "Galaxy Dragon",
     "filename": "Galaxy_Dragon",
     "card_text": "This card cannot attack directly, and can only attack Dragon-Type monsters. If this card battles a Dragon-Type monster, this card gains 1000 ATK during the Damage Step only, also that monster has its effects negated during this Battle Phase, as long as this card remains face-up on the field.",
     "release_date": "2014-05-16",
     "available_set": [
-        "OTS TOURNAMENT PACK 2",
         "PRIMAL ORIGIN",
+        "OTS TOURNAMENT PACK 2",
         "2015 MEGA-TINS MEGA PACK"
     ],
     "related_card": [

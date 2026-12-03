@@ -1,11 +1,13 @@
 {
+    "password": 32146097,
+    "forbidden_limited_status": null,
     "name": "D/D Pandora",
     "filename": "D_D_Pandora",
     "card_text": "When this card is destroyed by battle and sent to the Graveyard, or when this card in your possession is destroyed by an opponent's card effect and sent to your Graveyard, and you control no cards: You can draw 2 cards.",
     "release_date": "2015-08-07",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "CLASH OF REBELLIONS"
+        "CLASH OF REBELLIONS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "D/D Ark",

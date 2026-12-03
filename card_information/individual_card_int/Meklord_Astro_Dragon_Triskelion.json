@@ -1,0 +1,41 @@
+{
+    "password": 4837861,
+    "forbidden_limited_status": null,
+    "name": "Meklord Astro Dragon Triskelion",
+    "filename": "Meklord_Astro_Dragon_Triskelion",
+    "card_text": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by banishing 3 \"Meklord\" monsters with different names from your GY. Once per turn, when this card declares an attack: You can look at your opponent's Extra Deck and equip 1 monster from it to this card. This card gains ATK equal to the combined ATK of those equipped monsters. While equipped with a Synchro Monster, this card can make up to 3 attacks on monsters during each Battle Phase.",
+    "release_date": 1600963200,
+    "available_set": [
+        "LEGENDARY DUELISTS: RAGE OF RA"
+    ],
+    "related_card": [
+        12986778,
+        4081825,
+        3715284,
+        2137678,
+        75733063,
+        39648965,
+        39109382,
+        38522377,
+        63468625,
+        2992036,
+        66594927,
+        4545683,
+        31930787,
+        68140974,
+        30221870,
+        77864539,
+        67328336,
+        77710579,
+        41475424,
+        85775486,
+        59371387
+    ],
+    "attribute": 12,
+    "attack": 3000,
+    "defense": 0,
+    "monster_type": 7,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 10
+}

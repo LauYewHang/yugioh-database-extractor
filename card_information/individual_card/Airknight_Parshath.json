@@ -1,19 +1,21 @@
 {
+    "password": 18036057,
+    "forbidden_limited_status": null,
     "name": "Airknight Parshath",
     "filename": "Airknight_Parshath",
     "card_text": "If this card attacks a Defense Position monster, inflict piercing battle damage to your opponent. If this card inflicts battle damage to your opponent: Draw 1 card.",
     "release_date": "2003-06-06",
     "available_set": [
-        "LEGACY OF DARKNESS",
-        "TOURNAMENT PACK 6",
         "SPEED DUEL: STREETS OF BATTLE CITY",
-        "RETRO PACK 2",
-        "DARK BEGINNING 2",
-        "Speed Duel: Battle City Box",
+        "BATTLE PACK EPIC DAWN",
         "SPEED DUEL: BATTLE CITY FINALS",
         "LOST SANCTUARY STRUCTURE DECK",
+        "Speed Duel: Battle City Box",
+        "DARK BEGINNING 2",
+        "TOURNAMENT PACK 6",
+        "LEGACY OF DARKNESS",
+        "RETRO PACK 2",
         "STRUCTURE DECK WAVE OF LIGHT",
-        "BATTLE PACK EPIC DAWN",
         "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [

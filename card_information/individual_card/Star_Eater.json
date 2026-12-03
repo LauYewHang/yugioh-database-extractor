@@ -1,11 +1,13 @@
 {
+    "password": 41517789,
+    "forbidden_limited_status": null,
     "name": "Star Eater",
     "filename": "Star_Eater",
     "card_text": "1 Tuner + 1 or more non-Tuner monsters\nMust be Synchro Summoned, and cannot be Special Summoned by other ways. This card's Synchro Summon cannot be negated. When Synchro Summoned, cards and effects cannot be activated. If this card attacks, it is unaffected by other card effects until the end of the Damage Step.",
     "release_date": "2013-08-09",
     "available_set": [
-        "2014 MEGA-TINS MEGA PACK",
-        "JUDGMENT OF THE LIGHT"
+        "JUDGMENT OF THE LIGHT",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [],
     "attribute": "LIGHT",

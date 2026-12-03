@@ -1,0 +1,30 @@
+{
+    "password": 5605529,
+    "forbidden_limited_status": null,
+    "name": "Vaalmonica Scelta",
+    "filename": "Vaalmonica_Scelta",
+    "card_text": "Apply 1 of these effects. Unless you have a \"Vaalmonica\" card in your Pendulum Zone, your opponent chooses the effect.\n\u25cfGain 500 LP, then you can place 1 card from your hand on the bottom of the Deck, then draw 2 cards.\n\u25cfTake 500 damage, then you can add 1 \"Vaalmonica\" Spell/Trap from your Deck to your hand, except \"Vaalmonica Scelta\".\nYou can only activate 1 \"Vaalmonica Scelta\" per turn.",
+    "release_date": 1700150400,
+    "available_set": [
+        "VALIANT SMASHERS"
+    ],
+    "related_card": [
+        3048768,
+        30432463,
+        76821171,
+        23093373,
+        31971040,
+        98167225,
+        65496951,
+        14972952,
+        4582942,
+        78598237,
+        38491852,
+        42193638,
+        39210885,
+        1340142,
+        2815176
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

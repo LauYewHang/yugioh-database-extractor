@@ -1,13 +1,15 @@
 {
+    "password": 32519092,
+    "forbidden_limited_status": null,
     "name": "Monk of the Tenyi",
     "filename": "Monk_of_the_Tenyi",
     "card_text": "1 non-Link \"Tenyi\" monster",
     "release_date": "2019-07-27",
     "available_set": [
+        "CROSSOVER BREAKERS",
         "RISING RAMPAGE",
-        "2020 TIN OF LOST MEMORIES",
         "OTS TOURNAMENT PACK 18",
-        "CROSSOVER BREAKERS"
+        "2020 TIN OF LOST MEMORIES"
     ],
     "related_card": [
         "Berserker of the Tenyi",

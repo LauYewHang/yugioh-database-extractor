@@ -1,0 +1,26 @@
+{
+    "password": 17266660,
+    "forbidden_limited_status": null,
+    "name": "Herald of Orange Light",
+    "filename": "Herald_of_Orange_Light",
+    "card_text": "When your opponent activates a monster effect (Quick Effect): You can send this card and 1 other Fairy monster from your hand to the GY; negate the activation, and if you do, destroy it.",
+    "release_date": 1220284800,
+    "available_set": [
+        "OTS TOURNAMENT PACK 20",
+        "BATTLE PACK 3 MONSTER LEAGUE",
+        "TURBO PACK BOOSTER SEVEN",
+        "MAZE OF THE MASTER",
+        "OTS TOURNAMENT PACK 7",
+        "THE DUELIST GENESIS",
+        "STRUCTURE DECK WAVE OF LIGHT",
+        "BATTLES OF LEGEND: MONSTER MAYHEM"
+    ],
+    "related_card": [],
+    "attribute": 11,
+    "attack": 300,
+    "defense": 500,
+    "monster_type": 17,
+    "monster_card_type": 1026,
+    "level_rank_type": 1,
+    "level_rank_rating": 2
+}

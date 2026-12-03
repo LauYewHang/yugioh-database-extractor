@@ -1,11 +1,13 @@
 {
+    "password": 15658249,
+    "forbidden_limited_status": null,
     "name": "Worm Barses",
     "filename": "Worm_Barses",
     "card_text": "When this card is Normal Summoned: Target 1 Defense Position monster; change that target to face-up Attack Position.",
     "release_date": "2009-11-10",
     "available_set": [
-        "DUEL TERMINAL 1",
         "HIDDEN ARSENAL",
+        "DUEL TERMINAL 1",
         "BATTLE PACK EPIC DAWN"
     ],
     "related_card": [

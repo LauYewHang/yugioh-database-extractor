@@ -1,11 +1,13 @@
 {
+    "password": 95245571,
+    "forbidden_limited_status": null,
     "name": "Scareclaw Twinsaw",
     "filename": "Scareclaw_Twinsaw",
     "card_text": "Tribute 1 \"Scareclaw\" monster, then target 2 cards your opponent controls; destroy them, and if you do, if you control \"Visas Starfrost\", banish those destroyed cards instead of sending them to the GY. If a Link-3 or higher monster is on the field: You can banish this card from your GY; for the rest of this turn, neither player can activate the effects of Link Monsters on the field. You can only activate 1 \"Scareclaw Twinsaw\" per turn.",
     "release_date": "2022-10-21",
     "available_set": [
-        "DARKWING BLAST",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "DARKWING BLAST"
     ],
     "related_card": [
         "New World Formation",

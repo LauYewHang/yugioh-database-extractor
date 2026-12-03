@@ -1,0 +1,23 @@
+{
+    "password": 32828635,
+    "forbidden_limited_status": null,
+    "name": "Cycle of the World",
+    "filename": "Cycle_of_the_World",
+    "card_text": "This card is used to Ritual Summon \"Ruin, Queen of Oblivion\" or \"Demise, King of Armageddon\". You must also Tribute monsters from your field whose total Levels equal or exceed the Level of the Ritual Monster you Ritual Summon. During your Main Phase, except the turn this card was sent to the GY: You can shuffle this card into the Deck; add 1 \"End of the World\" from your Deck to your hand, then, you can add 1 \"Ruin, Queen of Oblivion\" or \"Demise, King of Armageddon\" from your GY to your hand.",
+    "release_date": 1532620800,
+    "available_set": [
+        "CYBERNETIC HORIZON"
+    ],
+    "related_card": [
+        86124104,
+        72426662,
+        59913418,
+        8198712,
+        50139096,
+        46427957,
+        13518809,
+        3739500
+    ],
+    "spell_trap_type": 1,
+    "icon": 26
+}

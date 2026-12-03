@@ -1,0 +1,23 @@
+{
+    "password": 14152862,
+    "forbidden_limited_status": null,
+    "name": "Norito the Moral Leader",
+    "filename": "Norito_the_Moral_Leader",
+    "card_text": "2 Level 6 Spellcaster monsters\nOnce per turn, when your opponent activates a Spell/Trap Card (Quick Effect): You can detach 1 material from this card; negate the activation, and if you do, destroy it.",
+    "release_date": 1373558400,
+    "available_set": [
+        "NUMBER HUNTERS",
+        "BATTLES OF LEGEND: RELENTLESS REVENGE",
+        "PREMIUM GOLD: INFINITE GOLD"
+    ],
+    "related_card": [
+        41147577
+    ],
+    "attribute": 11,
+    "attack": 2700,
+    "defense": 2000,
+    "monster_type": 18,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 6
+}

@@ -1,17 +1,19 @@
 {
+    "password": 10979723,
+    "forbidden_limited_status": null,
     "name": "Amazoness Tiger",
     "filename": "Amazoness_Tiger",
     "card_text": "You can only control 1 \"Amazoness Tiger\". Gains 400 ATK for each \"Amazoness\" monster you control. Your opponent's monsters cannot attack \"Amazoness\" monsters, except this one.",
     "release_date": "2003-10-10",
     "available_set": [
-        "DARK REVELATION Volume 1",
         "GOLD SERIES 3",
-        "SPEED DUEL GX: DUELISTS OF SHADOWS",
+        "DARK REVELATION Volume 1",
         "MAGICIAN'S FORCE",
+        "SPEED DUEL GX: DUELISTS OF SHADOWS",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK"
     ],
     "related_card": [
-        "Amazoness Archer (Updated from: Amazon Archer)",
+        "Amazoness Archer",
         "Amazoness Archers",
         "Amazoness Augusta",
         "Amazoness Baby Tiger",

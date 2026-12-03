@@ -1,15 +1,17 @@
 {
+    "password": 2137678,
+    "forbidden_limited_status": null,
     "name": "Meklord Army of Granel",
     "filename": "Meklord_Army_of_Granel",
     "card_text": "Gains 100 ATK for each \"Meklord\" monster on the field, except this card. When this card is Normal Summoned: You can target 1 face-up monster your opponent controls; halve that target's ATK, until the end of this turn.",
     "release_date": "2011-05-10",
     "available_set": [
-        "LEGENDARY COLLECTION 5D's MEGA PACK",
         "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2",
-        "EXTREME VICTORY",
         "LEGENDARY DUELISTS: RAGE OF RA",
+        "BATTLE PACK 3 MONSTER LEAGUE",
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
         "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS",
-        "BATTLE PACK 3 MONSTER LEAGUE"
+        "EXTREME VICTORY"
     ],
     "related_card": [
         "Boon of the Meklord Emperor",

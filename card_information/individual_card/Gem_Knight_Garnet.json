@@ -1,12 +1,14 @@
 {
+    "password": 91731841,
+    "forbidden_limited_status": null,
     "name": "Gem-Knight Garnet",
     "filename": "Gem_Knight_Garnet",
     "card_text": "The Gem-Knight Warrior who carries the Garnet Soul. His Flaming Iron Fist crushes all enemies.",
     "release_date": "2011-05-29",
     "available_set": [
-        "OTS TOURNAMENT PACK 6",
         "DUEL TERMINAL 5A",
-        "HIDDEN ARSENAL 5 STEELSWARM INVASION"
+        "HIDDEN ARSENAL 5 STEELSWARM INVASION",
+        "OTS TOURNAMENT PACK 6"
     ],
     "related_card": [
         "Absorb Fusion",

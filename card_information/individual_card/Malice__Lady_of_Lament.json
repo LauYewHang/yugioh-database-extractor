@@ -1,4 +1,6 @@
 {
+    "password": 25643346,
+    "forbidden_limited_status": null,
     "name": "Malice, Lady of Lament",
     "filename": "Malice__Lady_of_Lament",
     "card_text": "(Quick Effect): You can Tribute 2 monsters, then target 1 of your Normal Traps that is banished or in your GY; Set that target, but place it on the bottom of the Deck when it leaves the field. You can only use this effect of \"Malice, Lady of Lament\" once per turn.",
@@ -6,8 +8,8 @@
     "available_set": [
         "ETERNITY CODE Core Booster Premiere!",
         "2021 TIN OF ANCIENT BATTLES",
-        "TACTICAL MASTERS",
-        "ETERNITY CODE"
+        "ETERNITY CODE",
+        "TACTICAL MASTERS"
     ],
     "related_card": [
         "Alice, Lady of Lament"

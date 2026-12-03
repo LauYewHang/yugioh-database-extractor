@@ -1,11 +1,13 @@
 {
+    "password": 41729254,
+    "forbidden_limited_status": null,
     "name": "Hajun, the Winged Mayakashi",
     "filename": "Hajun__the_Winged_Mayakashi",
     "card_text": "If this card is Normal or Special Summoned: You can Special Summon 1 \"Mayakashi\" monster from your Deck, except \"Hajun, the Winged Mayakashi\". You can only use this effect of \"Hajun, the Winged Mayakashi\" once per turn. You cannot Special Summon monsters from the Extra Deck, except \"Mayakashi\" monsters.",
     "release_date": "2018-11-16",
     "available_set": [
-        "MAGNIFICENT MAVENS",
-        "HIDDEN SUMMONERS"
+        "HIDDEN SUMMONERS",
+        "MAGNIFICENT MAVENS"
     ],
     "related_card": [
         "Dakki, the Graceful Mayakashi",

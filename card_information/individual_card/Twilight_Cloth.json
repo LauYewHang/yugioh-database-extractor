@@ -1,11 +1,13 @@
 {
+    "password": 83747250,
+    "forbidden_limited_status": null,
     "name": "Twilight Cloth",
     "filename": "Twilight_Cloth",
     "card_text": "Target 1 face-up monster you control; banish any number of \"Lightsworn\" monsters from your GY, and if you do, that monster gains 200 ATK and DEF for each monster banished by this effect, until the end of this turn. If this card is sent from the Deck to the GY by a \"Lightsworn\" monster's effect: You can activate this effect; this turn, \"Lightsworn\" monsters you control cannot be destroyed by battle or card effects.",
     "release_date": "2017-08-04",
     "available_set": [
-        "2018 MEGA-TINS MEGA PACK",
-        "CODE OF THE DUELIST"
+        "CODE OF THE DUELIST",
+        "2018 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Aurkus, Lightsworn Druid",

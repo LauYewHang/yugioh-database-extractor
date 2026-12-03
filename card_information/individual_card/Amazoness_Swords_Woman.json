@@ -1,18 +1,20 @@
 {
+    "password": 94004268,
+    "forbidden_limited_status": null,
     "name": "Amazoness Swords Woman",
     "filename": "Amazoness_Swords_Woman",
     "card_text": "Your opponent takes any battle damage you would have taken from battles involving this card instead.",
     "release_date": "2003-10-10",
     "available_set": [
-        "DARK REVELATION Volume 1",
-        "GOLD SERIES 3",
-        "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "SPEED DUEL: BATTLE CITY FINALS",
-        "SPEED DUEL TOURNAMENT PACK 02",
         "SPEED DUEL STARTER DECK: DUELISTS OF TOMORROW",
+        "SPEED DUEL: BATTLE CITY FINALS",
+        "GOLD SERIES 3",
+        "DARK REVELATION Volume 1",
+        "LEGENDARY DUELISTS",
+        "SPEED DUEL TOURNAMENT PACK 02",
         "MAGICIAN'S FORCE",
-        "TOURNAMENT PACK 7",
-        "LEGENDARY DUELISTS"
+        "SPEED DUEL GX: DUELISTS OF SHADOWS",
+        "TOURNAMENT PACK 7"
     ],
     "related_card": [
         "Amazoness Archers",

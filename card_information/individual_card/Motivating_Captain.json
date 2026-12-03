@@ -1,11 +1,13 @@
 {
+    "password": 18837926,
+    "forbidden_limited_status": null,
     "name": "Motivating Captain",
     "filename": "Motivating_Captain",
     "card_text": "When this card is Normal Summoned: You can target 1 Level 4 or lower monster in your GY; Special Summon it in Defense Position, but it has its effects negated.",
     "release_date": "2017-08-04",
     "available_set": [
-        "2018 MEGA-TINS MEGA PACK",
-        "CODE OF THE DUELIST"
+        "CODE OF THE DUELIST",
+        "2018 MEGA-TINS MEGA PACK"
     ],
     "related_card": [],
     "attribute": "EARTH",

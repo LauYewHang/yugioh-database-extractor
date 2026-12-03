@@ -1,0 +1,36 @@
+{
+    "password": 48183890,
+    "forbidden_limited_status": null,
+    "name": "Traptrix Atypus",
+    "filename": "Traptrix_Atypus",
+    "card_text": "2+ monsters, including an Insect or Plant monster\nThis Link Summoned card is unaffected by Trap effects. All \"Traptrix\" monsters you control gain 1000 ATK while you have a Normal Trap in your GY. Once per turn: You can target face-up cards your opponent controls, up to the number of Insect and Plant monsters you control; negate their effects (until the end of this turn), then you can apply this effect.\n\u25cfBanish 1 Normal Trap from your GY, and if you do, destroy 1 of those targeted face-up cards.",
+    "release_date": 1677168000,
+    "available_set": [
+        "STRUCTURE DECK: BEWARE OF TRAPTRIX"
+    ],
+    "related_card": [
+        12801833,
+        59071624,
+        75416738,
+        55428242,
+        952523,
+        45803070,
+        88078306,
+        74577599,
+        82738277,
+        91812341,
+        28201945,
+        1688285,
+        49027020,
+        6511113,
+        73639099,
+        28868394
+    ],
+    "attribute": 15,
+    "attack": 1800,
+    "defense": null,
+    "monster_type": 10,
+    "monster_card_type": 8194,
+    "link_rating": 3,
+    "link_arrow": 84
+}

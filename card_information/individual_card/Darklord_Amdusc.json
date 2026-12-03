@@ -1,11 +1,13 @@
 {
+    "password": 51728779,
+    "forbidden_limited_status": null,
     "name": "Darklord Amdusc",
     "filename": "Darklord_Amdusc",
     "card_text": "You can discard this card and 1 \"Darklord\" card, then target 1 \"Darklord\" card in your GY; add it to your hand. (Quick Effect): You can pay 1000 LP, then target 1 \"Darklord\" Spell/Trap in your GY; apply that target's activation effect, then shuffle that target into the Deck. You can only use each effect of \"Darklord Amdusc\" once per turn. You can only Special Summon \"Darklord Amdusc(s)\" once per turn.",
     "release_date": "2016-11-18",
     "available_set": [
-        "MAZE OF MUERTOS",
-        "DESTINY SOLDIERS"
+        "DESTINY SOLDIERS",
+        "MAZE OF MUERTOS"
     ],
     "related_card": [
         "Banishment of the Darklords",
@@ -22,11 +24,11 @@
         "Darklord Eveningstar",
         "Darklord Gulgolet",
         "Darklord Ixchel",
-        "Darklord Marie (Updated from: Marie the Fallen One)",
+        "Darklord Marie",
         "Darklord Morningstar",
         "Darklord Nasten",
         "Darklord Nergal",
-        "Darklord Nurse Reficule (Updated from: Nurse Reficule the Fallen One)",
+        "Darklord Nurse Reficule",
         "Darklord Rebellion",
         "Darklord Superbia",
         "Darklord Tezcatlipoca",

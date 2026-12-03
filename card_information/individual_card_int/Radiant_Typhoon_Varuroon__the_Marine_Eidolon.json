@@ -1,0 +1,32 @@
+{
+    "password": 39341885,
+    "forbidden_limited_status": null,
+    "name": "Radiant Typhoon Varuroon, the Marine Eidolon",
+    "filename": "Radiant_Typhoon_Varuroon__the_Marine_Eidolon",
+    "card_text": "2 \"Radiant Typhoon\" monsters\nIf this card is Link Summoned: You can add 1 \"Mystical Space Typhoon\" from your Deck or GY to your hand. You can target 2 face-up monsters on the field, including 1 \"Radiant Typhoon\" monster you control; place them face-up in their owners' Spell & Trap Zones as Continuous Spells. If a Quick-Play Spell Card is activated (except during the Damage Step): You can place 1 \"Radiant Typhoon\" Continuous Trap from your Deck or GY, face-up on your field. You can only use each effect of \"Radiant Typhoon Varuroon, the Marine Eidolon\" once per turn.",
+    "release_date": 1770307200,
+    "available_set": [
+        "BURST PROTOCOL"
+    ],
+    "related_card": [
+        5318639,
+        25940932,
+        67115133,
+        54143349,
+        85315450,
+        16922142,
+        53813120,
+        94103142,
+        27755794,
+        80538047,
+        53927851,
+        20508881
+    ],
+    "attribute": 16,
+    "attack": 0,
+    "defense": null,
+    "monster_type": 14,
+    "monster_card_type": 8194,
+    "link_rating": 2,
+    "link_arrow": 10
+}

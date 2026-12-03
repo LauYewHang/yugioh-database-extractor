@@ -1,11 +1,13 @@
 {
+    "password": 66815913,
+    "forbidden_limited_status": null,
     "name": "Shinobird Crane",
     "filename": "Shinobird_Crane",
     "card_text": "Cannot be Special Summoned. Once per turn, if another Spirit monster is Normal or Special Summoned while this monster is on the field: You can draw 1 card. Once per turn, during the End Phase, if this card was Normal Summoned or flipped face-up this turn: Return it to the hand.",
     "release_date": "2017-02-10",
     "available_set": [
-        "RAGING TEMPEST",
-        "2017 MEGA-TINS MEGA PACK"
+        "2017 MEGA-TINS MEGA PACK",
+        "RAGING TEMPEST"
     ],
     "related_card": [],
     "attribute": "WIND",

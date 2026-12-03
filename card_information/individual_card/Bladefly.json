@@ -1,14 +1,16 @@
 {
+    "password": 28470714,
+    "forbidden_limited_status": null,
     "name": "Bladefly",
     "filename": "Bladefly",
     "card_text": "As long as this card remains face-up on the field, increase the ATK of all WIND monsters by 500 points and decrease the ATK of all EARTH monsters by 400 points.",
     "release_date": "2002-06-26",
     "available_set": [
+        "STRUCTURE DECK LORD OF THE STORM",
+        "TOURNAMENT PACK 3RD SEASON",
         "METAL RAIDERS",
         "DARK BEGINNING 2",
-        "STRUCTURE DECK LORD OF THE STORM",
-        "METAL RAIDERS (LC01 25th Anniversary Edition)",
-        "TOURNAMENT PACK 3RD SEASON"
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
     ],
     "related_card": [],
     "attribute": "WIND",

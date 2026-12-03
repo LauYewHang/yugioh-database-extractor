@@ -1,0 +1,33 @@
+{
+    "password": 94365540,
+    "forbidden_limited_status": null,
+    "name": "Tindangle Base Gardna",
+    "filename": "Tindangle_Base_Gardna",
+    "card_text": "If you control a face-down Defense Position monster, you can Special Summon this card (from your hand) in Defense Position. You can only Special Summon \"Tindangle Base Gardna\" once per turn this way. If a monster is Normal or Special Summoned, and is now pointed to by an opponent's Link Monster (except during the Damage Step): You can Tribute this card; Special Summon 1 \"Tindangle\" monster from your hand or Deck in Attack Position or face-down Defense Position.",
+    "release_date": 1517500800,
+    "available_set": [
+        "EXTREME FORCE"
+    ],
+    "related_card": [
+        9547962,
+        59490397,
+        63053267,
+        19671102,
+        75119040,
+        68860936,
+        99157310,
+        12678601,
+        31759689,
+        94142993,
+        24158464,
+        67744384,
+        11375683
+    ],
+    "attribute": 12,
+    "attack": 0,
+    "defense": 2300,
+    "monster_type": 3,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 5
+}

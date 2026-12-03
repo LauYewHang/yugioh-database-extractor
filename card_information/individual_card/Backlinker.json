@@ -1,11 +1,13 @@
 {
+    "password": 71172240,
+    "forbidden_limited_status": null,
     "name": "Backlinker",
     "filename": "Backlinker",
     "card_text": "If only your opponent controls a monster in the Extra Monster Zone, you can Special Summon this card (from your hand). You can Tribute this card; shuffle all monsters from the Extra Monster Zones into the Deck, also you cannot Special Summon monsters from the Extra Deck for the rest of this turn.",
     "release_date": "2017-11-03",
     "available_set": [
-        "STAR PACK: VRAINS",
-        "STRUCTURE DECK : CYBERSE LINK"
+        "STRUCTURE DECK : CYBERSE LINK",
+        "STAR PACK: VRAINS"
     ],
     "related_card": [],
     "attribute": "DARK",

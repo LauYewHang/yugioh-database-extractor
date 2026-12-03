@@ -1,0 +1,36 @@
+{
+    "password": 86049351,
+    "forbidden_limited_status": null,
+    "name": "Last Counter",
+    "filename": "Last_Counter",
+    "card_text": "When an attack is declared involving a \"Battlin' Boxer\" monster you control and an opponent's monster: Negate the attack, and if you do, send that monster you control to the GY, then 1 \"Battlin' Boxer\" monster you control (in Attack Position, if you declared the attack) gains ATK equal to the original ATK of that opponent's monster, also proceed to damage calculation using those monsters. Then, you take damage equal to the amount of ATK gained from this effect.",
+    "release_date": 1400169600,
+    "available_set": [
+        "PRIMAL ORIGIN",
+        "LEGENDARY DUELISTS: SOULBURNING VOLCANO"
+    ],
+    "related_card": [
+        86325573,
+        76589815,
+        47921178,
+        4549095,
+        5361647,
+        79867938,
+        46804536,
+        23232295,
+        83315222,
+        61679541,
+        24184846,
+        35537251,
+        32750341,
+        68144350,
+        11522479,
+        13313278,
+        59627393,
+        71921856,
+        85121942,
+        10300821
+    ],
+    "spell_trap_type": 2,
+    "icon": 21
+}

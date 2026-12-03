@@ -1,13 +1,15 @@
 {
+    "password": 87639778,
+    "forbidden_limited_status": "Forbidden",
     "name": "Harpie's Feather Storm",
     "filename": "Harpie_s_Feather_Storm",
     "card_text": "If you control a WIND Winged Beast monster: Until the end of this turn, negate any monster effects your opponent activates. If you control a \"Harpie\" monster, you can activate this card from your hand. If this card in its owner's Spell & Trap Zone is destroyed by an opponent's card effect: You can add 1 \"Harpie's Feather Duster\" from your Deck or GY to your hand.",
     "release_date": "2017-03-31",
     "available_set": [
         "LEGENDARY DUELISTS: SEASON 2",
-        "DUELIST SAGA",
+        "LEGENDARY DUELISTS: SISTERS OF THE ROSE",
         "25TH ANNIVERSARY RARITY COLLECTION",
-        "LEGENDARY DUELISTS: SISTERS OF THE ROSE"
+        "DUELIST SAGA"
     ],
     "related_card": [
         "Alluring Mirror Split",

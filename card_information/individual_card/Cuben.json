@@ -1,11 +1,13 @@
 {
+    "password": 17530001,
+    "forbidden_limited_status": null,
     "name": "Cuben",
     "filename": "Cuben",
     "card_text": "Once per turn: You can roll a six-sided die, and while this monster is face-up on the field, neither player can Normal or Special Summon monsters with the same Level as the result.",
     "release_date": "2016-05-06",
     "available_set": [
-        "SHINING VICTORIES",
-        "2017 MEGA-TINS MEGA PACK"
+        "2017 MEGA-TINS MEGA PACK",
+        "SHINING VICTORIES"
     ],
     "related_card": [],
     "attribute": "LIGHT",

@@ -1,15 +1,17 @@
 {
+    "password": 38445524,
+    "forbidden_limited_status": null,
     "name": "Gil Garth",
     "filename": "Gil_Garth",
     "card_text": "This steel-armored terror machine ruthlessly strikes down enemies with its giant katana.",
     "release_date": "2007-11-14",
     "available_set": [
-        "SPEED DUEL STARTER DECKS: TWISTED NIGHTMARES",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
         "DEMO DECK 2015",
         "2-PLAYER STARTER SET",
         "GLADIATOR'S ASSAULT",
-        "STRUCTURE DECK - MARIK -"
+        "SPEED DUEL STARTER DECKS: TWISTED NIGHTMARES",
+        "STRUCTURE DECK - MARIK -",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
     ],
     "related_card": [],
     "attribute": "DARK",

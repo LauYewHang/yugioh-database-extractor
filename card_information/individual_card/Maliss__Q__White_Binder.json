@@ -1,11 +1,13 @@
 {
+    "password": 95454996,
+    "forbidden_limited_status": "Forbidden",
     "name": "Maliss <Q> White Binder",
     "filename": "Maliss__Q__White_Binder",
     "card_text": "2+ monsters, including a \"Maliss\" monster\nIf this card is Special Summoned: You can target up to 3 cards in any GY(s); banish them. During your Main Phase: You can Set 1 \"Maliss\" Trap from your Deck or GY. If this card is banished: You can pay 900 LP; Special Summon it, then you can draw 1 card. You can only use each effect of \"Maliss <Q> White Binder\" once per turn.",
     "release_date": "2024-12-06",
     "available_set": [
-        "2025 MEGA-PACK TIN",
-        "CROSSOVER BREAKERS"
+        "CROSSOVER BREAKERS",
+        "2025 MEGA-PACK TIN"
     ],
     "related_card": [
         "Maliss <C> GWC-06",

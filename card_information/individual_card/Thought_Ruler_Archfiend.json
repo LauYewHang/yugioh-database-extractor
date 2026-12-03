@@ -1,13 +1,15 @@
 {
+    "password": 70780151,
+    "forbidden_limited_status": null,
     "name": "Thought Ruler Archfiend",
     "filename": "Thought_Ruler_Archfiend",
     "card_text": "1 Tuner + 1+ non-Tuner monsters\nIf this card destroys a monster by battle and sends it to the GY: Gain LP equal to that monster's original ATK in the GY. When a Spell/Trap Card is activated that targets 1 Psychic monster (and no other cards) (Quick Effect): You can pay 1000 LP; negate the activation, and if you do, destroy it.",
     "release_date": "2008-09-02",
     "available_set": [
-        "LEGENDARY COLLECTION 5D's MEGA PACK",
         "DUELIST LEAGUE 2",
-        "DUEL TERMINAL 5B",
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
         "THE DUELIST GENESIS",
+        "DUEL TERMINAL 5B",
         "BROTHERS OF LEGEND"
     ],
     "related_card": [

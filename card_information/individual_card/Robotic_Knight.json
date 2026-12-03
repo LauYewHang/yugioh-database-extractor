@@ -1,12 +1,14 @@
 {
+    "password": 44203504,
+    "forbidden_limited_status": null,
     "name": "Robotic Knight",
     "filename": "Robotic_Knight",
     "card_text": "The Commander of Machine-Types, he serves the Machine King. He is famous for the way he controls his troops.",
     "release_date": "2003-06-06",
     "available_set": [
         "STARTER DECK SYRUS TRUESDALE",
-        "DEMO DECK 2015",
-        "LEGACY OF DARKNESS"
+        "LEGACY OF DARKNESS",
+        "DEMO DECK 2015"
     ],
     "related_card": [],
     "attribute": "FIRE",

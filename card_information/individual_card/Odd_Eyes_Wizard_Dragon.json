@@ -1,11 +1,13 @@
 {
+    "password": 85497611,
+    "forbidden_limited_status": null,
     "name": "Odd-Eyes Wizard Dragon",
     "filename": "Odd_Eyes_Wizard_Dragon",
     "card_text": "If this card is in your hand: You can Tribute 1 DARK monster; send 1 \"Odd-Eyes Dragon\" from your hand, Deck, or face-up field to the GY, and if you do, Special Summon this card. If this card in your possession is destroyed by an opponent's card and sent to your GY: You can Special Summon 1 \"Odd-Eyes\" monster from your Deck or GY, except \"Odd-Eyes Wizard Dragon\", then you can add 1 \"Spiral Flame Strike\" from your Deck to your hand.",
     "release_date": "2020-01-17",
     "available_set": [
-        "LEGENDARY DUELISTS: SEASON 3",
-        "LEGENDARY DUELISTS: MAGICAL HERO"
+        "LEGENDARY DUELISTS: MAGICAL HERO",
+        "LEGENDARY DUELISTS: SEASON 3"
     ],
     "related_card": [
         "Horoscope Sorcerer, the Stargazer Magician",

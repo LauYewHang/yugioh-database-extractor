@@ -1,0 +1,38 @@
+{
+    "password": 48658295,
+    "forbidden_limited_status": null,
+    "name": "Lady's Dragonmaid",
+    "filename": "Lady_s_Dragonmaid",
+    "card_text": "2 \"Dragonmaid\" monsters with the same Attribute but different Levels\nMust first be Special Summoned (from your Extra Deck) by banishing the above monsters, 1 each from your field and GY. If this card is Special Summoned: You can Special Summon 1 Level 4 or lower \"Dragonmaid\" monster from your Deck. During the Standby Phase: You can Fusion Summon 1 Dragon Fusion Monster from your Extra Deck, by shuffling its materials from your field and/or banishment into the Deck. You can only use each effect of \"Lady's Dragonmaid\" once per turn.",
+    "release_date": 1749744000,
+    "available_set": [
+        "BATTLES OF LEGEND: MONSTER MAYHEM"
+    ],
+    "related_card": [
+        32600024,
+        12163590,
+        40110009,
+        77515704,
+        76782778,
+        78231355,
+        15848542,
+        49575521,
+        15754711,
+        24799107,
+        57416183,
+        42055234,
+        14625090,
+        41232647,
+        16960120,
+        13171876,
+        40398073,
+        88453933
+    ],
+    "attribute": 11,
+    "attack": 2000,
+    "defense": 3000,
+    "monster_type": 1,
+    "monster_card_type": 10,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

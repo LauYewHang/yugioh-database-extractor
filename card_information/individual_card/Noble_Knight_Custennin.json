@@ -1,11 +1,13 @@
 {
+    "password": 42472002,
+    "forbidden_limited_status": null,
     "name": "Noble Knight Custennin",
     "filename": "Noble_Knight_Custennin",
     "card_text": "If you control a \"Noble Arms\" Equip Spell, you can Special Summon this card (from your hand). You can only Special Summon \"Noble Knight Custennin\" once per turn this way. A \"Noble Knight\" monster that was Synchro, Xyz or Link Summoned using this card on the field as material gains this effect.\n\u25cfIf this card is Special Summoned: You can Normal Summon 1 monster during your Main Phase this turn, in addition to your Normal Summon/Set (you can only gain this effect once per turn), also, you cannot Special Summon monsters from the Extra Deck for the rest of this turn, except \"Noble Knight\" monsters.",
     "release_date": "2018-07-27",
     "available_set": [
-        "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
         "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
         "CYBERNETIC HORIZON"
     ],
     "related_card": [

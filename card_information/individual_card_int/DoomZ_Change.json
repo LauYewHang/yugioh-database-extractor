@@ -1,0 +1,31 @@
+{
+    "password": 38007649,
+    "forbidden_limited_status": null,
+    "name": "DoomZ Change",
+    "filename": "DoomZ_Change",
+    "card_text": "Destroy 1 \"DoomZ\" card in your hand, Deck, or face-up field, except \"DoomZ Change\". If this card is destroyed by card effect: You can add 1 \"DoomZ\" card from your GY to your hand, except \"DoomZ Change\", then you can Special Summon 1 \"DoomZ\" monster from your hand. You can only use each effect of \"DoomZ Change\" once per turn.",
+    "release_date": 1770307200,
+    "available_set": [
+        "BURST PROTOCOL",
+        "MAGNIFICENT MONSTERS"
+    ],
+    "related_card": [
+        37279096,
+        31010081,
+        84054556,
+        68831625,
+        80320877,
+        32442017,
+        28877382,
+        54265980,
+        95626382,
+        92472273,
+        65848113,
+        68231287,
+        43871165,
+        81650695,
+        36709484
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

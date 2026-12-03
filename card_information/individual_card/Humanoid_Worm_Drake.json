@@ -1,12 +1,14 @@
 {
+    "password": 5600127,
+    "forbidden_limited_status": null,
     "name": "Humanoid Worm Drake",
     "filename": "Humanoid_Worm_Drake",
     "card_text": "\"Worm Drake\" + \"Humanoid Slime\"",
     "release_date": "2003-03-01",
     "available_set": [
-        "SPEED DUEL: STREETS OF BATTLE CITY",
+        "LABYRINTH OF NIGHTMARE",
         "DARK BEGINNING 1",
-        "LABYRINTH OF NIGHTMARE"
+        "SPEED DUEL: STREETS OF BATTLE CITY"
     ],
     "related_card": [
         "Humanoid Slime",

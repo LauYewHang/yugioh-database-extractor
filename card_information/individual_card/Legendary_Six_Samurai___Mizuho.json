@@ -1,11 +1,13 @@
 {
+    "password": 74094021,
+    "forbidden_limited_status": null,
     "name": "Legendary Six Samurai - Mizuho",
     "filename": "Legendary_Six_Samurai___Mizuho",
     "card_text": "If you control \"Legendary Six Samurai - Shinai\", you can Special Summon this card (from your hand). Once per turn: You can Tribute another face-up \"Six Samurai\" monster, then target 1 card on the field; destroy that target.",
     "release_date": "2011-02-08",
     "available_set": [
-        "SPIRIT WARRIORS",
-        "STORM OF RAGNAROK"
+        "STORM OF RAGNAROK",
+        "SPIRIT WARRIORS"
     ],
     "related_card": [
         "Anarchist Monk of the Six Samurai",

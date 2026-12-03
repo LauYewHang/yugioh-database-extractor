@@ -1,11 +1,13 @@
 {
+    "password": 61764082,
+    "forbidden_limited_status": null,
     "name": "Dinowrestler Rambrachio",
     "filename": "Dinowrestler_Rambrachio",
     "card_text": "When your \"Dinowrestler\" monster inflicts battle damage to your opponent: You can Special Summon this card from your hand in Defense Position. You can only use this effect of \"Dinowrestler Rambrachio\" once per turn. Your opponent cannot target other \"Dinowrestler\" monsters you control with card effects.",
     "release_date": "2019-07-27",
     "available_set": [
-        "2020 TIN OF LOST MEMORIES",
-        "RISING RAMPAGE"
+        "RISING RAMPAGE",
+        "2020 TIN OF LOST MEMORIES"
     ],
     "related_card": [
         "Dinowrestler Capaptera",

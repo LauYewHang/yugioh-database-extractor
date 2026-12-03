@@ -1,11 +1,13 @@
 {
+    "password": 98049038,
+    "forbidden_limited_status": null,
     "name": "Stealthroid",
     "filename": "Stealthroid",
     "card_text": "If this card attacks, destroy 1 Spell or Trap Card at the end of the Battle Phase if you control another \"roid\" monster.",
     "release_date": "2007-11-14",
     "available_set": [
-        "SPEED DUEL GX: MIDTERM PARADOX",
-        "GLADIATOR'S ASSAULT"
+        "GLADIATOR'S ASSAULT",
+        "SPEED DUEL GX: MIDTERM PARADOX"
     ],
     "related_card": [
         "Ambulance Rescueroid",

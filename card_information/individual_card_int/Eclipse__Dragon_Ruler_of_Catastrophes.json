@@ -1,0 +1,33 @@
+{
+    "password": 30350202,
+    "forbidden_limited_status": null,
+    "name": "Eclipse, Dragon Ruler of Catastrophes",
+    "filename": "Eclipse__Dragon_Ruler_of_Catastrophes",
+    "card_text": "2 Level 7 Dragon monsters\nIf this card is Xyz Summoned: You can target 1 Level 4 or lower \"Dragon Ruler\" monster in your GY or banishment; Special Summon 1 Level/Rank 7 \"Dragon Ruler\" monster that is mentioned on that targeted monster from your Deck or banishment, then shuffle the targeted monster into the Deck. When your opponent activates a Spell/Trap Card or effect (Quick Effect): You can detach 2 materials from this card; negate the activation, and if you do, banish that card. You can only use each effect of \"Eclipse, Dragon Ruler of Catastrophes\" once per turn.",
+    "release_date": 1746115200,
+    "available_set": [
+        "ALLIANCE INSIGHT"
+    ],
+    "related_card": [
+        53804307,
+        53797637,
+        4965193,
+        67359907,
+        4575541,
+        89185742,
+        94655777,
+        91020571,
+        90411554,
+        58201062,
+        27415516,
+        89399912,
+        26400609
+    ],
+    "attribute": 12,
+    "attack": 2700,
+    "defense": 1900,
+    "monster_type": 1,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 7
+}

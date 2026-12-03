@@ -1,11 +1,13 @@
 {
+    "password": 42542842,
+    "forbidden_limited_status": null,
     "name": "Dakki, the Graceful Mayakashi",
     "filename": "Dakki__the_Graceful_Mayakashi",
     "card_text": "You can only control 1 \"Dakki, the Graceful Mayakashi\". When a \"Mayakashi\" monster(s) is Special Summoned to your field from the Extra Deck, while this card is in the GY (except during the Damage Step): You can Special Summon this card. You cannot Special Summon monsters from the Extra Deck the turn you activate this effect, except \"Mayakashi\" monsters.",
     "release_date": "2018-11-16",
     "available_set": [
-        "MAGNIFICENT MAVENS",
-        "HIDDEN SUMMONERS"
+        "HIDDEN SUMMONERS",
+        "MAGNIFICENT MAVENS"
     ],
     "related_card": [
         "Gashadokuro, the Skeletal Mayakashi",

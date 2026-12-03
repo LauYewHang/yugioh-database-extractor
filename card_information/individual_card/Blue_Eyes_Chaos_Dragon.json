@@ -1,12 +1,14 @@
 {
+    "password": 20654247,
+    "forbidden_limited_status": null,
     "name": "Blue-Eyes Chaos Dragon",
     "filename": "Blue_Eyes_Chaos_Dragon",
     "card_text": "You can Ritual Summon this card with \"Chaos Form\". Must be Ritual Summoned. Your opponent cannot target this card with card effects, also it cannot be destroyed by your opponent's card effects. If this card was Ritual Summoned using \"Blue-Eyes White Dragon\", when it declares an attack: You can change the battle positions of as many monsters your opponent controls as possible, and if you do, the ATK/DEF of those changed monsters become 0, also, this turn, if this card attacks a Defense Position monster, inflict piercing battle damage to your opponent.",
     "release_date": "2018-09-28",
     "available_set": [
+        "LEGENDARY DUELISTS: WHITE DRAGON ABYSS",
         "LEGENDARY DUELISTS: SEASON 2",
-        "STRUCTURE DECK: BLUE-EYES WHITE DESTINY",
-        "LEGENDARY DUELISTS: WHITE DRAGON ABYSS"
+        "STRUCTURE DECK: BLUE-EYES WHITE DESTINY"
     ],
     "related_card": [
         "Beacon of White",

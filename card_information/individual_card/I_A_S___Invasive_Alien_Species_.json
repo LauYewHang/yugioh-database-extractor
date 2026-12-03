@@ -1,11 +1,13 @@
 {
+    "password": 71768839,
+    "forbidden_limited_status": null,
     "name": "I.A.S. -Invasive Alien Species-",
     "filename": "I_A_S___Invasive_Alien_Species_",
     "card_text": "Cannot be destroyed by battle or card effects while your opponent has a face-up card in their Field Zone. You can only use each of the following effects of \"I.A.S. -Invasive Alien Species-\" once per turn. If your opponent has a face-up card in their Field Zone: You can target 1 monster they control; destroy it, and if you do, this card gains 1000 ATK. If your opponent has a face-up card in their Field Zone, while this card is in your GY: You can Special Summon this card.",
     "release_date": "2023-10-20",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "AGE OF OVERLORD"
+        "AGE OF OVERLORD",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [
         "\"A\" Cell Recombination Device",

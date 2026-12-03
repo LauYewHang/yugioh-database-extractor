@@ -1,0 +1,35 @@
+{
+    "password": 13529466,
+    "forbidden_limited_status": null,
+    "name": "Invoked Caliga",
+    "filename": "Invoked_Caliga",
+    "card_text": "\"Aleister the Invoker\" + 1 DARK monster\nEach player can only attempt to activate 1 monster effect per turn. Each player can only attack with 1 monster during each Battle Phase.",
+    "release_date": 1487865600,
+    "available_set": [
+        "BATTLES OF LEGEND: ARMAGEDDON",
+        "FUSION ENFORCERS",
+        "BATTLES OF LEGEND: GLORIOUS GALLERY"
+    ],
+    "related_card": [
+        84288367,
+        86120751,
+        97973962,
+        57294268,
+        875572,
+        86319972,
+        74063034,
+        76334960,
+        37432075,
+        11270236,
+        43989315,
+        47457347,
+        458748
+    ],
+    "attribute": 12,
+    "attack": 1000,
+    "defense": 1800,
+    "monster_type": 11,
+    "monster_card_type": 10,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

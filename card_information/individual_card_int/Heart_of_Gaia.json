@@ -1,0 +1,35 @@
+{
+    "password": 73129314,
+    "forbidden_limited_status": null,
+    "name": "Heart of Gaia",
+    "filename": "Heart_of_Gaia",
+    "card_text": "(This card is always treated as a \"Millennium\" and \"Gaia The Fierce Knight\" card.)\nIf a Level 5 or higher Monster Card is on the field, you can Normal Summon this card without Tributing. The Level of any monster your opponent Normal or Special Summons in Attack Position, while this card is in your Monster Zone, is increased by 7. When your opponent activates a monster effect (Quick Effect): You can send 1 other face-up Level 5 or higher Monster Card you control to the GY; negate the activation, and if you do, destroy that card. You can only use this effect of \"Heart of Gaia\" once per turn.",
+    "release_date": 1771516800,
+    "available_set": [
+        "MAZE OF MUERTOS"
+    ],
+    "related_card": [
+        7913375,
+        32360466,
+        54484652,
+        38695361,
+        66889139,
+        34130561,
+        15989522,
+        2106266,
+        40089744,
+        37613663,
+        38775407,
+        88901771,
+        2519690,
+        49328340,
+        63017368
+    ],
+    "attribute": 15,
+    "attack": 2300,
+    "defense": 2100,
+    "monster_type": 15,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

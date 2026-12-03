@@ -1,12 +1,14 @@
 {
+    "password": 14469229,
+    "forbidden_limited_status": null,
     "name": "Crystal Keeper",
     "filename": "Crystal_Keeper",
     "card_text": "If a \"Crystal Beast\" monster you control battles an opponent's monster, during damage calculation (Quick Effect): You can Tribute this card from your hand or face-up field; your battling monster's ATK/DEF become double its original ATK/DEF during that damage calculation only, but it is destroyed at the end of this Damage Step.",
     "release_date": "2018-05-04",
     "available_set": [
+        "FLAMES OF DESTRUCTION",
         "STRUCTURE DECK: LEGEND OF THE CRYSTAL BEASTS",
-        "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
-        "FLAMES OF DESTRUCTION"
+        "2019 GOLD SARCOPHAGUS TIN MEGA PACK"
     ],
     "related_card": [
         "Advanced Crystal Beast Amber Mammoth",

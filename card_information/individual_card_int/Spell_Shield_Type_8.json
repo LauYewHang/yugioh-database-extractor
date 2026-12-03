@@ -1,0 +1,20 @@
+{
+    "password": 38275183,
+    "forbidden_limited_status": null,
+    "name": "Spell Shield Type-8",
+    "filename": "Spell_Shield_Type_8",
+    "card_text": "Activate 1 of these effects.\n\u25cfWhen a Spell Card is activated that targets exactly 1 monster on the field: Negate the activation, and if you do, destroy it.\n\u25cfWhen a Spell Card is activated: Send 1 Spell Card from your hand to the Graveyard; negate the activation, and if you do, destroy it.",
+    "release_date": 1065715200,
+    "available_set": [
+        "BATTLE PACK EPIC DAWN",
+        "DARK REVELATION Volume 1",
+        "GOLD SERIES",
+        "STRUCTURE DECK FURY FROM THE DEEP",
+        "MAGICIAN'S FORCE",
+        "STRUCTURE DECK SPELLCASTER'S JUDGMENT",
+        "STRUCTURE DECK BLAZE OF DESTRUCTION"
+    ],
+    "related_card": [],
+    "spell_trap_type": 2,
+    "icon": 21
+}

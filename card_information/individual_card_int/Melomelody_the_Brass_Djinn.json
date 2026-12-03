@@ -1,0 +1,29 @@
+{
+    "password": 88942504,
+    "forbidden_limited_status": null,
+    "name": "Melomelody the Brass Djinn",
+    "filename": "Melomelody_the_Brass_Djinn",
+    "card_text": "2 Level 3 monsters\nOnce per turn: You can detach 1 Xyz Material from this card, then target 1 \"Djinn\" Xyz Monster you control; it can make a second attack during each Battle Phase this turn.",
+    "release_date": 1334592000,
+    "available_set": [
+        "STARTER DECK XYZ SYMPHONY",
+        "STAR PACK 2014"
+    ],
+    "related_card": [
+        41309158,
+        12908094,
+        90098780,
+        25341652,
+        26563200,
+        3790062,
+        90726340,
+        52558805
+    ],
+    "attribute": 11,
+    "attack": 1400,
+    "defense": 1600,
+    "monster_type": 3,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 3
+}

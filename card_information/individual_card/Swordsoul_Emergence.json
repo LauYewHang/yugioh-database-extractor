@@ -1,12 +1,14 @@
 {
+    "password": 56465981,
+    "forbidden_limited_status": null,
     "name": "Swordsoul Emergence",
     "filename": "Swordsoul_Emergence",
     "card_text": "Add 1 \"Swordsoul\" monster from your Deck to your hand, or if you control a Synchro Monster, you can add 1 Wyrm monster instead. If this card is banished: You can target 1 \"Swordsoul\" monster, or Wyrm monster, you control; increase or decrease its Level by 1 until the end of this turn. You can only use each effect of \"Swordsoul Emergence\" once per turn.",
     "release_date": "2021-11-05",
     "available_set": [
+        "MAZE OF THE MASTER",
         "BURST OF DESTINY",
-        "MAGNIFICENT MAVENS",
-        "MAZE OF THE MASTER"
+        "MAGNIFICENT MAVENS"
     ],
     "related_card": [
         "Incredible Ecclesia, the Virtuous",

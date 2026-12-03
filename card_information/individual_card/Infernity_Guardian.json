@@ -1,11 +1,13 @@
 {
+    "password": 51566770,
+    "forbidden_limited_status": null,
     "name": "Infernity Guardian",
     "filename": "Infernity_Guardian",
     "card_text": "While you have no cards in your hand, this face-up card cannot be destroyed by battle or by card effects.",
     "release_date": "2009-05-19",
     "available_set": [
-        "Yu-Gi-Oh! 5D's STARDUST ACCELERATOR \uff0d WORLD CHAMPIONSHIP 2009 \uff0d Bundles",
-        "GOLD SERIES 3"
+        "GOLD SERIES 3",
+        "Yu-Gi-Oh! 5D's STARDUST ACCELERATOR \uff0d WORLD CHAMPIONSHIP 2009 \uff0d Bundles"
     ],
     "related_card": [
         "Arsenal Summoner",

@@ -1,12 +1,14 @@
 {
+    "password": 40543231,
+    "forbidden_limited_status": null,
     "name": "Mitsurugi no Mikoto, Aramasa",
     "filename": "Mitsurugi_no_Mikoto__Aramasa",
     "card_text": "If this card is Normal or Special Summoned, or if this card is Tributed: You can add 1 \"Mitsurugi\" monster from your Deck to your hand, except \"Mitsurugi no Mikoto, Aramasa\". If another Reptile monster(s) you control would be destroyed by battle or card effect, you can Tribute this card instead. You can only use each effect of \"Mitsurugi no Mikoto, Aramasa\" once per turn.",
     "release_date": "2025-05-02",
     "available_set": [
-        "LEGENDARY MODERN DECKS 2026",
         "ALLIANCE INSIGHT",
-        "LEGENDARY MODERN DECKS 2026 - bonus card"
+        "LEGENDARY MODERN DECKS 2026 - bonus card",
+        "LEGENDARY MODERN DECKS 2026"
     ],
     "related_card": [
         "Ame no Habakiri no Mitsurugi",

@@ -1,0 +1,37 @@
+{
+    "password": 11637481,
+    "forbidden_limited_status": null,
+    "name": "U.A. Libero Spiker",
+    "filename": "U_A__Libero_Spiker",
+    "card_text": "You can Special Summon this card (from your hand) by returning 1 \"U.A.\" monster you control to the hand, except \"U.A. Libero Spiker\". You can only Special Summon \"U.A. Libero Spiker\" once per turn this way. During your opponent's Main Phase (Quick Effect): You can shuffle 1 Level 5 or higher \"U.A.\" monster from your hand into the Deck, and if you do, Special Summon 1 \"U.A.\" monster from your Deck with a different name, then return this card to the hand. You can only use this effect of \"U.A. Libero Spiker\" once per turn.",
+    "release_date": 1604592000,
+    "available_set": [
+        "PHANTOM RAGE"
+    ],
+    "related_card": [
+        34614289,
+        71279983,
+        9485511,
+        12931061,
+        49936169,
+        48636108,
+        72491806,
+        56421754,
+        70043345,
+        82419869,
+        47021196,
+        98229575,
+        35884610,
+        17264592,
+        43658697,
+        19814508,
+        61613388
+    ],
+    "attribute": 15,
+    "attack": 1800,
+    "defense": 1800,
+    "monster_type": 15,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

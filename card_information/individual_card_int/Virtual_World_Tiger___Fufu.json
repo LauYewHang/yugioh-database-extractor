@@ -1,0 +1,35 @@
+{
+    "password": 95243515,
+    "forbidden_limited_status": null,
+    "name": "Virtual World Tiger - Fufu",
+    "filename": "Virtual_World_Tiger___Fufu",
+    "card_text": "2+ Level 9 monsters\nGains the following effects, based on the number of \"Virtual World Gate\" cards you control.\n\u25cf2+: This card can attack directly.\n\u25cf4: This card is unaffected by activated card effects, except \"Virtual World\" cards.\nOnce per turn (Quick Effect): You can detach 1 material from this card, then target 1 Effect Monster you control and 1 Effect Monster on the field with a different Type and Attribute from it; negate their effects until the end of this turn.",
+    "release_date": 1683216000,
+    "available_set": [
+        "CYBERSTORM ACCESS"
+    ],
+    "related_card": [
+        35252119,
+        14886190,
+        61641818,
+        13364097,
+        50275295,
+        18249921,
+        8736823,
+        49966326,
+        92519087,
+        49088914,
+        20799347,
+        27069566,
+        86483512,
+        90664857,
+        12571621
+    ],
+    "attribute": 15,
+    "attack": 2600,
+    "defense": 2800,
+    "monster_type": 26,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 9
+}

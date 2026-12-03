@@ -1,17 +1,19 @@
 {
+    "password": 14878871,
+    "forbidden_limited_status": null,
     "name": "Rescue Cat",
     "filename": "Rescue_Cat",
     "card_text": "You can send this card to the GY; Special Summon 2 Level 3 or lower Beast monsters from your Deck, but their effects are negated, also they are destroyed during the End Phase. You can only use this effect of \"Rescue Cat\" once per turn.",
     "release_date": "2005-03-01",
     "available_set": [
-        "TURBO PACK BOOSTER ONE",
-        "25TH ANNIVERSARY RARITY COLLECTION 2",
-        "DARK REVELATION Volume 3",
         "DUELIST SAGA",
+        "MAXIMUM GOLD: EL DORADO",
         "TURBO PACK BOOSTER THREE",
+        "TURBO PACK BOOSTER ONE",
+        "DARK REVELATION Volume 3",
         "CHAMPION PACK GAME FIVE",
         "FLAMING ETERNITY",
-        "MAXIMUM GOLD: EL DORADO"
+        "25TH ANNIVERSARY RARITY COLLECTION 2"
     ],
     "related_card": [],
     "attribute": "EARTH",

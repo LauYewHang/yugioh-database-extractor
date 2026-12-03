@@ -1,11 +1,13 @@
 {
+    "password": 44373896,
+    "forbidden_limited_status": null,
     "name": "Destruction Dragon",
     "filename": "Destruction_Dragon",
     "card_text": "Must be Special Summoned with \"The Fang of Critias\", using \"Ring of Destruction\". Once per turn: You can target 1 card your opponent controls; destroy it. Then, if it was a Monster Card, inflict damage to your opponent equal to its original ATK.",
     "release_date": "2018-03-09",
     "available_set": [
-        "LEGENDARY COLLECTION KAIBA MEGA PACK",
-        "LEGENDARY COLLECTION KAIBA"
+        "LEGENDARY COLLECTION KAIBA",
+        "LEGENDARY COLLECTION KAIBA MEGA PACK"
     ],
     "related_card": [
         "Loop of Destruction",

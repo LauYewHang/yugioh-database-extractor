@@ -1,11 +1,13 @@
 {
+    "password": 60953949,
+    "forbidden_limited_status": null,
     "name": "Ancient Gear Box",
     "filename": "Ancient_Gear_Box",
     "card_text": "If this card is added from the Deck or Graveyard to your hand, except by drawing it: You can add 1 EARTH Machine-Type monster with 500 ATK and/or DEF from your Deck to your hand, except \"Ancient Gear Box\". You can only use this effect of \"Ancient Gear Box\" once per turn.",
     "release_date": "2014-05-16",
     "available_set": [
-        "MACHINE REACTOR STRUCTURE DECK",
-        "PRIMAL ORIGIN"
+        "PRIMAL ORIGIN",
+        "MACHINE REACTOR STRUCTURE DECK"
     ],
     "related_card": [
         "Ancient Gear Advance",

@@ -1,11 +1,13 @@
 {
+    "password": 97462632,
+    "forbidden_limited_status": "Limited",
     "name": "Griffoh",
     "filename": "Griffoh",
     "card_text": "(Quick Effect): You can discard this card, then activate 1 of these effects;\n\u25cfThe next battle or effect damage you take this turn will become 0.\n\u25cfSet 1 Quick-Play Spell or Trap that mentions \"Light and Darkness Ritual\" from your Deck. It can be activated this turn.\nYou can only use this effect of \"Griffoh\" once per turn. If you Ritual Summon exactly 1 Level 8 Ritual Monster with a card effect that requires use of monsters, this card can be used as the entire Tribute.",
     "release_date": "2026-06-27",
     "available_set": [
-        "CHAOS ORIGINS",
-        "CHAOS ORIGINS Core Booster Premiere!"
+        "CHAOS ORIGINS Core Booster Premiere!",
+        "CHAOS ORIGINS"
     ],
     "related_card": [
         "Black Chaos",

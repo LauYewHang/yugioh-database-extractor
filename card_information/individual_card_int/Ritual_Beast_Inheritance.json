@@ -1,0 +1,37 @@
+{
+    "password": 22501005,
+    "forbidden_limited_status": null,
+    "name": "Ritual Beast Inheritance",
+    "filename": "Ritual_Beast_Inheritance",
+    "card_text": "Monsters your opponent controls lose 200 ATK for each different Type among the \"Ritual Beast\" monsters you control. You can only use each of the following effects of \"Ritual Beast Inheritance\" once per turn. You can reveal 1 \"Ritual Beast\" monster in your hand; add 1 \"Ritual Beast\" monster with a different Type from your Deck to your hand, then discard 1 card. If 2 or more monsters are Special Summoned to your field at the same time (except during the Damage Step): You can target 1 monster on the field; change its battle position.",
+    "release_date": 1718899200,
+    "available_set": [
+        "BATTLES OF LEGEND: TERMINAL REVENGE"
+    ],
+    "related_card": [
+        57815601,
+        8321183,
+        11556339,
+        14513016,
+        87118301,
+        40907115,
+        57777714,
+        23166823,
+        86274272,
+        48063985,
+        56655675,
+        58811192,
+        69718652,
+        12678870,
+        96113307,
+        75457624,
+        86396750,
+        49885567,
+        13890468,
+        88123329,
+        23623653,
+        65193366
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

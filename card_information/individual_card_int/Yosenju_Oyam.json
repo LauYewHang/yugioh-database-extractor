@@ -1,0 +1,40 @@
+{
+    "password": 69838592,
+    "forbidden_limited_status": null,
+    "name": "Yosenju Oyam",
+    "filename": "Yosenju_Oyam",
+    "card_text": "When an opponent's monster declares a direct attack: You can send 1 \"Yosenju\" monster from your hand to the Graveyard, except \"Yosenju Oyam\"; Special Summon this card from your hand. You can only use this effect of \"Yosenju Oyam\" once per turn. At the start of the Damage Step, if this card battles an opponent's face-up monster: You can make this card's ATK and DEF become equal to the original ATK of the opponent's monster it is battling, until the end of this turn. When this card is destroyed by battle and sent to the Graveyard: You can add 1 \"Yosenju\" card from your Deck to your hand.",
+    "release_date": 1431619200,
+    "available_set": [
+        "CROSSED SOULS"
+    ],
+    "related_card": [
+        62681049,
+        93368494,
+        21364070,
+        27918963,
+        79861914,
+        85970321,
+        65247798,
+        92246806,
+        28630501,
+        23740893,
+        49249907,
+        39853199,
+        61884774,
+        58981727,
+        65025250,
+        91420254,
+        25244515,
+        54880296,
+        54903668,
+        10612222
+    ],
+    "attribute": 16,
+    "attack": "?",
+    "defense": "?",
+    "monster_type": 11,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

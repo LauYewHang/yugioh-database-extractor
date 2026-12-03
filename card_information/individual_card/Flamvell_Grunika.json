@@ -1,12 +1,14 @@
 {
+    "password": 77372241,
+    "forbidden_limited_status": null,
     "name": "Flamvell Grunika",
     "filename": "Flamvell_Grunika",
     "card_text": "If this card destroys a monster by battle and sends it to the GY: Inflict damage to your opponent equal to the original Level of the destroyed monster x 200.",
     "release_date": "2010-05-25",
     "available_set": [
-        "HIDDEN ARSENAL 2",
+        "DUEL TERMINAL 2",
         "HIDDEN ARSENAL CHAPTER 1",
-        "DUEL TERMINAL 2"
+        "HIDDEN ARSENAL 2"
     ],
     "related_card": [
         "Flamvell Archer",

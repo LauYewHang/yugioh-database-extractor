@@ -1,0 +1,20 @@
+{
+    "password": 42431833,
+    "forbidden_limited_status": null,
+    "name": "Spright Gamma Burst",
+    "filename": "Spright_Gamma_Burst",
+    "card_text": "All Level/Rank/Link 2 monsters currently on the field gain 1400 ATK/DEF until the end of this turn. During your Main Phase: You can banish this card from your GY, then target 1 Level/Rank/Link 2 monster you control; it gains 1400 ATK until the end of your opponent's turn. You can only use 1 \"Spright Gamma Burst\" effect per turn, and only once that turn.",
+    "release_date": 1659628800,
+    "available_set": [
+        "BATTLES OF LEGEND: TERMINAL REVENGE",
+        "POWER OF THE ELEMENTS"
+    ],
+    "related_card": [
+        76145933,
+        13533678,
+        88836438,
+        15443125
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

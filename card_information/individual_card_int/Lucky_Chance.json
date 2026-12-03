@@ -1,0 +1,15 @@
+{
+    "password": 96012004,
+    "forbidden_limited_status": null,
+    "name": "Lucky Chance",
+    "filename": "Lucky_Chance",
+    "card_text": "Once per Chain, if a monster effect is activated that tosses a coin once: Call heads or tails. If your call matches the coin toss for that monster effect, draw 1 card immediately after that effect resolves.",
+    "release_date": 1210608000,
+    "available_set": [
+        "OTS TOURNAMENT PACK 7",
+        "LIGHT OF DESTRUCTION"
+    ],
+    "related_card": [],
+    "spell_trap_type": 2,
+    "icon": 24
+}

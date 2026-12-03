@@ -1,13 +1,15 @@
 {
+    "password": 41463181,
+    "forbidden_limited_status": null,
     "name": "Salamangreat Heatleo",
     "filename": "Salamangreat_Heatleo",
     "card_text": "2+ FIRE Effect Monsters\nIf this card is Link Summoned: You can target 1 card in your opponent's Spell & Trap Zone; shuffle it into the Deck. Once per turn, during your Main Phase, if this card was Link Summoned using \"Salamangreat Heatleo\" as material: You can target 1 face-up monster on the field and 1 monster in your GY; the ATK of the first target becomes equal to the other target's, until the end of this turn.",
     "release_date": "2018-10-19",
     "available_set": [
-        "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
+        "STRUCTURE DECK: SOULBURNER",
         "LEGENDARY DUELISTS: SOULBURNING VOLCANO",
-        "SOUL FUSION",
-        "STRUCTURE DECK: SOULBURNER"
+        "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
+        "SOUL FUSION"
     ],
     "related_card": [
         "Burning Draw",

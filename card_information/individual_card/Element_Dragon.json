@@ -1,12 +1,14 @@
 {
+    "password": 30314994,
+    "forbidden_limited_status": null,
     "name": "Element Dragon",
     "filename": "Element_Dragon",
     "card_text": "This monster gets the following effect(s) while there is a monster(s) with the following Attribute(s) on the field:\n\u25cfFIRE: This card gains 500 ATK.\n\u25cfWIND: If this card destroyed your opponent's monster by battle, it can attack once again in a row.",
     "release_date": "2004-10-01",
     "available_set": [
-        "STRUCTURE DECK DRAGON'S ROAR",
+        "DARK REVELATION Volume 3",
         "SOUL OF THE DUELIST",
-        "DARK REVELATION Volume 3"
+        "STRUCTURE DECK DRAGON'S ROAR"
     ],
     "related_card": [],
     "attribute": "LIGHT",

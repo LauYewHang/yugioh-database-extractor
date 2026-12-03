@@ -1,0 +1,29 @@
+{
+    "password": 53094821,
+    "forbidden_limited_status": null,
+    "name": "Toon Terror",
+    "filename": "Toon_Terror",
+    "card_text": "When a Spell/Trap Card, or monster effect, is activated, while you control both \"Toon World\" and a Toon monster(s): Negate the activation, and if you do, destroy that card. You can only activate 1 \"Toon Terror\" per turn.",
+    "release_date": 1592496000,
+    "available_set": [
+        "TOON CHAOS",
+        "ULTIMATE TOURNAMENT PACK 2",
+        "BATTLES OF LEGEND: CRYSTAL REVENGE"
+    ],
+    "related_card": [
+        72921536,
+        71808988,
+        34314989,
+        8915275,
+        45536531,
+        34298391,
+        7293697,
+        91500017,
+        21296502,
+        43175858,
+        89997728,
+        15259703
+    ],
+    "spell_trap_type": 2,
+    "icon": 21
+}

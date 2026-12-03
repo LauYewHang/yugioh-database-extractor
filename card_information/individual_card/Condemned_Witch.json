@@ -1,13 +1,15 @@
 {
+    "password": 44656450,
+    "forbidden_limited_status": null,
     "name": "Condemned Witch",
     "filename": "Condemned_Witch",
     "card_text": "When this card is Normal Summoned: You can add 1 \"Forbidden\" Quick-Play Spell from your Deck to your hand. During your opponent's Main Phase (Quick Effect): You can Tribute this card; Special Summon 1 Level 4 Fairy monster from your Deck, except \"Condemned Witch\". You can only use each effect of \"Condemned Witch\" once per turn.",
     "release_date": "2018-10-19",
     "available_set": [
-        "BATTLES OF LEGEND: GLORIOUS GALLERY",
-        "SOUL FUSION",
         "EGYPTIAN GOD DECK: OBELISK THE TORMENTOR",
-        "Gold Series: Maximum Gold"
+        "BATTLES OF LEGEND: GLORIOUS GALLERY",
+        "Gold Series: Maximum Gold",
+        "SOUL FUSION"
     ],
     "related_card": [
         "Forbidden Chalice",

@@ -1,0 +1,19 @@
+{
+    "password": 95658967,
+    "forbidden_limited_status": null,
+    "name": "Ritual Sanctuary",
+    "filename": "Ritual_Sanctuary",
+    "card_text": "You can discard 1 Spell; add 1 LIGHT Ritual Monster or 1 Ritual Spell from your Deck to your hand. You can shuffle any number of Spells from your GY into the Deck, then target 1 LIGHT Fairy monster in your GY whose Level equals the number of cards you shuffled into the Deck; Special Summon it. You can only use each effect of \"Ritual Sanctuary\" once per turn.",
+    "release_date": 1471536000,
+    "available_set": [
+        "LEGENDARY DUELISTS: SISTERS OF THE ROSE",
+        "DRAGONS OF LEGEND: THE COMPLETE SERIES",
+        "DUELIST PACK - DIMENSIONAL GUARDIANS -",
+        "DRAGONS OF LEGEND -UNLEASHED-"
+    ],
+    "related_card": [
+        28053106
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

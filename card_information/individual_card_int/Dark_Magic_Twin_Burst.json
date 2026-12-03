@@ -1,0 +1,33 @@
+{
+    "password": 70168345,
+    "forbidden_limited_status": null,
+    "name": "Dark Magic Twin Burst",
+    "filename": "Dark_Magic_Twin_Burst",
+    "card_text": "Target 1 \"Dark Magician\" you control; it gains ATK equal to the combined ATK of all \"Dark Magician Girl\" currently on the field and in the GYs, until the end of this turn. You can only activate 1 \"Dark Magic Twin Burst\" per turn.",
+    "release_date": 1554220800,
+    "available_set": [
+        "DUEL POWER"
+    ],
+    "related_card": [
+        60709218,
+        54878729,
+        41735184,
+        71440209,
+        41350417,
+        46986414,
+        38033121,
+        2501624,
+        59400890,
+        41721210,
+        342673,
+        88570003,
+        12266229,
+        47963370,
+        35191415,
+        7084129,
+        23020408,
+        3078380
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

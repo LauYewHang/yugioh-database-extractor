@@ -1,19 +1,21 @@
 {
+    "password": 79109599,
+    "forbidden_limited_status": null,
     "name": "King of the Swamp",
     "filename": "King_of_the_Swamp",
     "card_text": "This card in your hand, field, or GY can be used as a substitute for any 1 Fusion Material whose name is mentioned on the Fusion Monster Card, but the other materials must be correct. You can discard this card to the GY; add 1 \"Polymerization\" from your Deck to your hand.",
     "release_date": "2004-06-01",
     "available_set": [
-        "ANCIENT SANCTUARY",
-        "FUSION ENFORCERS",
         "OTS TOURNAMENT PACK 20",
-        "LEGENDARY DECKS II",
+        "HOBBY LEAGUE 1",
         "Justice Hunters",
         "SPEED DUEL: BATTLE CITY FINALS",
+        "ANCIENT SANCTUARY",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
         "DARK REVELATION Volume 2",
-        "HOBBY LEAGUE 1",
-        "DUEL TERMINAL 4",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
+        "FUSION ENFORCERS",
+        "LEGENDARY DECKS II",
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Fusion Substitute",

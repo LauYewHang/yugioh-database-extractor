@@ -1,12 +1,14 @@
 {
+    "password": 61679541,
+    "forbidden_limited_status": null,
     "name": "Battlin' Boxer Rabbit Puncher",
     "filename": "Battlin__Boxer_Rabbit_Puncher",
     "card_text": "At the start of the Damage Step, if this card attacks a Defense Position monster: Destroy that monster.",
     "release_date": "2013-11-08",
     "available_set": [
         "LEGENDARY DUELISTS: SOULBURNING VOLCANO",
-        "2014 MEGA-TINS MEGA PACK",
-        "SHADOW SPECTERS"
+        "SHADOW SPECTERS",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Battlin' Boxer Big Bandage",

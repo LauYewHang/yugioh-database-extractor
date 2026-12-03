@@ -1,0 +1,36 @@
+{
+    "password": 39016067,
+    "forbidden_limited_status": null,
+    "name": "Wind Unicorn Parallel, the Dracoslayer",
+    "filename": "Wind_Unicorn_Parallel__the_Dracoslayer",
+    "card_text": "While this Pendulum Summoned card is in your Monster Zone, your opponent cannot target it with card effects, also it cannot be destroyed by your opponent's card effects. (Quick Effect): You can target 1 Pendulum Monster Card you control and 1 card your opponent controls; return them to the hand. You can only use this effect of \"Wind Unicorn Parallel, the Dracoslayer\" once per turn.",
+    "release_date": 1788451200,
+    "available_set": [
+        "MAGNIFICENT MONSTERS"
+    ],
+    "related_card": [
+        28720123,
+        22638495,
+        66092596,
+        14733538,
+        71817640,
+        87765315,
+        56347375,
+        18239909,
+        92746535,
+        3594985,
+        66384688,
+        88722973,
+        92332424,
+        34079868
+    ],
+    "attribute": 16,
+    "attack": 2000,
+    "defense": 2000,
+    "monster_type": 18,
+    "monster_card_type": 4098,
+    "level_rank_type": 1,
+    "level_rank_rating": 6,
+    "pendulum_effect": "If you have a card in your other Pendulum Zone: You can activate 1 of these effects;\n\u25cfSpecial Summon this card.\n\u25cfDestroy this card, and if you do, Special Summon 1 Level 5 or lower Pendulum Monster Card from your Pendulum Zone.\nYou can only use this effect of \"Wind Unicorn Parallel, the Dracoslayer\" once per turn.",
+    "pendulum_scale": 2
+}

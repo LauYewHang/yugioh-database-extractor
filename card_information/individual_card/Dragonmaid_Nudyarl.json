@@ -1,11 +1,13 @@
 {
+    "password": 49575521,
+    "forbidden_limited_status": null,
     "name": "Dragonmaid Nudyarl",
     "filename": "Dragonmaid_Nudyarl",
     "card_text": "Cannot be destroyed by card effects while you control a Fusion Monster. You can only use each of the following effects of \"Dragonmaid Nudyarl\" once per turn.\n\u25cfYou can discard this card, then target 1 monster in either GY; shuffle it into the Deck.\n\u25cfAt the end of the Battle Phase: You can return this card to the hand, and if you do, Special Summon 1 Level 2 \"Dragonmaid\" monster from your hand.",
     "release_date": "2019-11-22",
     "available_set": [
-        "MYSTIC FIGHTERS",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "MYSTIC FIGHTERS"
     ],
     "related_card": [
         "Chamber Dragonmaid",

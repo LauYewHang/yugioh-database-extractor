@@ -1,0 +1,27 @@
+{
+    "password": 75304793,
+    "forbidden_limited_status": null,
+    "name": "Symph Amplifire",
+    "filename": "Symph_Amplifire",
+    "card_text": "Each time an effect of a \"Symphonic Warrior\" card is activated, place 1 Symphonic Counter on this card when that effect resolves. All \"Symphonic Warrior\" monsters on the field gain 100 ATK for each Symphonic Counter on this card. Once per turn: You can remove 5 or 7 Symphonic Counters from your field; apply this effect, depending on the number of Symphonic Counters removed.\n\u25cf5: Inflict 300 damage to your opponent for each \"Symphonic Warrior\" card on the field.\n\u25cf7: Banish cards your opponent controls and/or in their GY, up to the number of \"Symphonic Warrior\" cards on the field.",
+    "release_date": 1486656000,
+    "available_set": [
+        "2017 MEGA-TINS MEGA PACK",
+        "RAGING TEMPEST",
+        "OTS TOURNAMENT PACK 19"
+    ],
+    "related_card": [
+        82735249,
+        68933343,
+        70204022,
+        94331452,
+        12525049,
+        43210483,
+        5399521,
+        31826057,
+        24070330,
+        49919798
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

@@ -1,12 +1,14 @@
 {
+    "password": 11260714,
+    "forbidden_limited_status": null,
     "name": "Darklord Superbia",
     "filename": "Darklord_Superbia",
     "card_text": "When this card is Special Summoned from the Graveyard: You can target 1 Fairy-Type monster in your Graveyard, except \"Darklord Superbia\"; Special Summon that target.",
     "release_date": "2010-05-15",
     "available_set": [
-        "Yu-Gi-Oh! CHAMPIONSHIP SERIES 2010",
         "DESTINY SOLDIERS",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS"
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS",
+        "Yu-Gi-Oh! CHAMPIONSHIP SERIES 2010"
     ],
     "related_card": [
         "Banishment of the Darklords",

@@ -1,0 +1,28 @@
+{
+    "password": 16066654,
+    "forbidden_limited_status": null,
+    "name": "R.B. Operation Test",
+    "filename": "R_B__Operation_Test",
+    "card_text": "When this card is activated: You can target 1 Level 3 or higher \"R.B.\" monster in your GY; Special Summon it. You can target any number of \"R.B.\" monsters you control; gain LP equal to their combined original ATK, and if you do, return them to the hand/Extra Deck, then you can Special Summon 1 \"R.B.\" monster from your hand. You can only use this effect of \"R.B. Operation Test\" once per turn. You can only activate 1 \"R.B. Operation Test\" per turn.",
+    "release_date": 1758816000,
+    "available_set": [
+        "DOOM OF DIMENSIONS"
+    ],
+    "related_card": [
+        78710386,
+        33438265,
+        6043161,
+        44573911,
+        17188206,
+        81794107,
+        43450363,
+        79859067,
+        80071619,
+        5109321,
+        32216688,
+        6821579,
+        79436874
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

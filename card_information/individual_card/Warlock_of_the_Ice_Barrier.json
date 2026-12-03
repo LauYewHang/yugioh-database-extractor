@@ -1,13 +1,15 @@
 {
+    "password": 18482591,
+    "forbidden_limited_status": null,
     "name": "Warlock of the Ice Barrier",
     "filename": "Warlock_of_the_Ice_Barrier",
     "card_text": "While you control another \"Ice Barrier\" monster, both players must Set Spell Cards before activating them, and cannot activate them until their next turn.",
     "release_date": "2011-01-28",
     "available_set": [
-        "STRUCTURE DECK: FREEZING CHAINS",
-        "DUEL TERMINAL 4",
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
         "HIDDEN ARSENAL CHAPTER 1",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "STRUCTURE DECK: FREEZING CHAINS",
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Blizzed, Defender of the Ice Barrier",

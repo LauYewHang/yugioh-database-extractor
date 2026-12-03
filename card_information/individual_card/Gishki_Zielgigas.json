@@ -1,11 +1,13 @@
 {
+    "password": 66729231,
+    "forbidden_limited_status": null,
     "name": "Gishki Zielgigas",
     "filename": "Gishki_Zielgigas",
     "card_text": "You can Ritual Summon this card with any \"Gishki\" Ritual Spell Card. Once per turn: You can pay 1000 Life Points; draw 1 card, and if you do, reveal it, then, if it was a \"Gishki\" monster, shuffle 1 card from the field into the Deck.",
     "release_date": "2013-02-01",
     "available_set": [
-        "DUEL TERMINAL 7B",
-        "HIDDEN ARSENAL 7 KNIGHT OF STARS"
+        "HIDDEN ARSENAL 7 KNIGHT OF STARS",
+        "DUEL TERMINAL 7B"
     ],
     "related_card": [
         "Aquamirror Illusion",

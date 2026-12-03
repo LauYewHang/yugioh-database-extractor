@@ -1,12 +1,14 @@
 {
+    "password": 49513164,
+    "forbidden_limited_status": null,
     "name": "Invoked Raidjin",
     "filename": "Invoked_Raidjin",
     "card_text": "\"Aleister the Invoker\" + 1 WIND monster\nOnce per turn (Quick Effect): You can target 1 face-up monster on the field; change it to face-down Defense Position.",
     "release_date": "2017-02-24",
     "available_set": [
-        "BATTLES OF LEGEND: GLORIOUS GALLERY",
         "BATTLES OF LEGEND: ARMAGEDDON",
-        "FUSION ENFORCERS"
+        "FUSION ENFORCERS",
+        "BATTLES OF LEGEND: GLORIOUS GALLERY"
     ],
     "related_card": [
         "Aiwass, Divine Spirit of the Law",

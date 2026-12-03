@@ -1,15 +1,17 @@
 {
+    "password": 90810762,
+    "forbidden_limited_status": null,
     "name": "Raging Flame Sprite",
     "filename": "Raging_Flame_Sprite",
     "card_text": "This card can attack directly. If this card inflicts battle damage to your opponent by a direct attack: It gains 1000 ATK.",
     "release_date": "2004-12-01",
     "available_set": [
+        "BATTLE PACK EPIC DAWN",
+        "ONSLAUGHT OF THE FIRE KINGS STRUCTURE DECK",
         "SPEED DUEL GX: DUEL ACADEMY BOX",
-        "RISE OF DESTINY",
         "DARK REVELATION Volume 3",
         "STRUCTURE DECK BLAZE OF DESTRUCTION",
-        "ONSLAUGHT OF THE FIRE KINGS STRUCTURE DECK",
-        "BATTLE PACK EPIC DAWN"
+        "RISE OF DESTINY"
     ],
     "related_card": [],
     "attribute": "FIRE",

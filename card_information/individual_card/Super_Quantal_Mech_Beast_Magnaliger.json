@@ -1,11 +1,13 @@
 {
+    "password": 57031794,
+    "forbidden_limited_status": null,
     "name": "Super Quantal Mech Beast Magnaliger",
     "filename": "Super_Quantal_Mech_Beast_Magnaliger",
     "card_text": "2 Level 5 monsters\nCannot attack unless it has material. Once per turn: You can detach 1 material from this card, then target 1 monster on the field; destroy it. This is a Quick Effect if this card has \"Super Quantum Red Layer\" as material. Once per turn: You can attach 1 \"Super Quantum\" monster from your hand or field to this card as material.",
     "release_date": "2016-02-12",
     "available_set": [
-        "OTS TOURNAMENT PACK 10",
-        "WING RAIDERS"
+        "WING RAIDERS",
+        "OTS TOURNAMENT PACK 10"
     ],
     "related_card": [
         "Layer 19 \"Sudden Incursion! Super Quantum Black!!\"",

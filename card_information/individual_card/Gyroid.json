@@ -1,18 +1,20 @@
 {
+    "password": 18325492,
+    "forbidden_limited_status": null,
     "name": "Gyroid",
     "filename": "Gyroid",
     "card_text": "The first time this card would be destroyed by battle each turn, it is not destroyed.",
     "release_date": "2005-08-06",
     "available_set": [
-        "SPEED DUEL GX: DUEL ACADEMY BOX",
         "DEMO DECK 2015",
+        "BATTLE PACK 3 MONSTER LEAGUE",
         "BATTLE PACK EPIC DAWN",
-        "SPEED DUEL GX: MIDTERM PARADOX",
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
         "DARK REVELATION Volume 4",
-        "CYBERNETIC REVOLUTION",
         "2-PLAYER STARTER SET",
         "STARTER DECK SYRUS TRUESDALE",
-        "BATTLE PACK 3 MONSTER LEAGUE",
+        "SPEED DUEL GX: MIDTERM PARADOX",
+        "CYBERNETIC REVOLUTION",
         "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [

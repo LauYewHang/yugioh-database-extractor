@@ -1,20 +1,22 @@
 {
+    "password": 83039729,
+    "forbidden_limited_status": null,
     "name": "Grandmaster of the Six Samurai",
     "filename": "Grandmaster_of_the_Six_Samurai",
     "card_text": "You can only control 1 \"Grandmaster of the Six Samurai\". If you control a \"Six Samurai\" monster, you can Special Summon this card (from your hand). If this card in your possession is destroyed by an opponent's card effect: Target 1 \"Six Samurai\" monster in your GY; add that target to your hand.",
     "release_date": "2007-02-24",
     "available_set": [
-        "TURBO PACK BOOSTER ONE",
+        "STRIKE OF NEOS",
+        "RA YELLOW MEGA PACK",
+        "SPIRIT WARRIORS",
         "DUEL TERMINAL 6B",
+        "TURBO PACK BOOSTER ONE",
+        "GOLD SERIES",
+        "SAMURAI WARLORDS STRUCTURE DECK",
+        "BATTLE PACK TOURNAMENT",
         "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "QUARTER CENTURY BONANZA",
-        "STRIKE OF NEOS Sneak Peek",
-        "RA YELLOW MEGA PACK",
-        "STRIKE OF NEOS",
-        "BATTLE PACK TOURNAMENT",
-        "SPIRIT WARRIORS",
-        "SAMURAI WARLORDS STRUCTURE DECK",
-        "GOLD SERIES"
+        "STRIKE OF NEOS Sneak Peek"
     ],
     "related_card": [
         "Anarchist Monk of the Six Samurai",

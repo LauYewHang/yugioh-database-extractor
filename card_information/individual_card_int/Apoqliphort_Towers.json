@@ -1,0 +1,36 @@
+{
+    "password": 27279764,
+    "forbidden_limited_status": null,
+    "name": "Apoqliphort Towers",
+    "filename": "Apoqliphort_Towers",
+    "card_text": "Cannot be Special Summoned. Requires 3 \"Qli\" Tributes to Normal Summon/Set. If this card is Normal Summoned/Set, it is unaffected by Spell/Trap effects and by activated effects from any monster whose original Level/Rank is lower than this card's current Level. All Special Summoned monsters lose 500 ATK and DEF. Once per turn: You can make your opponent send 1 monster from their hand or their side of the field to the Graveyard (their choice).",
+    "release_date": 1415289600,
+    "available_set": [
+        "THE NEW CHALLENGERS"
+    ],
+    "related_card": [
+        40061558,
+        43034264,
+        20447641,
+        4450854,
+        91907707,
+        87588741,
+        64496451,
+        22423493,
+        37991342,
+        51194046,
+        65518099,
+        90885155,
+        13073850,
+        30845999,
+        20426907,
+        17639150
+    ],
+    "attribute": 15,
+    "attack": 3000,
+    "defense": 2600,
+    "monster_type": 7,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 10
+}

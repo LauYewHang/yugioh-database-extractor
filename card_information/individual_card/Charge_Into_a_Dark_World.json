@@ -1,11 +1,13 @@
 {
+    "password": 85325774,
+    "forbidden_limited_status": null,
     "name": "Charge Into a Dark World",
     "filename": "Charge_Into_a_Dark_World",
     "card_text": "Target 1 Level 4 or lower Fiend monster in your GY; Special Summon it, then discard 1 Fiend monster. You can only activate 1 \"Charge Into a Dark World\" per turn.",
     "release_date": "2020-11-06",
     "available_set": [
-        "PHANTOM RAGE",
         "2021 TIN OF ANCIENT BATTLES",
+        "PHANTOM RAGE",
         "STRUCTURE DECK: DARK WORLD"
     ],
     "related_card": [

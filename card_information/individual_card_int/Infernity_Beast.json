@@ -1,0 +1,43 @@
+{
+    "password": 7264861,
+    "forbidden_limited_status": null,
+    "name": "Infernity Beast",
+    "filename": "Infernity_Beast",
+    "card_text": "If this card attacks while you have no cards in your hand, your opponent cannot activate any Spell or Trap Cards until after the Damage Step.",
+    "release_date": 1251734400,
+    "available_set": [
+        "ANCIENT PROPHECY",
+        "SPEED DUEL: ATTACK FROM THE DEEP"
+    ],
+    "related_card": [
+        19828680,
+        99177923,
+        9059700,
+        51717541,
+        18712704,
+        17502671,
+        14550855,
+        66957584,
+        86197239,
+        56209279,
+        86547356,
+        54320860,
+        82434071,
+        15313433,
+        46435376,
+        12541409,
+        74148483,
+        40555959,
+        4599182,
+        45313724,
+        63665606,
+        30562585
+    ],
+    "attribute": 12,
+    "attack": 1600,
+    "defense": 1200,
+    "monster_type": 11,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

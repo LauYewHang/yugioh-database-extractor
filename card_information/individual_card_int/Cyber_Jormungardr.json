@@ -1,0 +1,37 @@
+{
+    "password": 19715246,
+    "forbidden_limited_status": null,
+    "name": "Cyber Jormungardr",
+    "filename": "Cyber_Jormungardr",
+    "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned by card effect. If your opponent controls a monster: You can Special Summon this card from your hand, then take 1 \"Cyber Dragon\" from your Deck, and either Special Summon it or equip it to this card as an Equip Spell, also you cannot Special Summon for the rest of this turn, except Machine monsters. You can return 1 \"Cyber Dragon\" you control to the hand; add 1 \"Polymerization\" from your Deck or GY to your hand. You can only use each effect of \"Cyber Jormungardr\" once per turn.",
+    "release_date": 1746115200,
+    "available_set": [
+        "ALLIANCE INSIGHT"
+    ],
+    "related_card": [
+        79875526,
+        70095154,
+        23893227,
+        59281922,
+        56364287,
+        1142880,
+        46724542,
+        29975188,
+        5373478,
+        32768230,
+        5370235,
+        56100345,
+        63031396,
+        74335036,
+        24094653,
+        2507443,
+        26439287
+    ],
+    "attribute": 11,
+    "attack": 1000,
+    "defense": 2100,
+    "monster_type": 7,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 5
+}

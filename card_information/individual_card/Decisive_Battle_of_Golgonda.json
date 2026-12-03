@@ -1,11 +1,13 @@
 {
+    "password": 70485614,
+    "forbidden_limited_status": null,
     "name": "Decisive Battle of Golgonda",
     "filename": "Decisive_Battle_of_Golgonda",
     "card_text": "This card's name becomes \"Great Sand Sea - Gold Golgonda\" while on the field or in the GY. Once per turn, if a card(s) you control would be destroyed by battle or card effect, you can send 1 Fusion Monster that mentions \"Fallen of Albaz\" as material from your Extra Deck to the GY, instead. During the End Phase, if you have \"Fallen of Albaz\" on your field or in your GY: You can Special Summon 1 \"Springans\" monster from your hand or Deck. You can only use this effect of \"Decisive Battle of Golgonda\" once per turn.",
     "release_date": "2022-10-21",
     "available_set": [
-        "DARKWING BLAST",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "DARKWING BLAST"
     ],
     "related_card": [
         "Albaz the Ashen",

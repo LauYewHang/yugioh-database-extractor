@@ -1,11 +1,13 @@
 {
+    "password": 26993374,
+    "forbidden_limited_status": null,
     "name": "X-Saber Uruz",
     "filename": "X_Saber_Uruz",
     "card_text": "When this card destroys an opponent's monster by battle and sends it to the Graveyard, you can Tribute this card to return the destroyed card to the top of its owner's Deck.",
     "release_date": "2009-11-10",
     "available_set": [
-        "DUEL TERMINAL 1",
-        "HIDDEN ARSENAL"
+        "HIDDEN ARSENAL",
+        "DUEL TERMINAL 1"
     ],
     "related_card": [
         "At One With the Sword",

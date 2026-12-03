@@ -1,12 +1,14 @@
 {
+    "password": 16940215,
+    "forbidden_limited_status": null,
     "name": "Naturia Vein",
     "filename": "Naturia_Vein",
     "card_text": "When your opponent activates a Spell/Trap Card (Quick Effect): You can Tribute 1 \"Naturia\" monster and this card; negate the activation, and if you do, destroy that card.",
     "release_date": "2010-05-25",
     "available_set": [
-        "HIDDEN ARSENAL 2",
+        "DUEL TERMINAL 2",
         "HIDDEN ARSENAL CHAPTER 1",
-        "DUEL TERMINAL 2"
+        "HIDDEN ARSENAL 2"
     ],
     "related_card": [
         "Barkion's Bark",

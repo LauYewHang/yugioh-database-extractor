@@ -1,4 +1,6 @@
 {
+    "password": 2414168,
+    "forbidden_limited_status": null,
     "name": "Interrupt Resistor",
     "filename": "Interrupt_Resistor",
     "card_text": "When you take battle damage: You can Special Summon this card from your hand, and if you do, it gains ATK equal to the damage you took. Once per turn, during damage calculation, when another Defense Position monster you control is attacked by an opponent's monster (Quick Effect): You can activate this effect; during this damage calculation, your attacked monster's DEF becomes equal to this card's DEF, also it cannot be destroyed by that battle.",

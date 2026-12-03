@@ -1,12 +1,14 @@
 {
+    "password": 24644634,
+    "forbidden_limited_status": null,
     "name": "Naturia White Oak",
     "filename": "Naturia_White_Oak",
     "card_text": "When your opponent activates a card or effect that targets this card (Quick Effect): You can send this card from the field to the GY; Special Summon 2 Level 4 or lower \"Naturia\" monsters from your Deck, but they cannot declare an attack, also destroy them during your End Phase.",
     "release_date": "2011-01-28",
     "available_set": [
-        "DUEL TERMINAL 4",
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
         "HIDDEN ARSENAL CHAPTER 1",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Barkion's Bark",

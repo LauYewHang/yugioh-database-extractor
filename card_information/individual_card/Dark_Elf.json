@@ -1,12 +1,14 @@
 {
+    "password": 21417692,
+    "forbidden_limited_status": null,
     "name": "Dark Elf",
     "filename": "Dark_Elf",
     "card_text": "This card requires a cost of 1000 of your own Life Points to attack.",
     "release_date": "2002-06-26",
     "available_set": [
+        "METAL RAIDERS",
         "TOURNAMENT PACK 3RD SEASON",
-        "METAL RAIDERS (LC01 25th Anniversary Edition)",
-        "METAL RAIDERS"
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
     ],
     "related_card": [],
     "attribute": "DARK",

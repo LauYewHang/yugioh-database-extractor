@@ -1,12 +1,14 @@
 {
+    "password": 63851864,
+    "forbidden_limited_status": null,
     "name": "Break! Draw!",
     "filename": "Break__Draw_",
     "card_text": "Equip only to a Machine monster. If the equipped monster destroys an opponent's monster by battle and sends it to the GY: Draw 1 card. Destroy this card during your 3rd End Phase after activation.",
     "release_date": "2010-02-16",
     "available_set": [
         "ABSOLUTE POWERFORCE",
-        "ASTRAL PACK FOUR",
-        "SPEED DUEL: SCARS OF BATTLE"
+        "SPEED DUEL: SCARS OF BATTLE",
+        "ASTRAL PACK FOUR"
     ],
     "related_card": [],
     "spell_trap_type": "Spell",

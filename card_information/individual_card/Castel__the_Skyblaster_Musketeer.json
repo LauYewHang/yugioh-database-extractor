@@ -1,19 +1,21 @@
 {
+    "password": 82633039,
+    "forbidden_limited_status": null,
     "name": "Castel, the Skyblaster Musketeer",
     "filename": "Castel__the_Skyblaster_Musketeer",
     "card_text": "2 Level 4 monsters\nYou can detach 1 material from this card, then target 1 face-up monster on the field; change it to face-down Defense Position. You can detach 2 materials from this card, then target 1 other face-up card on the field; shuffle it into the Deck. You can only use 1 \"Castel, the Skyblaster Musketeer\" effect per turn, and only once that turn.",
     "release_date": "2014-08-15",
     "available_set": [
-        "DEMO PROGRESSION SET 2026",
-        "DUELIST ALLIANCE",
-        "PREMIUM GOLD: INFINITE GOLD",
-        "THE GRAND CREATORS",
+        "QUARTER CENTURY STAMPEDE",
         "DUELIST SAGA",
-        "Duel Devastator",
-        "2015 MEGA-TINS",
         "ASTRAL PACK SEVEN",
+        "Duel Devastator",
         "2-PLAYER STARTER SET",
-        "QUARTER CENTURY STAMPEDE"
+        "DUELIST ALLIANCE",
+        "THE GRAND CREATORS",
+        "DEMO PROGRESSION SET 2026",
+        "2015 MEGA-TINS",
+        "PREMIUM GOLD: INFINITE GOLD"
     ],
     "related_card": [
         "Phantom Skyblaster"

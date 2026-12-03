@@ -1,0 +1,41 @@
+{
+    "password": 67696066,
+    "forbidden_limited_status": null,
+    "name": "Performage Trick Clown",
+    "filename": "Performage_Trick_Clown",
+    "card_text": "If this card is sent to the GY: You can target 1 \"Performage\" monster in your GY; Special Summon it, but its ATK/DEF become 0, then you take 1000 damage. You can only use this effect of \"Performage Trick Clown\" once per turn.",
+    "release_date": 1438876800,
+    "available_set": [
+        "BATTLES OF LEGEND: RELENTLESS REVENGE",
+        "STRUCTURE DECK: SHADDOLL SHOWDOWN",
+        "2016 MEGA-TINS MEGA PACK",
+        "VALIANT SMASHERS",
+        "CLASH OF REBELLIONS"
+    ],
+    "related_card": [
+        79777187,
+        92530005,
+        6812770,
+        68819554,
+        7934362,
+        4807253,
+        31292357,
+        71578874,
+        7563579,
+        69655484,
+        4081665,
+        6659193,
+        17016362,
+        33206889,
+        34323367,
+        70417076,
+        93983867
+    ],
+    "attribute": 11,
+    "attack": 1600,
+    "defense": 1200,
+    "monster_type": 18,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

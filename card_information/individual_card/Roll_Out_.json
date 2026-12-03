@@ -1,14 +1,16 @@
 {
+    "password": 91597389,
+    "forbidden_limited_status": null,
     "name": "Roll Out!",
     "filename": "Roll_Out_",
     "card_text": "Target 1 Union monster in your GY; equip that target to an appropriate monster you control for that Union monster's effect.",
     "release_date": "2005-11-05",
     "available_set": [
-        "STRUCTURE DECK MACHINE RE-VOLT",
-        "STRUCTURE DECK : SETO KAIBA",
         "ELEMENTAL ENERGY",
         "Speed Duel: Battle City Box",
         "DARK REVELATION Volume 4",
+        "STRUCTURE DECK : SETO KAIBA",
+        "STRUCTURE DECK MACHINE RE-VOLT",
         "GEARGIA RAMPAGE STRUCTURE DECK",
         "MACHINA MAYHEM STRUCTURE DECK"
     ],

@@ -1,0 +1,21 @@
+{
+    "password": 48659020,
+    "forbidden_limited_status": null,
+    "name": "Spirit Caller",
+    "filename": "Spirit_Caller",
+    "card_text": "FLIP: You can Special Summon 1 Level 3 or lower Normal Monster from your Graveyard to your side of the field.",
+    "release_date": 1086019200,
+    "available_set": [
+        "ANCIENT SANCTUARY",
+        "STARTER DECK 2006",
+        "DARK REVELATION Volume 2"
+    ],
+    "related_card": [],
+    "attribute": 11,
+    "attack": 1000,
+    "defense": 1000,
+    "monster_type": 18,
+    "monster_card_type": 2050,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

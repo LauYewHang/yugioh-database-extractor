@@ -1,0 +1,17 @@
+{
+    "password": 7653207,
+    "forbidden_limited_status": null,
+    "name": "Aqua Jet",
+    "filename": "Aqua_Jet",
+    "card_text": "Target 1 face-up Fish, Sea Serpent, or Aqua-Type monster you control; it gains 1000 ATK.",
+    "release_date": 1313424000,
+    "available_set": [
+        "GENERATION FORCE",
+        "REALM OF THE SEA EMPEROR STRUCTURE DECK"
+    ],
+    "related_card": [
+        90315086
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

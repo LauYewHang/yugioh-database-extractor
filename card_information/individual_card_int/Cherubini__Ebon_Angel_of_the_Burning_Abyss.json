@@ -1,0 +1,42 @@
+{
+    "password": 58699500,
+    "forbidden_limited_status": null,
+    "name": "Cherubini, Ebon Angel of the Burning Abyss",
+    "filename": "Cherubini__Ebon_Angel_of_the_Burning_Abyss",
+    "card_text": "2 Level 3 monsters\nMonsters this card points to cannot be destroyed by card effects. If this card would be destroyed by battle or an opponent's card effect, you can send 1 other card you control to the GY instead. You can send 1 Level 3 monster from your Deck to the GY, then target 1 \"Burning Abyss\" monster on the field; it gains ATK/DEF equal to the ATK/DEF of the monster sent to the GY, until the end of this turn. You can only use this effect of \"Cherubini, Ebon Angel of the Burning Abyss\" once per turn.",
+    "release_date": 1556812800,
+    "available_set": [
+        "2020 TIN OF LOST MEMORIES",
+        "DARK NEOSTORM",
+        "25TH ANNIVERSARY RARITY COLLECTION"
+    ],
+    "related_card": [
+        47728740,
+        81992475,
+        27552504,
+        9342162,
+        73213494,
+        57143342,
+        18386170,
+        83531441,
+        45593826,
+        36553319,
+        36006208,
+        62835876,
+        20758643,
+        62957424,
+        35330871,
+        734741,
+        84764038,
+        44771289,
+        20036055,
+        601193
+    ],
+    "attribute": 12,
+    "attack": 500,
+    "defense": null,
+    "monster_type": 17,
+    "monster_card_type": 8194,
+    "link_rating": 2,
+    "link_arrow": 10
+}

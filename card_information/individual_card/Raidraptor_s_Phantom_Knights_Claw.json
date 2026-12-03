@@ -1,11 +1,13 @@
 {
+    "password": 13486638,
+    "forbidden_limited_status": null,
     "name": "Raidraptor's Phantom Knights Claw",
     "filename": "Raidraptor_s_Phantom_Knights_Claw",
     "card_text": "When a monster effect is activated: Detach 1 material from your DARK Xyz Monster; negate the activation, and if you do, destroy that card, then if the detached material was a \"The Phantom Knights\", \"Raidraptor\", or \"Xyz Dragon\" card, 1 \"Raidraptor\" Xyz Monster you control gains ATK equal to that destroyed monster's original ATK. You can only activate 1 \"Raidraptor's Phantom Knights Claw\" per turn.",
     "release_date": "2020-11-06",
     "available_set": [
-        "PHANTOM RAGE",
-        "2021 TIN OF ANCIENT BATTLES"
+        "2021 TIN OF ANCIENT BATTLES",
+        "PHANTOM RAGE"
     ],
     "related_card": [
         "Arc Rebellion Xyz Dragon",

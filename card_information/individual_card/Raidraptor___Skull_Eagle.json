@@ -1,11 +1,13 @@
 {
+    "password": 45184165,
+    "forbidden_limited_status": null,
     "name": "Raidraptor - Skull Eagle",
     "filename": "Raidraptor___Skull_Eagle",
     "card_text": "If this card is detached from an Xyz Monster and sent to the Graveyard to activate that monster's effect: You can banish this card from your Graveyard, then target 1 \"Raidraptor\" card in your Graveyard; add it to your hand. You can only use this effect of \"Raidraptor - Skull Eagle\" once per turn. An Xyz Monster that was Summoned using this card on the field as Xyz Material gains this effect.\n\u25cfIf it is Xyz Summoned: It gains 300 ATK.",
     "release_date": "2015-11-06",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "DIMENSION OF CHAOS"
+        "DIMENSION OF CHAOS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Phantom Knights' Rank-Up-Magic Force",

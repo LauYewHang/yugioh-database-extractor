@@ -1,11 +1,13 @@
 {
+    "password": 61654098,
+    "forbidden_limited_status": null,
     "name": "World Legacy Discovery",
     "filename": "World_Legacy_Discovery",
     "card_text": "All \"World Chalice\" monsters on the field gain 300 ATK/DEF. Once per turn, if a face-up \"World Chalice\" monster you control is destroyed by battle, or leaves the field because of an opponent's card effect: You can target 1 \"World Chalice\" monster in your GY; Special Summon it in Defense Position.",
     "release_date": "2017-08-04",
     "available_set": [
-        "2018 MEGA-TINS MEGA PACK",
         "CODE OF THE DUELIST",
+        "2018 MEGA-TINS MEGA PACK",
         "BATTLES OF LEGEND: RELENTLESS REVENGE"
     ],
     "related_card": [

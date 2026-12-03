@@ -1,0 +1,35 @@
+{
+    "password": 54880296,
+    "forbidden_limited_status": null,
+    "name": "Yosenju Wind Worship",
+    "filename": "Yosenju_Wind_Worship",
+    "card_text": "If you control 3 or more \"Yosenju\" Monster Cards with different names: Return as many \"Yosenju\" Monster Cards you control to the hand as possible, then you can draw until you have 5 cards in your hand. You can only activate 1 \"Yosenju Wind Worship\" per turn.",
+    "release_date": 1564156800,
+    "available_set": [
+        "RISING RAMPAGE"
+    ],
+    "related_card": [
+        62681049,
+        93368494,
+        21364070,
+        27918963,
+        79861914,
+        85970321,
+        65247798,
+        92246806,
+        28630501,
+        23740893,
+        49249907,
+        39853199,
+        61884774,
+        69838592,
+        58981727,
+        65025250,
+        91420254,
+        25244515,
+        54903668,
+        10612222
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

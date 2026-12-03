@@ -1,10 +1,13 @@
 {
+    "password": 75390004,
+    "forbidden_limited_status": null,
     "name": "Megazowler",
     "filename": "Megazowler",
     "card_text": "Nothing stands in the way of this spike-covered dinosaur!",
     "release_date": "2013-10-11",
     "available_set": [
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK"
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "GLORIOUS VICTORS"
     ],
     "related_card": [],
     "attribute": "EARTH",

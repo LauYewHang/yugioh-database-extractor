@@ -1,12 +1,14 @@
 {
+    "password": 15746348,
+    "forbidden_limited_status": null,
     "name": "Eria the Water Channeler",
     "filename": "Eria_the_Water_Channeler",
     "card_text": "(This card is always treated as a \"Charmer\" card.)\nYou can discard this card and 1 other WATER monster; add 1 WATER monster from your Deck to your hand with an equal or higher Level than the other discarded monster, also you cannot activate non-WATER monster effects for the rest of this turn. When your WATER monster is destroyed by battle: You can Special Summon this card from your hand. You can only use each effect of \"Eria the Water Channeler\" once per turn.",
     "release_date": "2024-10-11",
     "available_set": [
         "THE CHRONICLES DECK: SPIRIT CHARMERS (ALL-FOIL EDITION)",
-        "2025 MEGA-PACK TIN",
-        "RAGE OF THE ABYSS"
+        "RAGE OF THE ABYSS",
+        "2025 MEGA-PACK TIN"
     ],
     "related_card": [
         "Aussa the Earth Channeler",

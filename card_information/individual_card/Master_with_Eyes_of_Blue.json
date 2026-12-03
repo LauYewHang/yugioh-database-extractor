@@ -1,16 +1,18 @@
 {
+    "password": 45644898,
+    "forbidden_limited_status": null,
     "name": "Master with Eyes of Blue",
     "filename": "Master_with_Eyes_of_Blue",
     "card_text": "When this card is Normal Summoned: You can target 1 Level 1 LIGHT Tuner in your GY; add it to your hand. You can shuffle this card from your GY into the Deck, then target 1 Effect Monster you control; send it to the GY, and if you do, Special Summon 1 \"Blue-Eyes\" monster from your GY, other than the sent monster. You can only use this effect of \"Master with Eyes of Blue\" once per turn.",
     "release_date": "2016-05-06",
     "available_set": [
-        "DEMO PROGRESSION SET 2026",
-        "SHINING VICTORIES",
-        "LEGENDARY DECKS II",
         "2017 MEGA-TINS MEGA PACK",
-        "LEGENDARY DUELISTS: SEASON 2",
+        "SHINING VICTORIES",
+        "STRUCTURE DECK: BLUE-EYES WHITE DESTINY",
         "LEGENDARY COLLECTION KAIBA MEGA PACK",
-        "STRUCTURE DECK: BLUE-EYES WHITE DESTINY"
+        "DEMO PROGRESSION SET 2026",
+        "LEGENDARY DUELISTS: SEASON 2",
+        "LEGENDARY DECKS II"
     ],
     "related_card": [
         "Blue-Eyes Abyss Dragon",

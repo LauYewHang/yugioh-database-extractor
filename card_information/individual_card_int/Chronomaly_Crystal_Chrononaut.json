@@ -1,0 +1,41 @@
+{
+    "password": 93730230,
+    "forbidden_limited_status": null,
+    "name": "Chronomaly Crystal Chrononaut",
+    "filename": "Chronomaly_Crystal_Chrononaut",
+    "card_text": "2 Level 3 monsters\nOnce per turn, when this card is targeted for an attack: You can detach 1 Xyz Material from this card; this turn, this card cannot be destroyed by battle or by card effects, also your opponent takes any Battle Damage you would have taken from battles involving this card.",
+    "release_date": 1346083200,
+    "available_set": [
+        "RETURN OF THE DUELIST"
+    ],
+    "related_card": [
+        24506253,
+        20154092,
+        4357063,
+        15941690,
+        51435705,
+        50797682,
+        88552992,
+        72837335,
+        97112505,
+        87430304,
+        67559101,
+        24861088,
+        26345570,
+        93543806,
+        90951921,
+        98204536,
+        2089016,
+        2609443,
+        65591858,
+        50260683,
+        86555018
+    ],
+    "attribute": 11,
+    "attack": 2100,
+    "defense": 1000,
+    "monster_type": 21,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 3
+}

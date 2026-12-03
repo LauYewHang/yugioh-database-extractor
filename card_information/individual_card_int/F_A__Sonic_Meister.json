@@ -1,0 +1,41 @@
+{
+    "password": 67045745,
+    "forbidden_limited_status": null,
+    "name": "F.A. Sonic Meister",
+    "filename": "F_A__Sonic_Meister",
+    "card_text": "Gains ATK equal to its Level x 300. Cannot be destroyed by battle with an opponent's monster whose original Level/Rank is lower than this card's Level. Each time a \"F.A.\" Spell/Trap Card or effect is activated: You can increase this card's Level by 1. If this card is Level 7 or higher, it can make up to 2 attacks on monsters during each Battle Phase.",
+    "release_date": 1501776000,
+    "available_set": [
+        "CODE OF THE DUELIST",
+        "2018 MEGA-TINS MEGA PACK"
+    ],
+    "related_card": [
+        39271553,
+        39838559,
+        1061200,
+        6764709,
+        33158448,
+        5641251,
+        66322203,
+        93449450,
+        75676192,
+        2144946,
+        32036866,
+        38532954,
+        37414347,
+        38459905,
+        75059201,
+        49655592,
+        69553552,
+        12931061,
+        49936169,
+        48636108
+    ],
+    "attribute": 16,
+    "attack": 0,
+    "defense": 1000,
+    "monster_type": 7,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

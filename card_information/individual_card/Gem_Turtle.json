@@ -1,12 +1,14 @@
 {
+    "password": 64734090,
+    "forbidden_limited_status": null,
     "name": "Gem-Turtle",
     "filename": "Gem_Turtle",
     "card_text": "FLIP: You can add 1 \"Gem-Knight Fusion\" from your Deck to your hand.",
     "release_date": "2011-11-15",
     "available_set": [
         "DUEL TERMINAL 7B",
-        "PHOTON SHOCKWAVE",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "PHOTON SHOCKWAVE"
     ],
     "related_card": [
         "Gem-Knight Dispersion",

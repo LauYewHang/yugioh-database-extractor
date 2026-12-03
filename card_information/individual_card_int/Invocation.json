@@ -1,0 +1,40 @@
+{
+    "password": 74063034,
+    "forbidden_limited_status": null,
+    "name": "Invocation",
+    "filename": "Invocation",
+    "card_text": "Fusion Summon 1 Fusion Monster from your Extra Deck, using monsters from your hand as material. If Summoning an \"Invoked\" Fusion Monster this way, you can also banish monsters from your field and/or either player's GY as material. If this card is in your GY: You can target 1 of your banished \"Aleister the Invoker\"; shuffle this card into the Deck, and if you do, add that monster to your hand. You can only use this effect of \"Invocation\" once per turn.",
+    "release_date": 1487865600,
+    "available_set": [
+        "QUARTER CENTURY STAMPEDE",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
+        "MAXIMUM GOLD: EL DORADO",
+        "SHADOWS IN VALHALLA",
+        "BATTLES OF LEGEND: ARMAGEDDON",
+        "OTS TOURNAMENT PACK 6",
+        "FUSION ENFORCERS"
+    ],
+    "related_card": [
+        86120751,
+        97973962,
+        57294268,
+        33166263,
+        37432075,
+        97300502,
+        70383419,
+        13529466,
+        85908279,
+        80635735,
+        11270236,
+        48791583,
+        38423248,
+        75286621,
+        6772168,
+        12307878,
+        49513164,
+        43989315,
+        10673071
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

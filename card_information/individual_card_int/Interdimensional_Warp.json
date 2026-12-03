@@ -1,0 +1,43 @@
+{
+    "password": 57384901,
+    "forbidden_limited_status": null,
+    "name": "Interdimensional Warp",
+    "filename": "Interdimensional_Warp",
+    "card_text": "Select a monster you control and a monster with an A-Counter(s) your opponent controls. Switch control of those monsters.",
+    "release_date": 1194969600,
+    "available_set": [
+        "GLADIATOR'S ASSAULT"
+    ],
+    "related_card": [
+        34541863,
+        64163367,
+        91231901,
+        73262676,
+        15475415,
+        62437709,
+        62315111,
+        38468214,
+        64160836,
+        99532708,
+        24104865,
+        63253763,
+        58012107,
+        74974229,
+        25920413,
+        58066722,
+        91070115,
+        98719226,
+        59258334,
+        84491298,
+        99342953,
+        2561846,
+        68319538,
+        51192573,
+        20985997,
+        21768554,
+        53291093,
+        39163598
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

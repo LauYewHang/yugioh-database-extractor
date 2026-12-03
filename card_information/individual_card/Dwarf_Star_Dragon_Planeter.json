@@ -1,12 +1,14 @@
 {
+    "password": 67310848,
+    "forbidden_limited_status": null,
     "name": "Dwarf Star Dragon Planeter",
     "filename": "Dwarf_Star_Dragon_Planeter",
     "card_text": "Once per turn, during the End Phase, if this card was Normal Summoned this turn: You can add 1 Level 7 LIGHT or DARK monster from your Deck to your hand.",
     "release_date": "2016-05-06",
     "available_set": [
+        "2017 MEGA-TINS MEGA PACK",
         "TOON CHAOS",
-        "SHINING VICTORIES",
-        "2017 MEGA-TINS MEGA PACK"
+        "SHINING VICTORIES"
     ],
     "related_card": [],
     "attribute": "LIGHT",

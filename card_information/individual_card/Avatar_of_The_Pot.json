@@ -1,11 +1,13 @@
 {
+    "password": 99284890,
+    "forbidden_limited_status": null,
     "name": "Avatar of The Pot",
     "filename": "Avatar_of_The_Pot",
     "card_text": "By sending 1 \"Pot of Greed\" from your hand to the Graveyard, draw 3 cards from your Deck.",
     "release_date": "2004-06-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
-        "ANCIENT SANCTUARY"
+        "ANCIENT SANCTUARY",
+        "DARK REVELATION Volume 2"
     ],
     "related_card": [
         "Pot of Greed"

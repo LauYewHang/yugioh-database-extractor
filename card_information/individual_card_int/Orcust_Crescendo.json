@@ -1,0 +1,34 @@
+{
+    "password": 703897,
+    "forbidden_limited_status": null,
+    "name": "Orcust Crescendo",
+    "filename": "Orcust_Crescendo",
+    "card_text": "When a Spell/Trap Card, or monster effect, is activated while you control an \"Orcust\" Link Monster: Negate the activation, and if you do, banish that card. You can banish this card from your GY; add 1 DARK Machine monster from your Deck or banishment to your hand. You cannot Special Summon the turn you activate this effect, except DARK Machine monsters. You can only use 1 \"Orcust Crescendo\" effect per turn, and only once that turn.",
+    "release_date": 1556812800,
+    "available_set": [
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "DARK NEOSTORM"
+    ],
+    "related_card": [
+        93854893,
+        74820316,
+        30741503,
+        48835607,
+        69811710,
+        76145142,
+        94046012,
+        21441617,
+        57835716,
+        4055337,
+        29666221,
+        90351981,
+        55051920,
+        62834295,
+        47171541,
+        26845680,
+        3134857,
+        93920420
+    ],
+    "spell_trap_type": 2,
+    "icon": 21
+}

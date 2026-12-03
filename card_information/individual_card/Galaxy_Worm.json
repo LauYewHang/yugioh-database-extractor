@@ -1,12 +1,14 @@
 {
+    "password": 54507222,
+    "forbidden_limited_status": null,
     "name": "Galaxy Worm",
     "filename": "Galaxy_Worm",
     "card_text": "When this card is Normal Summoned while you control no other monsters: You can Special Summon 1 Level 3 or lower \"Galaxy\" Effect Monster from your Deck, but negate its effects.",
     "release_date": "2017-08-04",
     "available_set": [
-        "2018 MEGA-TINS MEGA PACK",
+        "BATTLES OF LEGEND: ARMAGEDDON",
         "CODE OF THE DUELIST",
-        "BATTLES OF LEGEND: ARMAGEDDON"
+        "2018 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Accellight",

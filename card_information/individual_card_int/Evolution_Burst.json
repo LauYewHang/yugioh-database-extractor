@@ -1,0 +1,29 @@
+{
+    "password": 52875873,
+    "forbidden_limited_status": null,
+    "name": "Evolution Burst",
+    "filename": "Evolution_Burst",
+    "card_text": "If you control \"Cyber Dragon\": Target 1 card your opponent controls; destroy that target. \"Cyber Dragon\" cannot attack the turn you activate this card.",
+    "release_date": 1257782400,
+    "available_set": [
+        "HIDDEN ARSENAL",
+        "CYBER DRAGON REVOLUTION STRUCTURE DECK",
+        "HIDDEN ARSENAL CHAPTER 1",
+        "DUEL TERMINAL 1",
+        "LEGENDARY DRAGON DECKS"
+    ],
+    "related_card": [
+        70095154,
+        23893227,
+        59281922,
+        56364287,
+        1142880,
+        46724542,
+        29975188,
+        5373478,
+        56100345,
+        26439287
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

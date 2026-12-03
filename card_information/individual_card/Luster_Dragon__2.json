@@ -1,16 +1,18 @@
 {
+    "password": 17658803,
+    "forbidden_limited_status": null,
     "name": "Luster Dragon #2",
     "filename": "Luster_Dragon__2",
     "card_text": "This dragon feeds on emerald. Enchanted by this monster even when attacked, few people live to tell of its beauty.",
     "release_date": "2003-06-06",
     "available_set": [
+        "SPEED DUEL STARTER DECK: DUELISTS OF TOMORROW",
+        "DARK BEGINNING 2",
         "STARTER DECK 2006",
+        "STARTER DECK KAIBA Evolution",
         "LEGACY OF DARKNESS",
         "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "DARK BEGINNING 2",
-        "SPEED DUEL STARTER DECK: DUELISTS OF TOMORROW",
-        "STARTER DECK DAWN OF THE XYZ",
-        "STARTER DECK KAIBA Evolution"
+        "STARTER DECK DAWN OF THE XYZ"
     ],
     "related_card": [],
     "attribute": "WIND",

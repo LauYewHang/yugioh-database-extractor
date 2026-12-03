@@ -1,11 +1,13 @@
 {
+    "password": 12829151,
+    "forbidden_limited_status": null,
     "name": "Kanan the Swordmistress",
     "filename": "Kanan_the_Swordmistress",
     "card_text": "A lady warrior armed with sword and shield, she floats lightly and stings sharply.",
     "release_date": "2003-06-27",
     "available_set": [
-        "Yu-Gi-Oh! WORLD CHAMPIONSHIP 2003",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
+        "Yu-Gi-Oh! WORLD CHAMPIONSHIP 2003"
     ],
     "related_card": [],
     "attribute": "EARTH",

@@ -1,13 +1,15 @@
 {
+    "password": 75141056,
+    "forbidden_limited_status": null,
     "name": "Hero Mask",
     "filename": "Hero_Mask",
     "card_text": "Target 1 face-up monster you control; send 1 \"Elemental HERO\" monster from your Deck to the Graveyard, and if you do, that target's name becomes the sent monster's name, until the End Phase.",
     "release_date": "2008-05-13",
     "available_set": [
-        "RA YELLOW MEGA PACK",
-        "HERO STRIKE STRUCTURE DECK",
+        "LIGHT OF DESTRUCTION",
         "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "LIGHT OF DESTRUCTION"
+        "RA YELLOW MEGA PACK",
+        "HERO STRIKE STRUCTURE DECK"
     ],
     "related_card": [
         "Contrast HERO Chaos",

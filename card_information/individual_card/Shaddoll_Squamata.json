@@ -1,12 +1,14 @@
 {
+    "password": 30328508,
+    "forbidden_limited_status": null,
     "name": "Shaddoll Squamata",
     "filename": "Shaddoll_Squamata",
     "card_text": "FLIP: You can target 1 monster on the field; destroy it.\nIf this card is sent to the GY by a card effect: You can send 1 \"Shaddoll\" card from your Deck to the GY, except \"Shaddoll Squamata\". You can only use 1 \"Shaddoll Squamata\" effect per turn, and only once that turn.",
     "release_date": "2014-08-15",
     "available_set": [
-        "2015 MEGA-TINS MEGA PACK",
-        "DUELIST ALLIANCE",
         "BATTLES OF LEGEND: HERO'S REVENGE",
+        "DUELIST ALLIANCE",
+        "2015 MEGA-TINS MEGA PACK",
         "STRUCTURE DECK: SHADDOLL SHOWDOWN"
     ],
     "related_card": [

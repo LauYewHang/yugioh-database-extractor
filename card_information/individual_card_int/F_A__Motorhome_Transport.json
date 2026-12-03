@@ -1,0 +1,41 @@
+{
+    "password": 75676192,
+    "forbidden_limited_status": null,
+    "name": "F.A. Motorhome Transport",
+    "filename": "F_A__Motorhome_Transport",
+    "card_text": "1 Tuner + 1+ non-Tuner monsters\nGains ATK equal to its Level x 300. Each time a \"F.A.\" Spell/Trap Card or effect is activated: You can increase this card's Level by 1. This card gains the following effect(s), based on its current Level.\n\u25cfLevel 11 or higher: Cannot be destroyed by battle or card effects.\n\u25cfLevel 13 or higher: Once per turn: You can target 1 \"F.A.\" monster in your GY; Special Summon it.",
+    "release_date": 1517500800,
+    "available_set": [
+        "EXTREME FORCE",
+        "2018 MEGA-TINS MEGA PACK"
+    ],
+    "related_card": [
+        39271553,
+        39838559,
+        1061200,
+        6764709,
+        33158448,
+        5641251,
+        66322203,
+        93449450,
+        2144946,
+        32036866,
+        38532954,
+        37414347,
+        67045745,
+        38459905,
+        75059201,
+        49655592,
+        69553552,
+        12931061,
+        49936169,
+        48636108
+    ],
+    "attribute": 11,
+    "attack": 0,
+    "defense": 3000,
+    "monster_type": 7,
+    "monster_card_type": 18,
+    "level_rank_type": 1,
+    "level_rank_rating": 9
+}

@@ -1,12 +1,14 @@
 {
+    "password": 21970285,
+    "forbidden_limited_status": null,
     "name": "Dragon Horn Hunter",
     "filename": "Dragon_Horn_Hunter",
     "card_text": "The horns were needed to prepare a medicine for her village, suffering from a plague. Unknown to her, the dragons burned and trampled her village, once displaced from their den.",
     "release_date": "2014-08-09",
     "available_set": [
         "DUELIST ALLIANCE",
-        "DUELIST ALLIANCE Sneak Peek",
-        "DEMO DECK 2016 (UK)"
+        "DEMO DECK 2016 (UK)",
+        "DUELIST ALLIANCE Sneak Peek"
     ],
     "related_card": [],
     "attribute": "DARK",

@@ -1,12 +1,14 @@
 {
+    "password": 14799437,
+    "forbidden_limited_status": null,
     "name": "Infernoid Onuncu",
     "filename": "Infernoid_Onuncu",
     "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand or GY) by banishing 3 \"Infernoid\" monsters from your hand or GY while the total Levels and Ranks of all Effect Monsters you control are 8 or lower. When this card is Special Summoned: You can destroy all other monsters on the field. Once per turn, when a Spell/Trap Card or effect is activated (Quick Effect): You can Tribute 1 monster; negate the activation, and if you do, banish that card.",
     "release_date": "2015-01-16",
     "available_set": [
+        "SECRETS OF ETERNITY",
         "2015 MEGA-TINS MEGA PACK",
-        "BATTLES OF LEGEND: TERMINAL REVENGE",
-        "SECRETS OF ETERNITY"
+        "BATTLES OF LEGEND: TERMINAL REVENGE"
     ],
     "related_card": [
         "Eye of the Void",

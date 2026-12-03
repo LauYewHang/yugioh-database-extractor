@@ -1,0 +1,33 @@
+{
+    "password": 46848859,
+    "forbidden_limited_status": null,
+    "name": "Carrierroid",
+    "filename": "Carrierroid",
+    "card_text": "When an opponent activates a card's effect that targets and destroys a Spell or Trap Card(s) you control, you can discard 1 card to negate its activation and destroy the card.",
+    "release_date": 1217433600,
+    "available_set": [
+        "PREMIUM PACK 2"
+    ],
+    "related_card": [
+        36378213,
+        73333463,
+        54702678,
+        9069157,
+        70628672,
+        984114,
+        44139064,
+        71340250,
+        24311595,
+        98049038,
+        17745969,
+        97705809,
+        50684552
+    ],
+    "attribute": 13,
+    "attack": 1000,
+    "defense": 800,
+    "monster_type": 7,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

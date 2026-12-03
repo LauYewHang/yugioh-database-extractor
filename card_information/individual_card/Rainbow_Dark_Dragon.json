@@ -1,17 +1,19 @@
 {
+    "password": 79407975,
+    "forbidden_limited_status": null,
     "name": "Rainbow Dark Dragon",
     "filename": "Rainbow_Dark_Dragon",
     "card_text": "(This card is always treated as an \"Ultimate Crystal\" card.)\nCannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by banishing 7 DARK monsters with different names from your GY. You can banish all other DARK monsters from your field and GY; this card gains 500 ATK for each card banished this way.",
     "release_date": "2008-02-13",
     "available_set": [
-        "STRUCTURE DECK: LEGEND OF THE CRYSTAL BEASTS",
+        "RA YELLOW MEGA PACK",
+        "BATTLES OF LEGEND: RELENTLESS REVENGE",
+        "STRUCTURE DECK: SACRED BEASTS",
+        "PHANTOM DARKNESS",
         "SPEED DUEL GX: DUEL ACADEMY BOX",
         "LEGENDARY DUELISTS: SEASON 1",
-        "BATTLES OF LEGEND: RELENTLESS REVENGE",
         "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "RA YELLOW MEGA PACK",
-        "PHANTOM DARKNESS",
-        "STRUCTURE DECK: SACRED BEASTS"
+        "STRUCTURE DECK: LEGEND OF THE CRYSTAL BEASTS"
     ],
     "related_card": [
         "Advanced Dark",

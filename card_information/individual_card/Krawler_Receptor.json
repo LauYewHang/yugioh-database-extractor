@@ -1,11 +1,13 @@
 {
+    "password": 83293307,
+    "forbidden_limited_status": null,
     "name": "Krawler Receptor",
     "filename": "Krawler_Receptor",
     "card_text": "FLIP: You can add 1 \"Krawler\" monster from your Deck to your hand.\nIf this face-up card in its owner's control leaves the field because of an opponent's card effect: You can Special Summon 2 \"Krawler\" monsters with different names from your Deck in face-down Defense Position, except \"Krawler Receptor\". You can only use each effect of \"Krawler Receptor\" once per turn.",
     "release_date": "2017-10-20",
     "available_set": [
-        "CIRCUIT BREAK",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "CIRCUIT BREAK"
     ],
     "related_card": [
         "Crusadia Krawler",

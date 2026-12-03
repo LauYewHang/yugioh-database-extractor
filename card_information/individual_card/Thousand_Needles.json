@@ -1,12 +1,14 @@
 {
+    "password": 33977496,
+    "forbidden_limited_status": null,
     "name": "Thousand Needles",
     "filename": "Thousand_Needles",
     "card_text": "When this Defense Position card is attacked and if the DEF of this card is higher than the ATK of the attacking monster, destroy the attacking monster at the end of the Damage Step.",
     "release_date": "2003-12-01",
     "available_set": [
+        "DARK CRISIS",
         "DARK REVELATION Volume 1",
         "DARK CRISIS (LC01 25th Anniversary Edition)",
-        "DARK CRISIS",
         "DARK CRISIS (Reprint)"
     ],
     "related_card": [],

@@ -1,13 +1,15 @@
 {
+    "password": 60912752,
+    "forbidden_limited_status": null,
     "name": "D.D. Borderline",
     "filename": "D_D__Borderline",
     "card_text": "While there are no Spells in your GY, neither player can conduct their Battle Phase.",
     "release_date": "2004-03-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
-        "SECRET SLAYERS",
         "INVASION OF CHAOS (LC01 25th Anniversary Edition)",
-        "INVASION OF CHAOS"
+        "SECRET SLAYERS",
+        "INVASION OF CHAOS",
+        "DARK REVELATION Volume 2"
     ],
     "related_card": [],
     "spell_trap_type": "Spell",

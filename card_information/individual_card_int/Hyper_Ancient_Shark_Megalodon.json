@@ -1,0 +1,24 @@
+{
+    "password": 10532969,
+    "forbidden_limited_status": null,
+    "name": "Hyper-Ancient Shark Megalodon",
+    "filename": "Hyper_Ancient_Shark_Megalodon",
+    "card_text": "When this card inflicts battle damage to your opponent: You can target 1 monster your opponent controls; destroy that target.",
+    "release_date": 1359043200,
+    "available_set": [
+        "COSMO BLAZER",
+        "BATTLE PACK 2 WAR OF THE GIANTS"
+    ],
+    "related_card": [
+        90315086,
+        55697723,
+        613013
+    ],
+    "attribute": 13,
+    "attack": 2900,
+    "defense": 1300,
+    "monster_type": 8,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

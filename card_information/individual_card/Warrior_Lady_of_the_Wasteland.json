@@ -1,13 +1,15 @@
 {
+    "password": 5438492,
+    "forbidden_limited_status": null,
     "name": "Warrior Lady of the Wasteland",
     "filename": "Warrior_Lady_of_the_Wasteland",
     "card_text": "When this card is destroyed by battle and sent to the GY: You can Special Summon 1 EARTH Warrior monster with 1500 or less ATK from your Deck, in Attack Position.",
     "release_date": "2005-10-28",
     "available_set": [
-        "STARTER DECK DAWN OF THE XYZ",
         "SPEED DUEL GX: DUEL ACADEMY BOX",
-        "DUEL TERMINAL 4",
-        "STRUCTURE DECK WARRIOR'S TRIUMPH"
+        "STRUCTURE DECK WARRIOR'S TRIUMPH",
+        "STARTER DECK DAWN OF THE XYZ",
+        "DUEL TERMINAL 4"
     ],
     "related_card": [],
     "attribute": "EARTH",

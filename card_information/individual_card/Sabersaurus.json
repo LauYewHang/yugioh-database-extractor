@@ -1,18 +1,20 @@
 {
+    "password": 37265642,
+    "forbidden_limited_status": null,
     "name": "Sabersaurus",
     "filename": "Sabersaurus",
     "card_text": "This normally gentle dinosaur enjoys relaxing in its nest in the prairies. If it becomes angered, it turns terribly ferocious.",
     "release_date": "2006-08-16",
     "available_set": [
         "BATTLES OF LEGEND: GLORIOUS GALLERY",
+        "SPEED DUEL GX: MIDTERM DESTRUCTION",
+        "DUELIST LEAGUE 16",
         "DINOSMASHER\u2019S FURY STRUCTURE DECK",
-        "DEMO DECK",
         "5D's STARTER DECK 2009",
         "STRUCTURE DECK DINOSAUR'S RAGE",
-        "SPEED DUEL GX: MIDTERM DESTRUCTION",
-        "POWER OF THE DUELIST",
+        "DEMO DECK",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "DUELIST LEAGUE 16"
+        "POWER OF THE DUELIST"
     ],
     "related_card": [
         "Commander Gottoms, Swordmaster",

@@ -1,15 +1,17 @@
 {
+    "password": 68658728,
+    "forbidden_limited_status": null,
     "name": "Little Chimera",
     "filename": "Little_Chimera",
     "card_text": "All FIRE monsters on the field gain 500 ATK. All WATER monsters on the field lose 400 ATK.",
     "release_date": "2002-06-26",
     "available_set": [
+        "TOURNAMENT PACK 3RD SEASON",
         "METAL RAIDERS",
+        "ONSLAUGHT OF THE FIRE KINGS STRUCTURE DECK",
         "DARK BEGINNING 2",
         "STRUCTURE DECK BLAZE OF DESTRUCTION",
-        "METAL RAIDERS (LC01 25th Anniversary Edition)",
-        "TOURNAMENT PACK 3RD SEASON",
-        "ONSLAUGHT OF THE FIRE KINGS STRUCTURE DECK"
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
     ],
     "related_card": [],
     "attribute": "FIRE",

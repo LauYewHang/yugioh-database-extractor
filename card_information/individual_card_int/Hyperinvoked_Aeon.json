@@ -1,0 +1,32 @@
+{
+    "password": 33166263,
+    "forbidden_limited_status": null,
+    "name": "Hyperinvoked Aeon",
+    "filename": "Hyperinvoked_Aeon",
+    "card_text": "2+ Fusion Monsters with different Attributes\nIf this card is Fusion Summoned: You can banish cards from the field and/or GYs, up to the number of monsters used as material, then if you used 3 or more materials, you can look at your opponent's Extra Deck and banish up to 3 cards from it. (Quick Effect): You can declare 1 Attribute; all other monsters on the field become that Attribute until the end of this turn. You can only use 1 \"Hyperinvoked Aeon\" effect per turn, and only once that turn.",
+    "release_date": 1783008000,
+    "available_set": [
+        "WINNER'S PACK 2026-2027",
+        "CHAOS ORIGINS"
+    ],
+    "related_card": [
+        84288367,
+        57294268,
+        875572,
+        86319972,
+        74063034,
+        76334960,
+        37432075,
+        11270236,
+        43989315,
+        47457347,
+        458748
+    ],
+    "attribute": 12,
+    "attack": 3800,
+    "defense": 3200,
+    "monster_type": 3,
+    "monster_card_type": 10,
+    "level_rank_type": 1,
+    "level_rank_rating": 10
+}

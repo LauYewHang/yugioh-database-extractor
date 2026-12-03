@@ -1,12 +1,14 @@
 {
+    "password": 86170989,
+    "forbidden_limited_status": null,
     "name": "Falchion\u03b2",
     "filename": "Falchion\u03b2",
     "card_text": "If this card destroys an opponent's monster by battle: Activate 1 of these effects.\n\u25cfSend 1 LIGHT Machine monster with 1200 or less ATK from your Deck to your GY.\n\u25cfTarget 1 LIGHT Machine monster with 1200 or less ATK in your GY; Special Summon that target.",
     "release_date": "2009-09-01",
     "available_set": [
-        "CYBER DRAGON REVOLUTION STRUCTURE DECK",
         "ANCIENT PROPHECY",
-        "Speed Duel: Battle City Box"
+        "Speed Duel: Battle City Box",
+        "CYBER DRAGON REVOLUTION STRUCTURE DECK"
     ],
     "related_card": [],
     "attribute": "LIGHT",

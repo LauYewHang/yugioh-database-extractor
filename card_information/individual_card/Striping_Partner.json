@@ -1,11 +1,13 @@
 {
+    "password": 74715061,
+    "forbidden_limited_status": null,
     "name": "Striping Partner",
     "filename": "Striping_Partner",
     "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned by the following effect. If the effect activation of a monster you control is negated (except during the Damage Step): You can Special Summon this card from your hand.\nWhen this card is Special Summoned: You can target 1 Level 4 or lower Cyberse monster in your GY; Special Summon it. You can only use this effect of \"Striping Partner\" once per turn.",
     "release_date": "2018-02-02",
     "available_set": [
-        "2018 MEGA-TINS MEGA PACK",
-        "EXTREME FORCE"
+        "EXTREME FORCE",
+        "2018 MEGA-TINS MEGA PACK"
     ],
     "related_card": [],
     "attribute": "LIGHT",

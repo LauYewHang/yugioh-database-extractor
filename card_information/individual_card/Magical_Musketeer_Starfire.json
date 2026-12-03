@@ -1,11 +1,13 @@
 {
+    "password": 31629407,
+    "forbidden_limited_status": null,
     "name": "Magical Musketeer Starfire",
     "filename": "Magical_Musketeer_Starfire",
     "card_text": "During either player's turn, you can activate \"Magical Musket\" Spell/Trap Cards from your hand. If a Spell/Trap Card is activated in this card's column (except during the Damage Step): You can Special Summon 1 Level 4 or lower \"Magical Musket\" monster from your Deck in Defense Position, except \"Magical Musketeer Starfire\". You can only use this effect of \"Magical Musketeer Starfire\" once per turn.",
     "release_date": "2017-11-17",
     "available_set": [
-        "SPIRIT WARRIORS",
-        "DUEL OVERLOAD"
+        "DUEL OVERLOAD",
+        "SPIRIT WARRIORS"
     ],
     "related_card": [
         "Magical Musket - Crooked Crown",

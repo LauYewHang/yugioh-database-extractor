@@ -1,15 +1,17 @@
 {
+    "password": 3366982,
+    "forbidden_limited_status": null,
     "name": "Alligator's Sword Dragon",
     "filename": "Alligator_s_Sword_Dragon",
     "card_text": "\"Baby Dragon\" + \"Alligator's Sword\"\nThis card can attack your opponent directly if the only face-up monsters they control are EARTH, WATER, or FIRE.",
     "release_date": "2010-08-14",
     "available_set": [
-        "WORLD CHAMPIONSHIP 2010 CARD PACK",
-        "SPEED DUEL: STREETS OF BATTLE CITY",
-        "LEGENDARY DECKS II",
         "SPEED DUEL STARTER DECK: DUELISTS OF TOMORROW",
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "SPEED DUEL: STREETS OF BATTLE CITY",
+        "WORLD CHAMPIONSHIP 2010 CARD PACK",
         "TURBO PACK BOOSTER EIGHT",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "LEGENDARY DECKS II",
         "DUEL TERMINAL 4"
     ],
     "related_card": [

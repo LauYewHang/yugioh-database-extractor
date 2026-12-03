@@ -1,0 +1,27 @@
+{
+    "password": 75041269,
+    "forbidden_limited_status": null,
+    "name": "Clock Tower Prison",
+    "filename": "Clock_Tower_Prison",
+    "card_text": "Once per turn, during your opponent's Standby Phase: Place 1 Clock Counter on this card. While this card has 4 or more Clock Counters, you take no battle damage. If this card with 4 or more Clock Counters is destroyed and sent to the GY: Special Summon 1 \"Destiny HERO - Dreadmaster\" from your hand or Deck.",
+    "release_date": 1147795200,
+    "available_set": [
+        "LEGENDARY HERO DECKS",
+        "DARK REVELATION Volume 4",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "ENEMY OF JUSTICE",
+        "DUELIST PACK - ASTER PHOENIX -",
+        "ULTIMATE TOURNAMENT PACK 2"
+    ],
+    "related_card": [
+        4008212,
+        4663194,
+        62542673,
+        36625827,
+        40591390,
+        54641720,
+        35787450
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

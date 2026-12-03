@@ -1,11 +1,13 @@
 {
+    "password": 44860890,
+    "forbidden_limited_status": null,
     "name": "Brotherhood of the Fire Fist - Raven",
     "filename": "Brotherhood_of_the_Fire_Fist___Raven",
     "card_text": "If this card is sent from the field to the GY: You can Set 1 \"Fire Formation\" Spell directly from your Deck. \"Fire Formation\" Spells/Traps you control cannot be destroyed by your opponent's card effects.",
     "release_date": "2013-01-25",
     "available_set": [
-        "OTS TOURNAMENT PACK 12",
         "ASTRAL PACK TWO",
+        "OTS TOURNAMENT PACK 12",
         "COSMO BLAZER"
     ],
     "related_card": [

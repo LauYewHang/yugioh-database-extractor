@@ -1,12 +1,14 @@
 {
+    "password": 93920420,
+    "forbidden_limited_status": null,
     "name": "World Legacy - \"World Wand\"",
     "filename": "World_Legacy____World_Wand_",
     "card_text": "This Normal Summoned/Set card cannot be destroyed by battle with a monster Special Summoned from the Extra Deck. You can only use each of the following effects of \"World Legacy - \"World Wand\"\" once per turn.\n\u25cfIf this card is sent to the GY: You can Special Summon 1 \"World Legacy\" monster from your hand.\n\u25cfYou can banish this card from your GY, then target 1 of your banished \"Orcust\" monsters; Special Summon it, also you cannot Special Summon for the rest of this turn, except DARK monsters.",
     "release_date": "2018-10-19",
     "available_set": [
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
         "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
-        "SOUL FUSION",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "SOUL FUSION"
     ],
     "related_card": [
         "Auram the World Chalice Blademaster",

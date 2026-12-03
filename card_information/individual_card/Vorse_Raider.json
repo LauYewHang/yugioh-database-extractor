@@ -1,19 +1,21 @@
 {
+    "password": 14898066,
+    "forbidden_limited_status": null,
     "name": "Vorse Raider",
     "filename": "Vorse_Raider",
     "card_text": "This wicked Beast-Warrior does every horrid thing imaginable, and loves it! His axe bears the marks of his countless victims.",
     "release_date": "2005-09-01",
     "available_set": [
         "25TH ANNIVERSARY ULTIMATE KAIBA SET",
-        "COLLECTIBLE TIN SERIES 2",
-        "LEGENDARY DECKS II",
+        "MILLENNIUM PACK",
         "Speed Duel: Battle City Box",
         "STARTER DECK KAIBA RELOADED",
+        "COLLECTIBLE TIN SERIES 2",
+        "DEMO DECK 2026",
         "LEGENDARY COLLECTION KAIBA MEGA PACK",
+        "LEGENDARY DECKS II",
         "DUEL TERMINAL 3",
-        "DUELIST PACK - KAIBA -",
-        "MILLENNIUM PACK",
-        "DEMO DECK 2026"
+        "DUELIST PACK - KAIBA -"
     ],
     "related_card": [],
     "attribute": "DARK",

@@ -1,0 +1,37 @@
+{
+    "password": 67273917,
+    "forbidden_limited_status": null,
+    "name": "Igknight Cavalier",
+    "filename": "Igknight_Cavalier",
+    "card_text": "The vaunted weapons of this pink Igknight have inflicted as much damage to her enemies as to her own troops, but she gets results so very few complain.",
+    "release_date": 1446739200,
+    "available_set": [
+        "DIMENSION OF CHAOS",
+        "2016 MEGA-TINS MEGA PACK"
+    ],
+    "related_card": [
+        65872270,
+        59785059,
+        61639289,
+        96802306,
+        23296404,
+        50407691,
+        24019092,
+        76751255,
+        24131534,
+        97024987,
+        93662626,
+        38848158,
+        56347375,
+        79555535
+    ],
+    "attribute": 14,
+    "attack": 2400,
+    "defense": 1200,
+    "monster_type": 15,
+    "monster_card_type": 4097,
+    "level_rank_type": 1,
+    "level_rank_rating": 5,
+    "pendulum_effect": "If you have an \"Igknight\" card in your other Pendulum Zone: You can destroy both cards in your Pendulum Zones, and if you do, add 1 FIRE Warrior-Type monster from your Deck or Graveyard to your hand.",
+    "pendulum_scale": 2
+}

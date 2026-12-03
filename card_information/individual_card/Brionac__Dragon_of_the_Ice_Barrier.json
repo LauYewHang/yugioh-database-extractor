@@ -1,18 +1,20 @@
 {
+    "password": 50321796,
+    "forbidden_limited_status": null,
     "name": "Brionac, Dragon of the Ice Barrier",
     "filename": "Brionac__Dragon_of_the_Ice_Barrier",
     "card_text": "1 Tuner + 1+ non-Tuner monsters\nYou can discard any number of cards to the GY, then target the same number of cards your opponent controls; return those cards to the hand. You can only use this effect of \"Brionac, Dragon of the Ice Barrier\" once per turn.",
     "release_date": "2009-11-10",
     "available_set": [
-        "HIDDEN ARSENAL",
-        "QUARTER CENTURY BONANZA",
-        "HIDDEN ARSENAL 5 STEELSWARM INVASION SPECIAL EDITION",
-        "GOLD SERIES HAUNTED MINE",
-        "STRUCTURE DECK: FREEZING CHAINS",
         "DUELIST SAGA",
+        "STRUCTURE DECK: FREEZING CHAINS",
         "Duel Devastator",
+        "HIDDEN ARSENAL",
+        "HIDDEN ARSENAL CHAPTER 1",
+        "QUARTER CENTURY BONANZA",
+        "GOLD SERIES HAUNTED MINE",
         "DUEL TERMINAL 1",
-        "HIDDEN ARSENAL CHAPTER 1"
+        "HIDDEN ARSENAL 5 STEELSWARM INVASION SPECIAL EDITION"
     ],
     "related_card": [
         "Caravan of the Ice Barrier",

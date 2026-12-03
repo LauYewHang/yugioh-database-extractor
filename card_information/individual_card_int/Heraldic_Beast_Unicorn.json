@@ -1,0 +1,35 @@
+{
+    "password": 45705025,
+    "forbidden_limited_status": null,
+    "name": "Heraldic Beast Unicorn",
+    "filename": "Heraldic_Beast_Unicorn",
+    "card_text": "You can banish this card from your GY, then target 1 Psychic Xyz Monster in your GY; Special Summon it, but negate its effects. You can only use this effect of \"Heraldic Beast Unicorn\" once per turn.",
+    "release_date": 1359043200,
+    "available_set": [
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "COSMO BLAZER"
+    ],
+    "related_card": [
+        61314842,
+        59048135,
+        84482694,
+        60316373,
+        87255382,
+        82315772,
+        60268386,
+        82293134,
+        97662494,
+        19310321,
+        17536995,
+        84220251,
+        23649496,
+        47387961
+    ],
+    "attribute": 11,
+    "attack": 1100,
+    "defense": 1600,
+    "monster_type": 11,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

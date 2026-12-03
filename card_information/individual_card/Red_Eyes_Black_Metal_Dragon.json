@@ -1,13 +1,15 @@
 {
+    "password": 64335804,
+    "forbidden_limited_status": null,
     "name": "Red-Eyes Black Metal Dragon",
     "filename": "Red_Eyes_Black_Metal_Dragon",
     "card_text": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your Deck) by Tributing \"Red-Eyes B. Dragon\" equipped with \"Metalmorph\".",
     "release_date": "2002-03-20",
     "available_set": [
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "PREMIUM PACK",
+        "Yu-Gi-Oh! FORBIDDEN MEMORIES Bundles",
         "MILLENNIUM PACK",
-        "Yu-Gi-Oh! FORBIDDEN MEMORIES Bundles"
+        "PREMIUM PACK"
     ],
     "related_card": [
         "Archfiend Black Skull Dragon",

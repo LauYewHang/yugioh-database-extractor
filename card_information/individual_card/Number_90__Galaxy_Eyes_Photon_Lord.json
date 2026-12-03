@@ -1,13 +1,15 @@
 {
+    "password": 8165596,
+    "forbidden_limited_status": null,
     "name": "Number 90: Galaxy-Eyes Photon Lord",
     "filename": "Number_90__Galaxy_Eyes_Photon_Lord",
     "card_text": "2 Level 8 monsters\nIf this card has a \"Photon\" card as material, it cannot be destroyed by card effects. You can only use each of the following effects of \"Number 90: Galaxy-Eyes Photon Lord\" once per turn.\n\u25cfWhen an opponent's monster activates its effect (Quick Effect): You can detach 1 material from this card; negate that monster's effect, and if the detached material was a \"Galaxy\" card, destroy that card.\n\u25cfDuring your opponent's turn (Quick Effect): You can take 1 \"Photon\" or \"Galaxy\" card from your Deck, and either add it to your hand or attach it to this card as material.",
     "release_date": "2018-06-29",
     "available_set": [
-        "LEGENDARY MODERN DECKS 2026",
         "BATTLES OF LEGEND: RELENTLESS REVENGE",
         "BATTLES OF LEGEND - CHAPTER 1",
-        "2025 MEGA-PACK TIN"
+        "2025 MEGA-PACK TIN",
+        "LEGENDARY MODERN DECKS 2026"
     ],
     "related_card": [
         "Abyss Shark",

@@ -1,18 +1,20 @@
 {
+    "password": 46384672,
+    "forbidden_limited_status": null,
     "name": "Armed Dragon LV5",
     "filename": "Armed_Dragon_LV5",
     "card_text": "You can send 1 monster from your hand to the GY, then target 1 monster your opponent controls with ATK less than or equal to the sent monster's ATK; destroy that target. During the End Phase, if this card destroyed a monster by battle this turn: You can send this card to the GY; Special Summon 1 \"Armed Dragon LV7\" from your hand or Deck.",
     "release_date": "2004-10-01",
     "available_set": [
-        "SPEED DUEL GX: DUEL ACADEMY BOX",
-        "SOUL OF THE DUELIST",
-        "DARK REVELATION Volume 3",
         "STRUCTURE DECK DRAGON'S ROAR",
-        "LEGENDARY DUELISTS: ANCIENT MILLENNIUM",
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "DARK REVELATION Volume 3",
+        "SOUL OF THE DUELIST",
+        "DRAGUNITY LEGION STRUCTURE DECK",
         "OTS TOURNAMENT PACK 15",
         "DUELIST PACK - CHAZZ PRINCETON -",
-        "DRAGUNITY LEGION STRUCTURE DECK",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
+        "LEGENDARY DUELISTS: ANCIENT MILLENNIUM"
     ],
     "related_card": [
         "Armed Dragon Blitz",

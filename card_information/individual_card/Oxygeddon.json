@@ -1,14 +1,16 @@
 {
+    "password": 58071123,
+    "forbidden_limited_status": null,
     "name": "Oxygeddon",
     "filename": "Oxygeddon",
     "card_text": "If this card is destroyed by battle with a Pyro monster and sent to the GY: Each player takes 800 damage.",
     "release_date": "2005-11-05",
     "available_set": [
         "ELEMENTAL ENERGY",
-        "STRUCTURE DECK DINOSAUR'S RAGE",
-        "SPEED DUEL GX: MIDTERM PARADOX",
+        "LEGENDARY DUELISTS",
         "DARK REVELATION Volume 4",
-        "LEGENDARY DUELISTS"
+        "STRUCTURE DECK DINOSAUR'S RAGE",
+        "SPEED DUEL GX: MIDTERM PARADOX"
     ],
     "related_card": [
         "Bonding - D2O",

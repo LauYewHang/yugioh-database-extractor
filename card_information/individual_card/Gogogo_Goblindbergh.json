@@ -1,11 +1,13 @@
 {
+    "password": 35886170,
+    "forbidden_limited_status": null,
     "name": "Gogogo Goblindbergh",
     "filename": "Gogogo_Goblindbergh",
     "card_text": "When this card is Normal Summoned: You can Special Summon 1 non-Warrior \"Gogogo\" monster from your hand, Deck, or GY, then if this card is in Attack Position, change it to Defense Position, also for the rest of this turn, you cannot Special Summon from the Extra Deck, except Xyz Monsters. If this card is detached from an Xyz Monster to activate that monster's effect: You can add 1 \"Dododo\" monster from your Deck to your hand. You can only use each effect of \"Gogogo Goblindbergh\" once per turn.",
     "release_date": "2025-07-04",
     "available_set": [
-        "DUELIST'S ADVANCE",
-        "LIMITED PACK WORLD CHAMPIONSHIP 2026"
+        "LIMITED PACK WORLD CHAMPIONSHIP 2026",
+        "DUELIST'S ADVANCE"
     ],
     "related_card": [
         "Dododo Bot",

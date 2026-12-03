@@ -1,11 +1,13 @@
 {
+    "password": 94716515,
+    "forbidden_limited_status": null,
     "name": "Eradicating Aerosol",
     "filename": "Eradicating_Aerosol",
     "card_text": "Destroy all Insect monsters on the field.",
     "release_date": "2011-07-01",
     "available_set": [
-        "SPEED DUEL: STREETS OF BATTLE CITY",
         "SPEED DUEL STARTER DECKS: ULTIMATE PREDATORS",
+        "SPEED DUEL: STREETS OF BATTLE CITY",
         "GOLD SERIES 4 PYRAMIDS EDITION"
     ],
     "related_card": [],

@@ -1,0 +1,23 @@
+{
+    "password": 96100333,
+    "forbidden_limited_status": null,
+    "name": "Triamid Pulse",
+    "filename": "Triamid_Pulse",
+    "card_text": "Once per turn: You can banish 2 cards from your Graveyard (any combination of Rock-Type monsters or Field Spell Cards), then activate 1 of these effects;\n\u25cfTarget 1 other face-up card on the field; destroy it.\n\u25cfTarget 1 Rock-Type monster in your Graveyard; Special Summon it in Defense Position.\n\u25cfTarget up to 3 Field Spell Cards in your Graveyard; shuffle them into the Deck, then draw 1 card.",
+    "release_date": 1470326400,
+    "available_set": [
+        "THE DARK ILLUSION"
+    ],
+    "related_card": [
+        45383307,
+        69529337,
+        9989792,
+        95923441,
+        72772445,
+        64576557,
+        32912040,
+        68406755
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

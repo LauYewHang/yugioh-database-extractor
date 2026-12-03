@@ -1,16 +1,18 @@
 {
+    "password": 76459806,
+    "forbidden_limited_status": null,
     "name": "Volcanic Rocket",
     "filename": "Volcanic_Rocket",
     "card_text": "When this card is Summoned: You can add 1 \"Blaze Accelerator\" card from your Deck or GY to your hand.",
     "release_date": "2007-05-05",
     "available_set": [
-        "SPEED DUEL GX: DUEL ACADEMY BOX",
-        "FORCE OF THE BREAKER",
-        "LEGENDARY DUELISTS: SOULBURNING VOLCANO",
         "FORCE OF THE BREAKER Sneak Peek",
-        "DUEL TERMINAL 5B",
         "ONSLAUGHT OF THE FIRE KINGS STRUCTURE DECK",
-        "GOLD SERIES 2009"
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "LEGENDARY DUELISTS: SOULBURNING VOLCANO",
+        "GOLD SERIES 2009",
+        "DUEL TERMINAL 5B",
+        "FORCE OF THE BREAKER"
     ],
     "related_card": [
         "Blaze Accelerator",

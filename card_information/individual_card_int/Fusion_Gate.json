@@ -1,0 +1,43 @@
+{
+    "password": 33550694,
+    "forbidden_limited_status": null,
+    "name": "Fusion Gate",
+    "filename": "Fusion_Gate",
+    "card_text": "During the Main Phase: The turn player can Fusion Summon 1 Fusion Monster from their Extra Deck, by banishing Fusion Materials mentioned on it from their hand or field.",
+    "release_date": 1046448000,
+    "available_set": [
+        "LABYRINTH OF NIGHTMARE",
+        "SPEED DUEL STARTER DECK: DUELISTS OF TOMORROW",
+        "DUELIST LEAGUE 2",
+        "STRUCTURE DECK: ALBAZ STRIKE",
+        "HOBBY LEAGUE 1",
+        "DARK BEGINNING 2",
+        "TURBO PACK BOOSTER SIX",
+        "SPEED DUEL TOURNAMENT PACK 3",
+        "FUSION ENFORCERS",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
+    ],
+    "related_card": [
+        3410461,
+        44352516,
+        18438874,
+        82896870,
+        43698897,
+        43331750,
+        35622739,
+        39049051,
+        48048590,
+        43227,
+        25586143,
+        61677004,
+        70369116,
+        89176044,
+        80831721,
+        96227613,
+        15839054,
+        40237839,
+        1948619
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

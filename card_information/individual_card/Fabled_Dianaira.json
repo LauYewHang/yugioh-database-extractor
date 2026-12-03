@@ -1,12 +1,14 @@
 {
+    "password": 53199020,
+    "forbidden_limited_status": null,
     "name": "Fabled Dianaira",
     "filename": "Fabled_Dianaira",
     "card_text": "You can Tribute Summon this card in face-up Attack Position by Tributing 1 \"Fabled\" monster. Once per turn, the first opponent's Normal Spell Card effect to resolve becomes \"Your opponent discards 1 card\".",
     "release_date": "2011-01-28",
     "available_set": [
-        "DUEL TERMINAL 4",
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
         "HIDDEN ARSENAL CHAPTER 1",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Fabled Andwraith",

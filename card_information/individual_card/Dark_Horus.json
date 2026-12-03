@@ -1,12 +1,14 @@
 {
+    "password": 66214679,
+    "forbidden_limited_status": null,
     "name": "Dark Horus",
     "filename": "Dark_Horus",
     "card_text": "Once per turn, after resolving a Spell Card that was activated during your opponent's Main Phase: You can target 1 Level 4 DARK monster in your Graveyard; Special Summon that target. This card must be face-up on the field to activate and to resolve this effect.",
     "release_date": "2008-02-13",
     "available_set": [
-        "TURBO PACK BOOSTER SEVEN",
+        "PHANTOM DARKNESS",
         "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
-        "PHANTOM DARKNESS"
+        "TURBO PACK BOOSTER SEVEN"
     ],
     "related_card": [
         "Canopic Protector",

@@ -1,0 +1,19 @@
+{
+    "password": 75560629,
+    "forbidden_limited_status": null,
+    "name": "Flint",
+    "filename": "Flint",
+    "card_text": "The equipped monster loses 300 ATK and cannot change its battle position or declare an attack. If this card is destroyed because the equipped monster is destroyed: Target 1 monster on the field; equip this card to that monster.",
+    "release_date": 1101830400,
+    "available_set": [
+        "DARK REVELATION Volume 3",
+        "SPEED DUEL: TRIALS OF THE KINGDOM",
+        "RISE OF DESTINY"
+    ],
+    "related_card": [
+        83812099,
+        16437822
+    ],
+    "spell_trap_type": 1,
+    "icon": 23
+}

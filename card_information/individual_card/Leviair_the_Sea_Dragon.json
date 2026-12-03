@@ -1,14 +1,16 @@
 {
+    "password": 95992081,
+    "forbidden_limited_status": null,
     "name": "Leviair the Sea Dragon",
     "filename": "Leviair_the_Sea_Dragon",
     "card_text": "2 Level 3 monsters\nOnce per turn: You can detach 1 material from this card, then target 1 banished Level 4 or lower monster; Special Summon that target to your field.",
     "release_date": "2011-08-16",
     "available_set": [
-        "COLLECTIBLE TIN 2012 WAVE 2",
-        "LEGENDARY HERO DECKS",
-        "GENERATION FORCE",
+        "QUARTER CENTURY STAMPEDE",
         "BATTLE PACK 3 MONSTER LEAGUE",
-        "QUARTER CENTURY STAMPEDE"
+        "COLLECTIBLE TIN 2012 WAVE 2",
+        "GENERATION FORCE",
+        "LEGENDARY HERO DECKS"
     ],
     "related_card": [],
     "attribute": "WIND",

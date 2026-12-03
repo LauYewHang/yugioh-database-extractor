@@ -1,0 +1,22 @@
+{
+    "password": 83392426,
+    "forbidden_limited_status": null,
+    "name": "Bicular",
+    "filename": "Bicular",
+    "card_text": "When this card is destroyed by battle and sent to the Graveyard, you can Special Summon 1 \"Unicycular\" from your hand or Deck.",
+    "release_date": 1266249600,
+    "available_set": [
+        "ABSOLUTE POWERFORCE"
+    ],
+    "related_card": [
+        20797524,
+        57308711
+    ],
+    "attribute": 15,
+    "attack": 200,
+    "defense": 200,
+    "monster_type": 7,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 2
+}

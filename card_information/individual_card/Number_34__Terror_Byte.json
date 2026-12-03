@@ -1,11 +1,13 @@
 {
+    "password": 32003338,
+    "forbidden_limited_status": null,
     "name": "Number 34: Terror-Byte",
     "filename": "Number_34__Terror_Byte",
     "card_text": "3 Level 3 monsters\nOnce per turn: You can detach 1 Xyz Material from this card to target 1 Level 4 or lower Attack Position monster your opponent controls; gain control of it until the End Phase.",
     "release_date": "2011-08-16",
     "available_set": [
-        "PREMIUM COLLECTION TIN",
         "GENERATION FORCE",
+        "PREMIUM COLLECTION TIN",
         "STAR PACK 2013"
     ],
     "related_card": [

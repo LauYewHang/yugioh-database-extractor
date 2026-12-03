@@ -1,0 +1,33 @@
+{
+    "password": 58143766,
+    "forbidden_limited_status": null,
+    "name": "Volcanic Emission",
+    "filename": "Volcanic_Emission",
+    "card_text": "Activate 1 of these effects (but you can only use each effect of \"Volcanic Emission\" once per turn);\n\u25cfTake 1 \"Volcanic\" monster from your Deck, and either add it to your hand or Special Summon it, ignoring its Summoning conditions, but return it to the hand during the End Phase.\n\u25cfTarget 1 Pyro monster on the field; inflict damage to your opponent equal to that monster's original ATK, or if you targeted a monster you control, the damage is halved.",
+    "release_date": 1691683200,
+    "available_set": [
+        "LEGENDARY DUELISTS: SOULBURNING VOLCANO"
+    ],
+    "related_card": [
+        52198054,
+        11654067,
+        81020140,
+        85250352,
+        66436257,
+        32543380,
+        46412900,
+        54514594,
+        84138874,
+        63014935,
+        33112041,
+        33725271,
+        59805313,
+        76459806,
+        69750546,
+        33365932,
+        17415895,
+        22411609
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

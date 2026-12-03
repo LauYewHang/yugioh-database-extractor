@@ -1,12 +1,14 @@
 {
+    "password": 73216412,
+    "forbidden_limited_status": null,
     "name": "Worm Drake",
     "filename": "Worm_Drake",
     "card_text": "Once this monster wraps itself around a victim, there is no escape.",
     "release_date": "2003-03-01",
     "available_set": [
-        "SPEED DUEL: STREETS OF BATTLE CITY",
+        "LABYRINTH OF NIGHTMARE",
         "DARK BEGINNING 1",
-        "LABYRINTH OF NIGHTMARE"
+        "SPEED DUEL: STREETS OF BATTLE CITY"
     ],
     "related_card": [
         "Humanoid Worm Drake",

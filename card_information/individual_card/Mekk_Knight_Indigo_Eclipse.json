@@ -1,11 +1,13 @@
 {
+    "password": 92204263,
+    "forbidden_limited_status": null,
     "name": "Mekk-Knight Indigo Eclipse",
     "filename": "Mekk_Knight_Indigo_Eclipse",
     "card_text": "If 2 or more cards are in the same column, you can Special Summon this card (from your hand) in that column. You can only Special Summon \"Mekk-Knight Indigo Eclipse\" once per turn this way. Once per turn (Quick Effect): You can target 1 \"Mekk-Knight\" monster you control; move that target to another of your Main Monster Zones.",
     "release_date": "2018-02-02",
     "available_set": [
-        "2018 MEGA-TINS MEGA PACK",
-        "EXTREME FORCE"
+        "EXTREME FORCE",
+        "2018 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Enlilgirsu, the Orcust Mekk-Knight",

@@ -1,0 +1,33 @@
+{
+    "password": 2602411,
+    "forbidden_limited_status": null,
+    "name": "Wizard Buster Destruction Sword",
+    "filename": "Wizard_Buster_Destruction_Sword",
+    "card_text": "You can target 1 \"Buster Blader\" you control; equip this monster from your hand or your side of the field to that target. While this card is equipped to a monster, monsters in your opponent's Graveyard cannot activate their effects. You can send this Equip Card to the Graveyard, then target 1 \"Destruction Sword\" monster in your Graveyard, except \"Wizard Buster Destruction Sword\"; add it to your hand.",
+    "release_date": 1452787200,
+    "available_set": [
+        "BREAKERS OF SHADOW",
+        "2016 MEGA-TINS MEGA PACK"
+    ],
+    "related_card": [
+        78193831,
+        3428069,
+        11790356,
+        49823708,
+        15155568,
+        32104431,
+        41940225,
+        76218313,
+        78348934,
+        33280639,
+        47158777,
+        38601126
+    ],
+    "attribute": 12,
+    "attack": 1200,
+    "defense": 900,
+    "monster_type": 18,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

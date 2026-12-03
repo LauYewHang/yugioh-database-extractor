@@ -1,14 +1,16 @@
 {
+    "password": 58820853,
+    "forbidden_limited_status": null,
     "name": "Blackwing - Shura the Blue Flame",
     "filename": "Blackwing___Shura_the_Blue_Flame",
     "card_text": "When this card destroys an opponent's monster by battle and sends it to the Graveyard: You can Special Summon 1 \"Blackwing\" monster with 1500 or less ATK from your Deck, but its effects are negated.",
     "release_date": "2009-03-10",
     "available_set": [
+        "DUELIST PACK - CROW -",
         "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "DUELIST PACK COLLECTION TIN 2009 PROMO PACK",
         "GOLD SERIES 3",
-        "RAGING BATTLE",
-        "DUELIST PACK - CROW -"
+        "DUELIST PACK COLLECTION TIN 2009 PROMO PACK",
+        "RAGING BATTLE"
     ],
     "related_card": [
         "Against the Wind",

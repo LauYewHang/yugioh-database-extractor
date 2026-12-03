@@ -1,13 +1,15 @@
 {
+    "password": 75878039,
+    "forbidden_limited_status": null,
     "name": "Satellarknight Deneb",
     "filename": "Satellarknight_Deneb",
     "card_text": "If this card is Summoned: You can add 1 \"tellarknight\" monster from your Deck to your hand, except \"Satellarknight Deneb\". You can only use this effect of \"Satellarknight Deneb\" once per turn.",
     "release_date": "2014-08-15",
     "available_set": [
-        "BATTLES OF LEGEND: GLORIOUS GALLERY",
         "DUELIST ALLIANCE",
+        "QUARTER CENTURY STAMPEDE",
         "2015 MEGA-TINS MEGA PACK",
-        "QUARTER CENTURY STAMPEDE"
+        "BATTLES OF LEGEND: GLORIOUS GALLERY"
     ],
     "related_card": [
         "Constellar Tellarknights",

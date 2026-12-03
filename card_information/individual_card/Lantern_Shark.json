@@ -1,12 +1,14 @@
 {
+    "password": 70156946,
+    "forbidden_limited_status": null,
     "name": "Lantern Shark",
     "filename": "Lantern_Shark",
     "card_text": "If this card is Normal or Special Summoned: You can Special Summon 1 Level 3, 4, or 5 WATER monster from your hand in Defense Position, except \"Lantern Shark\", also, you cannot Special Summon from the Extra Deck for the rest of this turn, except Xyz Monsters. You can only use this effect of \"Lantern Shark\" once per turn. If this card is used for the Xyz Summon of a WATER monster, it can be treated as a Level 3 or 5 monster.",
     "release_date": "2020-05-01",
     "available_set": [
-        "OTS TOURNAMENT PACK 26",
         "2021 TIN OF ANCIENT BATTLES",
-        "ETERNITY CODE"
+        "ETERNITY CODE",
+        "OTS TOURNAMENT PACK 26"
     ],
     "related_card": [
         "Hydrojet Shark",

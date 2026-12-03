@@ -1,12 +1,14 @@
 {
+    "password": 25771826,
+    "forbidden_limited_status": null,
     "name": "Ally of Justice Garadholg",
     "filename": "Ally_of_Justice_Garadholg",
     "card_text": "If this card battles a LIGHT monster, it gains 200 ATK during the Damage Step only.",
     "release_date": "2009-11-10",
     "available_set": [
-        "DUEL TERMINAL 1",
         "HIDDEN ARSENAL",
-        "HIDDEN ARSENAL CHAPTER 1"
+        "HIDDEN ARSENAL CHAPTER 1",
+        "DUEL TERMINAL 1"
     ],
     "related_card": [
         "Ally of Justice Thunder Armor",

@@ -1,11 +1,13 @@
 {
+    "password": 97803170,
+    "forbidden_limited_status": null,
     "name": "Call of the Archfiend",
     "filename": "Call_of_the_Archfiend",
     "card_text": "You can target 1 Level 5 or higher Fiend monster in your GY; discard 1 Fiend monster, and if you do, Special Summon the targeted monster. You can only use this effect of \"Call of the Archfiend\" once per turn.",
     "release_date": "2018-02-02",
     "available_set": [
-        "2018 MEGA-TINS MEGA PACK",
-        "EXTREME FORCE"
+        "EXTREME FORCE",
+        "2018 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Archfiend Black Skull Dragon",

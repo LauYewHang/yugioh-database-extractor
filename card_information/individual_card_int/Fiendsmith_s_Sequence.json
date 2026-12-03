@@ -1,0 +1,30 @@
+{
+    "password": 49867899,
+    "forbidden_limited_status": null,
+    "name": "Fiendsmith's Sequence",
+    "filename": "Fiendsmith_s_Sequence",
+    "card_text": "2 monsters, including a LIGHT Fiend monster\nDuring your Main Phase: You can Fusion Summon 1 Fiend Fusion Monster from your Extra Deck, by shuffling its materials from your GY into the Deck. You can target 1 LIGHT non-Link Fiend monster you control; equip this card from your field or GY to that monster you control as an Equip Spell with the following effect.\n\u25cfYour opponent cannot target the equipped monster with card effects.\nYou can only use each effect of \"Fiendsmith's Sequence\" once per turn.",
+    "release_date": 1721318400,
+    "available_set": [
+        "THE INFINITE FORBIDDEN",
+        "2025 MEGA-PACK TIN",
+        "OTS TOURNAMENT PACK 27"
+    ],
+    "related_card": [
+        60764609,
+        99989863,
+        26434972,
+        2463794,
+        11464648,
+        35552985,
+        98567237,
+        28803166
+    ],
+    "attribute": 11,
+    "attack": 1200,
+    "defense": null,
+    "monster_type": 3,
+    "monster_card_type": 8194,
+    "link_rating": 2,
+    "link_arrow": 10
+}

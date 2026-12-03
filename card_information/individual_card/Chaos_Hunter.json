@@ -1,14 +1,16 @@
 {
+    "password": 97940434,
+    "forbidden_limited_status": null,
     "name": "Chaos Hunter",
     "filename": "Chaos_Hunter",
     "card_text": "When your opponent Special Summons a monster (except during the Damage Step): You can discard 1 card; Special Summon this card from your hand. Your opponent cannot banish cards.",
     "release_date": "2011-02-08",
     "available_set": [
+        "STORM OF RAGNAROK",
+        "STRUCTURE DECK: SACRED BEASTS",
         "MAGNIFICENT MAVENS",
         "25TH ANNIVERSARY RARITY COLLECTION 2",
         "MASTER OF PENDULUM STRUCTURE DECK",
-        "STORM OF RAGNAROK",
-        "STRUCTURE DECK: SACRED BEASTS",
         "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [],

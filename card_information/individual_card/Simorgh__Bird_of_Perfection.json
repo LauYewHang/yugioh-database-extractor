@@ -1,11 +1,13 @@
 {
+    "password": 52843699,
+    "forbidden_limited_status": null,
     "name": "Simorgh, Bird of Perfection",
     "filename": "Simorgh__Bird_of_Perfection",
     "card_text": "While face-up on the field, this card is also WIND-Attribute. You can only use each of the following effects of \"Simorgh, Bird of Perfection\" once per turn. During your Main Phase, if you Normal or Special Summon a Winged Beast monster(s): You can reveal this card in your hand; immediately after this effect resolves, Normal Summon 1 \"Simorgh\" monster. If this card is Normal Summoned: You can send 1 \"Simorgh\" monster from your Deck to the GY; add 1 \"Simorgh\" Spell/Trap from your Deck to your hand.",
     "release_date": "2022-02-11",
     "available_set": [
-        "BATTLE OF CHAOS",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "BATTLE OF CHAOS"
     ],
     "related_card": [
         "Dark Simorgh",

@@ -1,15 +1,17 @@
 {
+    "password": 2857636,
+    "forbidden_limited_status": null,
     "name": "Knightmare Phoenix",
     "filename": "Knightmare_Phoenix",
     "card_text": "2 monsters with different names\nIf this card is Link Summoned: You can discard 1 card, then target 1 Spell/Trap your opponent controls; destroy it, then, if this card was co-linked when this effect was activated, you can draw 1 card. You can only use this effect of \"Knightmare Phoenix\" once per turn. Co-linked monsters you control cannot be destroyed by battle.",
     "release_date": "2018-05-04",
     "available_set": [
-        "GENESIS IMPACT",
         "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
         "MAGNIFICENT MAVENS",
         "QUARTER CENTURY BONANZA",
         "FLAMES OF DESTRUCTION",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "GENESIS IMPACT"
     ],
     "related_card": [
         "Knightmare Mermaid",

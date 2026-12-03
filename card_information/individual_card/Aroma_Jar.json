@@ -1,11 +1,13 @@
 {
+    "password": 21452275,
+    "forbidden_limited_status": null,
     "name": "Aroma Jar",
     "filename": "Aroma_Jar",
     "card_text": "If this card is flipped face-up, this card cannot be destroyed by battle while it is face-up on the field. If this card is flipped face-up, during each player's End Phase: You gain 500 LP.",
     "release_date": "2015-08-07",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "CLASH OF REBELLIONS"
+        "CLASH OF REBELLIONS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Aroma Garden",

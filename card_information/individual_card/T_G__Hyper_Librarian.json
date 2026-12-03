@@ -1,16 +1,18 @@
 {
+    "password": 90953320,
+    "forbidden_limited_status": "Limited",
     "name": "T.G. Hyper Librarian",
     "filename": "T_G__Hyper_Librarian",
     "card_text": "1 Tuner + 1+ non-Tuner monsters\nIf a monster is Synchro Summoned: Draw 1 card. This card must be face-up on the field to activate and to resolve this effect.",
     "release_date": "2011-05-01",
     "available_set": [
-        "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "25TH ANNIVERSARY RARITY COLLECTION 2",
-        "OTS TOURNAMENT PACK 10",
-        "Yu-Gi-Oh! WORLD CHAMPIONSHIP 2011 Qualifier",
         "OTS TOURNAMENT PACK 23",
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "Yu-Gi-Oh! WORLD CHAMPIONSHIP 2011 Qualifier",
+        "OTS TOURNAMENT PACK 10",
         "RETURN OF THE DUELIST SPECIAL EDITION",
-        "SHONEN JUMP Subscription Promotional Card - June/July 2011 -"
+        "SHONEN JUMP Subscription Promotional Card - June/July 2011 -",
+        "25TH ANNIVERSARY RARITY COLLECTION 2"
     ],
     "related_card": [
         "Sonic Stun",

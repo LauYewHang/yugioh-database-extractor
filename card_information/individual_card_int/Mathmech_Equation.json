@@ -1,0 +1,31 @@
+{
+    "password": 14025912,
+    "forbidden_limited_status": null,
+    "name": "Mathmech Equation",
+    "filename": "Mathmech_Equation",
+    "card_text": "Target 1 \"Mathmech\" monster in your GY; Special Summon it, and if you do, it gains 1000 ATK until the end of this turn. You can only activate 1 \"Mathmech Equation\" per turn.",
+    "release_date": 1574352000,
+    "available_set": [
+        "BATTLES OF LEGEND: MONSTROUS REVENGE",
+        "MYSTIC FIGHTERS"
+    ],
+    "related_card": [
+        42632209,
+        15248594,
+        80965043,
+        41410651,
+        36521307,
+        17946349,
+        89743495,
+        14393464,
+        52354896,
+        53577438,
+        27182739,
+        16360142,
+        87804365,
+        85692042,
+        88021907
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

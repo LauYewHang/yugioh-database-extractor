@@ -1,0 +1,16 @@
+{
+    "password": 61844784,
+    "forbidden_limited_status": null,
+    "name": "Magic Reflector",
+    "filename": "Magic_Reflector",
+    "card_text": "Select 1 Spell Card that remains face-up on the field and put 1 counter on it. If the selected card would be destroyed, the counter is removed instead.",
+    "release_date": 1054828800,
+    "available_set": [
+        "LEGACY OF DARKNESS",
+        "DARK BEGINNING 2",
+        "DUELIST PACK - KAIBA -"
+    ],
+    "related_card": [],
+    "spell_trap_type": 1,
+    "icon": 20
+}

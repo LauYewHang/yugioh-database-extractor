@@ -1,0 +1,33 @@
+{
+    "password": 55034079,
+    "forbidden_limited_status": null,
+    "name": "Link Turret",
+    "filename": "Link_Turret",
+    "card_text": "When this card is activated: Place 4 counters on this card. Each time you take battle damage, place 1 counter on this card. During your Main Phase 2: You can remove 1 counter from this card, then target 1 \"Rokket\" monster in your GY; Special Summon it, but its effects are negated, also it is banished when it leaves the field. You cannot Special Summon monsters from your Extra Deck, except DARK Link Monsters, the turn you activate this effect (even if this card leaves the field).",
+    "release_date": 1532620800,
+    "available_set": [
+        "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
+        "STRUCTURE DECK: ROKKET REVOLT",
+        "CYBERNETIC HORIZON"
+    ],
+    "related_card": [
+        53266486,
+        80250185,
+        31353051,
+        51548207,
+        26655293,
+        32472237,
+        53481938,
+        67127799,
+        77189532,
+        98937206,
+        25554552,
+        5969957,
+        48355999,
+        68464358,
+        5087128,
+        32476603
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

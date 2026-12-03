@@ -1,11 +1,13 @@
 {
+    "password": 5402805,
+    "forbidden_limited_status": null,
     "name": "Berserker of the Tenyi",
     "filename": "Berserker_of_the_Tenyi",
     "card_text": "2+ monsters, including a Link Monster",
     "release_date": "2019-07-27",
     "available_set": [
-        "2020 TIN OF LOST MEMORIES",
-        "RISING RAMPAGE"
+        "RISING RAMPAGE",
+        "2020 TIN OF LOST MEMORIES"
     ],
     "related_card": [
         "Heavenly Dragon Circle",

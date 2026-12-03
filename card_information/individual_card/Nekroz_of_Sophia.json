@@ -1,11 +1,13 @@
 {
+    "password": 21105106,
+    "forbidden_limited_status": null,
     "name": "Nekroz of Sophia",
     "filename": "Nekroz_of_Sophia",
     "card_text": "You can Ritual Summon this card with any \"Nekroz\" Ritual Spell. Must be Ritual Summoned, using 3 monsters you control with different Types. During the Main Phase 1 (Quick Effect): You can discard this card and 1 \"Nekroz\" Spell; your opponent cannot Special Summon from the Extra Deck during this phase. When this card is Ritual Summoned: You can banish all other cards on the field and in the GYs. You cannot Normal Summon/Set or Special Summon other monsters the turn you activate this effect.",
     "release_date": "2015-05-15",
     "available_set": [
-        "CROSSED SOULS",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "CROSSED SOULS"
     ],
     "related_card": [
         "Ariel, Priestess of the Nekroz",

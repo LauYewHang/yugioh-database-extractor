@@ -1,15 +1,17 @@
 {
+    "password": 12644061,
+    "forbidden_limited_status": null,
     "name": "Advanced Dark",
     "filename": "Advanced_Dark",
     "card_text": "All \"Crystal Beast\" monsters on the field and in the GY become DARK. If an \"Ultimate Crystal\" monster attacks, negate the effects of the attack target during that Battle Phase. During damage calculation, if a \"Crystal Beast\" monster you control battles and you would take damage: You can send 1 \"Crystal Beast\" monster from your Deck to the GY; you take no battle damage from that battle.",
     "release_date": "2012-08-28",
     "available_set": [
-        "STRUCTURE DECK: LEGEND OF THE CRYSTAL BEASTS",
-        "SPEED DUEL GX: DUEL ACADEMY BOX",
-        "LEGENDARY DUELISTS: SEASON 1",
         "SHADOWS IN VALHALLA",
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
         "RETURN OF THE DUELIST",
-        "BATTLES OF LEGEND: CRYSTAL REVENGE"
+        "LEGENDARY DUELISTS: SEASON 1",
+        "BATTLES OF LEGEND: CRYSTAL REVENGE",
+        "STRUCTURE DECK: LEGEND OF THE CRYSTAL BEASTS"
     ],
     "related_card": [
         "Advanced Crystal Beast Amber Mammoth",

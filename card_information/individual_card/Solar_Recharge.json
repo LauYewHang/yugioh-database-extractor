@@ -1,15 +1,17 @@
 {
+    "password": 691925,
+    "forbidden_limited_status": null,
     "name": "Solar Recharge",
     "filename": "Solar_Recharge",
     "card_text": "Discard 1 \"Lightsworn\" monster; draw 2 cards, then send the top 2 cards of your Deck to the GY.",
     "release_date": "2008-05-13",
     "available_set": [
-        "ANCIENT PROPHECY SPECIAL EDITION",
+        "LIGHT OF DESTRUCTION",
         "PREMIUM GOLD",
+        "ANCIENT PROPHECY SPECIAL EDITION",
         "BATTLES OF LEGEND -LIGHT'S REVENGE-",
-        "REALM OF LIGHT STRUCTURE DECK",
         "BATTLES OF LEGEND - CHAPTER 1",
-        "LIGHT OF DESTRUCTION"
+        "REALM OF LIGHT STRUCTURE DECK"
     ],
     "related_card": [
         "Aurkus, Lightsworn Druid",

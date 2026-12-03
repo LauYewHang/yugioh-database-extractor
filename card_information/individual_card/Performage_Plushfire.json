@@ -1,11 +1,13 @@
 {
+    "password": 7563579,
+    "forbidden_limited_status": null,
     "name": "Performage Plushfire",
     "filename": "Performage_Plushfire",
     "card_text": "If this card on the field is destroyed by battle or card effect: You can Special Summon 1 \"Performage\" monster from your hand or Deck, except \"Performage Plushfire\". You can only use this effect of \"Performage Plushfire\" once per turn.",
     "release_date": "2015-11-06",
     "available_set": [
-        "MAGNIFICENT MONSTERS",
         "DIMENSION OF CHAOS",
+        "MAGNIFICENT MONSTERS",
         "OTS TOURNAMENT PACK 27"
     ],
     "related_card": [

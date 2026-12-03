@@ -1,12 +1,14 @@
 {
+    "password": 61399402,
+    "forbidden_limited_status": null,
     "name": "Light Dragon @Ignister",
     "filename": "Light_Dragon__Ignister",
     "card_text": "2 Level 4 monsters\nIf a monster(s) you control would be destroyed by card effect, you can detach 1 material from this card instead. You can only use each of the following effects of \"Light Dragon @Ignister\" once per turn. You can detach 1 material from this card; destroy face-up monsters your opponent controls, up to the number of \"@Ignister\" monsters you control. When another Cyberse monster you control inflicts battle damage to your opponent: You can Special Summon 1 Link Monster from your GY.",
     "release_date": "2020-01-31",
     "available_set": [
-        "LEGENDARY MODERN DECKS 2026",
-        "2021 TIN OF ANCIENT BATTLES",
         "MAZE OF THE MASTER",
+        "2021 TIN OF ANCIENT BATTLES",
+        "LEGENDARY MODERN DECKS 2026",
         "IGNITION ASSAULT"
     ],
     "related_card": [

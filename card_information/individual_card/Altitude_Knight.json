@@ -1,11 +1,13 @@
 {
+    "password": 27632240,
+    "forbidden_limited_status": null,
     "name": "Altitude Knight",
     "filename": "Altitude_Knight",
     "card_text": "Once per turn, if another monster on the field returns to the hand or Main Deck: Send 1 WIND monster from your Deck to the Graveyard.",
     "release_date": "2013-05-17",
     "available_set": [
-        "LORD OF THE TACHYON GALAXY",
-        "THE SECRET FORCES"
+        "THE SECRET FORCES",
+        "LORD OF THE TACHYON GALAXY"
     ],
     "related_card": [],
     "attribute": "WIND",

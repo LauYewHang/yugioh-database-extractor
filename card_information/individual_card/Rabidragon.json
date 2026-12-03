@@ -1,12 +1,14 @@
 {
+    "password": 95788410,
+    "forbidden_limited_status": null,
     "name": "Rabidragon",
     "filename": "Rabidragon",
     "card_text": "It's a snowfield-dwelling, giant-ear-sporting, super-acoustic, snowball-shaped mutant dragon! There's no way anybody can escape.",
     "release_date": "2011-11-15",
     "available_set": [
-        "2-PLAYER STARTER SET",
+        "PHOTON SHOCKWAVE",
         "SAGA OF BLUE-EYES WHITE DRAGON STRUCTURE DECK",
-        "PHOTON SHOCKWAVE"
+        "2-PLAYER STARTER SET"
     ],
     "related_card": [],
     "attribute": "LIGHT",

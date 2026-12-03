@@ -1,16 +1,18 @@
 {
+    "password": 58996430,
+    "forbidden_limited_status": null,
     "name": "Wulf, Lightsworn Beast",
     "filename": "Wulf__Lightsworn_Beast",
     "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned by a card effect. If this card is sent from your Deck to the GY: Special Summon it.",
     "release_date": "2008-05-13",
     "available_set": [
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "TURBO PACK BOOSTER FIVE",
-        "BATTLES OF LEGEND -LIGHT'S REVENGE-",
         "RA YELLOW MEGA PACK",
-        "REALM OF LIGHT STRUCTURE DECK",
+        "LIGHT OF DESTRUCTION",
+        "TURBO PACK BOOSTER FIVE",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "BATTLES OF LEGEND -LIGHT'S REVENGE-",
         "BATTLES OF LEGEND - CHAPTER 1",
-        "LIGHT OF DESTRUCTION"
+        "REALM OF LIGHT STRUCTURE DECK"
     ],
     "related_card": [
         "Aurkus, Lightsworn Druid",

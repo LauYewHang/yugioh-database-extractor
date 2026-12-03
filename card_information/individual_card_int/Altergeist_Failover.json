@@ -1,0 +1,39 @@
+{
+    "password": 98753320,
+    "forbidden_limited_status": null,
+    "name": "Altergeist Failover",
+    "filename": "Altergeist_Failover",
+    "card_text": "If another card(s) you control is destroyed by an opponent's card effect (except during the Damage Step): You can Special Summon 1 \"Altergeist\" monster from your hand. You can banish this card from your GY, then target 1 \"Altergeist\" monster in your GY; add it to your hand. You can only use each effect of \"Altergeist Failover\" once per turn.",
+    "release_date": 1651766400,
+    "available_set": [
+        "GHOSTS FROM THE PAST: THE 2ND HAUNTING"
+    ],
+    "related_card": [
+        61470213,
+        80143954,
+        21187631,
+        86885905,
+        12977245,
+        85673903,
+        2547033,
+        1508649,
+        76685519,
+        52927340,
+        27132400,
+        35146019,
+        53143898,
+        25533642,
+        23790299,
+        42790071,
+        54126514,
+        57769391,
+        59185998,
+        93503294,
+        27541563,
+        22024279,
+        89538537,
+        53936268
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

@@ -1,0 +1,35 @@
+{
+    "password": 97590747,
+    "forbidden_limited_status": null,
+    "name": "La Jinn the Mystical Genie of the Lamp",
+    "filename": "La_Jinn_the_Mystical_Genie_of_the_Lamp",
+    "card_text": "A genie of the lamp that is at the beck and call of its master.",
+    "release_date": 1017331200,
+    "available_set": [
+        "25TH ANNIVERSARY ULTIMATE KAIBA SET",
+        "MILLENNIUM PACK",
+        "DEMO DECK 2015",
+        "SPEED DUEL: BATTLE CITY FINALS",
+        "STARTER DECK KAIBA",
+        "Speed Duel: Battle City Box",
+        "STARTER DECK KAIBA RELOADED",
+        "2-PLAYER STARTER SET",
+        "DARK LEGENDS",
+        "RETRO PACK",
+        "STARTER DECK KAIBA Evolution",
+        "Promotional Cards 2",
+        "LEGENDARY COLLECTION KAIBA MEGA PACK",
+        "LEGENDARY DECKS II",
+        "DUELIST PACK - KAIBA -"
+    ],
+    "related_card": [
+        54912977
+    ],
+    "attribute": 12,
+    "attack": 1800,
+    "defense": 1000,
+    "monster_type": 3,
+    "monster_card_type": 1,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

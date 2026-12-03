@@ -1,12 +1,14 @@
 {
+    "password": 80811661,
+    "forbidden_limited_status": null,
     "name": "Hamburger Recipe",
     "filename": "Hamburger_Recipe",
     "card_text": "This card is used to Ritual Summon \"Hungry Burger\". You must also Tribute monsters from your hand or field whose total Levels equal 6 or more.",
     "release_date": "2002-09-16",
     "available_set": [
         "WILD SURVIVORS",
-        "SPELL RULER (LC01 25th Anniversary Edition)",
-        "SPELL RULER"
+        "SPELL RULER",
+        "SPELL RULER (LC01 25th Anniversary Edition)"
     ],
     "related_card": [
         "Angry Burger",

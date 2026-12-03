@@ -1,15 +1,17 @@
 {
+    "password": 54343893,
+    "forbidden_limited_status": null,
     "name": "Vice Dragon",
     "filename": "Vice_Dragon",
     "card_text": "If only your opponent controls a monster, you can Special Summon this card (from your hand), but its original ATK/DEF become halved.",
     "release_date": "2010-06-23",
     "available_set": [
+        "HIGH-SPEED RIDERS",
         "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "DRAGONS COLLIDE STRUCTURE DECK",
         "GOLD SERIES 3",
         "2-PLAYER STARTER DECK YUYA & DECLAN (UK)",
         "STRUCTURE DECK: THE CRIMSON KING",
-        "HIGH-SPEED RIDERS"
+        "DRAGONS COLLIDE STRUCTURE DECK"
     ],
     "related_card": [],
     "attribute": "DARK",

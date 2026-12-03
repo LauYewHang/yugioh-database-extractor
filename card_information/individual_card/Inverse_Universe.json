@@ -1,4 +1,6 @@
 {
+    "password": 79161790,
+    "forbidden_limited_status": null,
     "name": "Inverse Universe",
     "filename": "Inverse_Universe",
     "card_text": "Switch the ATK/DEF of all face-up Effect Monsters on the field.",
@@ -6,8 +8,8 @@
     "available_set": [
         "SPEED DUEL GX: MIDTERM DESTRUCTION",
         "OTS TOURNAMENT PACK 4",
-        "BATTLE PACK EPIC DAWN",
-        "ABSOLUTE POWERFORCE"
+        "ABSOLUTE POWERFORCE",
+        "BATTLE PACK EPIC DAWN"
     ],
     "related_card": [],
     "spell_trap_type": "Trap",

@@ -1,13 +1,15 @@
 {
+    "password": 49721904,
+    "forbidden_limited_status": null,
     "name": "Legendary Six Samurai - Kizan",
     "filename": "Legendary_Six_Samurai___Kizan",
     "card_text": "If you control a \"Six Samurai\" monster with a different name, you can Special Summon this card (from your hand). While you control 2 or more other \"Six Samurai\" monsters, this card gains 300 ATK/DEF.",
     "release_date": "2011-02-08",
     "available_set": [
-        "SPIRIT WARRIORS",
-        "QUARTER CENTURY BONANZA",
         "SAMURAI WARLORDS STRUCTURE DECK",
-        "STORM OF RAGNAROK"
+        "STORM OF RAGNAROK",
+        "SPIRIT WARRIORS",
+        "QUARTER CENTURY BONANZA"
     ],
     "related_card": [
         "Anarchist Monk of the Six Samurai",

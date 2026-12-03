@@ -1,13 +1,15 @@
 {
+    "password": 1945387,
+    "forbidden_limited_status": null,
     "name": "Elemental HERO Nova Master",
     "filename": "Elemental_HERO_Nova_Master",
     "card_text": "1 \"Elemental HERO\" monster + 1 FIRE monster\nMust be Fusion Summoned. If this card destroys an opponent's monster by battle: Draw 1 card.",
     "release_date": "2011-08-16",
     "available_set": [
         "GENERATION FORCE",
-        "BATTLES OF LEGEND -LIGHT'S REVENGE-",
         "SPEED DUEL TOURNAMENT PACK 6",
         "SPEED DUEL GX: MIDTERM PARADOX",
+        "BATTLES OF LEGEND -LIGHT'S REVENGE-",
         "BATTLES OF LEGEND - CHAPTER 1"
     ],
     "related_card": [

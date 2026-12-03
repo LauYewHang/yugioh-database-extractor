@@ -1,15 +1,17 @@
 {
+    "password": 75064463,
+    "forbidden_limited_status": null,
     "name": "Harpie Queen",
     "filename": "Harpie_Queen",
     "card_text": "This card's name becomes \"Harpie Lady\" while on the field or in the GY. You can discard this card to the GY; add 1 \"Harpies' Hunting Ground\" from your Deck to your hand.",
     "release_date": "2007-05-16",
     "available_set": [
-        "FORCE OF THE BREAKER",
         "LEGENDARY DUELISTS: SISTERS OF THE ROSE",
         "SPEED DUEL: BATTLE CITY FINALS",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
         "LEGENDARY DUELISTS: SEASON 2",
         "The Lost Art Promotion",
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK"
+        "FORCE OF THE BREAKER"
     ],
     "related_card": [
         "Alluring Mirror Split",

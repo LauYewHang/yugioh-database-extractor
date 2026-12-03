@@ -1,11 +1,13 @@
 {
+    "password": 70298454,
+    "forbidden_limited_status": null,
     "name": "Leng Ling",
     "filename": "Leng_Ling",
     "card_text": "Once per turn, you can either: Target 1 face-up monster you control; equip this card to that target, OR: Unequip this card and Special Summon it. The original ATK of a monster equipped with this card becomes 1000, it can make a second attack during each Battle Phase, also if the equipped monster would be destroyed by battle or card effect, destroy this card instead.",
     "release_date": "2017-10-20",
     "available_set": [
-        "2018 MEGA-TINS MEGA PACK",
         "STRUCTURE DECK: CYBER STRIKE",
+        "2018 MEGA-TINS MEGA PACK",
         "CIRCUIT BREAK"
     ],
     "related_card": [],

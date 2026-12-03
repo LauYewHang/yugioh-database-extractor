@@ -1,0 +1,29 @@
+{
+    "password": 25551951,
+    "forbidden_limited_status": null,
+    "name": "Blowback Dragon",
+    "filename": "Blowback_Dragon",
+    "card_text": "Once per turn: You can target 1 card your opponent controls; toss a coin 3 times and destroy that target if at least 2 of the results are heads.",
+    "release_date": 1086019200,
+    "available_set": [
+        "BATTLE PACK EPIC DAWN",
+        "Speed Duel: Battle City Box",
+        "ANCIENT SANCTUARY",
+        "CHAMPION PACK GAME FIVE",
+        "OTS TOURNAMENT PACK 7",
+        "DARK REVELATION Volume 2",
+        "QUARTER CENTURY BONANZA",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "SPEED DUEL: STREETS OF BATTLE CITY"
+    ],
+    "related_card": [
+        87751584
+    ],
+    "attribute": 12,
+    "attack": 2300,
+    "defense": 1200,
+    "monster_type": 7,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

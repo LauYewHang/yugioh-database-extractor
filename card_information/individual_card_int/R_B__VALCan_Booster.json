@@ -1,0 +1,33 @@
+{
+    "password": 6821579,
+    "forbidden_limited_status": null,
+    "name": "R.B. VALCan Booster",
+    "filename": "R_B__VALCan_Booster",
+    "card_text": "2 Machine monsters\nIf this card is Link Summoned: You can add 1 \"R.B.\" Spell from your Deck to your hand. If this card is in the Extra Monster Zone: You can Special Summon 1 \"R.B.\" monster from your hand or GY in Defense Position, then you can move this card you control to another of your Main Monster Zones, also you cannot Special Summon from the Extra Deck for the rest of this turn, except Machine monsters with 1500 or less ATK. You can only use each effect of \"R.B. VALCan Booster\" once per turn.",
+    "release_date": 1751558400,
+    "available_set": [
+        "DUELIST'S ADVANCE"
+    ],
+    "related_card": [
+        78710386,
+        33438265,
+        6043161,
+        44573911,
+        17188206,
+        81794107,
+        43450363,
+        79859067,
+        16066654,
+        80071619,
+        5109321,
+        32216688,
+        79436874
+    ],
+    "attribute": 14,
+    "attack": 500,
+    "defense": null,
+    "monster_type": 7,
+    "monster_card_type": 8194,
+    "link_rating": 2,
+    "link_arrow": 260
+}

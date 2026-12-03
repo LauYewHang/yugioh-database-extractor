@@ -1,12 +1,14 @@
 {
+    "password": 69632396,
+    "forbidden_limited_status": null,
     "name": "Goblin Out of the Frying Pan",
     "filename": "Goblin_Out_of_the_Frying_Pan",
     "card_text": "Pay 500 Life Points. Negate the activation of a Spell Card and return it to the owner's hand.",
     "release_date": "2006-02-18",
     "available_set": [
-        "STRUCTURE DECK DINOSAUR'S RAGE",
+        "SHADOW OF INFINITY",
         "DARK REVELATION Volume 4",
-        "SHADOW OF INFINITY"
+        "STRUCTURE DECK DINOSAUR'S RAGE"
     ],
     "related_card": [
         "Goblin Biker Big Gabonga",

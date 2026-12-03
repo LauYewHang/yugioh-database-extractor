@@ -1,11 +1,13 @@
 {
+    "password": 51047350,
+    "forbidden_limited_status": null,
     "name": "Card Breaker",
     "filename": "Card_Breaker",
     "card_text": "This card cannot be Normal Summoned or Set. This card can only be Special Summoned, in face-up Attack Position, by sending 1 card from your Spell & Trap Card Zone to the Graveyard.",
     "release_date": "2010-05-11",
     "available_set": [
-        "THE SHINING DARKNESS",
-        "DUELIST PACK - YUSEI 3 -"
+        "DUELIST PACK - YUSEI 3 -",
+        "THE SHINING DARKNESS"
     ],
     "related_card": [],
     "attribute": "LIGHT",

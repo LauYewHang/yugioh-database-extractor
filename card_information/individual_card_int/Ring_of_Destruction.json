@@ -1,0 +1,30 @@
+{
+    "password": 83555666,
+    "forbidden_limited_status": null,
+    "name": "Ring of Destruction",
+    "filename": "Ring_of_Destruction",
+    "card_text": "During your opponent's turn: Target 1 face-up monster your opponent controls whose ATK is less than or equal to their LP; destroy that face-up monster, and if you do, take damage equal to its original ATK, then inflict damage to your opponent, equal to the damage you took. You can only activate 1 \"Ring of Destruction\" per turn.",
+    "release_date": 1058457600,
+    "available_set": [
+        "QUARTER CENTURY STAMPEDE",
+        "25TH ANNIVERSARY ULTIMATE KAIBA SET",
+        "CHAMPION PACK GAME TWO",
+        "MILLENNIUM PACK",
+        "BATTLE PACK EPIC DAWN",
+        "PHARAONIC GUARDIAN",
+        "PREMIUM GOLD: RETURN OF THE BLING",
+        "STRUCTURE DECK : SETO KAIBA",
+        "DEMO DECK 2026",
+        "STARTER DECK - LINK STRIKE -",
+        "LEGENDARY COLLECTION KAIBA MEGA PACK",
+        "The Lost Art Promotion",
+        "RETRO PACK 2",
+        "DUELIST PACK - KAIBA -"
+    ],
+    "related_card": [
+        44373896,
+        7852509
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

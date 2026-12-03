@@ -1,11 +1,13 @@
 {
+    "password": 84366728,
+    "forbidden_limited_status": null,
     "name": "Vanguard of the Underground Emperor",
     "filename": "Vanguard_of_the_Underground_Emperor",
     "card_text": "If a monster(s) is sent from the hand to the GY, while this card is in your GY (except during the Damage Step): You can Special Summon this card, but place it on the bottom of the Deck when it leaves the field. You can only use this effect of \"Vanguard of the Underground Emperor\" once per turn.",
     "release_date": "2022-08-05",
     "available_set": [
-        "POWER OF THE ELEMENTS",
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
+        "POWER OF THE ELEMENTS"
     ],
     "related_card": [],
     "attribute": "EARTH",

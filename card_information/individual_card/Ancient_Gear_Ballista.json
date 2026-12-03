@@ -1,11 +1,13 @@
 {
+    "password": 10547580,
+    "forbidden_limited_status": null,
     "name": "Ancient Gear Ballista",
     "filename": "Ancient_Gear_Ballista",
     "card_text": "2 EARTH Machine monsters\nIf this card is Link Summoned: You can add 1 \"Ancient Gear\" monster or 1 \"Geartown\" from your Deck to your hand. You can target 1 Spell/Trap you control and 1 face-up monster your opponent controls; destroy that card you control, and if you do, change that opponent's monster's ATK/DEF to 0 until the end of the turn. You can only use each effect of \"Ancient Gear Ballista\" once per turn.",
     "release_date": "2020-03-20",
     "available_set": [
-        "QUARTER CENTURY BONANZA",
-        "DUEL OVERLOAD"
+        "DUEL OVERLOAD",
+        "QUARTER CENTURY BONANZA"
     ],
     "related_card": [
         "Ancient Gear",

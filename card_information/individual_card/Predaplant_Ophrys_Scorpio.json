@@ -1,12 +1,14 @@
 {
+    "password": 35272499,
+    "forbidden_limited_status": null,
     "name": "Predaplant Ophrys Scorpio",
     "filename": "Predaplant_Ophrys_Scorpio",
     "card_text": "If this card is Normal or Special Summoned: You can send 1 monster from your hand to the GY; Special Summon 1 \"Predaplant\" monster from your Deck, except \"Predaplant Ophrys Scorpio\". You can only use this effect of \"Predaplant Ophrys Scorpio\" once per turn.",
     "release_date": "2017-05-05",
     "available_set": [
-        "MAXIMUM CRISIS",
         "25TH ANNIVERSARY TIN: DUELING MIRRORS",
         "OTS TOURNAMENT PACK 6",
+        "MAXIMUM CRISIS",
         "DUEL POWER"
     ],
     "related_card": [

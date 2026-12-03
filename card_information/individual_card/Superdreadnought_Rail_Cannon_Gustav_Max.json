@@ -1,16 +1,18 @@
 {
+    "password": 56910167,
+    "forbidden_limited_status": "Limited",
     "name": "Superdreadnought Rail Cannon Gustav Max",
     "filename": "Superdreadnought_Rail_Cannon_Gustav_Max",
     "card_text": "2 Level 10 monsters\nOnce per turn: You can detach 1 material from this card; inflict 2000 damage to your opponent.",
     "release_date": "2012-10-12",
     "available_set": [
-        "LEGENDARY DUELISTS: SISTERS OF THE ROSE",
-        "COLLECTIBLE TIN 2013 WAVE 1",
         "SHONEN JUMP ALPHA membership Promotional Card - September 2012 -",
-        "The Lost Art Promotion",
-        "MAXIMUM GOLD: EL DORADO",
+        "QUARTER CENTURY STAMPEDE",
         "OTS TOURNAMENT PACK 4",
-        "QUARTER CENTURY STAMPEDE"
+        "MAXIMUM GOLD: EL DORADO",
+        "COLLECTIBLE TIN 2013 WAVE 1",
+        "LEGENDARY DUELISTS: SISTERS OF THE ROSE",
+        "The Lost Art Promotion"
     ],
     "related_card": [
         "Superdreadnought Rail Cannon Gustav Rocket"

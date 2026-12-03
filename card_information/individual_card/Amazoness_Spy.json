@@ -1,4 +1,6 @@
 {
+    "password": 31102447,
+    "forbidden_limited_status": null,
     "name": "Amazoness Spy",
     "filename": "Amazoness_Spy",
     "card_text": "You can reveal 1 other \"Amazoness\" monster in your hand; Special Summon this card from your hand. You can only use this effect of \"Amazoness Spy\" once per turn. When this card is destroyed by battle and sent to the GY: You can target 1 \"Amazoness\" monster in your GY, except \"Amazoness Spy\"; return it to the hand, or shuffle it into the Deck.",
@@ -9,7 +11,7 @@
         "CIRCUIT BREAK"
     ],
     "related_card": [
-        "Amazoness Archer (Updated from: Amazon Archer)",
+        "Amazoness Archer",
         "Amazoness Archers",
         "Amazoness Augusta",
         "Amazoness Baby Tiger",

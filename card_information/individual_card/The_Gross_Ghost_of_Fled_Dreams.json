@@ -1,12 +1,14 @@
 {
+    "password": 68049471,
+    "forbidden_limited_status": null,
     "name": "The Gross Ghost of Fled Dreams",
     "filename": "The_Gross_Ghost_of_Fled_Dreams",
     "card_text": "This monster feeds on the dreams of an unwary sleeper, dragging the victim into eternal slumber.",
     "release_date": "2003-03-01",
     "available_set": [
+        "LABYRINTH OF NIGHTMARE",
         "SPEED DUEL STARTER DECKS: TWISTED NIGHTMARES",
-        "DARK BEGINNING 1",
-        "LABYRINTH OF NIGHTMARE"
+        "DARK BEGINNING 1"
     ],
     "related_card": [],
     "attribute": "DARK",

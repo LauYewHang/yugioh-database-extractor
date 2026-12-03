@@ -1,11 +1,13 @@
 {
+    "password": 57043986,
+    "forbidden_limited_status": null,
     "name": "Blue-Eyes Solid Dragon",
     "filename": "Blue_Eyes_Solid_Dragon",
     "card_text": "If this card is Normal or Special Summoned: You can target 1 face-up monster your opponent controls; negate its effects. When your opponent activates a card or effect (Quick Effect): You can shuffle this card from the field into the Deck, and if you do, Special Summon 1 \"Blue-Eyes White Dragon\" from your Deck. You can only use each effect of \"Blue-Eyes Solid Dragon\" once per turn.",
     "release_date": "2018-09-28",
     "available_set": [
-        "LEGENDARY DUELISTS: SEASON 2",
-        "LEGENDARY DUELISTS: WHITE DRAGON ABYSS"
+        "LEGENDARY DUELISTS: WHITE DRAGON ABYSS",
+        "LEGENDARY DUELISTS: SEASON 2"
     ],
     "related_card": [
         "Beacon of White",

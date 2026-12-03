@@ -1,12 +1,14 @@
 {
+    "password": 72845813,
+    "forbidden_limited_status": null,
     "name": "Ally of Justice Quarantine",
     "filename": "Ally_of_Justice_Quarantine",
     "card_text": "Neither player can Special Summon LIGHT monsters.",
     "release_date": "2010-09-25",
     "available_set": [
-        "DUEL TERMINAL 3",
+        "HIDDEN ARSENAL CHAPTER 1",
         "HIDDEN ARSENAL 3",
-        "HIDDEN ARSENAL CHAPTER 1"
+        "DUEL TERMINAL 3"
     ],
     "related_card": [
         "Ally of Justice Thunder Armor",

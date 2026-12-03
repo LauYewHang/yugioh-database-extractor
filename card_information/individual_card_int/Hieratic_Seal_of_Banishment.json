@@ -1,0 +1,35 @@
+{
+    "password": 11975962,
+    "forbidden_limited_status": null,
+    "name": "Hieratic Seal of Banishment",
+    "filename": "Hieratic_Seal_of_Banishment",
+    "card_text": "Tribute 1 \"Hieratic\" monster, then target 1 card your opponent controls; banish that target.",
+    "release_date": 1336406400,
+    "available_set": [
+        "GHOSTS FROM THE PAST",
+        "GALACTIC OVERLORD"
+    ],
+    "related_card": [
+        27337596,
+        30794966,
+        4022819,
+        78033100,
+        31516413,
+        41639001,
+        3300267,
+        66789970,
+        77901552,
+        53670497,
+        25377819,
+        39680372,
+        47360060,
+        51365514,
+        64514622,
+        24361622,
+        13140300,
+        3292267,
+        64332231
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

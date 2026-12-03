@@ -1,0 +1,39 @@
+{
+    "password": 79561872,
+    "forbidden_limited_status": null,
+    "name": "Melffys' Joyful Surprise",
+    "filename": "Melffys__Joyful_Surprise",
+    "card_text": "1 \"Melffy\" monster + 1 Beast monster\nIf this card is Fusion Summoned: You can target an equal number of \"Melffy\" cards you control and cards your opponent controls; return them to the hand. If your opponent Normal or Special Summons a monster(s) (except during the Damage Step), or if an opponent's monster targets this card for an attack: You can target 1 Beast monster in your GY; reduce this card's Level by exactly 2, and if you do, Special Summon that target. You can only use each effect of \"Melffys' Joyful Surprise\" once per turn.",
+    "release_date": 1783008000,
+    "available_set": [
+        "CHAOS ORIGINS"
+    ],
+    "related_card": [
+        53054164,
+        93018428,
+        57523313,
+        25687946,
+        5833929,
+        63644830,
+        76833149,
+        30439101,
+        34800281,
+        82134632,
+        58036097,
+        56401775,
+        20003027,
+        20129614,
+        46955132,
+        76981308,
+        37256135,
+        98416533,
+        81019803
+    ],
+    "attribute": 15,
+    "attack": 0,
+    "defense": 2500,
+    "monster_type": 11,
+    "monster_card_type": 10,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

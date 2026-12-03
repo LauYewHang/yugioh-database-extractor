@@ -1,12 +1,14 @@
 {
+    "password": 74711057,
+    "forbidden_limited_status": null,
     "name": "Elemental HERO Terra Firma",
     "filename": "Elemental_HERO_Terra_Firma",
     "card_text": "\"Elemental HERO Ocean\" + \"Elemental HERO Woodsman\"\nMust be Fusion Summoned and cannot be Special Summoned by other ways. You can Tribute 1 face-up \"Elemental HERO\" monster; this card gains ATK equal to the Tributed monster's ATK, until the End Phase.",
     "release_date": "2008-07-31",
     "available_set": [
-        "DUEL TERMINAL 4",
         "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "PREMIUM PACK 2"
+        "PREMIUM PACK 2",
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "A Hero Lives",

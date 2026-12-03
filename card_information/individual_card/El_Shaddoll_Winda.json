@@ -1,14 +1,16 @@
 {
+    "password": 94977269,
+    "forbidden_limited_status": null,
     "name": "El Shaddoll Winda",
     "filename": "El_Shaddoll_Winda",
     "card_text": "1 \"Shaddoll\" monster + 1 DARK monster\nMust first be Fusion Summoned. Cannot be destroyed by an opponent's card effects. Each player can only Special Summon monster(s) once per turn while this card is face-up on the field. If this card is sent to the GY: You can target 1 \"Shaddoll\" Spell/Trap in your GY; add it to your hand.",
     "release_date": "2014-08-15",
     "available_set": [
-        "DUELIST ALLIANCE",
+        "QUARTER CENTURY STAMPEDE",
         "2015 MEGA-TINS MEGA PACK",
         "SHADOWS IN VALHALLA",
-        "STRUCTURE DECK: SHADDOLL SHOWDOWN",
-        "QUARTER CENTURY STAMPEDE"
+        "DUELIST ALLIANCE",
+        "STRUCTURE DECK: SHADDOLL SHOWDOWN"
     ],
     "related_card": [
         "Curse of the Shadow Prison",

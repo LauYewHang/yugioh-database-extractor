@@ -1,14 +1,16 @@
 {
+    "password": 11548522,
+    "forbidden_limited_status": null,
     "name": "Outstanding Dog Marron",
     "filename": "Outstanding_Dog_Marron",
     "card_text": "When this card is sent to your GY: Shuffle it into your Deck.",
     "release_date": "2003-12-01",
     "available_set": [
+        "OTS TOURNAMENT PACK 17",
+        "DARK CRISIS",
         "DARK REVELATION Volume 1",
         "DARK CRISIS (LC01 25th Anniversary Edition)",
-        "DARK CRISIS (Reprint)",
-        "OTS TOURNAMENT PACK 17",
-        "DARK CRISIS"
+        "DARK CRISIS (Reprint)"
     ],
     "related_card": [
         "Outstanding Dog Mary"

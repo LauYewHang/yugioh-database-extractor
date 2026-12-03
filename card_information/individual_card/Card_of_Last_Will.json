@@ -1,4 +1,6 @@
 {
+    "password": "Card of Last Will",
+    "forbidden_limited_status": null,
     "name": "Card of Last Will",
     "filename": "Card_of_Last_Will",
     "card_text": "If the ATK of a monster(s) you control becomes 0 by a card effect: Draw until you have 5 cards in your hand.",

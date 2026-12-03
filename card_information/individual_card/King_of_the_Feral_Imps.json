@@ -1,13 +1,15 @@
 {
+    "password": 11398059,
+    "forbidden_limited_status": "Forbidden",
     "name": "King of the Feral Imps",
     "filename": "King_of_the_Feral_Imps",
     "card_text": "2 Level 4 monsters\nOnce per turn: You can detach 1 material from this card; add 1 Reptile monster from your Deck to your hand.",
     "release_date": "2013-05-17",
     "available_set": [
-        "LORD OF THE TACHYON GALAXY",
         "2014 MEGA-TINS MEGA PACK",
-        "ANCIENT\u3000GUARDIANS",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "LORD OF THE TACHYON GALAXY",
+        "ANCIENT\u3000GUARDIANS"
     ],
     "related_card": [],
     "attribute": "DARK",

@@ -1,12 +1,14 @@
 {
+    "password": 22837504,
+    "forbidden_limited_status": null,
     "name": "Mist Valley Soldier",
     "filename": "Mist_Valley_Soldier",
     "card_text": "At the end of the Damage Step, if this card battled an opponent's monster that was not destroyed: Return that opponent's monster to the hand. You must control this face-up card to activate and to resolve this effect.",
     "release_date": "2009-11-10",
     "available_set": [
-        "DUEL TERMINAL 1",
         "HIDDEN ARSENAL",
-        "HIDDEN ARSENAL CHAPTER 1"
+        "HIDDEN ARSENAL CHAPTER 1",
+        "DUEL TERMINAL 1"
     ],
     "related_card": [
         "Mist Condor",

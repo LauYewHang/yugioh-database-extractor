@@ -1,11 +1,13 @@
 {
+    "password": 1281505,
+    "forbidden_limited_status": null,
     "name": "Vylon Tetra",
     "filename": "Vylon_Tetra",
     "card_text": "If this card is sent from the Monster Card Zone to the Graveyard: You can pay 500 Life Points, then target 1 face-up monster you control; equip this card to that target. If the equipped monster would be destroyed, you can destroy this Equip Card instead.",
     "release_date": "2012-02-03",
     "available_set": [
-        "DUEL TERMINAL 6A",
         "HIDDEN ARSENAL 6 OMEGA XYZ",
+        "DUEL TERMINAL 6A",
         "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [

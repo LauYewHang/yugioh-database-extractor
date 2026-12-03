@@ -1,11 +1,13 @@
 {
+    "password": 28118128,
+    "forbidden_limited_status": null,
     "name": "Baby Raccoon Tantan",
     "filename": "Baby_Raccoon_Tantan",
     "card_text": "FLIP: Special Summon 1 Level 2 Beast-Type monster from your Deck, except \"Baby Raccoon Tantan\".",
     "release_date": "2013-11-08",
     "available_set": [
-        "2014 MEGA-TINS MEGA PACK",
-        "SHADOW SPECTERS"
+        "SHADOW SPECTERS",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [],
     "attribute": "EARTH",

@@ -1,20 +1,22 @@
 {
+    "password": 58120309,
+    "forbidden_limited_status": null,
     "name": "Starlight Road",
     "filename": "Starlight_Road",
     "card_text": "When a card or effect is activated that would destroy 2 or more cards you control: Negate the effect, and if you do, destroy that card, then you can Special Summon 1 \"Stardust Dragon\" from your Extra Deck.",
     "release_date": "2010-03-09",
     "available_set": [
-        "TOON CHAOS",
-        "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "QUARTER CENTURY BONANZA",
-        "PREMIUM GOLD: RETURN OF THE BLING",
-        "GOLD SERIES HAUNTED MINE",
         "DUELIST PACK COLLECTION TIN 2010",
-        "DUELIST LEAGUE 17",
         "MAXIMUM GOLD: EL DORADO",
+        "DUELIST PACK - YUSEI 3 -",
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "PREMIUM GOLD: RETURN OF THE BLING",
         "2025 MEGA-PACK TIN",
-        "BROTHERS OF LEGEND",
-        "DUELIST PACK - YUSEI 3 -"
+        "TOON CHAOS",
+        "QUARTER CENTURY BONANZA",
+        "GOLD SERIES HAUNTED MINE",
+        "DUELIST LEAGUE 17",
+        "BROTHERS OF LEGEND"
     ],
     "related_card": [
         "Arrive in Light",

@@ -1,15 +1,17 @@
 {
+    "password": 37744402,
+    "forbidden_limited_status": null,
     "name": "Wynn the Wind Charmer",
     "filename": "Wynn_the_Wind_Charmer",
     "card_text": "FLIP: Target 1 WIND monster your opponent controls; take control of that monster while this card is face-up on the field.",
     "release_date": "2005-06-01",
     "available_set": [
         "STRUCTURE DECK: SPIRIT CHARMERS",
-        "DARK REVELATION Volume 3",
         "THE LOST MILLENNIUM",
+        "DARK REVELATION Volume 3",
         "THE CHRONICLES DECK: SPIRIT CHARMERS (ALL-FOIL EDITION)",
-        "DUEL TERMINAL 5B",
-        "THE CHRONICLES DECK: SPIRIT CHARMERS (ALL-FOIL EDITION) - bonus extra card"
+        "THE CHRONICLES DECK: SPIRIT CHARMERS (ALL-FOIL EDITION) - bonus extra card",
+        "DUEL TERMINAL 5B"
     ],
     "related_card": [
         "Aussa the Earth Channeler",

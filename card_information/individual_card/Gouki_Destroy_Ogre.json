@@ -1,11 +1,13 @@
 {
+    "password": 88406570,
+    "forbidden_limited_status": null,
     "name": "Gouki Destroy Ogre",
     "filename": "Gouki_Destroy_Ogre",
     "card_text": "2+ \"Gouki\" monsters\nThe first time each monster this card points to would be destroyed by battle each turn, it is not destroyed. During your Main Phase: You can activate this effect; you cannot Special Summon monsters for the rest of this turn, except \"Gouki\" monsters, also, your opponent Special Summons 1 or 2 monsters from their GY, then, you Special Summon up to that many non-Link \"Gouki\" monsters from your GY to a Zone(s) this card points to. You can only use this effect of \"Gouki Destroy Ogre\" once per turn.",
     "release_date": "2020-03-06",
     "available_set": [
-        "IGNITION ASSAULT SPECIAL EDITION",
-        "2021 TIN OF ANCIENT BATTLES"
+        "2021 TIN OF ANCIENT BATTLES",
+        "IGNITION ASSAULT SPECIAL EDITION"
     ],
     "related_card": [
         "Gouki Bearhug",

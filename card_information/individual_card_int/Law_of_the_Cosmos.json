@@ -1,0 +1,28 @@
+{
+    "password": 64659851,
+    "forbidden_limited_status": null,
+    "name": "Law of the Cosmos",
+    "filename": "Law_of_the_Cosmos",
+    "card_text": "Your opponent can Set 1 Trap directly from their hand or Deck. Then, if they did, Special Summon 1 \"Jinzo\" from your Deck. If they did not, add 1 \"Jinzo\", or 1 monster that specifically lists that card in its text, from your Deck to your hand. You can only activate 1 \"Law of the Cosmos\" per turn.",
+    "release_date": 1600963200,
+    "available_set": [
+        "LEGENDARY DUELISTS: RAGE OF RA"
+    ],
+    "related_card": [
+        303660,
+        91654806,
+        38265153,
+        37042505,
+        77585513,
+        40275470,
+        51916032,
+        35803249,
+        9418534,
+        39987731,
+        65471349,
+        91870448,
+        80681226
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

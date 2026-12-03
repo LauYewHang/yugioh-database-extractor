@@ -1,12 +1,14 @@
 {
+    "password": 66235877,
+    "forbidden_limited_status": null,
     "name": "Fiend Skull Dragon",
     "filename": "Fiend_Skull_Dragon",
     "card_text": "\"Cave Dragon\" + \"Lesser Fiend\"\n(This card is always treated as an \"Archfiend\" card.)\nA Fusion Summon of this card can only be done with the above Fusion Material Monsters. Negate the effects of Flip Effect Monsters. Negate any Trap effects that target this card on the field, and if you do, destroy that Trap Card.",
     "release_date": "2003-06-06",
     "available_set": [
-        "TOURNAMENT PACK 6",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
         "LEGACY OF DARKNESS",
+        "TOURNAMENT PACK 6",
         "DARK BEGINNING 2"
     ],
     "related_card": [

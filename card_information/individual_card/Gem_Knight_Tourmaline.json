@@ -1,12 +1,14 @@
 {
+    "password": 54620698,
+    "forbidden_limited_status": null,
     "name": "Gem-Knight Tourmaline",
     "filename": "Gem_Knight_Tourmaline",
     "card_text": "He channels mystic energies and changes them into fighting strength through the power of Tourmaline. Many admire his way of life.",
     "release_date": "2011-05-29",
     "available_set": [
-        "HIDDEN ARSENAL 5 STEELSWARM INVASION",
         "DUEL TERMINAL 5A",
-        "STAR PACK ARC-V"
+        "STAR PACK ARC-V",
+        "HIDDEN ARSENAL 5 STEELSWARM INVASION"
     ],
     "related_card": [
         "Absorb Fusion",

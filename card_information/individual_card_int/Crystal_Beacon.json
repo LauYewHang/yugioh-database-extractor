@@ -1,0 +1,41 @@
+{
+    "password": 95326659,
+    "forbidden_limited_status": null,
+    "name": "Crystal Beacon",
+    "filename": "Crystal_Beacon",
+    "card_text": "Special Summon 1 \"Crystal Beast\" monster from your Deck. You must have 2 or more \"Crystal Beast\" cards in your Spell & Trap Zone to activate and to resolve this effect.",
+    "release_date": 1179244800,
+    "available_set": [
+        "RA YELLOW MEGA PACK",
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "HOBBY LEAGUE 5",
+        "LEGENDARY DUELISTS: SEASON 1",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "STRUCTURE DECK: LEGEND OF THE CRYSTAL BEASTS",
+        "FORCE OF THE BREAKER",
+        "DUELIST PACK - JESSE ANDERSON -"
+    ],
+    "related_card": [
+        18847598,
+        19963185,
+        45236142,
+        46358784,
+        83575471,
+        71620241,
+        72843899,
+        69937550,
+        32933942,
+        21698716,
+        68215963,
+        36795102,
+        32710364,
+        7093411,
+        95600067,
+        87475570,
+        3574681,
+        63945693,
+        10938846
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

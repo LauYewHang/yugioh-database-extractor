@@ -1,11 +1,13 @@
 {
+    "password": 11688916,
+    "forbidden_limited_status": null,
     "name": "Solfachord Primoa",
     "filename": "Solfachord_Primoa",
     "card_text": "While you have \"Solfachord\" cards in both of your Pendulum Zones (1 odd and 1 even Pendulum Scale), the activated effects of your \"Solfachord\" cards cannot be negated. You can only use each of the following effects of \"Solfachord Primoa\" once per turn. If this card is Normal or Special Summoned: You can add 1 \"Solfachord\" card from your Deck to your hand, except \"Solfachord Primoa\". If you Link Summon a \"Solfachord\" monster: You can add 1 \"Solfachord\" card from your face-up Extra Deck or GY to your hand.",
     "release_date": "2025-09-26",
     "available_set": [
-        "MAGNIFICENT MONSTERS",
-        "DOOM OF DIMENSIONS"
+        "DOOM OF DIMENSIONS",
+        "MAGNIFICENT MONSTERS"
     ],
     "related_card": [
         "DoSolfachord Coolia",

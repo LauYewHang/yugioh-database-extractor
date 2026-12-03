@@ -1,15 +1,17 @@
 {
+    "password": 18756904,
+    "forbidden_limited_status": null,
     "name": "White Elephant's Gift",
     "filename": "White_Elephant_s_Gift",
     "card_text": "Send 1 face-up non-Effect Monster you control to the GY; draw 2 cards.",
     "release_date": "2010-11-16",
     "available_set": [
-        "SPEED DUEL: ARENA OF LOST SOULS",
         "SAGA OF BLUE-EYES WHITE DRAGON STRUCTURE DECK",
         "SPEED DUEL STARTER DECKS: ULTIMATE PREDATORS",
+        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM",
         "2-PLAYER STARTER SET",
-        "STARSTRIKE BLAST",
-        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM"
+        "SPEED DUEL: ARENA OF LOST SOULS",
+        "STARSTRIKE BLAST"
     ],
     "related_card": [],
     "spell_trap_type": "Spell",

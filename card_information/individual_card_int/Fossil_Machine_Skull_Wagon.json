@@ -1,0 +1,24 @@
+{
+    "password": 83656563,
+    "forbidden_limited_status": null,
+    "name": "Fossil Machine Skull Wagon",
+    "filename": "Fossil_Machine_Skull_Wagon",
+    "card_text": "1 Rock monster in your GY + 1 Level 5 or 6 monster\nMust first be Special Summoned with \"Fossil Fusion\". This card can make up to 2 attacks on monsters during each Battle Phase. When this card destroys an opponent's monster by battle: You can inflict 800 damage to your opponent. You can banish this card from your GY, then target 1 Spell/Trap on the field; destroy it. You can only use this effect of \"Fossil Machine Skull Wagon\" once per turn.",
+    "release_date": 1651766400,
+    "available_set": [
+        "GHOSTS FROM THE PAST: THE 2ND HAUNTING"
+    ],
+    "related_card": [
+        84778110,
+        59419719,
+        85808813,
+        23147658
+    ],
+    "attribute": 15,
+    "attack": 1700,
+    "defense": 1500,
+    "monster_type": 6,
+    "monster_card_type": 10,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

@@ -1,0 +1,28 @@
+{
+    "password": 47330808,
+    "forbidden_limited_status": null,
+    "name": "Hapi, Guidance of Horus",
+    "filename": "Hapi__Guidance_of_Horus",
+    "card_text": "If you control \"King's Sarcophagus\", you can Special Summon this card (from your GY). You can only Special Summon \"Hapi, Guidance of Horus\" once per turn this way. If another card(s) you control leaves the field by an opponent's card effect, while this card is in your Monster Zone (except during the Damage Step): You can target 2 cards that are banished and/or in the GYs; either add both to the hand or shuffle both into the Deck. You can only use this effect of \"Hapi, Guidance of Horus\" once per turn.",
+    "release_date": 1697731200,
+    "available_set": [
+        "AGE OF OVERLORD",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
+        "THE CHRONICLES DECK: SPIRIT CHARMERS (ALL-FOIL EDITION)"
+    ],
+    "related_card": [
+        1490690,
+        11335209,
+        99307040,
+        16528181,
+        74725513,
+        26984177
+    ],
+    "attribute": 16,
+    "attack": 2400,
+    "defense": 1600,
+    "monster_type": 12,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

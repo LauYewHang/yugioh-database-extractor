@@ -1,0 +1,33 @@
+{
+    "password": 12670770,
+    "forbidden_limited_status": null,
+    "name": "Cyber Network",
+    "filename": "Cyber_Network",
+    "card_text": "Destroy this card during your 3rd Standby Phase after activation. Once per turn, if \"Cyber Dragon\" is on the field: You can banish 1 LIGHT Machine monster from your Deck. If this card is sent from the field to the GY: Special Summon as many of your banished LIGHT Machine monsters as possible, and if you do, destroy all Spells and Traps you control. Monsters that were Special Summoned by this effect cannot activate their effects. You cannot conduct your Battle Phase the turn you activate this effect.",
+    "release_date": 1391702400,
+    "available_set": [
+        "CYBER DRAGON REVOLUTION STRUCTURE DECK",
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "LEGENDARY DRAGON DECKS"
+    ],
+    "related_card": [
+        79875526,
+        70095154,
+        23893227,
+        59281922,
+        56364287,
+        1142880,
+        46724542,
+        29975188,
+        5373478,
+        32768230,
+        5370235,
+        56100345,
+        63031396,
+        82428674,
+        2507443,
+        26439287
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

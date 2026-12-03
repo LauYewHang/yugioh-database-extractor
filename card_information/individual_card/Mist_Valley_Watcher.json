@@ -1,11 +1,13 @@
 {
+    "password": 29054481,
+    "forbidden_limited_status": null,
     "name": "Mist Valley Watcher",
     "filename": "Mist_Valley_Watcher",
     "card_text": "Descendant of a family that has served as Mist Valley watchman over the generations. Never missed a single thing that happened in the valley, no matter how minute.",
     "release_date": "2010-01-29",
     "available_set": [
-        "DUEL TERMINAL 1",
-        "GOLD SERIES 3"
+        "GOLD SERIES 3",
+        "DUEL TERMINAL 1"
     ],
     "related_card": [
         "Mist Condor",

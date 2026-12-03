@@ -1,0 +1,39 @@
+{
+    "password": 32175429,
+    "forbidden_limited_status": null,
+    "name": "Heroic Call",
+    "filename": "Heroic_Call",
+    "card_text": "Special Summon 1 Warrior monster from your hand or GY, but if you Special Summoned a non-\"Heroic\" monster by this effect, negate its effects, also it cannot attack. If your LP are 500 or less: You can banish this card from your GY, then target 1 face-up monster you control; it gains 500 ATK for each \"Heroic\" card you currently control, and for each \"Heroic\" card attached to Xyz Monsters you currently control. You can only activate 1 \"Heroic Call\" per turn.",
+    "release_date": 1668700800,
+    "available_set": [
+        "BATTLES OF LEGEND: CRYSTAL REVENGE"
+    ],
+    "related_card": [
+        21924381,
+        92609670,
+        65848811,
+        28194325,
+        89774530,
+        34143852,
+        71549257,
+        18548966,
+        61132951,
+        50491121,
+        52370835,
+        1833916,
+        26885836,
+        97453744,
+        60645181,
+        48009503,
+        23848752,
+        74593218,
+        14301396,
+        53466826,
+        45337544,
+        95920682,
+        49551909,
+        63504681
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

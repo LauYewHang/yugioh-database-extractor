@@ -1,12 +1,14 @@
 {
+    "password": 57477163,
+    "forbidden_limited_status": null,
     "name": "Frightfur Sheep",
     "filename": "Frightfur_Sheep",
     "card_text": "\"Edge Imp Chain\" + 1 \"Fluffal\" monster\nIf this card battles, your opponent's cards and effects cannot be activated until the end of the Damage Step. If this card is destroyed by battle and sent to the Graveyard, or if this card in your possession is destroyed by an opponent's card effect and sent to your Graveyard: You can Special Summon this card, and if you do, it gains 800 ATK. You can only use this effect of \"Frightfur Sheep\" once per turn.",
     "release_date": "2015-05-15",
     "available_set": [
         "STAR PACK BATTLE ROYAL",
-        "FUSION ENFORCERS",
-        "CROSSED SOULS"
+        "CROSSED SOULS",
+        "FUSION ENFORCERS"
     ],
     "related_card": [
         "Dangerous Frightfur Nightmary",

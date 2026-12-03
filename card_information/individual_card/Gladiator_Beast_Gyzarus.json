@@ -1,15 +1,17 @@
 {
+    "password": 48156348,
+    "forbidden_limited_status": null,
     "name": "Gladiator Beast Gyzarus",
     "filename": "Gladiator_Beast_Gyzarus",
     "card_text": "\"Gladiator Beast Bestiari\" + 1 \"Gladiator Beast\" monster\nMust first be Special Summoned (from your Extra Deck) by shuffling the above cards you control into the Deck. (You do not use \"Polymerization\".) When this card is Special Summoned: You can target up to 2 cards on the field; destroy those targets. At the end of the Battle Phase, if this card battled: You can return it to the Extra Deck; Special Summon 2 \"Gladiator Beast\" monsters from your Deck, except \"Gladiator Beast Bestiari\".",
     "release_date": "2008-05-13",
     "available_set": [
-        "QUARTER CENTURY BONANZA",
-        "PREMIUM GOLD: RETURN OF THE BLING",
         "DUELIST SAGA",
+        "LIGHT OF DESTRUCTION",
+        "PREMIUM GOLD: RETURN OF THE BLING",
         "BATTLE PACK TOURNAMENT",
-        "GOLD SERIES 4 PYRAMIDS EDITION",
-        "LIGHT OF DESTRUCTION"
+        "QUARTER CENTURY BONANZA",
+        "GOLD SERIES 4 PYRAMIDS EDITION"
     ],
     "related_card": [
         "Colosseum - Cage of the Gladiator Beasts",

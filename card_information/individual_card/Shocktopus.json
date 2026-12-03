@@ -1,13 +1,15 @@
 {
+    "password": 2584136,
+    "forbidden_limited_status": null,
     "name": "Shocktopus",
     "filename": "Shocktopus",
     "card_text": "When this card is destroyed by battle with an opponent's monster and sent to the Graveyard: You can equip this card to that opponent's monster. That monster's ATK becomes 0, also it cannot change its battle position.",
     "release_date": "2012-01-24",
     "available_set": [
-        "ORDER OF CHAOS",
-        "BATTLE PACK 3 MONSTER LEAGUE",
         "STAR PACK 2014",
-        "BATTLE PACK 2 WAR OF THE GIANTS"
+        "ORDER OF CHAOS",
+        "BATTLE PACK 2 WAR OF THE GIANTS",
+        "BATTLE PACK 3 MONSTER LEAGUE"
     ],
     "related_card": [],
     "attribute": "WATER",

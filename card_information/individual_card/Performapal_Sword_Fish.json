@@ -1,12 +1,14 @@
 {
+    "password": 15452043,
+    "forbidden_limited_status": null,
     "name": "Performapal Sword Fish",
     "filename": "Performapal_Sword_Fish",
     "card_text": "If this card is Normal or Special Summoned: All monsters your opponent currently controls lose 600 ATK and DEF. If you Special Summon a monster(s) while you control this card: All monsters your opponent currently controls lose 600 ATK and DEF.",
     "release_date": "2014-08-15",
     "available_set": [
         "DUELIST ALLIANCE",
-        "2015 MEGA-TINS MEGA PACK",
-        "STAR PACK ARC-V"
+        "STAR PACK ARC-V",
+        "2015 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Bubble Barrier",

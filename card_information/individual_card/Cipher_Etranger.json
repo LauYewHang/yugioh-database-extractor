@@ -1,11 +1,13 @@
 {
+    "password": 79094383,
+    "forbidden_limited_status": null,
     "name": "Cipher Etranger",
     "filename": "Cipher_Etranger",
     "card_text": "If this card is in your hand or Graveyard: You can target 1 \"Cipher\" Xyz Monster you control; attach this card to it as an Xyz Material. If this card is sent to the Graveyard: You can add 1 \"Cipher\" Spell/Trap Card from your Deck to your hand. You can only use 1 \"Cipher Etranger\" effect per turn, and only once that turn.",
     "release_date": "2017-02-10",
     "available_set": [
-        "RAGING TEMPEST",
         "2017 MEGA-TINS MEGA PACK",
+        "RAGING TEMPEST",
         "DUELIST PACK - DIMENSIONAL GUARDIANS -"
     ],
     "related_card": [
@@ -13,7 +15,7 @@
         "Cipher Bit",
         "Cipher Interference",
         "Cipher Mirror Knight",
-        "Cipher Soldier (Updated from: Kinetic Soldier)",
+        "Cipher Soldier",
         "Cipher Spectrum",
         "Cipher Twin Raptor",
         "Cipher Wing",

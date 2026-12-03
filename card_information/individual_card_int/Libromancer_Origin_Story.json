@@ -1,0 +1,29 @@
+{
+    "password": 84121302,
+    "forbidden_limited_status": null,
+    "name": "Libromancer Origin Story",
+    "filename": "Libromancer_Origin_Story",
+    "card_text": "When this card is activated: You can Set 1 \"Libromancer\" Spell/Trap directly from your Deck, except \"Libromancer Origin Story\". \"Libromancer\" Ritual Monsters you control gain ATK equal to their own Level x 100. If a Ritual Monster is Ritual Summoned to your field (except during the Damage Step): You can target 1 Spell/Trap your opponent controls; destroy it. You can only use this effect of \"Libromancer Origin Story\" once per turn. You can only activate 1 \"Libromancer Origin Story\" per turn.",
+    "release_date": 1683216000,
+    "available_set": [
+        "CYBERSTORM ACCESS"
+    ],
+    "related_card": [
+        19516687,
+        41085464,
+        88083109,
+        71406430,
+        16312943,
+        88106656,
+        45001322,
+        18890039,
+        46123974,
+        44889144,
+        82128978,
+        52707042,
+        14478717,
+        15590355
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

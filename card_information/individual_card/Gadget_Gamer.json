@@ -1,11 +1,13 @@
 {
+    "password": 64487132,
+    "forbidden_limited_status": null,
     "name": "Gadget Gamer",
     "filename": "Gadget_Gamer",
     "card_text": "When this card is Normal Summoned: You can add 1 Level 1 Machine monster from your Deck to your hand. You can Tribute this card; Special Summon 1 \"Morphtronic\" monster from your hand, then you can Special Summon 1 \"Gadget Hauler\" from your hand or Deck. You can only use each effect of \"Gadget Gamer\" once per turn.",
     "release_date": "2022-08-05",
     "available_set": [
-        "POWER OF THE ELEMENTS",
-        "OTS TOURNAMENT PACK 20"
+        "OTS TOURNAMENT PACK 20",
+        "POWER OF THE ELEMENTS"
     ],
     "related_card": [
         "Ancient Gear Gadget",

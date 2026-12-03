@@ -1,12 +1,14 @@
 {
+    "password": 26517393,
+    "forbidden_limited_status": null,
     "name": "Spirit of the Fall Wind",
     "filename": "Spirit_of_the_Fall_Wind",
     "card_text": "If this card is Normal Summoned: You can add 1 Flip monster from your Deck to your hand.",
     "release_date": "2016-05-06",
     "available_set": [
-        "SHINING VICTORIES",
         "Phantom Revenge",
-        "2017 MEGA-TINS MEGA PACK"
+        "2017 MEGA-TINS MEGA PACK",
+        "SHINING VICTORIES"
     ],
     "related_card": [],
     "attribute": "WIND",

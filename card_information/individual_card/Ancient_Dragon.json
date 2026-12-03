@@ -1,11 +1,13 @@
 {
+    "password": 38520918,
+    "forbidden_limited_status": null,
     "name": "Ancient Dragon",
     "filename": "Ancient_Dragon",
     "card_text": "When this card inflicts battle damage to your opponent by a direct attack: You can increase this card's Level by 1 and ATK by 500.",
     "release_date": "2012-05-08",
     "available_set": [
-        "2-PLAYER STARTER DECK YUYA & DECLAN (UK)",
-        "GALACTIC OVERLORD"
+        "GALACTIC OVERLORD",
+        "2-PLAYER STARTER DECK YUYA & DECLAN (UK)"
     ],
     "related_card": [],
     "attribute": "LIGHT",

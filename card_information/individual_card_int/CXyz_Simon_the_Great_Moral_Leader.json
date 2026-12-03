@@ -1,0 +1,35 @@
+{
+    "password": 41147577,
+    "forbidden_limited_status": null,
+    "name": "CXyz Simon the Great Moral Leader",
+    "filename": "CXyz_Simon_the_Great_Moral_Leader",
+    "card_text": "3 Level 7 monsters\nThis card is unaffected by other monster effects. If this card has \"Norito the Moral Leader\" as an Xyz Material, it gains this effect.\n\u25cfOnce per turn, during either player's turn: You can detach 1 Xyz Material from this card, then target 1 monster your opponent controls; change its battle position, and if you do, negate its effects until the end of this turn.",
+    "release_date": 1373558400,
+    "available_set": [
+        "NUMBER HUNTERS"
+    ],
+    "related_card": [
+        69852487,
+        30761649,
+        38001022,
+        35989913,
+        67630394,
+        88917691,
+        87890143,
+        90315086,
+        14152862,
+        96142517,
+        94220427,
+        47660516,
+        49082032,
+        31398842,
+        43150717
+    ],
+    "attribute": 11,
+    "attack": 3000,
+    "defense": 2500,
+    "monster_type": 18,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 7
+}

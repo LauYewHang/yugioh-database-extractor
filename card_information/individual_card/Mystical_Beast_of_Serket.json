@@ -1,13 +1,15 @@
 {
+    "password": 89194033,
+    "forbidden_limited_status": null,
     "name": "Mystical Beast of Serket",
     "filename": "Mystical_Beast_of_Serket",
     "card_text": "If you do not control \"Temple of the Kings\", destroy this card. Banish any monster destroyed by battle with this card. If this card destroys a monster by battle: It gains 500 ATK.",
     "release_date": "2010-10-19",
     "available_set": [
+        "SPEED DUEL: BATTLE CITY FINALS",
         "PREMIUM GOLD: RETURN OF THE BLING",
-        "STRUCTURE DECK - MARIK -",
         "DUELIST PACK - RIVALS OF THE PHARAOH -",
-        "SPEED DUEL: BATTLE CITY FINALS"
+        "STRUCTURE DECK - MARIK -"
     ],
     "related_card": [
         "Defense of the Temple",

@@ -1,0 +1,33 @@
+{
+    "password": 69792699,
+    "forbidden_limited_status": null,
+    "name": "Penguin Sword",
+    "filename": "Penguin_Sword",
+    "card_text": "Equip only to a \"Penguin\" monster. It gains 800 ATK. When the equipped monster inflicts battle damage to your opponent: You can return 1 card your opponent controls to the hand. If a face-up card your opponent controls leaves the field by a \"Penguin\" card's effect and returns to the hand or is banished: Negate the activated effects and effects on the field of cards with that original name, until the end of the next turn. You can only use this effect of \"Penguin Sword\" once per turn.",
+    "release_date": 1638460800,
+    "available_set": [
+        "BROTHERS OF LEGEND"
+    ],
+    "related_card": [
+        48531733,
+        12975671,
+        13241004,
+        5628232,
+        79169622,
+        99581584,
+        81306586,
+        32623004,
+        91397409,
+        73640163,
+        36039163,
+        41255165,
+        93920745,
+        14761450,
+        17679043,
+        76442347,
+        80893872,
+        6836211
+    ],
+    "spell_trap_type": 1,
+    "icon": 23
+}

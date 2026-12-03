@@ -1,11 +1,13 @@
 {
+    "password": 64178868,
+    "forbidden_limited_status": null,
     "name": "Battle Survivor",
     "filename": "Battle_Survivor",
     "card_text": "At the end of the Battle Phase: You can add 1 card from your GY to your hand, except \"Battle Survivor\", that was sent there during this Battle Phase while you controlled this face-up card. You can only use this effect of \"Battle Survivor\" once per turn.",
     "release_date": "2020-01-31",
     "available_set": [
-        "SPEED DUEL GX: DUELISTS OF SHADOWS",
         "2021 TIN OF ANCIENT BATTLES",
+        "SPEED DUEL GX: DUELISTS OF SHADOWS",
         "IGNITION ASSAULT"
     ],
     "related_card": [],

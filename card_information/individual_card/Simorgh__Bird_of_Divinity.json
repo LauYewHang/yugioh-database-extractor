@@ -1,11 +1,13 @@
 {
+    "password": 14989021,
+    "forbidden_limited_status": null,
     "name": "Simorgh, Bird of Divinity",
     "filename": "Simorgh__Bird_of_Divinity",
     "card_text": "This card cannot be Special Summoned. If you Tribute Summon this card, all Tributes must be WIND. Each player takes 1000 damage during each of their End Phases, while this card remains face-up on the field. This damage is decreased by 500 for each Spell/Trap Card the player controls.",
     "release_date": "2006-07-12",
     "available_set": [
-        "WORLD CHAMPIONSHIP 2010 CARD PACK",
-        "STRUCTURE DECK LORD OF THE STORM"
+        "STRUCTURE DECK LORD OF THE STORM",
+        "WORLD CHAMPIONSHIP 2010 CARD PACK"
     ],
     "related_card": [
         "Simorgh Onslaught",

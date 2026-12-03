@@ -1,11 +1,13 @@
 {
+    "password": 87151205,
+    "forbidden_limited_status": null,
     "name": "Wattaildragon",
     "filename": "Wattaildragon",
     "card_text": "Capable of indefinite flight. Attacks by wrapping its body with electricity and ramming into opponents.\nIMPORTANT: Capturing the \"Wattaildragon\" is forbidden by the Ancient Rules and is a Level 6 offense, the minimum sentence for which is imprisonment for no less than 2500 heliocycles.",
     "release_date": "2012-05-08",
     "available_set": [
-        "STARTER DECK KAIBA RELOADED",
         "SUPER STARTER SPACE-TIME SHOWDOWN",
+        "STARTER DECK KAIBA RELOADED",
         "GALACTIC OVERLORD"
     ],
     "related_card": [

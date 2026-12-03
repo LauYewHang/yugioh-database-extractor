@@ -1,0 +1,22 @@
+{
+    "password": 63485233,
+    "forbidden_limited_status": null,
+    "name": "Star Changer",
+    "filename": "Star_Changer",
+    "card_text": "Target 1 face-up monster on the field, then activate 1 of these effects;\n\u25cfIncrease that target's Level by 1.\n\u25cfReduce that target's Level by 1.",
+    "release_date": 1313424000,
+    "available_set": [
+        "GENERATION FORCE",
+        "STARTER DECK XYZ SYMPHONY",
+        "2-PLAYER STARTER SET"
+    ],
+    "related_card": [
+        50720316,
+        87819421,
+        59642500,
+        85672957,
+        1948619
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

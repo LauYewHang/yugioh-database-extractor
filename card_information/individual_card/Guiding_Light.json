@@ -1,12 +1,14 @@
 {
+    "password": 69865139,
+    "forbidden_limited_status": null,
     "name": "Guiding Light",
     "filename": "Guiding_Light",
     "card_text": "When this card is Normal Summoned: You can target 1 Level 1 LIGHT monster in your GY; Special Summon that target.",
     "release_date": "2014-11-07",
     "available_set": [
-        "THE NEW CHALLENGERS",
+        "SPEED DUEL: BATTLE CITY FINALS",
         "STRUCTURE DECK WAVE OF LIGHT",
-        "SPEED DUEL: BATTLE CITY FINALS"
+        "THE NEW CHALLENGERS"
     ],
     "related_card": [],
     "attribute": "LIGHT",

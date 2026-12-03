@@ -1,11 +1,13 @@
 {
+    "password": 18168997,
+    "forbidden_limited_status": null,
     "name": "Darklord Nergal",
     "filename": "Darklord_Nergal",
     "card_text": "If your Fairy monster attacks a Defense Position monster, inflict piercing battle damage to your opponent. (Quick Effect): You can pay 1000 LP, then target 1 \"Darklord\" Spell/Trap in your GY; apply that target's effect, then shuffle that target into the Deck. You can only use this effect of \"Darklord Nergal\" once per turn. You can only Special Summon \"Darklord Nergal\" once per turn.",
     "release_date": "2020-08-07",
     "available_set": [
-        "2021 TIN OF ANCIENT BATTLES",
-        "RISE OF THE DUELIST"
+        "RISE OF THE DUELIST",
+        "2021 TIN OF ANCIENT BATTLES"
     ],
     "related_card": [
         "Banishment of the Darklords",
@@ -23,10 +25,10 @@
         "Darklord Eveningstar",
         "Darklord Gulgolet",
         "Darklord Ixchel",
-        "Darklord Marie (Updated from: Marie the Fallen One)",
+        "Darklord Marie",
         "Darklord Morningstar",
         "Darklord Nasten",
-        "Darklord Nurse Reficule (Updated from: Nurse Reficule the Fallen One)",
+        "Darklord Nurse Reficule",
         "Darklord Rebellion",
         "Darklord Superbia",
         "Darklord Tezcatlipoca",

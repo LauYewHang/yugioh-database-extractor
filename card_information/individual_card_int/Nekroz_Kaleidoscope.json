@@ -1,0 +1,40 @@
+{
+    "password": 51124303,
+    "forbidden_limited_status": null,
+    "name": "Nekroz Kaleidoscope",
+    "filename": "Nekroz_Kaleidoscope",
+    "card_text": "This card can be used to Ritual Summon any number of \"Nekroz\" Ritual Monsters. Tribute 1 monster from your hand or field, or send 1 monster from your Extra Deck to the GY, also after that, Ritual Summon any number of \"Nekroz\" monsters whose total Levels equal the Level of that monster. You can only use this effect of \"Nekroz Kaleidoscope\" once per turn. If you control no monsters: You can banish this card and 1 \"Nekroz\" monster from your GY; add 1 \"Nekroz\" Spell from your Deck to your hand.",
+    "release_date": 1423756800,
+    "available_set": [
+        "THE SECRET FORCES",
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "DUEL POWER"
+    ],
+    "related_card": [
+        56827051,
+        51618973,
+        52738610,
+        87003671,
+        53180020,
+        27796375,
+        97211663,
+        50596425,
+        14735698,
+        39468724,
+        26674724,
+        52846880,
+        99185129,
+        88240999,
+        74122412,
+        13408726,
+        21105106,
+        52068432,
+        89463537,
+        25857246,
+        90307777,
+        84388461,
+        20773176
+    ],
+    "spell_trap_type": 1,
+    "icon": 26
+}

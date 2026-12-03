@@ -1,0 +1,24 @@
+{
+    "password": 37007105,
+    "forbidden_limited_status": null,
+    "name": "Cybersal Cyclone",
+    "filename": "Cybersal_Cyclone",
+    "card_text": "Target 1 Link Monster your opponent controls; banish 1 monster from your GY that has the same Link Rating as that monster, and if you do, destroy that monster, then, if the original Type of the monster you banished was Cyberse, you can destroy 1 face-up card in your opponent's Spell & Trap Zone.",
+    "release_date": 1525363200,
+    "available_set": [
+        "FLAMES OF DESTRUCTION",
+        "2019 GOLD SARCOPHAGUS TIN MEGA PACK"
+    ],
+    "related_card": [
+        79875526,
+        23893227,
+        32768230,
+        5370235,
+        56100345,
+        63031396,
+        82428674,
+        2507443
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

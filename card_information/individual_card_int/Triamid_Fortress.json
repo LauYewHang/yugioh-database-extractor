@@ -1,0 +1,23 @@
+{
+    "password": 9989792,
+    "forbidden_limited_status": null,
+    "name": "Triamid Fortress",
+    "filename": "Triamid_Fortress",
+    "card_text": "All Rock-Type monsters on the field gain 500 DEF. \"Triamid\" monsters on the field cannot be destroyed by card effects. If this face-up card in the Field Zone is sent to the Graveyard: You can target 1 \"Triamid\" monster in your Graveyard; add it to your hand. You can only use this effect of \"Triamid Fortress\" once per turn.",
+    "release_date": 1470326400,
+    "available_set": [
+        "THE DARK ILLUSION"
+    ],
+    "related_card": [
+        45383307,
+        69529337,
+        95923441,
+        72772445,
+        64576557,
+        32912040,
+        96100333,
+        68406755
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

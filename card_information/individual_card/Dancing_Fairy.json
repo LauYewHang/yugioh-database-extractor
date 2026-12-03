@@ -1,11 +1,13 @@
 {
+    "password": 90925163,
+    "forbidden_limited_status": null,
     "name": "Dancing Fairy",
     "filename": "Dancing_Fairy",
     "card_text": "As long as this card remains in face-up Defense Position on your side of the field, increase your Life Points by 1000 points during each of your Standby Phases.",
     "release_date": "2003-03-01",
     "available_set": [
-        "DARK BEGINNING 1",
-        "LABYRINTH OF NIGHTMARE"
+        "LABYRINTH OF NIGHTMARE",
+        "DARK BEGINNING 1"
     ],
     "related_card": [],
     "attribute": "WIND",

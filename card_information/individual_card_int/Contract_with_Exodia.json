@@ -1,0 +1,29 @@
+{
+    "password": 33244944,
+    "forbidden_limited_status": null,
+    "name": "Contract with Exodia",
+    "filename": "Contract_with_Exodia",
+    "card_text": "If you have all 5 of \"Exodia the Forbidden One\", \"Right Arm of the Forbidden One\", \"Left Arm of the Forbidden One\", \"Right Leg of the Forbidden One\", and \"Left Leg of the Forbidden One\" in your Graveyard: Special Summon 1 \"Exodia Necross\" from your hand.",
+    "release_date": 1070208000,
+    "available_set": [
+        "DARK CRISIS",
+        "DARK REVELATION Volume 1",
+        "DARK CRISIS (LC01 25th Anniversary Edition)",
+        "DARK CRISIS (Reprint)",
+        "LEGENDARY DECKS II"
+    ],
+    "related_card": [
+        12600382,
+        33396948,
+        23617756,
+        7902349,
+        44519536,
+        37613663,
+        64043465,
+        402416,
+        70903634,
+        8124921
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

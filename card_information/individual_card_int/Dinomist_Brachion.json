@@ -1,0 +1,36 @@
+{
+    "password": 368382,
+    "forbidden_limited_status": null,
+    "name": "Dinomist Brachion",
+    "filename": "Dinomist_Brachion",
+    "card_text": "If you do not control \"Dinomist Brachion\" in your Monster Zone and your opponent controls a monster that has the highest ATK on the field (even if it's tied), you can Special Summon this card (from your hand).",
+    "release_date": 1452787200,
+    "available_set": [
+        "BREAKERS OF SHADOW",
+        "2016 MEGA-TINS MEGA PACK"
+    ],
+    "related_card": [
+        41128647,
+        28720123,
+        32134638,
+        37752990,
+        77116346,
+        74582050,
+        38988538,
+        64973287,
+        63251695,
+        41554273,
+        5067884,
+        1580833,
+        60675348
+    ],
+    "attribute": 13,
+    "attack": 2000,
+    "defense": 800,
+    "monster_type": 7,
+    "monster_card_type": 4098,
+    "level_rank_type": 1,
+    "level_rank_rating": 5,
+    "pendulum_effect": "Once, while this card is in your Pendulum Zone, you can negate an activated card effect that targets another \"Dinomist\" card(s) you control, then destroy this card.",
+    "pendulum_scale": 6
+}

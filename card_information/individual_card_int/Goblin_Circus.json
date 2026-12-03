@@ -1,0 +1,30 @@
+{
+    "password": 18658572,
+    "forbidden_limited_status": null,
+    "name": "Goblin Circus",
+    "filename": "Goblin_Circus",
+    "card_text": "Once per turn, during your End Phase: Reveal the bottom card of your Deck, then place it on the top of the Deck or banish it face-down.",
+    "release_date": 1359043200,
+    "available_set": [
+        "COSMO BLAZER",
+        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM"
+    ],
+    "related_card": [
+        34001672,
+        51473858,
+        64327901,
+        29111045,
+        15094540,
+        90711610,
+        90946420,
+        50311058,
+        64257161,
+        44241999,
+        46014517,
+        55320758,
+        71100270,
+        12152769
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

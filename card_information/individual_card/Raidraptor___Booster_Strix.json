@@ -1,11 +1,13 @@
 {
+    "password": 73977033,
+    "forbidden_limited_status": null,
     "name": "Raidraptor - Booster Strix",
     "filename": "Raidraptor___Booster_Strix",
     "card_text": "When a \"Raidraptor\" monster you control is targeted for an attack by an opponent's monster: You can banish this card from your hand; destroy the attacking monster.",
     "release_date": "2016-05-06",
     "available_set": [
-        "SHINING VICTORIES",
-        "2017 MEGA-TINS MEGA PACK"
+        "2017 MEGA-TINS MEGA PACK",
+        "SHINING VICTORIES"
     ],
     "related_card": [
         "Phantom Knights' Rank-Up-Magic Force",

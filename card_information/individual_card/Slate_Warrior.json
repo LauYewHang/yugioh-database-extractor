@@ -1,16 +1,18 @@
 {
+    "password": 78636495,
+    "forbidden_limited_status": null,
     "name": "Slate Warrior",
     "filename": "Slate_Warrior",
     "card_text": "FLIP: This card gains 500 ATK and DEF.\nIf this card is destroyed by battle: The monster that destroyed it loses 500 ATK and DEF.",
     "release_date": "2004-02-10",
     "available_set": [
-        "BATTLE PACK 3 MONSTER LEAGUE",
-        "Yu-Gi-Oh! World Championship Tournament 2004 Bundles",
-        "TOURNAMENT PACK 8",
-        "DUEL TERMINAL 5A",
         "STRUCTURE DECK LORD OF THE STORM",
         "BATTLE PACK EPIC DAWN",
-        "BATTLE PACK 2 WAR OF THE GIANTS"
+        "DUEL TERMINAL 5A",
+        "BATTLE PACK 3 MONSTER LEAGUE",
+        "TOURNAMENT PACK 8",
+        "BATTLE PACK 2 WAR OF THE GIANTS",
+        "Yu-Gi-Oh! World Championship Tournament 2004 Bundles"
     ],
     "related_card": [],
     "attribute": "WIND",

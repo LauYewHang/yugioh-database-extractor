@@ -1,0 +1,26 @@
+{
+    "password": 5821478,
+    "forbidden_limited_status": null,
+    "name": "Topologic Bomber Dragon",
+    "filename": "Topologic_Bomber_Dragon",
+    "card_text": "2+ Effect Monsters\nIf another monster is Special Summoned to a zone a Link Monster points to, while this monster is on the field: Destroy all monsters in the Main Monster Zones, also your other monsters cannot attack for the rest of this turn. After damage calculation, if this card attacked an opponent's monster: Inflict damage to your opponent equal to that opponent's monster's original ATK.",
+    "release_date": 1501776000,
+    "available_set": [
+        "CODE OF THE DUELIST",
+        "Duel Devastator",
+        "2018 MEGA-TINS MEGA PACK",
+        "2025 MEGA-PACK TIN",
+        "CROSSOVER BREAKERS"
+    ],
+    "related_card": [
+        67288539,
+        41348446
+    ],
+    "attribute": 12,
+    "attack": 3000,
+    "defense": null,
+    "monster_type": 27,
+    "monster_card_type": 8194,
+    "link_rating": 4,
+    "link_arrow": 270
+}

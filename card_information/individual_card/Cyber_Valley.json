@@ -1,18 +1,20 @@
 {
+    "password": 3657444,
+    "forbidden_limited_status": null,
     "name": "Cyber Valley",
     "filename": "Cyber_Valley",
     "card_text": "You can activate 1 of these effects.\n\u25cfWhen this card is targeted for an attack: You can banish this card; draw 1 card, then end the Battle Phase.\n\u25cfYou can target 1 face-up monster you control and this card; banish both those targets, then draw 2 cards.\n\u25cfYou can target 1 card in your GY; banish both this card and 1 card from your hand, then place that target on top of the Deck.",
     "release_date": "2008-02-13",
     "available_set": [
-        "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "BATTLE PACK EPIC DAWN",
         "CYBER DRAGON REVOLUTION STRUCTURE DECK",
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "PHANTOM DARKNESS",
         "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "MACHINA MAYHEM STRUCTURE DECK",
         "QUARTER CENTURY BONANZA",
         "STRUCTURE DECK: CYBER STRIKE",
-        "PHANTOM DARKNESS",
         "LEGENDARY DRAGON DECKS",
-        "MACHINA MAYHEM STRUCTURE DECK",
-        "BATTLE PACK EPIC DAWN",
         "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [

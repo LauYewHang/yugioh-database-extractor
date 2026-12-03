@@ -1,13 +1,15 @@
 {
+    "password": 31812496,
+    "forbidden_limited_status": null,
     "name": "Stone Statue of the Aztecs",
     "filename": "Stone_Statue_of_the_Aztecs",
     "card_text": "Double any Battle Damage your opponent takes when they attack this monster.",
     "release_date": "2004-06-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
         "STRUCTURE DECK INVINCIBLE FORTRESS",
         "SPEED DUEL GX: MIDTERM PARADOX",
-        "ANCIENT SANCTUARY"
+        "ANCIENT SANCTUARY",
+        "DARK REVELATION Volume 2"
     ],
     "related_card": [],
     "attribute": "EARTH",

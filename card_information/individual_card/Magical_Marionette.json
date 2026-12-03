@@ -1,13 +1,15 @@
 {
+    "password": 8034697,
+    "forbidden_limited_status": null,
     "name": "Magical Marionette",
     "filename": "Magical_Marionette",
     "card_text": "Each time a Spell Card is activated, place 1 Spell Counter on this card when that Spell Card resolves. Gains 200 ATK for each Spell Counter on it. You can remove 2 Spell Counters from this card, then target 1 monster on the field; destroy it.",
     "release_date": "2003-10-10",
     "available_set": [
-        "SPELLCASTER'S COMMAND STRUCTURE DECK",
+        "MAGICIAN'S FORCE",
         "DARK REVELATION Volume 1",
         "SPEED DUEL: STREETS OF BATTLE CITY",
-        "MAGICIAN'S FORCE"
+        "SPELLCASTER'S COMMAND STRUCTURE DECK"
     ],
     "related_card": [
         "Alchemist of Black Spells",

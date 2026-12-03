@@ -1,0 +1,41 @@
+{
+    "password": 13474291,
+    "forbidden_limited_status": null,
+    "name": "Cloudian - Storm Dragon",
+    "filename": "Cloudian___Storm_Dragon",
+    "card_text": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by banishing 1 \"Cloudian\" monster from your GY. Cannot be destroyed by battle. If this card is in face-up Defense Position, destroy it. Once per turn: You can target 1 face-up monster on the field; place 1 Fog Counter on that target.",
+    "release_date": 1210608000,
+    "available_set": [
+        "SPEED DUEL GX: DUELISTS OF SHADOWS",
+        "LIGHT OF DESTRUCTION"
+    ],
+    "related_card": [
+        17810268,
+        79703905,
+        43318266,
+        57610714,
+        83604828,
+        20003527,
+        83982270,
+        56597272,
+        80825553,
+        16197610,
+        88210105,
+        90135989,
+        19980975,
+        63741331,
+        82760689,
+        18158397,
+        23639291,
+        45653036,
+        55375684,
+        90557975
+    ],
+    "attribute": 13,
+    "attack": 1000,
+    "defense": 0,
+    "monster_type": 17,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

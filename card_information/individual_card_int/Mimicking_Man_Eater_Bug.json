@@ -1,0 +1,20 @@
+{
+    "password": 72427512,
+    "forbidden_limited_status": null,
+    "name": "Mimicking Man-Eater Bug",
+    "filename": "Mimicking_Man_Eater_Bug",
+    "card_text": "FLIP: Target 1 monster on the field; destroy it, and if you do, this card gains ATK equal to that monster's original ATK, then you can change this card's Type to that monster's original Type.\nCannot be destroyed by battle. Cannot be destroyed by the effects of monsters with its same Type.",
+    "release_date": 1636041600,
+    "available_set": [
+        "BURST OF DESTINY",
+        "2022 TIN OF THE PHARAOH'S GODS"
+    ],
+    "related_card": [],
+    "attribute": 15,
+    "attack": 450,
+    "defense": 600,
+    "monster_type": 10,
+    "monster_card_type": 2050,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

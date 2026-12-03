@@ -1,12 +1,14 @@
 {
+    "password": 99916754,
+    "forbidden_limited_status": null,
     "name": "Naturia Exterio",
     "filename": "Naturia_Exterio",
     "card_text": "\"Naturia Beast\" + \"Naturia Barkion\"\nA Fusion Summon of this card can only be done with the above Fusion Materials. When a Spell/Trap Card is activated (Quick Effect): You can banish 1 card from your GY, then send the top card of your Deck to the GY; negate the activation, and if you do, destroy that card. This card must be face-up on the field to activate and to resolve this effect.",
     "release_date": "2011-01-28",
     "available_set": [
-        "DUEL TERMINAL 4",
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
         "HIDDEN ARSENAL CHAPTER 1",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Barkion's Bark",

@@ -1,0 +1,24 @@
+{
+    "password": 76133574,
+    "forbidden_limited_status": null,
+    "name": "Zep, Ruby of the Ghoti",
+    "filename": "Zep__Ruby_of_the_Ghoti",
+    "card_text": "You can banish this card from your hand, then target 1 Fish monster in your GY; banish it. During your opponent's turn, if this card is banished: You can Special Summon it. If this card is Special Summoned, you can (except during the Damage Step): Immediately after this effect resolves, Synchro Summon 1 Fish Synchro Monster using this card you control. You can only use each effect of \"Zep, Ruby of the Ghoti\" once per turn.",
+    "release_date": 1666281600,
+    "available_set": [
+        "DARKWING BLAST"
+    ],
+    "related_card": [
+        9416697,
+        45792753,
+        3137279,
+        8794055
+    ],
+    "attribute": 13,
+    "attack": 0,
+    "defense": 1000,
+    "monster_type": 8,
+    "monster_card_type": 1026,
+    "level_rank_type": 1,
+    "level_rank_rating": 2
+}

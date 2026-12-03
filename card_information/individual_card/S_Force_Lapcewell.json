@@ -1,11 +1,13 @@
 {
+    "password": 27383719,
+    "forbidden_limited_status": null,
     "name": "S-Force Lapcewell",
     "filename": "S_Force_Lapcewell",
     "card_text": "If this card is Special Summoned: You can target 1 \"S-Force\" monster in your GY, except \"S-Force Lapcewell\"; Special Summon it. You can banish 1 \"S-Force\" card from your hand; destroy all of your opponent's monsters in the same columns as your \"S-Force\" monsters. You can only use each effect of \"S-Force Lapcewell\" once per turn.",
     "release_date": "2022-02-11",
     "available_set": [
-        "BATTLE OF CHAOS",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "BATTLE OF CHAOS"
     ],
     "related_card": [
         "S-Force Bridgehead",

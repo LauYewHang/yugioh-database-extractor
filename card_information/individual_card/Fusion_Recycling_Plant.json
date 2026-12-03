@@ -1,15 +1,17 @@
 {
+    "password": 22829942,
+    "forbidden_limited_status": null,
     "name": "Fusion Recycling Plant",
     "filename": "Fusion_Recycling_Plant",
     "card_text": "Once per turn: You can discard 1 card; add 1 \"Polymerization\" from your Deck or GY to your hand. Once per turn, during the End Phase: You can target 1 monster in your GY that was used as Fusion Material for a Fusion Summon this turn; add it to your hand.",
     "release_date": "2017-02-04",
     "available_set": [
-        "HIDDEN SUMMONERS",
-        "RAGING TEMPEST",
-        "2017 MEGA-TINS MEGA PACK",
+        "STRUCTURE DECK: ALBAZ STRIKE",
         "Speed Duel: Battle City Box",
-        "RAGING TEMPEST Sneak Peek",
-        "STRUCTURE DECK: ALBAZ STRIKE"
+        "HIDDEN SUMMONERS",
+        "2017 MEGA-TINS MEGA PACK",
+        "RAGING TEMPEST",
+        "RAGING TEMPEST Sneak Peek"
     ],
     "related_card": [
         "Alba-Lenatus the Abyss Dragon",

@@ -1,0 +1,33 @@
+{
+    "password": 63017368,
+    "forbidden_limited_status": null,
+    "name": "Wedju Temple",
+    "filename": "Wedju_Temple",
+    "card_text": "During your Main Phase: You can place 1 monster from your hand in your Spell & Trap Zone as a face-up Continuous Spell, then place 1 \"Millennium\" monster from your Deck in your Spell & Trap Zone as a face-up Continuous Spell. You can only use this effect of \"Wedju Temple\" once per turn. If a face-up \"Millennium\" monster(s) you control is destroyed by battle or card effect, you can place it in your Spell & Trap Zone as a face-up Continuous Spell, instead of sending it to the GY.",
+    "release_date": 1721318400,
+    "available_set": [
+        "THE INFINITE FORBIDDEN",
+        "2025 MEGA-PACK TIN"
+    ],
+    "related_card": [
+        63947968,
+        74169516,
+        18046862,
+        73129314,
+        54475145,
+        37552929,
+        37613663,
+        47986555,
+        41044418,
+        82482194,
+        5130393,
+        32012841,
+        89785779,
+        41578483,
+        76232340,
+        38775407,
+        1164211
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

@@ -1,11 +1,13 @@
 {
+    "password": 19474136,
+    "forbidden_limited_status": null,
     "name": "Mandragon",
     "filename": "Mandragon",
     "card_text": "This mandragora harbors the soul of a sorrowful dragon. The cursed tones of its wailing cause both fear and despair.",
     "release_date": "2015-08-07",
     "available_set": [
-        "Advanced Demo Deck Extra Pack",
-        "CLASH OF REBELLIONS"
+        "CLASH OF REBELLIONS",
+        "Advanced Demo Deck Extra Pack"
     ],
     "related_card": [],
     "attribute": "EARTH",

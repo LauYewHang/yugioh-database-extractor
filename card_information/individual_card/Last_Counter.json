@@ -1,4 +1,6 @@
 {
+    "password": 86049351,
+    "forbidden_limited_status": null,
     "name": "Last Counter",
     "filename": "Last_Counter",
     "card_text": "When an attack is declared involving a \"Battlin' Boxer\" monster you control and an opponent's monster: Negate the attack, and if you do, send that monster you control to the GY, then 1 \"Battlin' Boxer\" monster you control (in Attack Position, if you declared the attack) gains ATK equal to the original ATK of that opponent's monster, also proceed to damage calculation using those monsters. Then, you take damage equal to the amount of ATK gained from this effect.",

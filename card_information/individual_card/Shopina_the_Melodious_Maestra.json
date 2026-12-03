@@ -1,12 +1,14 @@
 {
+    "password": 5908650,
+    "forbidden_limited_status": null,
     "name": "Shopina the Melodious Maestra",
     "filename": "Shopina_the_Melodious_Maestra",
     "card_text": "Once per turn: You can target 1 LIGHT Fairy monster in your GY; add it to your hand. You cannot activate non-LIGHT monster effects during the turn you activate this effect.",
     "release_date": "2014-11-07",
     "available_set": [
-        "OTS TOURNAMENT PACK 26",
+        "THE NEW CHALLENGERS",
         "2015 MEGA-TINS MEGA PACK",
-        "THE NEW CHALLENGERS"
+        "OTS TOURNAMENT PACK 26"
     ],
     "related_card": [
         "1st Movement Solo",

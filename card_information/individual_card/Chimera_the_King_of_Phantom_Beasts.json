@@ -1,12 +1,14 @@
 {
+    "password": 1769875,
+    "forbidden_limited_status": null,
     "name": "Chimera the King of Phantom Beasts",
     "filename": "Chimera_the_King_of_Phantom_Beasts",
     "card_text": "1 Beast monster + 1 Fiend monster\nThis card's name becomes \"Chimera the Flying Mythical Beast\" while on the field or in the GY. You can only use each of the following effects of \"Chimera the King of Phantom Beasts\" once per turn. If this card is Fusion Summoned: You can activate this effect; send 1 random card from your opponent's hand to the GY during the End Phase of this turn. During your opponent's turn (Quick Effect): You can banish this card from your GY, then target 1 Beast, Fiend, or Illusion monster in your GY; Special Summon it.",
     "release_date": "2023-07-28",
     "available_set": [
+        "DUELIST NEXUS",
         "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "MAGNIFICENT MONSTERS",
-        "DUELIST NEXUS"
+        "MAGNIFICENT MONSTERS"
     ],
     "related_card": [
         "Berfomet",

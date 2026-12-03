@@ -1,11 +1,13 @@
 {
+    "password": 16796157,
+    "forbidden_limited_status": null,
     "name": "Beast-Warrior Puma",
     "filename": "Beast_Warrior_Puma",
     "card_text": "You can Tribute this card; add 1 \"D.D. Esper Star Sparrow\" from your Deck or Graveyard to your hand.",
     "release_date": "2013-02-01",
     "available_set": [
-        "DUEL TERMINAL 7B",
-        "HIDDEN ARSENAL 7 KNIGHT OF STARS"
+        "HIDDEN ARSENAL 7 KNIGHT OF STARS",
+        "DUEL TERMINAL 7B"
     ],
     "related_card": [
         "D.D. Esper Star Sparrow",

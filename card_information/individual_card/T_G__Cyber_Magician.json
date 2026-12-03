@@ -1,12 +1,14 @@
 {
+    "password": 64910482,
+    "forbidden_limited_status": null,
     "name": "T.G. Cyber Magician",
     "filename": "T_G__Cyber_Magician",
     "card_text": "If this card you control would be used as Synchro Material for a \"T.G.\" monster, \"T.G.\" monsters in your hand can be used as the non-Tuner Synchro Materials. Once per turn, during the End Phase, if this card is in the GY because it was destroyed on the field and sent there this turn: You can add 1 \"T.G.\" monster from your Deck to your hand, except \"T.G. Cyber Magician\".",
     "release_date": "2011-05-10",
     "available_set": [
         "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "OTS TOURNAMENT PACK 9",
-        "EXTREME VICTORY"
+        "EXTREME VICTORY",
+        "OTS TOURNAMENT PACK 9"
     ],
     "related_card": [
         "Attachment Cybern",

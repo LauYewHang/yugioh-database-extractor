@@ -1,12 +1,14 @@
 {
+    "password": 21441617,
+    "forbidden_limited_status": null,
     "name": "Orcust Cymbal Skeleton",
     "filename": "Orcust_Cymbal_Skeleton",
     "card_text": "You can banish this card from your GY, then target 1 \"Orcust\" monster in your GY, except \"Orcust Cymbal Skeleton\"; Special Summon it, also you cannot Special Summon for the rest of this turn, except DARK monsters. You can only use this effect of \"Orcust Cymbal Skeleton\" once per turn.",
     "release_date": "2018-10-19",
     "available_set": [
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
         "OTS TOURNAMENT PACK 12",
-        "SOUL FUSION",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "SOUL FUSION"
     ],
     "related_card": [
         "Dingirsu, the Orcust of the Evening Star",

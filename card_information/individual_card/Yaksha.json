@@ -1,11 +1,13 @@
 {
+    "password": 94215860,
+    "forbidden_limited_status": null,
     "name": "Yaksha",
     "filename": "Yaksha",
     "card_text": "Cannot be Special Summoned. During the End Phase of the turn this card is Normal Summoned or flipped face-up: Return it to the hand. When this card is Normal Summoned or flipped face-up: You can target 1 Spell/Trap Card your opponent controls; return that target to the hand.",
     "release_date": "2011-02-08",
     "available_set": [
-        "BATTLE PACK EPIC DAWN",
-        "STORM OF RAGNAROK"
+        "STORM OF RAGNAROK",
+        "BATTLE PACK EPIC DAWN"
     ],
     "related_card": [],
     "attribute": "WATER",

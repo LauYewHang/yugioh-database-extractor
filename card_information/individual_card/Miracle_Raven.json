@@ -1,11 +1,13 @@
 {
+    "password": 18988396,
+    "forbidden_limited_status": null,
     "name": "Miracle Raven",
     "filename": "Miracle_Raven",
     "card_text": "You can Ritual Summon this card with \"Miracle Raven\". Must be Ritual Summoned. This Ritual Summoned card is unaffected by your opponent's activated effects. If you Ritual Summon exactly 1 Ritual Monster with a card effect that requires use of monsters, this card you control can be used as the entire Tribute. If this card is Tributed for a Ritual Summon: You can add 1 Ritual Monster from your Deck to your hand. You can only use this effect of \"Miracle Raven\" once per turn.",
     "release_date": "2025-07-04",
     "available_set": [
-        "DUELIST'S ADVANCE",
-        "OTS Tournament Pack 29"
+        "OTS Tournament Pack 29",
+        "DUELIST'S ADVANCE"
     ],
     "related_card": [],
     "attribute": "DARK",

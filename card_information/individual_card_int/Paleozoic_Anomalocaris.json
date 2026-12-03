@@ -1,0 +1,25 @@
+{
+    "password": 61307542,
+    "forbidden_limited_status": null,
+    "name": "Paleozoic Anomalocaris",
+    "filename": "Paleozoic_Anomalocaris",
+    "card_text": "3+ Level 2 monsters\nUnaffected by other monsters' effects. Once per turn, if a Trap(s) is sent from your Spell & Trap Zone to the GY (except during the Damage Step): You can excavate the top card of your Deck, and if it is a Trap, add it to your hand. Otherwise, send it to the GY. Once per turn, if this card has a Trap as material (Quick Effect): You can detach 1 material from this card, then target 1 card on the field; destroy it.",
+    "release_date": 1470326400,
+    "available_set": [
+        "2017 MEGA-TINS MEGA PACK",
+        "THE DARK ILLUSION",
+        "2025 MEGA-PACK TIN"
+    ],
+    "related_card": [
+        36346532,
+        37649320,
+        24903843
+    ],
+    "attribute": 13,
+    "attack": 2400,
+    "defense": 0,
+    "monster_type": 14,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 2
+}

@@ -1,0 +1,41 @@
+{
+    "password": 79015062,
+    "forbidden_limited_status": null,
+    "name": "A.I. Connect",
+    "filename": "A_I__Connect",
+    "card_text": "Reveal 1 Cyberse monster in your hand; apply this effect based on its Attribute, also you cannot Special Summon for the rest of this turn after this card resolves, except Cyberse monsters.\n\u25cfDARK: Special Summon the revealed monster, and if you do, add 1 Level 4 or lower non-DARK Cyberse monster from your Deck to your hand.\n\u25cfOther: Shuffle the revealed monster into the Deck, and if you do, add 1 \"@Ignister\" monster with a different Attribute from your Deck to your hand.\nYou can only activate 1 \"A.I. Connect\" per turn.",
+    "release_date": 1746115200,
+    "available_set": [
+        "ALLIANCE INSIGHT"
+    ],
+    "related_card": [
+        22933016,
+        15808381,
+        39138610,
+        30118811,
+        42429678,
+        5088741,
+        66192538,
+        74567889,
+        97383507,
+        14146794,
+        78751195,
+        88413677,
+        62111090,
+        24882256,
+        16926971,
+        82257671,
+        55762976,
+        41306080,
+        66102515,
+        61399402,
+        61168637,
+        16020923,
+        11738489,
+        37061511,
+        98506199,
+        3723262
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

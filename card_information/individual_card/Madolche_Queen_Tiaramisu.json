@@ -1,13 +1,15 @@
 {
+    "password": 37164373,
+    "forbidden_limited_status": null,
     "name": "Madolche Queen Tiaramisu",
     "filename": "Madolche_Queen_Tiaramisu",
     "card_text": "2 Level 4 \"Madolche\" monsters\nOnce per turn: You can detach 1 material from this card, then target up to 2 \"Madolche\" card(s) in your GY; shuffle those cards into the Deck, also, after that, shuffle cards your opponent controls into the Deck, up to the number of \"Madolche\" cards returned.",
     "release_date": "2012-11-09",
     "available_set": [
-        "ABYSS RISING",
+        "BATTLES OF LEGEND: MONSTROUS REVENGE",
         "PREMIUM GOLD: RETURN OF THE BLING",
-        "ASTRAL PACK SIX",
-        "BATTLES OF LEGEND: MONSTROUS REVENGE"
+        "ABYSS RISING",
+        "ASTRAL PACK SIX"
     ],
     "related_card": [
         "Madolche Anjelly",

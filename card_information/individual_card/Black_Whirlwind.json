@@ -1,19 +1,21 @@
 {
+    "password": 91351370,
+    "forbidden_limited_status": null,
     "name": "Black Whirlwind",
     "filename": "Black_Whirlwind",
     "card_text": "When a \"Blackwing\" monster is Normal Summoned to your field: You can add 1 \"Blackwing\" monster from your Deck to your hand with less ATK than that monster.",
     "release_date": "2009-05-12",
     "available_set": [
-        "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "TURBO PACK BOOSTER ONE",
         "Legendary 5D's Decks",
-        "GOLD SERIES 3",
-        "QUARTER CENTURY BONANZA",
         "BATTLES OF LEGEND: ARMAGEDDON",
-        "RAGING BATTLE",
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "GOLD SERIES 3",
+        "TURBO PACK BOOSTER ONE",
         "DUELIST LEAGUE 15",
+        "LEGENDARY DUELISTS: WHITE DRAGON ABYSS",
+        "QUARTER CENTURY BONANZA",
         "BATTLES OF LEGEND - CHAPTER 1",
-        "LEGENDARY DUELISTS: WHITE DRAGON ABYSS"
+        "RAGING BATTLE"
     ],
     "related_card": [
         "Assault Blackwing - Chidori the Rain Sprinkling",

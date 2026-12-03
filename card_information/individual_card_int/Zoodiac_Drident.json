@@ -1,0 +1,37 @@
+{
+    "password": 48905153,
+    "forbidden_limited_status": null,
+    "name": "Zoodiac Drident",
+    "filename": "Zoodiac_Drident",
+    "card_text": "4 Level 4 monsters\nOnce per turn, you can also Xyz Summon \"Zoodiac Drident\" by using 1 \"Zoodiac\" monster you control with a different name as material. (Transfer its materials to this card.) Gains ATK/DEF equal to the ATK/DEF of all \"Zoodiac\" monsters attached to it as material. Once per turn (Quick Effect): You can detach 1 material from this card, then target 1 face-up card on the field; destroy it.",
+    "release_date": 1486656000,
+    "available_set": [
+        "2017 MEGA-TINS MEGA PACK",
+        "RAGING TEMPEST",
+        "Gold Series: Maximum Gold"
+    ],
+    "related_card": [
+        675319,
+        46060017,
+        74393852,
+        85115440,
+        4367330,
+        41375811,
+        73881652,
+        98918572,
+        14970113,
+        20155904,
+        4145852,
+        78872731,
+        77150143,
+        11510448,
+        31755044
+    ],
+    "attribute": 15,
+    "attack": "?",
+    "defense": "?",
+    "monster_type": 12,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 4
+}

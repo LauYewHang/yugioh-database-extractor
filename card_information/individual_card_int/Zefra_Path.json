@@ -1,0 +1,32 @@
+{
+    "password": 5255013,
+    "forbidden_limited_status": null,
+    "name": "Zefra Path",
+    "filename": "Zefra_Path",
+    "card_text": "Activate this card only if you have 2 \"Zefra\" cards in your Pendulum Zones, with active Pendulum Scales of 1 and 7. If this card is activated: Shuffle all monsters you control into the Deck, except \"Zefra\" monsters. Neither player can Special Summon monsters, except from the hand or the Extra Deck. While you have a card(s) in your Pendulum Zone, this card cannot be targeted by card effects. Destroy this card if a card(s) in your Pendulum Zone is destroyed.",
+    "release_date": 1431619200,
+    "available_set": [
+        "CROSSED SOULS"
+    ],
+    "related_card": [
+        98076754,
+        32354768,
+        57777714,
+        23166823,
+        96223501,
+        95401059,
+        58016954,
+        22617205,
+        35561352,
+        85216896,
+        74580251,
+        96073342,
+        29432356,
+        58990362,
+        84388461,
+        20773176,
+        21495657
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

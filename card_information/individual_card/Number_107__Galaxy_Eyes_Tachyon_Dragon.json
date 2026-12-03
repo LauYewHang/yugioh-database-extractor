@@ -1,17 +1,19 @@
 {
+    "password": 88177324,
+    "forbidden_limited_status": null,
     "name": "Number 107: Galaxy-Eyes Tachyon Dragon",
     "filename": "Number_107__Galaxy_Eyes_Tachyon_Dragon",
     "card_text": "2 Level 8 monsters\nOnce per Battle Phase, at the start of your Battle Phase: You can detach 1 material from this card; negate the effects of all other face-up monsters currently on the field, also their ATK/DEF become their original ATK/DEF. During the Battle Phase, if you activated this effect this turn, each time an opponent's card effect resolves, this card gains 1000 ATK until the end of the Battle Phase, also, it can make a second attack during each Battle Phase this turn.",
     "release_date": "2013-05-17",
     "available_set": [
-        "Gold Series: Maximum Gold",
-        "OTS TOURNAMENT PACK 9",
+        "QUARTER CENTURY STAMPEDE",
         "2014 MEGA-TINS MEGA PACK",
-        "BATTLES OF LEGEND -LIGHT'S REVENGE-",
-        "LORD OF THE TACHYON GALAXY",
-        "BATTLES OF LEGEND - CHAPTER 1",
+        "OTS TOURNAMENT PACK 9",
         "MAZE OF THE MASTER",
-        "QUARTER CENTURY STAMPEDE"
+        "BATTLES OF LEGEND -LIGHT'S REVENGE-",
+        "BATTLES OF LEGEND - CHAPTER 1",
+        "LORD OF THE TACHYON GALAXY",
+        "Gold Series: Maximum Gold"
     ],
     "related_card": [
         "Abyss Shark",

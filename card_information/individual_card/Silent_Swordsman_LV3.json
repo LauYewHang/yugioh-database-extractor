@@ -1,16 +1,18 @@
 {
+    "password": 1995985,
+    "forbidden_limited_status": null,
     "name": "Silent Swordsman LV3",
     "filename": "Silent_Swordsman_LV3",
     "card_text": "Negate your opponent's Spell effects that target this card. During your Standby Phase: You can send this face-up card to the Graveyard; Special Summon 1 \"Silent Swordsman LV5\" from your hand or Deck. You cannot activate this effect the turn this card is Summoned or flipped face-up.",
     "release_date": "2004-12-01",
     "available_set": [
-        "RISE OF DESTINY",
-        "STARTER DECK YUGI RELOADED",
         "YUGI'S LEGENDARY DECKS",
         "DUEL TERMINAL 5A",
         "DARK REVELATION Volume 3",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
-        "DUELIST PACK - RIVALS OF THE PHARAOH -"
+        "DUELIST PACK - RIVALS OF THE PHARAOH -",
+        "RISE OF DESTINY",
+        "STARTER DECK YUGI RELOADED",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
     ],
     "related_card": [
         "Level Down!?",

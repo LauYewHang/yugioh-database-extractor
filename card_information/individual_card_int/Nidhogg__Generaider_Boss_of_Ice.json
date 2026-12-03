@@ -1,0 +1,37 @@
+{
+    "password": 49275969,
+    "forbidden_limited_status": null,
+    "name": "Nidhogg, Generaider Boss of Ice",
+    "filename": "Nidhogg__Generaider_Boss_of_Ice",
+    "card_text": "You can only control 1 \"Nidhogg, Generaider Boss of Ice\". When your opponent would Special Summon a monster(s) (Quick Effect): You can Tribute 1 \"Generaider\" monster or 1 Wyrm monster; negate the Summon, and if you do, destroy that monster(s). You can only use this effect of \"Nidhogg, Generaider Boss of Ice\" once per turn.",
+    "release_date": 1574352000,
+    "available_set": [
+        "MYSTIC FIGHTERS"
+    ],
+    "related_card": [
+        76382116,
+        40998517,
+        720147,
+        37931734,
+        1942635,
+        75448086,
+        64325438,
+        38053381,
+        68199168,
+        75660578,
+        2665273,
+        74615388,
+        94183877,
+        13903402,
+        2881864,
+        744887,
+        91749600
+    ],
+    "attribute": 13,
+    "attack": 2100,
+    "defense": 2600,
+    "monster_type": 26,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 9
+}

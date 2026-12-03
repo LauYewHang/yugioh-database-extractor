@@ -1,12 +1,14 @@
 {
+    "password": 74605254,
+    "forbidden_limited_status": null,
     "name": "D/D Savant Galilei",
     "filename": "D_D_Savant_Galilei",
     "card_text": "During either player's turn: You can discard this card, then target 1 \"D/D\" or \"Dark Contract\" card you control; return it to the hand. You can only use this effect of \"D/D Savant Galilei\" once per turn.",
     "release_date": "2015-11-06",
     "available_set": [
+        "DIMENSION OF CHAOS",
         "PENDULUM DOMINATION STRUCTURE DECK",
-        "2016 MEGA-TINS MEGA PACK",
-        "DIMENSION OF CHAOS"
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "D/D Ark",

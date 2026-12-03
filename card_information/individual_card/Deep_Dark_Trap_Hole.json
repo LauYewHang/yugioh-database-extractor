@@ -1,12 +1,14 @@
 {
+    "password": 28654932,
+    "forbidden_limited_status": null,
     "name": "Deep Dark Trap Hole",
     "filename": "Deep_Dark_Trap_Hole",
     "card_text": "When a Level 5 or higher Effect Monster(s) is Special Summoned: Banish that Level 5 or higher Effect Monster(s).",
     "release_date": "2011-11-15",
     "available_set": [
+        "MAZE OF MEMORIES",
         "PHOTON SHOCKWAVE",
-        "PREMIUM GOLD: INFINITE GOLD",
-        "MAZE OF MEMORIES"
+        "PREMIUM GOLD: INFINITE GOLD"
     ],
     "related_card": [
         "Goblin Pothole Squad",

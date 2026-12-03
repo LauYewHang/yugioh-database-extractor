@@ -1,14 +1,16 @@
 {
+    "password": 96216229,
+    "forbidden_limited_status": null,
     "name": "Gladiator Beast War Chariot",
     "filename": "Gladiator_Beast_War_Chariot",
     "card_text": "When a monster effect is activated, while you control a \"Gladiator Beast\" monster: Negate the activation, and if you do, destroy it.",
     "release_date": "2008-09-02",
     "available_set": [
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "RA YELLOW MEGA PACK",
         "TURBO PACK BOOSTER THREE",
-        "THE DUELIST GENESIS",
-        "MAZE OF THE MASTER"
+        "MAZE OF THE MASTER",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "THE DUELIST GENESIS"
     ],
     "related_card": [
         "Colosseum - Cage of the Gladiator Beasts",

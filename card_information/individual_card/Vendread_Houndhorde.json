@@ -1,11 +1,13 @@
 {
+    "password": 67267333,
+    "forbidden_limited_status": null,
     "name": "Vendread Houndhorde",
     "filename": "Vendread_Houndhorde",
     "card_text": "If this card is in your GY: You can discard 1 \"Vendread\" card; Special Summon this card, but banish it when it leaves the field. A \"Vendread\" monster Ritual Summoned using this card on the field gains the following effect. You can only use each of the preceding effects of \"Vendread Houndhorde\" once per turn.\n\u25cfOnce per turn (Quick Effect): You can target 1 Spell/Trap your opponent controls; banish it.",
     "release_date": "2017-07-29",
     "available_set": [
-        "CODE OF THE DUELIST",
-        "CODE OF THE DUELIST Sneak Peek"
+        "CODE OF THE DUELIST Sneak Peek",
+        "CODE OF THE DUELIST"
     ],
     "related_card": [
         "Avendread Savior",

@@ -1,0 +1,20 @@
+{
+    "password": 47679935,
+    "forbidden_limited_status": null,
+    "name": "Magical Meltdown",
+    "filename": "Magical_Meltdown",
+    "card_text": "When this card is activated: You can add 1 \"Aleister the Invoker\" from your Deck to your hand. The activation of your cards and effects that include an effect that Fusion Summons a Fusion Monster cannot be negated, also your opponent's cards and effects cannot activate when a monster is Fusion Summoned this way. You can only activate 1 \"Magical Meltdown\" per turn.",
+    "release_date": 1487865600,
+    "available_set": [
+        "QUARTER CENTURY STAMPEDE",
+        "FUSION ENFORCERS",
+        "SHADOWS IN VALHALLA",
+        "Gold Series: Maximum Gold"
+    ],
+    "related_card": [
+        86120751,
+        97973962
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

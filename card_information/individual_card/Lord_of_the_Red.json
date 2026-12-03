@@ -1,12 +1,14 @@
 {
+    "password": 19025379,
+    "forbidden_limited_status": null,
     "name": "Lord of the Red",
     "filename": "Lord_of_the_Red",
     "card_text": "You can Ritual Summon this card with \"Red-Eyes Transmigration\". Once per turn, when a card or effect is activated, except \"Lord of the Red\" (Quick Effect): You can target 1 monster on the field; destroy it. Once per turn, when a card or effect is activated, except \"Lord of the Red\" (Quick Effect): You can target 1 Spell/Trap on the field; destroy it.",
     "release_date": "2015-07-17",
     "available_set": [
         "DRAGONS OF LEGEND: THE COMPLETE SERIES",
-        "DRAGONS OF LEGEND 2",
-        "DRAGONS OF LEGEND -UNLEASHED-"
+        "DRAGONS OF LEGEND -UNLEASHED-",
+        "DRAGONS OF LEGEND 2"
     ],
     "related_card": [
         "Red-Eyes Transmigration"

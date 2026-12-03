@@ -1,12 +1,14 @@
 {
+    "password": 83190280,
+    "forbidden_limited_status": null,
     "name": "Lunalight Tiger",
     "filename": "Lunalight_Tiger",
     "card_text": "If this card on the field is destroyed by battle or card effect: You can target 1 \"Lunalight\" monster in your GY; Special Summon it. You can only use this effect of \"Lunalight Tiger\" once per turn.",
     "release_date": "2016-05-06",
     "available_set": [
-        "SHINING VICTORIES",
         "LEGENDARY ARC-V DECKS",
-        "QUARTER CENTURY STAMPEDE"
+        "QUARTER CENTURY STAMPEDE",
+        "SHINING VICTORIES"
     ],
     "related_card": [
         "Luna Light Perfume",

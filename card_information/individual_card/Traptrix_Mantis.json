@@ -1,11 +1,13 @@
 {
+    "password": 82738277,
+    "forbidden_limited_status": null,
     "name": "Traptrix Mantis",
     "filename": "Traptrix_Mantis",
     "card_text": "Unaffected by the effects of \"Hole\" Normal Traps. When this card is Normal Summoned: You can add 1 \"Traptrix\" monster from your Deck to your hand. Once per turn (Quick Effect): You can target 1 Set Spell/Trap you control; return that target to the hand, then you can Set 1 Spell/Trap from your hand.",
     "release_date": "2017-08-04",
     "available_set": [
-        "CODE OF THE DUELIST",
         "STRUCTURE DECK: BEWARE OF TRAPTRIX",
+        "CODE OF THE DUELIST",
         "Gold Series: Maximum Gold"
     ],
     "related_card": [

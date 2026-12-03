@@ -1,0 +1,21 @@
+{
+    "password": 15090429,
+    "forbidden_limited_status": null,
+    "name": "Whirlwind Prodigy",
+    "filename": "Whirlwind_Prodigy",
+    "card_text": "When Tribute Summoning a WIND monster, you can treat this 1 monster as 2 Tributes.",
+    "release_date": 1109606400,
+    "available_set": [
+        "DARK REVELATION Volume 3",
+        "SPEED DUEL GX: MIDTERM PARADOX",
+        "FLAMING ETERNITY"
+    ],
+    "related_card": [],
+    "attribute": 16,
+    "attack": 1500,
+    "defense": 1600,
+    "monster_type": 17,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

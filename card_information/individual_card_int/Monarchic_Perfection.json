@@ -1,0 +1,36 @@
+{
+    "password": 59983249,
+    "forbidden_limited_status": null,
+    "name": "Monarchic Perfection",
+    "filename": "Monarchic_Perfection",
+    "card_text": "Once per Chain, if your opponent Special Summons a monster(s), and you control a Tribute Summoned monster (except during the Damage Step): You can banish 1 \"Monarch\" Spell/Trap from your GY, then activate 1 of these effects (but you can only use each effect of \"Monarchic Perfection\" once per turn);\n\u25cfDestroy 1 monster on the field.\n\u25cfDestroy up to 2 Spells/Traps on the field.\n\u25cfDiscard 1 random card from your opponent's hand.\n\u25cfDestroy 1 face-down card on the field.\n\u25cfPlace 1 card from the field on top of the Deck.\n\u25cfBanish 1 card on the field.",
+    "release_date": 1751558400,
+    "available_set": [
+        "DUELIST'S ADVANCE"
+    ],
+    "related_card": [
+        84171830,
+        95457011,
+        96570609,
+        31596518,
+        23064604,
+        18235309,
+        99940363,
+        19870120,
+        22842126,
+        98552723,
+        61466310,
+        5795980,
+        33609262,
+        67584223,
+        8522996,
+        26822796,
+        48716527,
+        63899196,
+        9283801,
+        79844764,
+        54241725
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

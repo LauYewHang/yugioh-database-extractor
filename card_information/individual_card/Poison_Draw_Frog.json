@@ -1,11 +1,13 @@
 {
+    "password": 56840658,
+    "forbidden_limited_status": null,
     "name": "Poison Draw Frog",
     "filename": "Poison_Draw_Frog",
     "card_text": "When this face-up card on the field is sent to the Graveyard (unless it was attacked while face-down and destroyed by battle), you can draw 1 card.",
     "release_date": "2005-08-06",
     "available_set": [
-        "DARK REVELATION Volume 4",
-        "CYBERNETIC REVOLUTION"
+        "CYBERNETIC REVOLUTION",
+        "DARK REVELATION Volume 4"
     ],
     "related_card": [
         "Dupe Frog",

@@ -1,20 +1,22 @@
 {
+    "password": 89997728,
+    "forbidden_limited_status": "Limited",
     "name": "Toon Table of Contents",
     "filename": "Toon_Table_of_Contents",
     "card_text": "Add 1 \"Toon\" card from your Deck to your hand.",
     "release_date": "2005-06-01",
     "available_set": [
-        "LEGENDARY DUELISTS: SEASON 1",
+        "SPEED DUEL TOURNAMENT PACK 01",
+        "DARK SAVIORS",
         "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
-        "TOURNAMENT PACK 6",
+        "MAGNIFICENT MAESTROS",
         "DARK BEGINNING 2",
+        "LEGENDARY DUELISTS: SEASON 1",
+        "TOURNAMENT PACK 6",
         "SPEED DUEL STARTER DECK: DESTINY MASTERS",
         "DUELIST PACK - BATTLE CITY -",
-        "GOLD SERIES 4 PYRAMIDS EDITION",
-        "DARK SAVIORS",
-        "MAGNIFICENT MAESTROS",
-        "SPEED DUEL TOURNAMENT PACK 01"
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
+        "GOLD SERIES 4 PYRAMIDS EDITION"
     ],
     "related_card": [
         "Blue-Eyes Toon Dragon",

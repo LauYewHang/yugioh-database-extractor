@@ -1,14 +1,16 @@
 {
+    "password": 47737087,
+    "forbidden_limited_status": null,
     "name": "Elemental HERO Rampart Blaster",
     "filename": "Elemental_HERO_Rampart_Blaster",
     "card_text": "\"Elemental HERO Clayman\" + \"Elemental HERO Burstinatrix\"\nMust be Fusion Summoned. This card can attack directly while in Defense Position. If it does, apply its ATK for damage calculation, and its ATK is halved during damage calculation only.",
     "release_date": "2005-11-05",
     "available_set": [
-        "SPEED DUEL GX: DUEL ACADEMY BOX",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "ELEMENTAL ENERGY",
         "DUELIST PACK - JADEN YUKI -",
-        "DARK REVELATION Volume 4"
+        "ELEMENTAL ENERGY",
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "DARK REVELATION Volume 4",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK"
     ],
     "related_card": [
         "A Hero Lives",

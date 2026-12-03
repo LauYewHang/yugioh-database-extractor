@@ -1,0 +1,32 @@
+{
+    "password": 27564031,
+    "forbidden_limited_status": null,
+    "name": "Malefic World",
+    "filename": "Malefic_World",
+    "card_text": "While this card is face-up on the field, you can activate this effect instead of conducting a normal draw during your Draw Phase. Choose 3 \"Malefic\" cards from your Deck and have your opponent pick 1 of them at random to add to your hand. Shuffle the rest back into your Deck.",
+    "release_date": 1298304000,
+    "available_set": [
+        "Yu-Gi-Oh! 3D BONDS BEYOND TIME MOVIE PACK"
+    ],
+    "related_card": [
+        9433350,
+        53063039,
+        1710476,
+        81384993,
+        68721020,
+        16958382,
+        5125629,
+        8310162,
+        48829461,
+        74509280,
+        598988,
+        55343236,
+        18378992,
+        36521459,
+        75223115,
+        37115575,
+        44763696
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

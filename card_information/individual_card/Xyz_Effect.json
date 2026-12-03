@@ -1,13 +1,15 @@
 {
+    "password": 58628539,
+    "forbidden_limited_status": null,
     "name": "Xyz Effect",
     "filename": "Xyz_Effect",
     "card_text": "When you Xyz Summon a monster: You can target 1 card on the field; destroy it.",
     "release_date": "2011-07-12",
     "available_set": [
-        "STARTER DECK XYZ SYMPHONY",
         "SUPER STARTER V FOR VICTORY",
-        "STARTER DECK DAWN OF THE XYZ",
-        "STAR PACK 2014"
+        "STAR PACK 2014",
+        "STARTER DECK XYZ SYMPHONY",
+        "STARTER DECK DAWN OF THE XYZ"
     ],
     "related_card": [
         "Astraltopia",

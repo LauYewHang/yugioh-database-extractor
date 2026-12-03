@@ -1,11 +1,13 @@
 {
+    "password": 80570228,
+    "forbidden_limited_status": null,
     "name": "Anarchist Monk of the Six Samurai",
     "filename": "Anarchist_Monk_of_the_Six_Samurai",
     "card_text": "If you control a \"Six Samurai\" monster other than \"Anarchist Monk of the Six Samurai\", you can Special Summon this card (from your hand). You can only Special Summon \"Anarchist Monk of the Six Samurai\" once per turn this way. You can only use each of the following effects of \"Anarchist Monk of the Six Samurai\" once per turn. If this card is sent from the field to the GY: You can add 1 \"Six Samurai\" Quick-Play Spell from your Deck to your hand. A \"Six Samurai\" monster that was Synchro Summoned using this card gains this effect.\n\u25cfThe Levels of all monsters your opponent controls are reduced by 1.",
     "release_date": "2024-10-11",
     "available_set": [
-        "RAGE OF THE ABYSS",
-        "2025 MEGA-PACK TIN"
+        "2025 MEGA-PACK TIN",
+        "RAGE OF THE ABYSS"
     ],
     "related_card": [
         "Asceticism of the Six Samurai",

@@ -1,0 +1,15 @@
+{
+    "password": 72767833,
+    "forbidden_limited_status": null,
+    "name": "Card Rotator",
+    "filename": "Card_Rotator",
+    "card_text": "Send 1 card from your hand to the Graveyard. Change the battle positions of all monsters your opponent controls. (Face-down Defense Position monsters are flipped to face-up Attack Position.)",
+    "release_date": 1226937600,
+    "available_set": [
+        "CROSSROADS OF CHAOS",
+        "DUELIST PACK - YUSEI -"
+    ],
+    "related_card": [],
+    "spell_trap_type": 1,
+    "icon": 20
+}

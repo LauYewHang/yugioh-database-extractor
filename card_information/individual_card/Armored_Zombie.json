@@ -1,14 +1,16 @@
 {
+    "password": 20277860,
+    "forbidden_limited_status": null,
     "name": "Armored Zombie",
     "filename": "Armored_Zombie",
     "card_text": "This warrior blindly swings a deadly blade with devastating force.",
     "release_date": "2002-06-26",
     "available_set": [
-        "SPEED DUEL: ARENA OF LOST SOULS",
         "METAL RAIDERS",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "SPEED DUEL: ARENA OF LOST SOULS",
         "DARK BEGINNING 1",
-        "METAL RAIDERS (LC01 25th Anniversary Edition)",
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK"
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
     ],
     "related_card": [],
     "attribute": "DARK",

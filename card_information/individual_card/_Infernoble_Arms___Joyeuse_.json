@@ -1,11 +1,13 @@
 {
+    "password": 90861137,
+    "forbidden_limited_status": null,
     "name": "\"Infernoble Arms - Joyeuse\"",
     "filename": "_Infernoble_Arms___Joyeuse_",
     "card_text": "While this card is equipped to a monster: You can target 1 FIRE Warrior monster in your GY; add it to your hand, then destroy this card. If this card is sent to the GY because the equipped monster is sent to the GY: You can Special Summon 1 FIRE Warrior monster from your hand. You can only use 1 \"\"Infernoble Arms - Joyeuse\"\" effect per turn, and only once that turn.",
     "release_date": "2020-08-07",
     "available_set": [
-        "2021 TIN OF ANCIENT BATTLES",
-        "RISE OF THE DUELIST"
+        "RISE OF THE DUELIST",
+        "2021 TIN OF ANCIENT BATTLES"
     ],
     "related_card": [
         "\"Infernoble Arms - Almace\"",

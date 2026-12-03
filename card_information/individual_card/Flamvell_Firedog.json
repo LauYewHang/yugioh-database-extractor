@@ -1,14 +1,16 @@
 {
+    "password": 23297235,
+    "forbidden_limited_status": null,
     "name": "Flamvell Firedog",
     "filename": "Flamvell_Firedog",
     "card_text": "When this card destroys an opponent's monster by battle and sends it to the GY: You can Special Summon 1 FIRE monster with 200 or less DEF from your Deck, except \"Flamvell Firedog\".",
     "release_date": "2009-09-01",
     "available_set": [
-        "ANCIENT PROPHECY",
+        "STRUCTURE DECK: SOULBURNER",
         "ASTRAL PACK ONE",
         "ONSLAUGHT OF THE FIRE KINGS STRUCTURE DECK",
-        "TURBO PACK BOOSTER EIGHT",
-        "STRUCTURE DECK: SOULBURNER"
+        "ANCIENT PROPHECY",
+        "TURBO PACK BOOSTER EIGHT"
     ],
     "related_card": [
         "Flamvell Archer",

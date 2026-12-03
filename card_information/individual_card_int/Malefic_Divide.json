@@ -1,0 +1,32 @@
+{
+    "password": 81384993,
+    "forbidden_limited_status": null,
+    "name": "Malefic Divide",
+    "filename": "Malefic_Divide",
+    "card_text": "Target 1 \"Malefic\" monster in your GY; Special Summon it, ignoring its Summoning conditions, but its effects are negated, also banish it during the End Phase.",
+    "release_date": 1584633600,
+    "available_set": [
+        "DUEL OVERLOAD"
+    ],
+    "related_card": [
+        9433350,
+        53063039,
+        1710476,
+        68721020,
+        16958382,
+        5125629,
+        8310162,
+        48829461,
+        74509280,
+        598988,
+        55343236,
+        18378992,
+        36521459,
+        75223115,
+        37115575,
+        44763696,
+        27564031
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

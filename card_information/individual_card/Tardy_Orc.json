@@ -1,12 +1,14 @@
 {
+    "password": 64892035,
+    "forbidden_limited_status": null,
     "name": "Tardy Orc",
     "filename": "Tardy_Orc",
     "card_text": "This card cannot attack the turn it is Normal Summoned.",
     "release_date": "2012-05-08",
     "available_set": [
         "GALACTIC OVERLORD",
-        "BATTLE PACK 3 MONSTER LEAGUE",
-        "BATTLE PACK 2 WAR OF THE GIANTS"
+        "BATTLE PACK 2 WAR OF THE GIANTS",
+        "BATTLE PACK 3 MONSTER LEAGUE"
     ],
     "related_card": [],
     "attribute": "DARK",

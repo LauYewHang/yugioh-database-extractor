@@ -1,11 +1,13 @@
 {
+    "password": 58165765,
+    "forbidden_limited_status": null,
     "name": "Red Dragon Ninja",
     "filename": "Red_Dragon_Ninja",
     "card_text": "When this card is Summoned: You can banish 1 \"Ninja\" or \"Ninjitsu Art\" card from your GY, then target 1 Set card your opponent controls; reveal that Set card, then return it to either the top or bottom of the Deck. Your opponent cannot activate the targeted card in response to this effect's activation. You can only use this effect of \"Red Dragon Ninja\" once per turn.",
     "release_date": "2012-11-09",
     "available_set": [
-        "SHADOWS IN VALHALLA",
-        "ABYSS RISING"
+        "ABYSS RISING",
+        "SHADOWS IN VALHALLA"
     ],
     "related_card": [
         "Air Armor Ninja",

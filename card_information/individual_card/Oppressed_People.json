@@ -1,11 +1,13 @@
 {
+    "password": 58538870,
+    "forbidden_limited_status": null,
     "name": "Oppressed People",
     "filename": "Oppressed_People",
     "card_text": "They are oppressed, but believe they will have their freedom someday.",
     "release_date": "2003-10-10",
     "available_set": [
-        "DARK REVELATION Volume 1",
-        "MAGICIAN'S FORCE"
+        "MAGICIAN'S FORCE",
+        "DARK REVELATION Volume 1"
     ],
     "related_card": [
         "Huge Revolution"

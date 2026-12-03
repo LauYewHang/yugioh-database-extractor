@@ -1,12 +1,14 @@
 {
+    "password": 20295753,
+    "forbidden_limited_status": null,
     "name": "Night Sword Serpent",
     "filename": "Night_Sword_Serpent",
     "card_text": "If this card is sent to the GY by card effect: You can Special Summon this card, but banish it when it leaves the field. You can only use this effect of \"Night Sword Serpent\" once per turn.",
     "release_date": "2021-11-05",
     "available_set": [
-        "LEGENDARY MODERN DECKS 2026",
         "RARITY COLLECTION 5",
         "BURST OF DESTINY",
+        "LEGENDARY MODERN DECKS 2026",
         "2022 TIN OF THE PHARAOH'S GODS"
     ],
     "related_card": [],

@@ -1,0 +1,32 @@
+{
+    "password": 61116514,
+    "forbidden_limited_status": null,
+    "name": "Palm Ryzeal",
+    "filename": "Palm_Ryzeal",
+    "card_text": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by shuffling 1 \"Ryzeal\" monster from your hand or GY into the Deck/Extra Deck. You cannot Special Summon from the Extra Deck, except Rank 4 Xyz Monsters. Once per turn, during damage calculation, if this card battles an opponent's monster: You can send 1 Level 4 monster from your hand or Deck to the GY, and if you do, this card gains ATK equal to that monster's ATK, until the end of the Battle Phase.",
+    "release_date": 1733414400,
+    "available_set": [
+        "CROSSOVER BREAKERS",
+        "2025 MEGA-PACK TIN"
+    ],
+    "related_card": [
+        34022970,
+        8633261,
+        72238166,
+        6798031,
+        34909328,
+        7511613,
+        53276089,
+        33787730,
+        60394026,
+        84433129,
+        35844557
+    ],
+    "attribute": 14,
+    "attack": 1200,
+    "defense": 2400,
+    "monster_type": 19,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

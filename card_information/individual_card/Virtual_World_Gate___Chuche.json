@@ -1,11 +1,13 @@
 {
+    "password": 13364097,
+    "forbidden_limited_status": null,
     "name": "Virtual World Gate - Chuche",
     "filename": "Virtual_World_Gate___Chuche",
     "card_text": "You can target 1 face-up card on the field; shuffle 2 of your banished \"Virtual World\" cards with different names from each other into the Deck, then destroy that card. During your Main Phase: You can banish this card from your GY, then target 1 \"Virtual World\" monster you control; increase or decrease its Level/Rank by 3 until the end of this turn. You can only use each effect of \"Virtual World Gate - Chuche\" once per turn.",
     "release_date": "2020-11-06",
     "available_set": [
-        "PHANTOM RAGE",
-        "2021 TIN OF ANCIENT BATTLES"
+        "2021 TIN OF ANCIENT BATTLES",
+        "PHANTOM RAGE"
     ],
     "related_card": [
         "Virtual World Beast - Jiujiu",

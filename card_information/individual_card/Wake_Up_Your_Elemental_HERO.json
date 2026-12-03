@@ -1,12 +1,14 @@
 {
+    "password": 32828466,
+    "forbidden_limited_status": null,
     "name": "Wake Up Your Elemental HERO",
     "filename": "Wake_Up_Your_Elemental_HERO",
     "card_text": "1 \"Elemental HERO\" Fusion Monster + 1+ Warrior monsters\nMust be Fusion Summoned. Gains 300 ATK for each material used for its Summon. Can make a number of attacks on monsters each Battle Phase, up to the number of Fusion Monsters used as material for its Summon. After damage calculation, if this card battled a monster: Destroy that monster, and if you do, inflict damage to your opponent equal to its original ATK. If this Fusion Summoned card is destroyed: Special Summon 1 Warrior monster from your hand or Deck.",
     "release_date": "2023-03-10",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
         "MAZE OF MEMORIES",
-        "RARITY COLLECTION 5"
+        "RARITY COLLECTION 5",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [
         "A Hero Lives",

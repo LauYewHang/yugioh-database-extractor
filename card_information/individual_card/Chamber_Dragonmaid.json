@@ -1,14 +1,16 @@
 {
+    "password": 32600024,
+    "forbidden_limited_status": null,
     "name": "Chamber Dragonmaid",
     "filename": "Chamber_Dragonmaid",
     "card_text": "If this card is Normal or Special Summoned: You can add 1 \"Dragonmaid\" Spell/Trap from your Deck to your hand. At the start of the Battle Phase: You can return this card to the hand, and if you do, Special Summon 1 Level 7 or higher \"Dragonmaid\" monster from your hand or GY. You can only use each effect of \"Chamber Dragonmaid\" once per turn.",
     "release_date": "2020-05-01",
     "available_set": [
+        "QUARTER CENTURY STAMPEDE",
+        "MAXIMUM GOLD: EL DORADO",
         "OTS TOURNAMENT PACK 28",
         "BATTLES OF LEGEND: MONSTER MAYHEM",
-        "MAXIMUM GOLD: EL DORADO",
-        "ETERNITY CODE",
-        "QUARTER CENTURY STAMPEDE"
+        "ETERNITY CODE"
     ],
     "related_card": [
         "Dragonmaid Cehrmba",

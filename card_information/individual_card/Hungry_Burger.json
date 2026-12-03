@@ -1,12 +1,14 @@
 {
+    "password": 30243636,
+    "forbidden_limited_status": null,
     "name": "Hungry Burger",
     "filename": "Hungry_Burger",
     "card_text": "You can Ritual Summon this card with \"Hamburger Recipe\".",
     "release_date": "2002-09-16",
     "available_set": [
         "WILD SURVIVORS",
-        "SPELL RULER (LC01 25th Anniversary Edition)",
-        "SPELL RULER"
+        "SPELL RULER",
+        "SPELL RULER (LC01 25th Anniversary Edition)"
     ],
     "related_card": [
         "Angry Burger",

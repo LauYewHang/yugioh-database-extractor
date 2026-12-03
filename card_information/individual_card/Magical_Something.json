@@ -1,13 +1,15 @@
 {
+    "password": 43930492,
+    "forbidden_limited_status": null,
     "name": "Magical Something",
     "filename": "Magical_Something",
     "card_text": "Each time a Spell Card is activated, place 1 Spell Counter on this card when that Spell resolves. This card's Level is increased by the number of Spell Counters on it. You can remove 3 Spell Counters from this card, then target 1 Quick-Play Spell in your GY; Set that card to your Spell & Trap Zone. You can only use this effect of \"Magical Something\" once per turn.",
     "release_date": "2016-07-30",
     "available_set": [
+        "2017 MEGA-TINS MEGA PACK",
         "THE DARK ILLUSION",
-        "THE DARK ILLUSION Sneak Peek",
         "STRUCTURE DECK: ORDER OF THE SPELLCASTERS",
-        "2017 MEGA-TINS MEGA PACK"
+        "THE DARK ILLUSION Sneak Peek"
     ],
     "related_card": [
         "Alchemist of Black Spells",

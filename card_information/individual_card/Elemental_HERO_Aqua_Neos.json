@@ -1,11 +1,13 @@
 {
+    "password": 55171412,
+    "forbidden_limited_status": null,
     "name": "Elemental HERO Aqua Neos",
     "filename": "Elemental_HERO_Aqua_Neos",
     "card_text": "\"Elemental HERO Neos\" + \"Neo-Spacian Aqua Dolphin\"\nMust first be Special Summoned (from your Extra Deck) by shuffling the above cards you control into the Deck. Once per turn: You can discard 1 card; destroy 1 random card in your opponent's hand. Once per turn, during the End Phase: Return this card to the Extra Deck.",
     "release_date": "2006-08-16",
     "available_set": [
-        "DUELIST PACK - JADEN YUKI 2 -",
         "SPEED DUEL GX: MIDTERM DESTRUCTION",
+        "DUELIST PACK - JADEN YUKI 2 -",
         "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "POWER OF THE DUELIST"
     ],

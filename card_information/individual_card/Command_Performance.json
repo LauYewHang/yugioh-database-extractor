@@ -1,12 +1,14 @@
 {
+    "password": 78184733,
+    "forbidden_limited_status": null,
     "name": "Command Performance",
     "filename": "Command_Performance",
     "card_text": "If you control a \"Performapal\" monster: Change all face-up Attack Position monsters your opponent controls to Defense Position. Monsters changed to Defense Position by this effect cannot change their battle positions until the end of the next turn.",
     "release_date": "2014-11-07",
     "available_set": [
-        "2015 MEGA-TINS MEGA PACK",
         "STAR PACK ARC-V",
-        "THE NEW CHALLENGERS"
+        "THE NEW CHALLENGERS",
+        "2015 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Performapal Ballad",

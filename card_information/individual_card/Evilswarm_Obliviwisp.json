@@ -1,13 +1,15 @@
 {
+    "password": 5284653,
+    "forbidden_limited_status": null,
     "name": "Evilswarm Obliviwisp",
     "filename": "Evilswarm_Obliviwisp",
     "card_text": "If this card battles a monster, after damage calculation: Negate the effects of that monster (including in the Graveyard).",
     "release_date": "2013-02-01",
     "available_set": [
-        "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS",
         "HIDDEN ARSENAL 7 KNIGHT OF STARS",
-        "DUEL TERMINAL 7B",
-        "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2"
+        "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2",
+        "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS",
+        "DUEL TERMINAL 7B"
     ],
     "related_card": [
         "Evilswarm Bahamut",

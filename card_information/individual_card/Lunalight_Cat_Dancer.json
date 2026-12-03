@@ -1,11 +1,13 @@
 {
+    "password": 51777272,
+    "forbidden_limited_status": null,
     "name": "Lunalight Cat Dancer",
     "filename": "Lunalight_Cat_Dancer",
     "card_text": "2 \"Lunalight\" monsters\nCannot be destroyed by battle. Once per turn, during your Main Phase 1: You can Tribute 1 other \"Lunalight\" monster; for the rest of this turn, the first time each monster your opponent controls would be destroyed by battle, it is not destroyed, also this card can attack all monsters your opponent controls, twice each, this turn. If this card declares an attack: Inflict 100 damage to your opponent.",
     "release_date": "2016-05-06",
     "available_set": [
-        "LEGENDARY DUELISTS: SISTERS OF THE ROSE",
         "LEGENDARY ARC-V DECKS",
+        "LEGENDARY DUELISTS: SISTERS OF THE ROSE",
         "SHINING VICTORIES"
     ],
     "related_card": [

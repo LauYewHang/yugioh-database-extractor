@@ -1,12 +1,14 @@
 {
+    "password": 85028288,
+    "forbidden_limited_status": null,
     "name": "Jurrac Titano",
     "filename": "Jurrac_Titano",
     "card_text": "Cannot be Special Summoned. Cannot be targeted by Trap or monster effects. Once per turn: You can banish 1 \"Jurrac\" monster with 1700 or less ATK from your Graveyard; this card gains 1000 ATK until the End Phase.",
     "release_date": "2010-09-25",
     "available_set": [
-        "DUEL TERMINAL 3",
         "HIDDEN ARSENAL 3",
-        "BATTLE PACK 2 WAR OF THE GIANTS"
+        "BATTLE PACK 2 WAR OF THE GIANTS",
+        "DUEL TERMINAL 3"
     ],
     "related_card": [
         "Jurrac Aeolo",

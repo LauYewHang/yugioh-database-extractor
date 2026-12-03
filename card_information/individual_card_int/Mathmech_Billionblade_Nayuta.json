@@ -1,0 +1,30 @@
+{
+    "password": 41410651,
+    "forbidden_limited_status": null,
+    "name": "Mathmech Billionblade Nayuta",
+    "filename": "Mathmech_Billionblade_Nayuta",
+    "card_text": "Equip only to a Cyberse monster. If the equipped monster battles an opponent's monster, during damage calculation: You can send 1 \"Mathmech\" monster from your Deck to the GY; the equipped monster gains ATK equal to the sent monster's ATK, until the end of this turn (even if this card leaves the field). If this card is sent from the Spell & Trap Zone to the GY: You can target 1 \"Mathmech\" card in your GY, except \"Mathmech Billionblade Nayuta\"; add it to your hand. You can only use each effect of \"Mathmech Billionblade Nayuta\" once per turn.",
+    "release_date": 1574352000,
+    "available_set": [
+        "MYSTIC FIGHTERS"
+    ],
+    "related_card": [
+        42632209,
+        15248594,
+        80965043,
+        36521307,
+        17946349,
+        89743495,
+        14025912,
+        14393464,
+        52354896,
+        53577438,
+        27182739,
+        16360142,
+        87804365,
+        85692042,
+        88021907
+    ],
+    "spell_trap_type": 1,
+    "icon": 23
+}

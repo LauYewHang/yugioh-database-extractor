@@ -1,14 +1,16 @@
 {
+    "password": 28183605,
+    "forbidden_limited_status": null,
     "name": "Dragunity Dux",
     "filename": "Dragunity_Dux",
     "card_text": "Gains 200 ATK for each \"Dragunity\" card you control. When this card is Normal Summoned: You can target 1 Level 3 or lower Dragon \"Dragunity\" monster in your GY; equip that target to this card.",
     "release_date": "2010-09-25",
     "available_set": [
         "HIDDEN ARSENAL 3",
+        "HIDDEN ARSENAL CHAPTER 1",
         "DRAGUNITY LEGION STRUCTURE DECK",
         "LEGENDARY COLLECTION KAIBA MEGA PACK",
-        "DUEL TERMINAL 3",
-        "HIDDEN ARSENAL CHAPTER 1"
+        "DUEL TERMINAL 3"
     ],
     "related_card": [
         "Dragon Mastery",

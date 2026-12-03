@@ -1,15 +1,17 @@
 {
+    "password": 82385847,
+    "forbidden_limited_status": null,
     "name": "Dinowrestler Pankratops",
     "filename": "Dinowrestler_Pankratops",
     "card_text": "If your opponent controls more monsters than you do, you can Special Summon this card (from your hand). You can only Special Summon \"Dinowrestler Pankratops\" once per turn this way. (Quick Effect): You can Tribute 1 \"Dinowrestler\" monster, then target 1 card your opponent controls; destroy it. You can only use this effect of \"Dinowrestler Pankratops\" once per turn.",
     "release_date": "2018-10-19",
     "available_set": [
+        "BATTLES OF LEGEND: HERO'S REVENGE",
         "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
         "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "ANCIENT\u3000GUARDIANS",
-        "BATTLES OF LEGEND: HERO'S REVENGE",
-        "SOUL FUSION",
         "Duel Devastator",
+        "SOUL FUSION",
+        "ANCIENT\u3000GUARDIANS",
         "BATTLES OF LEGEND - CHAPTER 1"
     ],
     "related_card": [

@@ -1,0 +1,23 @@
+{
+    "password": 86164529,
+    "forbidden_limited_status": null,
+    "name": "Aqua Dragon",
+    "filename": "Aqua_Dragon",
+    "card_text": "\"Fairy Dragon\" + \"Amazon of the Seas\" + \"Zone Eater\"",
+    "release_date": 1167062400,
+    "available_set": [
+        "Promotional Cards 2"
+    ],
+    "related_card": [
+        17968114,
+        20315854,
+        86100785
+    ],
+    "attribute": 13,
+    "attack": 2250,
+    "defense": 1900,
+    "monster_type": 5,
+    "monster_card_type": 8,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

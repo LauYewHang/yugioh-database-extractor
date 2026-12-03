@@ -1,0 +1,27 @@
+{
+    "password": 42090294,
+    "forbidden_limited_status": null,
+    "name": "Reptilianne Nyami",
+    "filename": "Reptilianne_Nyami",
+    "card_text": "During the Main Phase, if you have a Reptile monster in your GY (Quick Effect): You can send this card from your hand to the GY, then target 1 face-up monster your opponent controls; change its ATK to 0. If your opponent controls a monster with 0 ATK: You can Special Summon this card from your GY. You can only use 1 \"Reptilianne Nyami\" effect per turn, and only once that turn.",
+    "release_date": 1636041600,
+    "available_set": [
+        "BURST OF DESTINY"
+    ],
+    "related_card": [
+        89594399,
+        43002864,
+        60634565,
+        90576781,
+        81615450,
+        21179143,
+        19451302
+    ],
+    "attribute": 12,
+    "attack": 200,
+    "defense": 0,
+    "monster_type": 20,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 2
+}

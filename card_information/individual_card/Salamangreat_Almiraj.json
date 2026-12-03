@@ -1,15 +1,17 @@
 {
+    "password": 60303245,
+    "forbidden_limited_status": null,
     "name": "Salamangreat Almiraj",
     "filename": "Salamangreat_Almiraj",
     "card_text": "1 Normal Summoned monster with 1000 or less ATK\n(Quick Effect): You can Tribute this card, then target 1 monster you control; it cannot be destroyed by your opponent's card effects this turn. When a Normal Summoned monster you control is destroyed by battle, while this card is in your GY: You can Special Summon this card. You can only use this effect of \"Salamangreat Almiraj\" once per turn.",
     "release_date": "2019-07-12",
     "available_set": [
         "BATTLES OF LEGEND: HERO'S REVENGE",
-        "LEGENDARY DUELISTS: SOULBURNING VOLCANO",
-        "BATTLES OF LEGEND - CHAPTER 1",
+        "DUEL OVERLOAD",
         "MAXIMUM GOLD: EL DORADO",
+        "LEGENDARY DUELISTS: SOULBURNING VOLCANO",
         "LEGENDARY ARC-V DECKS",
-        "DUEL OVERLOAD"
+        "BATTLES OF LEGEND - CHAPTER 1"
     ],
     "related_card": [
         "Burning Draw",

@@ -1,4 +1,6 @@
 {
+    "password": 59383041,
+    "forbidden_limited_status": null,
     "name": "Toon Alligator",
     "filename": "Toon_Alligator",
     "card_text": "An alligator monster straight from the cartoons.",
@@ -6,8 +8,8 @@
     "available_set": [
         "LEGENDARY DUELISTS: SEASON 1",
         "SPEED DUEL STARTER DECK: DESTINY MASTERS",
-        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM",
-        "STARTER DECK PEGASUS"
+        "STARTER DECK PEGASUS",
+        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM"
     ],
     "related_card": [
         "Evil Box",

@@ -1,0 +1,14 @@
+{
+    "password": 86060749,
+    "forbidden_limited_status": null,
+    "name": "Stall Turn",
+    "filename": "Stall_Turn",
+    "card_text": "When a Spell/Trap Card, or monster effect, is activated that negates the Summon OR the activation of a Spell/Trap Card: Banish 3 cards from the top of your Deck, face-down; negate the activation, and if you do, shuffle that card into the Deck.",
+    "release_date": 1628784000,
+    "available_set": [
+        "DAWN OF MAJESTY"
+    ],
+    "related_card": [],
+    "spell_trap_type": 2,
+    "icon": 21
+}

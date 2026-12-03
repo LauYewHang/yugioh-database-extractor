@@ -1,11 +1,13 @@
 {
+    "password": 67647362,
+    "forbidden_limited_status": null,
     "name": "Blackbeard, the Plunder Patroll Captain",
     "filename": "Blackbeard__the_Plunder_Patroll_Captain",
     "card_text": "2 monsters including a \"Plunder Patroll\" monster\n(Quick Effect): You can target 1 Effect Monster you control; Special Summon 1 \"Plunder Patroll\" monster from your Extra Deck with the same Attribute as a monster your opponent controls or is in their GY, and if you do, equip that target to it, then draw 1 card. You can only use this effect of \"Blackbeard, the Plunder Patroll Captain\" once per turn.",
     "release_date": "2020-01-31",
     "available_set": [
-        "IGNITION ASSAULT",
-        "BATTLES OF LEGEND: CRYSTAL REVENGE"
+        "BATTLES OF LEGEND: CRYSTAL REVENGE",
+        "IGNITION ASSAULT"
     ],
     "related_card": [
         "Blackeyes, the Plunder Patroll Seaguide",

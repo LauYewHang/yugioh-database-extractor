@@ -1,11 +1,13 @@
 {
+    "password": 68989981,
+    "forbidden_limited_status": null,
     "name": "Samurai Skull",
     "filename": "Samurai_Skull",
     "card_text": "When this card is Normal Summoned: You can send 1 Zombie monster from your Deck to the GY. If this face-up card in its owner's control leaves the field because of an opponent's card effect: You can Special Summon 1 Level 4 or lower Zombie monster from your Deck, except \"Samurai Skull\".",
     "release_date": "2017-08-04",
     "available_set": [
-        "2018 MEGA-TINS MEGA PACK",
-        "CODE OF THE DUELIST"
+        "CODE OF THE DUELIST",
+        "2018 MEGA-TINS MEGA PACK"
     ],
     "related_card": [],
     "attribute": "DARK",

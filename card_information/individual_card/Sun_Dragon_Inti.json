@@ -1,13 +1,15 @@
 {
+    "password": 39823987,
+    "forbidden_limited_status": null,
     "name": "Sun Dragon Inti",
     "filename": "Sun_Dragon_Inti",
     "card_text": "\"Fire Ant Ascator\" + 1+ non-Tuner monsters\nIf this card is destroyed by battle and sent to the GY: Destroy the monster that destroyed this card, and if you do, inflict damage to your opponent equal to half the ATK that monster had on the field. Once per turn, during the Standby Phase of the next turn after this card on the field was destroyed: You can target 1 \"Moon Dragon Quilla\" in your GY; Special Summon that target.",
     "release_date": "2010-02-16",
     "available_set": [
         "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "LEGENDARY DUELISTS: SEASON 3",
         "LEGENDARY DUELISTS: IMMORTAL DESTINY",
-        "ABSOLUTE POWERFORCE"
+        "ABSOLUTE POWERFORCE",
+        "LEGENDARY DUELISTS: SEASON 3"
     ],
     "related_card": [
         "Fire Ant Ascator",

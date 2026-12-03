@@ -1,0 +1,38 @@
+{
+    "password": 38811586,
+    "forbidden_limited_status": null,
+    "name": "Albion the Sanctifire Dragon",
+    "filename": "Albion_the_Sanctifire_Dragon",
+    "card_text": "\"Fallen of Albaz\" + 1 LIGHT Spellcaster monster\nCannot be used as Fusion Material. Your opponent cannot target this card with card effects. You can only use each of the following effects of \"Albion the Sanctifire Dragon\" once per turn. During your opponent's turn (Quick Effect): You can target 2 monsters in any GY(s); Special Summon both monsters, 1 to each field. If this card is in your GY: You can Tribute 4 monsters, the 2 in the Extra Monster Zones and the 2 in the center Main Monster Zones, and if you do, Special Summon this card.",
+    "release_date": 1683216000,
+    "available_set": [
+        "CYBERSTORM ACCESS",
+        "RARITY COLLECTION 5",
+        "MAZE OF MUERTOS",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
+    ],
+    "related_card": [
+        37683547,
+        25451383,
+        29948294,
+        18973184,
+        81767888,
+        78397661,
+        68468459,
+        73819701,
+        45883110,
+        4079728,
+        56787189,
+        45005708,
+        30271097,
+        19096726,
+        19304410
+    ],
+    "attribute": 11,
+    "attack": 3000,
+    "defense": 2500,
+    "monster_type": 1,
+    "monster_card_type": 10,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

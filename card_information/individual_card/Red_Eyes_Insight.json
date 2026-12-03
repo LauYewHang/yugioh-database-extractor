@@ -1,11 +1,13 @@
 {
+    "password": 92353449,
+    "forbidden_limited_status": null,
     "name": "Red-Eyes Insight",
     "filename": "Red_Eyes_Insight",
     "card_text": "Send 1 \"Red-Eyes\" monster from your hand or Deck to the GY; add 1 \"Red-Eyes\" Spell/Trap from your Deck to your hand, except \"Red-Eyes Insight\". You can only activate 1 \"Red-Eyes Insight\" per turn.",
     "release_date": "2016-11-04",
     "available_set": [
-        "INVASION: VENGEANCE",
         "LEGENDARY DUELISTS: SEASON 1",
+        "INVASION: VENGEANCE",
         "QUARTER CENTURY BONANZA"
     ],
     "related_card": [
@@ -14,7 +16,7 @@
         "Cards of the Red Stone",
         "Dark Dragon Ritual",
         "Gearfried the Red-Eyes Iron Knight",
-        "Malefic Red-Eyes Black Dragon (Updated from: Malefic Red-Eyes B. Dragon)",
+        "Malefic Red-Eyes Black Dragon",
         "Meteor Black Comet Dragon",
         "Meteor Dragon Red-Eyes Impact",
         "Paladin of Dark Dragon",

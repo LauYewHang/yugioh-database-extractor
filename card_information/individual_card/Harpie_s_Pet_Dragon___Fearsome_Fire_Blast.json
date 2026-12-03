@@ -1,11 +1,13 @@
 {
+    "password": 4991081,
+    "forbidden_limited_status": null,
     "name": "Harpie's Pet Dragon - Fearsome Fire Blast",
     "filename": "Harpie_s_Pet_Dragon___Fearsome_Fire_Blast",
     "card_text": "Monsters cannot target Level 6 or lower \"Harpie\" monsters for attacks. You can only use each of the following effects of \"Harpie's Pet Dragon - Fearsome Fire Blast\" once per turn. If you control a Level 6 or lower WIND monster: You can Special Summon this card from your hand in Defense Position. If this card is sent from the field to the GY: You can send 1 WIND Winged Beast monster from your Deck to the GY.",
     "release_date": "2022-07-22",
     "available_set": [
-        "LEGENDARY DUELISTS: SEASON 3",
-        "SPEED DUEL: BATTLE CITY FINALS"
+        "SPEED DUEL: BATTLE CITY FINALS",
+        "LEGENDARY DUELISTS: SEASON 3"
     ],
     "related_card": [
         "Alluring Mirror Split",

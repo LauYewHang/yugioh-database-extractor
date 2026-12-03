@@ -1,12 +1,14 @@
 {
+    "password": 63644830,
+    "forbidden_limited_status": null,
     "name": "Melffy Hide-and-Seek",
     "filename": "Melffy_Hide_and_Seek",
     "card_text": "The first time each Beast monster you control would be destroyed by card effect each turn, it is not destroyed. You can target 3 Beast monsters in your GY with different names; shuffle them into the Deck, then draw 1 card. You can only use this effect of \"Melffy Hide-and-Seek\" once per turn.",
     "release_date": "2020-08-07",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
+        "2021 TIN OF ANCIENT BATTLES",
         "RISE OF THE DUELIST",
-        "2021 TIN OF ANCIENT BATTLES"
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [
         "Joyous Melffys",

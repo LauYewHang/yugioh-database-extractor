@@ -1,11 +1,13 @@
 {
+    "password": 48642904,
+    "forbidden_limited_status": null,
     "name": "Mesmeric Control",
     "filename": "Mesmeric_Control",
     "card_text": "Your opponent cannot change the battle positions of monsters during their next turn.",
     "release_date": "2006-04-01",
     "available_set": [
-        "25TH ANNIVERSARY ULTIMATE KAIBA SET",
         "SHADOW OF INFINITY SPECIAL EDITION",
+        "25TH ANNIVERSARY ULTIMATE KAIBA SET",
         "STRUCTURE DECK DINOSAUR'S RAGE"
     ],
     "related_card": [],

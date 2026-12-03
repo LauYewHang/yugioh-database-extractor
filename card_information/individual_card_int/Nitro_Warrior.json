@@ -1,0 +1,39 @@
+{
+    "password": 18013090,
+    "forbidden_limited_status": null,
+    "name": "Nitro Warrior",
+    "filename": "Nitro_Warrior",
+    "card_text": "\"Nitro Synchron\" + 1 or more non-Tuner monsters\nOnce during each of your turns, if you activate a Spell Card, this card gains 1000 ATK during the next attack this turn involving this card, during damage calculation only. If this attacking card destroys an opponent's monster by battle, after damage calculation: You can target 1 face-up Defense Position monster your opponent controls; change that target to Attack Position, then this card can make a second attack in a row, on that monster.",
+    "release_date": 1220284800,
+    "available_set": [
+        "DUEL TERMINAL - PREVIEW WAVE 2",
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "EXCLUSIVE TINS 2008",
+        "THE DUELIST GENESIS",
+        "DUEL TERMINAL 1",
+        "DUELIST PACK - YUSEI -"
+    ],
+    "related_card": [
+        35756798,
+        17201951,
+        91215724,
+        39520293,
+        73218792,
+        96182448,
+        36736723,
+        57458399,
+        84664085,
+        16449363,
+        42711820,
+        63184227,
+        74892653,
+        23442438
+    ],
+    "attribute": 14,
+    "attack": 2800,
+    "defense": 1800,
+    "monster_type": 15,
+    "monster_card_type": 18,
+    "level_rank_type": 1,
+    "level_rank_rating": 7
+}

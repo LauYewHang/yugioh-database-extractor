@@ -1,13 +1,15 @@
 {
+    "password": 28711704,
+    "forbidden_limited_status": null,
     "name": "Toon Black Luster Soldier",
     "filename": "Toon_Black_Luster_Soldier",
     "card_text": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by Tributing Toon monsters from your hand or field, whose total Levels equal 8 or more. While you control \"Toon World\" and your opponent controls no Toon monsters, this card can attack directly. Once per turn, if you control \"Toon World\": You can target 1 card on the field; banish it, also this card cannot attack the turn this effect is activated.",
     "release_date": "2020-06-19",
     "available_set": [
         "TOON CHAOS",
-        "QUARTER CENTURY BONANZA",
         "MAGNIFICENT MAESTROS",
-        "BATTLES OF LEGEND: CRYSTAL REVENGE"
+        "BATTLES OF LEGEND: CRYSTAL REVENGE",
+        "QUARTER CENTURY BONANZA"
     ],
     "related_card": [
         "Animimicat",

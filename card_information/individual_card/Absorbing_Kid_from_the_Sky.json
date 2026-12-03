@@ -1,11 +1,13 @@
 {
+    "password": 49771608,
+    "forbidden_limited_status": null,
     "name": "Absorbing Kid from the Sky",
     "filename": "Absorbing_Kid_from_the_Sky",
     "card_text": "When this card destroys a monster and sends it to the Graveyard as a result of battle, increase your Life Points by the Level of the destroyed monster x 300 points.",
     "release_date": "2004-06-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
-        "ANCIENT SANCTUARY"
+        "ANCIENT SANCTUARY",
+        "DARK REVELATION Volume 2"
     ],
     "related_card": [],
     "attribute": "LIGHT",

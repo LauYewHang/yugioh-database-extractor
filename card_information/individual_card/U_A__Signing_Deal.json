@@ -1,11 +1,13 @@
 {
+    "password": 43658697,
+    "forbidden_limited_status": null,
     "name": "U.A. Signing Deal",
     "filename": "U_A__Signing_Deal",
     "card_text": "Special Summon 1 \"U.A.\" monster from your Deck, but its effects are negated, also it cannot be used as Synchro or Xyz Material for a Summon. Then you lose LP equal to that monster's Level x 300. You can only activate 1 \"U.A. Signing Deal\" per turn.",
     "release_date": "2015-05-15",
     "available_set": [
-        "OTS TOURNAMENT PACK 14",
-        "CROSSED SOULS"
+        "CROSSED SOULS",
+        "OTS TOURNAMENT PACK 14"
     ],
     "related_card": [
         "U.A. Blockbacker",

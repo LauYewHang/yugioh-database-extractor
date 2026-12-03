@@ -1,11 +1,13 @@
 {
+    "password": 58139997,
+    "forbidden_limited_status": null,
     "name": "Witchcrafter Edel",
     "filename": "Witchcrafter_Edel",
     "card_text": "(Quick Effect): You can discard 1 Spell; Special Summon 1 \"Witchcrafter\" monster from your hand, except \"Witchcrafter Edel\". You can Tribute this card, then target 1 Spellcaster monster in your GY, except \"Witchcrafter Edel\"; Special Summon it. You can only use each effect of \"Witchcrafter Edel\" once per turn.",
     "release_date": "2019-03-22",
     "available_set": [
-        "2020 TIN OF LOST MEMORIES",
-        "THE INFINITY CHASERS"
+        "THE INFINITY CHASERS",
+        "2020 TIN OF LOST MEMORIES"
     ],
     "related_card": [
         "Genni, the Maid of Endymion",

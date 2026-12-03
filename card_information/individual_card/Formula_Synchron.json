@@ -1,18 +1,20 @@
 {
+    "password": 50091196,
+    "forbidden_limited_status": null,
     "name": "Formula Synchron",
     "filename": "Formula_Synchron",
     "card_text": "1 Tuner + 1 non-Tuner monster\nWhen this card is Synchro Summoned: You can draw 1 card. Once per Chain, during your opponent's Main Phase, you can (Quick Effect): Immediately after this effect resolves, Synchro Summon using this card you control.",
     "release_date": "2010-11-16",
     "available_set": [
-        "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "QUARTER CENTURY STAMPEDE",
         "Legendary 5D's Decks",
-        "PREMIUM GOLD: RETURN OF THE BLING",
-        "OTS TOURNAMENT PACK 13",
-        "GOLD SERIES HAUNTED MINE",
         "DUELIST SAGA",
-        "STARSTRIKE BLAST",
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "PREMIUM GOLD: RETURN OF THE BLING",
         "HIDDEN ARSENAL CHAPTER 1",
-        "QUARTER CENTURY STAMPEDE"
+        "GOLD SERIES HAUNTED MINE",
+        "STARSTRIKE BLAST",
+        "OTS TOURNAMENT PACK 13"
     ],
     "related_card": [
         "Accel Synchron",

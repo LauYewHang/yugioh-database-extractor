@@ -1,0 +1,41 @@
+{
+    "password": 46412900,
+    "forbidden_limited_status": null,
+    "name": "Volcanic Emperor",
+    "filename": "Volcanic_Emperor",
+    "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand or GY) by banishing 3 Pyro monsters or 1 \"Blaze Accelerator\" card from your face-up field and/or GY. You can only Special Summon \"Volcanic Emperor\" once per turn. When Summoned this way: You can inflict 500 damage to your opponent for each banished Pyro monster, then you can Set 1 \"Volcanic\" Trap directly from your Deck. Each time your opponent Special Summons a monster(s), inflict 500 damage to your opponent.",
+    "release_date": 1691683200,
+    "available_set": [
+        "LEGENDARY DUELISTS: SOULBURNING VOLCANO"
+    ],
+    "related_card": [
+        69537999,
+        52198054,
+        4059313,
+        11654067,
+        21420702,
+        81020140,
+        85250352,
+        66436257,
+        32543380,
+        58143766,
+        54514594,
+        84138874,
+        63014935,
+        33112041,
+        33725271,
+        59805313,
+        76459806,
+        69750546,
+        33365932,
+        17415895,
+        22411609
+    ],
+    "attribute": 14,
+    "attack": 3100,
+    "defense": 2400,
+    "monster_type": 4,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

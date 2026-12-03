@@ -1,0 +1,40 @@
+{
+    "password": 39761138,
+    "forbidden_limited_status": null,
+    "name": "Neo Flamvell Shaman",
+    "filename": "Neo_Flamvell_Shaman",
+    "card_text": "If this card destroys an opponent's monster by battle, and you have 3 or more \"Flamvell\" monsters in your GY: Target 1 card in your opponent's GY; banish it, then if your opponent had no Spells in their GY when this effect was activated, inflict 500 damage to your opponent.",
+    "release_date": 1296144000,
+    "available_set": [
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
+        "HIDDEN ARSENAL CHAPTER 1",
+        "DUEL TERMINAL 4"
+    ],
+    "related_card": [
+        26304459,
+        54326448,
+        13761956,
+        40189917,
+        60718396,
+        68226653,
+        91711547,
+        23297235,
+        77372241,
+        21615956,
+        95621257,
+        28332833,
+        53714009,
+        65156847,
+        2377034,
+        816427,
+        66378485,
+        91554542
+    ],
+    "attribute": 14,
+    "attack": 1700,
+    "defense": 200,
+    "monster_type": 4,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

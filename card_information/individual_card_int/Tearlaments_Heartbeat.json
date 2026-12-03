@@ -1,0 +1,35 @@
+{
+    "password": 60362066,
+    "forbidden_limited_status": null,
+    "name": "Tearlaments Heartbeat",
+    "filename": "Tearlaments_Heartbeat",
+    "card_text": "Target 1 Spell/Trap on the field, or you can target 2 if you control \"Visas Starfrost\"; shuffle them into the Deck, then send 1 card from your hand to the GY. If this card is sent to the GY by card effect: You can target 1 \"Tearlaments\" Trap in your GY; add it to your hand. You can only use 1 \"Tearlaments Heartbeat\" effect per turn, and only once that turn.",
+    "release_date": 1666281600,
+    "available_set": [
+        "DARKWING BLAST"
+    ],
+    "related_card": [
+        58019984,
+        77103950,
+        1329620,
+        33878367,
+        37961969,
+        28226490,
+        4928565,
+        92731385,
+        74078255,
+        38436986,
+        34225426,
+        73956664,
+        84330567,
+        572850,
+        6767771,
+        74920585,
+        7436169,
+        821049,
+        14391625,
+        56099748
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

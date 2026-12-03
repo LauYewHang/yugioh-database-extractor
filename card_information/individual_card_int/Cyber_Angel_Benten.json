@@ -1,0 +1,42 @@
+{
+    "password": 77235086,
+    "forbidden_limited_status": null,
+    "name": "Cyber Angel Benten",
+    "filename": "Cyber_Angel_Benten",
+    "card_text": "You can Ritual Summon this card with \"Machine Angel Ritual\". If this card destroys a monster by battle and sends it to the GY: Inflict damage to your opponent equal to that monster's original DEF in the GY. If this card is Tributed: You can add 1 LIGHT Fairy monster from your Deck to your hand.",
+    "release_date": 1471536000,
+    "available_set": [
+        "DRAGONS OF LEGEND: THE COMPLETE SERIES",
+        "DUELIST PACK - DIMENSIONAL GUARDIANS -",
+        "25TH ANNIVERSARY RARITY COLLECTION",
+        "The Lost Art Promotion 7",
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "DRAGONS OF LEGEND -UNLEASHED-",
+        "SPEED DUEL TOURNAMENT PACK 5",
+        "LEGENDARY DUELISTS: SISTERS OF THE ROSE",
+        "GENESIS IMPACT"
+    ],
+    "related_card": [
+        79875526,
+        91668401,
+        99427357,
+        32768230,
+        76103404,
+        5370235,
+        56100345,
+        63031396,
+        91946859,
+        11398951,
+        39996157,
+        27331568,
+        64442155,
+        2507443
+    ],
+    "attribute": 11,
+    "attack": 1800,
+    "defense": 1500,
+    "monster_type": 17,
+    "monster_card_type": 6,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

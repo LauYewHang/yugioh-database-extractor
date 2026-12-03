@@ -1,13 +1,15 @@
 {
+    "password": 68505803,
+    "forbidden_limited_status": null,
     "name": "Genex Controller",
     "filename": "Genex_Controller",
     "card_text": "As a master of all powers and elements, this is one of the few Genex monsters that can communicate with its companions.",
     "release_date": "2010-01-29",
     "available_set": [
-        "STRUCTURE DECK: FREEZING CHAINS",
-        "THE SHINING DARKNESS",
         "DUEL TERMINAL 1",
-        "BATTLES OF LEGEND: TERMINAL REVENGE"
+        "STRUCTURE DECK: FREEZING CHAINS",
+        "BATTLES OF LEGEND: TERMINAL REVENGE",
+        "THE SHINING DARKNESS"
     ],
     "related_card": [
         "Arms of Genex Return Zero",

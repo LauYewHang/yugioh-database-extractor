@@ -1,12 +1,14 @@
 {
+    "password": 89397517,
+    "forbidden_limited_status": null,
     "name": "Legend of Heart",
     "filename": "Legend_of_Heart",
     "card_text": "Pay 2000 LP and Tribute 1 Warrior monster; banish up to 3 \"Legendary Dragon\" Spells with different names from your hand and/or GY, and if you do, Special Summon that many \"Legendary Knight\" monsters with different names from your hand, Deck, and/or GY. You can only activate 1 \"Legend of Heart\" per turn.",
     "release_date": "2014-04-25",
     "available_set": [
-        "LEGENDARY DRAGON DECKS",
         "DRAGONS OF LEGEND",
         "DRAGONS OF LEGEND: THE COMPLETE SERIES",
+        "LEGENDARY DRAGON DECKS",
         "DRAGONS OF LEGEND -UNLEASHED-"
     ],
     "related_card": [

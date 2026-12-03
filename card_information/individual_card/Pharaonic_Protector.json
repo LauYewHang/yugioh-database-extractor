@@ -1,12 +1,14 @@
 {
+    "password": 89959682,
+    "forbidden_limited_status": null,
     "name": "Pharaonic Protector",
     "filename": "Pharaonic_Protector",
     "card_text": "The mummy of a soldier that has been guarding the royal family for thousands of years. Even now, its spirit does not allow anybody to trespass.",
     "release_date": "2004-06-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
+        "ANCIENT SANCTUARY",
         "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "ANCIENT SANCTUARY"
+        "DARK REVELATION Volume 2"
     ],
     "related_card": [],
     "attribute": "EARTH",

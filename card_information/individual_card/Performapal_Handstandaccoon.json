@@ -1,11 +1,13 @@
 {
+    "password": 81055000,
+    "forbidden_limited_status": null,
     "name": "Performapal Handstandaccoon",
     "filename": "Performapal_Handstandaccoon",
     "card_text": "When this card is destroyed by battle: You can target 1 card on the field; return it to the hand.",
     "release_date": "2017-02-10",
     "available_set": [
-        "RAGING TEMPEST",
-        "2017 MEGA-TINS MEGA PACK"
+        "2017 MEGA-TINS MEGA PACK",
+        "RAGING TEMPEST"
     ],
     "related_card": [
         "Bubble Barrier",

@@ -1,12 +1,14 @@
 {
+    "password": 26237713,
+    "forbidden_limited_status": null,
     "name": "Pendulum Treasure",
     "filename": "Pendulum_Treasure",
     "card_text": "Add 1 Pendulum Monster from your Deck to your Extra Deck face-up. You can only activate 1 \"Pendulum Treasure\" per turn.",
     "release_date": "2021-08-13",
     "available_set": [
-        "DAWN OF MAJESTY",
+        "2022 TIN OF THE PHARAOH'S GODS",
         "OTS ULTIMATE TOURNAMENT PACK 1",
-        "2022 TIN OF THE PHARAOH'S GODS"
+        "DAWN OF MAJESTY"
     ],
     "related_card": [
         "Duelist Alliance",

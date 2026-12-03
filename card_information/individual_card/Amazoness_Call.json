@@ -1,15 +1,17 @@
 {
+    "password": 57312333,
+    "forbidden_limited_status": null,
     "name": "Amazoness Call",
     "filename": "Amazoness_Call",
     "card_text": "Take 1 \"Amazoness\" card from your Deck, except \"Amazoness Call\", and either add it to your hand or send it to the GY. During your Main Phase: You can banish this card from your GY, then target 1 \"Amazoness\" monster you control; this turn, that monster can attack all monsters your opponent controls, once each, also other monsters you control cannot attack. You can only activate 1 \"Amazoness Call\" per turn.",
     "release_date": "2017-09-08",
     "available_set": [
+        "SPEED DUEL: BATTLE CITY FINALS",
         "LEGENDARY DUELISTS: SEASON 1",
-        "LEGENDARY DUELISTS",
-        "SPEED DUEL: BATTLE CITY FINALS"
+        "LEGENDARY DUELISTS"
     ],
     "related_card": [
-        "Amazoness Archer (Updated from: Amazon Archer)",
+        "Amazoness Archer",
         "Amazoness Archers",
         "Amazoness Augusta",
         "Amazoness Baby Tiger",

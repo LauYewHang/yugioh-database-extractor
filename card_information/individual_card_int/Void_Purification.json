@@ -1,0 +1,34 @@
+{
+    "password": 61965407,
+    "forbidden_limited_status": null,
+    "name": "Void Purification",
+    "filename": "Void_Purification",
+    "card_text": "If you control a monster that is not an \"Infernoid\" monster, send this card to the Graveyard. You can only use each of these effects of \"Void Purification\" once per turn.\n\u25cfDuring each of your opponent's Standby Phases: You can target 1 \"Infernoid\" monster in your Graveyard; add it to your hand.\n\u25cfDuring each of your Standby Phases: You can target 1 of your banished \"Infernoid\" monsters; return it to the Graveyard.",
+    "release_date": 1431619200,
+    "available_set": [
+        "CROSSED SOULS"
+    ],
+    "related_card": [
+        32467459,
+        82434071,
+        26034577,
+        88301393,
+        58446973,
+        23440231,
+        97051536,
+        34446231,
+        52038272,
+        14799437,
+        89423971,
+        25811989,
+        60551528,
+        51316684,
+        96055137,
+        82734805,
+        31548814,
+        60830240,
+        78748366
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

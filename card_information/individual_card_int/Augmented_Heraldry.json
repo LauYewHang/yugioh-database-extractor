@@ -1,0 +1,32 @@
+{
+    "password": 59048135,
+    "forbidden_limited_status": null,
+    "name": "Augmented Heraldry",
+    "filename": "Augmented_Heraldry",
+    "card_text": "Neither player can target Psychic Xyz Monsters on the field with Spell/Trap Cards or effects. Once per turn: You can discard 1 \"Heraldic Beast\" monster; add 1 \"Heraldry\" Spell/Trap from your Deck to your hand, except \"Augmented Heraldry\". You cannot Normal or Special Summon the turn you activate this effect, except Psychic Xyz Monsters and \"Heraldic Beast\" monsters (even if this card leaves the field).",
+    "release_date": 1429200000,
+    "available_set": [
+        "OTS TOURNAMENT PACK 28",
+        "WORLD SUPERSTARS"
+    ],
+    "related_card": [
+        61314842,
+        84482694,
+        31809476,
+        60316373,
+        87255382,
+        56921677,
+        96704018,
+        82315772,
+        60268386,
+        82293134,
+        97662494,
+        19310321,
+        45705025,
+        17536995,
+        84220251,
+        37241623
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

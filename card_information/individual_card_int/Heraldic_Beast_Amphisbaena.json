@@ -1,0 +1,37 @@
+{
+    "password": 87255382,
+    "forbidden_limited_status": null,
+    "name": "Heraldic Beast Amphisbaena",
+    "filename": "Heraldic_Beast_Amphisbaena",
+    "card_text": "You can discard 1 other \"Heraldic Beast\" monster; Special Summon this card from your hand. Once per turn: You can discard 1 \"Heraldic Beast\" monster; this card gains 800 ATK until the end of this turn.",
+    "release_date": 1429200000,
+    "available_set": [
+        "OTS TOURNAMENT PACK 28",
+        "WORLD SUPERSTARS"
+    ],
+    "related_card": [
+        61314842,
+        59048135,
+        84482694,
+        60316373,
+        56921677,
+        96704018,
+        82315772,
+        60268386,
+        82293134,
+        97662494,
+        19310321,
+        45705025,
+        17536995,
+        84220251,
+        23649496,
+        47387961
+    ],
+    "attribute": 16,
+    "attack": 1700,
+    "defense": 1100,
+    "monster_type": 1,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

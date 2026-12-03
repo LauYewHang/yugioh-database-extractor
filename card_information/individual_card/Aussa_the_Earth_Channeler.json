@@ -1,11 +1,13 @@
 {
+    "password": 62803464,
+    "forbidden_limited_status": null,
     "name": "Aussa the Earth Channeler",
     "filename": "Aussa_the_Earth_Channeler",
     "card_text": "(This card is always treated as a \"Charmer\" card.)\nYou can discard this card and 1 other EARTH monster; add 1 EARTH monster from your Deck to your hand with 1850 or less ATK, whose original Type is the same as one of the discarded monsters, also you cannot activate non-EARTH monster effects for the rest of this turn. When your EARTH monster is destroyed by battle: You can Special Summon this card from your hand. You can only use each effect of \"Aussa the Earth Channeler\" once per turn.",
     "release_date": "2022-08-05",
     "available_set": [
-        "THE CHRONICLES DECK: SPIRIT CHARMERS (ALL-FOIL EDITION)",
         "25TH ANNIVERSARY TIN: DUELING MIRRORS",
+        "THE CHRONICLES DECK: SPIRIT CHARMERS (ALL-FOIL EDITION)",
         "POWER OF THE ELEMENTS"
     ],
     "related_card": [

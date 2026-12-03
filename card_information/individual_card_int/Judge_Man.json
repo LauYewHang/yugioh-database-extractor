@@ -1,0 +1,22 @@
+{
+    "password": 30113682,
+    "forbidden_limited_status": null,
+    "name": "Judge Man",
+    "filename": "Judge_Man",
+    "card_text": "This club-wielding warrior battles to the end and will never surrender.",
+    "release_date": 1017331200,
+    "available_set": [
+        "LEGENDARY COLLECTION KAIBA MEGA PACK",
+        "25TH ANNIVERSARY ULTIMATE KAIBA SET",
+        "STARTER DECK KAIBA",
+        "DUELIST PACK - KAIBA -"
+    ],
+    "related_card": [],
+    "attribute": 15,
+    "attack": 2200,
+    "defense": 1500,
+    "monster_type": 15,
+    "monster_card_type": 1,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

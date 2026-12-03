@@ -1,11 +1,13 @@
 {
+    "password": 66506689,
+    "forbidden_limited_status": null,
     "name": "Tin Archduke",
     "filename": "Tin_Archduke",
     "card_text": "3 Level 4 monsters\nOnce per turn, during either player's turn: You can detach 1 Xyz Material from this card, then target 1 monster your opponent controls; change its battle position. (Flip monsters' effects are not activated.)",
     "release_date": "2013-02-01",
     "available_set": [
-        "DUEL TERMINAL 7B",
         "HIDDEN ARSENAL 7 KNIGHT OF STARS",
+        "DUEL TERMINAL 7B",
         "BATTLE PACK 3 MONSTER LEAGUE"
     ],
     "related_card": [],

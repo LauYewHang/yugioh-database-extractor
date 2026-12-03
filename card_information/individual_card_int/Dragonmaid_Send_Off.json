@@ -1,0 +1,34 @@
+{
+    "password": 15754711,
+    "forbidden_limited_status": null,
+    "name": "Dragonmaid Send-Off",
+    "filename": "Dragonmaid_Send_Off",
+    "card_text": "Target 1 \"Dragonmaid\" monster you control; Special Summon 1 \"Dragonmaid\" monster with a different name from your hand, in Defense Position, and if you do, return that targeted monster to the hand. The Special Summoned monster cannot be destroyed by battle or card effects until the end of the next turn. You can only activate 1 \"Dragonmaid Send-Off\" per turn.",
+    "release_date": 1575561600,
+    "available_set": [
+        "CHAOS IMPACT SPECIAL EDITION",
+        "IGNITION ASSAULT"
+    ],
+    "related_card": [
+        32600024,
+        12163590,
+        40110009,
+        77515704,
+        76782778,
+        78231355,
+        15848542,
+        49575521,
+        24799107,
+        57416183,
+        42055234,
+        14625090,
+        41232647,
+        16960120,
+        48658295,
+        13171876,
+        40398073,
+        88453933
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

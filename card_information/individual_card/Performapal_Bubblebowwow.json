@@ -1,11 +1,13 @@
 {
+    "password": 34379489,
+    "forbidden_limited_status": null,
     "name": "Performapal Bubblebowwow",
     "filename": "Performapal_Bubblebowwow",
     "card_text": "When this card is Special Summoned from the Extra Deck: You can activate this effect; for the rest of this turn, Pendulum Monsters you control that were Special Summoned from the Extra Deck cannot be destroyed by card effects.",
     "release_date": "2016-08-05",
     "available_set": [
-        "THE DARK ILLUSION",
-        "2017 MEGA-TINS MEGA PACK"
+        "2017 MEGA-TINS MEGA PACK",
+        "THE DARK ILLUSION"
     ],
     "related_card": [
         "Bubble Barrier",

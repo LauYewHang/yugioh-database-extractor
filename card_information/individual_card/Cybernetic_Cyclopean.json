@@ -1,13 +1,15 @@
 {
+    "password": 96428622,
+    "forbidden_limited_status": null,
     "name": "Cybernetic Cyclopean",
     "filename": "Cybernetic_Cyclopean",
     "card_text": "While you have no cards in your hand, this card gains 1000 ATK.",
     "release_date": "2005-08-06",
     "available_set": [
-        "STARTER DECK KAIBA RELOADED",
         "STARTER DECK JADEN YUKI",
-        "DARK REVELATION Volume 4",
-        "CYBERNETIC REVOLUTION"
+        "STARTER DECK KAIBA RELOADED",
+        "CYBERNETIC REVOLUTION",
+        "DARK REVELATION Volume 4"
     ],
     "related_card": [],
     "attribute": "EARTH",

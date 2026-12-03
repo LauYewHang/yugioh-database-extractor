@@ -1,0 +1,42 @@
+{
+    "password": 80280737,
+    "forbidden_limited_status": null,
+    "name": "Assault Mode Activate",
+    "filename": "Assault_Mode_Activate",
+    "card_text": "Tribute 1 Synchro Monster; Special Summon 1 \"/Assault Mode\" monster, whose name includes the Tributed monster's name, from your Deck in Attack Position.",
+    "release_date": 1236009600,
+    "available_set": [
+        "DUELIST PACK - YUSEI 2 -",
+        "OTS TOURNAMENT PACK 30",
+        "STRUCTURE DECK: THE CRIMSON KING",
+        "OTS TOURNAMENT PACK 10",
+        "CRIMSON CRISIS"
+    ],
+    "related_card": [
+        40048324,
+        14553285,
+        3431737,
+        86098176,
+        77036039,
+        88332693,
+        74431740,
+        56252810,
+        39015,
+        18711696,
+        38898779,
+        50604072,
+        1764972,
+        91002901,
+        37169670,
+        23219323,
+        49826746,
+        79519259,
+        74644400,
+        77336644,
+        82323997,
+        61257789,
+        47027714
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

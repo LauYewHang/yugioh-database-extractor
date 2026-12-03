@@ -1,13 +1,15 @@
 {
+    "password": 3797883,
+    "forbidden_limited_status": null,
     "name": "Slot Machine",
     "filename": "Slot_Machine",
     "card_text": "The machine's ability is said to vary according to its slot results.",
     "release_date": "2002-09-16",
     "available_set": [
+        "SPELL RULER",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
         "DARK BEGINNING 1",
         "SPELL RULER (LC01 25th Anniversary Edition)",
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "SPELL RULER",
         "SPEED DUEL: SCARS OF BATTLE"
     ],
     "related_card": [],

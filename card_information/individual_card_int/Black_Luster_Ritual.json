@@ -1,0 +1,23 @@
+{
+    "password": 55761792,
+    "forbidden_limited_status": null,
+    "name": "Black Luster Ritual",
+    "filename": "Black_Luster_Ritual",
+    "card_text": "This card is used to Ritual Summon \"Black Luster Soldier\". You must also Tribute monsters from your hand or field whose total Levels equal 8 or more.",
+    "release_date": 1078070400,
+    "available_set": [
+        "YUGI'S LEGENDARY DECKS",
+        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM",
+        "STARTER DECK YUGI Evolution",
+        "DUELIST PACK - YUGI -",
+        "DUELIST PACK - BATTLE CITY -",
+        "DUEL TERMINAL 7A",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
+    ],
+    "related_card": [
+        5405694,
+        79234734
+    ],
+    "spell_trap_type": 1,
+    "icon": 26
+}

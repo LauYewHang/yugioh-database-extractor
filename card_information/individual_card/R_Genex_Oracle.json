@@ -1,11 +1,13 @@
 {
+    "password": 10178757,
+    "forbidden_limited_status": null,
     "name": "R-Genex Oracle",
     "filename": "R_Genex_Oracle",
     "card_text": "If this card is added from your Deck to your hand by the effect of a \"Genex\" monster, you can Special Summon this card. This card cannot be used as a Synchro Material Monster, except for the Synchro Summon of a \"Genex\" monster.",
     "release_date": "2010-09-25",
     "available_set": [
-        "DUEL TERMINAL 3",
-        "HIDDEN ARSENAL 3"
+        "HIDDEN ARSENAL 3",
+        "DUEL TERMINAL 3"
     ],
     "related_card": [
         "Arms of Genex Return Zero",

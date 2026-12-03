@@ -1,0 +1,31 @@
+{
+    "password": 14169843,
+    "forbidden_limited_status": null,
+    "name": "Aromage Laurel",
+    "filename": "Aromage_Laurel",
+    "card_text": "If your LP are higher than your opponent's: You can Special Summon this card from your hand. If you gain LP: Target 1 non-Tuner Plant monster on the field; it is treated as a Tuner this turn. If this card is sent to the GY: You can gain 500 LP. You can only use each effect of \"Aromage Laurel\" once per turn.",
+    "release_date": 1571932800,
+    "available_set": [
+        "CHAOS IMPACT"
+    ],
+    "related_card": [
+        5050644,
+        29189613,
+        12804701,
+        40663548,
+        73167098,
+        24689197,
+        30989084,
+        16759958,
+        15177750,
+        28265983,
+        92266279
+    ],
+    "attribute": 16,
+    "attack": 800,
+    "defense": 0,
+    "monster_type": 13,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 1
+}

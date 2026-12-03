@@ -1,0 +1,32 @@
+{
+    "password": 11819473,
+    "forbidden_limited_status": null,
+    "name": "Arcana Reading",
+    "filename": "Arcana_Reading",
+    "card_text": "Toss a coin and apply this effect. If \"Light Barrier\" is in your Field Zone, you can choose the effect instead.\n\u25cfHeads: Add 1 card from your Deck to your hand that has a coin tossing effect, except \"Arcana Reading\".\n\u25cfTails: Your opponent adds 1 card from their Deck to their hand.\nYou can banish this card from your GY; immediately after this effect resolves, Normal Summon 1 \"Arcana Force\" monster.\nYou can only use each effect of \"Arcana Reading\" once per turn.",
+    "release_date": 1604592000,
+    "available_set": [
+        "SPEED DUEL GX: MIDTERM DESTRUCTION",
+        "PHANTOM RAGE"
+    ],
+    "related_card": [
+        62892347,
+        12686296,
+        69831560,
+        5861892,
+        8396952,
+        35781051,
+        61175706,
+        3376703,
+        97574404,
+        34568403,
+        60953118,
+        39761418,
+        59712426,
+        97452817,
+        23846921,
+        73206827
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

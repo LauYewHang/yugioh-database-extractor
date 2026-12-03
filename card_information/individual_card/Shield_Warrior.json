@@ -1,4 +1,6 @@
 {
+    "password": 95360850,
+    "forbidden_limited_status": null,
     "name": "Shield Warrior",
     "filename": "Shield_Warrior",
     "card_text": "During damage calculation, in either player's turn: You can banish this card from your Graveyard; monsters you control cannot be destroyed by this battle.",
@@ -6,8 +8,8 @@
     "available_set": [
         "THE DUELIST GENESIS",
         "DUELIST PACK - YUSEI -",
-        "BATTLE PACK EPIC DAWN",
-        "BATTLE PACK 2 WAR OF THE GIANTS"
+        "BATTLE PACK 2 WAR OF THE GIANTS",
+        "BATTLE PACK EPIC DAWN"
     ],
     "related_card": [],
     "attribute": "EARTH",

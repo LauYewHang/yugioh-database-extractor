@@ -1,12 +1,14 @@
 {
+    "password": 84988419,
+    "forbidden_limited_status": null,
     "name": "Bloom Diva the Melodious Choir",
     "filename": "Bloom_Diva_the_Melodious_Choir",
     "card_text": "1 \"Melodious Maestra\" monster + 1 \"Melodious\" monster\nCannot be destroyed by battle or card effects, also you take no battle damage from attacks involving this card. If this card battles a Special Summoned monster, after damage calculation: You can inflict damage to your opponent equal to the difference between the original ATK of that opponent's monster and this card, and if you do, destroy that opponent's monster.",
     "release_date": "2015-05-15",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
         "STAR PACK BATTLE ROYAL",
-        "CROSSED SOULS"
+        "CROSSED SOULS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "1st Movement Solo",

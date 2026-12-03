@@ -1,13 +1,15 @@
 {
+    "password": 69112325,
+    "forbidden_limited_status": null,
     "name": "Spiritual Forest",
     "filename": "Spiritual_Forest",
     "card_text": "The first time each Beast, Beast-Warrior, or Plant monster you control would be destroyed by battle each turn, it is not destroyed.",
     "release_date": "2009-11-17",
     "available_set": [
-        "ASTRAL PACK FIVE",
         "STARDUST OVERDRIVE",
+        "Speed Duel: Battle City Box",
         "ASTRAL PACK ONE",
-        "Speed Duel: Battle City Box"
+        "ASTRAL PACK FIVE"
     ],
     "related_card": [
         "Aquamirror Illusion",

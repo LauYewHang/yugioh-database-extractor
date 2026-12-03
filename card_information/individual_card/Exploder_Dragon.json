@@ -1,19 +1,21 @@
 {
+    "password": 20586572,
+    "forbidden_limited_status": null,
     "name": "Exploder Dragon",
     "filename": "Exploder_Dragon",
     "card_text": "If this card is destroyed by battle and sent to the GY: Destroy the monster that destroyed it. Neither player takes any battle damage from attacks involving this attacking card.",
     "release_date": "2007-03-20",
     "available_set": [
-        "SPEED DUEL GX: DUEL ACADEMY BOX",
-        "Yu-Gi-Oh! WORLD CHAMPIONSHIP 2007 Bundles",
+        "BATTLE PACK 3 MONSTER LEAGUE",
         "GOLD SERIES 3",
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
         "PREMIUM GOLD",
         "2-PLAYER STARTER DECK YUYA & DECLAN (UK)",
+        "Yu-Gi-Oh! WORLD CHAMPIONSHIP 2007 Bundles",
+        "DEMO DECK 2026",
         "SPEED DUEL TOURNAMENT PACK 5",
         "STARTER DECK DARK LEGION (US)",
-        "DUEL TERMINAL 4",
-        "BATTLE PACK 3 MONSTER LEAGUE",
-        "DEMO DECK 2026"
+        "DUEL TERMINAL 4"
     ],
     "related_card": [],
     "attribute": "EARTH",

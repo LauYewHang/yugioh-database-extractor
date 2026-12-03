@@ -1,12 +1,14 @@
 {
+    "password": 12398280,
+    "forbidden_limited_status": null,
     "name": "Freya, Spirit of Victory",
     "filename": "Freya__Spirit_of_Victory",
     "card_text": "While you control a Fairy-Type monster other than \"Freya, Spirit of Victory\", your opponent's monsters cannot target this card for attacks. All Fairy-Type monsters you control gain 400 ATK and DEF.",
     "release_date": "2007-02-28",
     "available_set": [
+        "GOLD SERIES 3",
         "STRIKE OF NEOS",
-        "BATTLE PACK 3 MONSTER LEAGUE",
-        "GOLD SERIES 3"
+        "BATTLE PACK 3 MONSTER LEAGUE"
     ],
     "related_card": [],
     "attribute": "LIGHT",

@@ -1,0 +1,43 @@
+{
+    "password": 42940404,
+    "forbidden_limited_status": null,
+    "name": "Machina Gearframe",
+    "filename": "Machina_Gearframe",
+    "card_text": "When this card is Normal Summoned: You can add 1 \"Machina\" monster from your Deck to your hand, except \"Machina Gearframe\". Once per turn, you can either: Target 1 Machine monster you control; equip this card to that target, OR: Unequip this card and Special Summon it. If the equipped monster would be destroyed by battle or card effect, destroy this card instead.",
+    "release_date": 1266854400,
+    "available_set": [
+        "Speed Duel: Battle City Box",
+        "STRUCTURE DECK: MECHANIZED MADNESS",
+        "MACHINA MAYHEM STRUCTURE DECK",
+        "QUARTER CENTURY BONANZA"
+    ],
+    "related_card": [
+        23469398,
+        31828916,
+        39284521,
+        87074380,
+        96384007,
+        13247801,
+        58054262,
+        5556499,
+        50863093,
+        51617185,
+        69838761,
+        59741415,
+        78349103,
+        85136114,
+        86852702,
+        54563536,
+        46033517,
+        23782705,
+        60999392,
+        45674286
+    ],
+    "attribute": 15,
+    "attack": 1800,
+    "defense": 0,
+    "monster_type": 7,
+    "monster_card_type": 258,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

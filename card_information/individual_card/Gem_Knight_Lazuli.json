@@ -1,11 +1,13 @@
 {
+    "password": 81846636,
+    "forbidden_limited_status": null,
     "name": "Gem-Knight Lazuli",
     "filename": "Gem_Knight_Lazuli",
     "card_text": "If this card is sent to the GY by card effect: You can target 1 Normal Monster in your GY; add it to your hand.",
     "release_date": "2013-02-01",
     "available_set": [
-        "DUEL TERMINAL 7B",
         "HIDDEN ARSENAL 7 KNIGHT OF STARS",
+        "DUEL TERMINAL 7B",
         "BATTLES OF LEGEND: MONSTER MAYHEM"
     ],
     "related_card": [

@@ -1,16 +1,18 @@
 {
+    "password": 96235275,
+    "forbidden_limited_status": null,
     "name": "Jain, Lightsworn Paladin",
     "filename": "Jain__Lightsworn_Paladin",
     "card_text": "If this card attacks an opponent's monster, it gains 300 ATK during the Damage Step only. Once per turn, during your End Phase: Send the top 2 cards of your Deck to the Graveyard.",
     "release_date": "2008-05-13",
     "available_set": [
-        "RISE OF THE TRUE DRAGONS STRUCTURE DECK",
-        "DRAGONS COLLIDE STRUCTURE DECK",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "RA YELLOW MEGA PACK",
-        "REALM OF LIGHT STRUCTURE DECK",
+        "LIGHT OF DESTRUCTION",
         "BATTLE PACK 3 MONSTER LEAGUE",
-        "LIGHT OF DESTRUCTION"
+        "RISE OF THE TRUE DRAGONS STRUCTURE DECK",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "DRAGONS COLLIDE STRUCTURE DECK",
+        "REALM OF LIGHT STRUCTURE DECK"
     ],
     "related_card": [
         "Aurkus, Lightsworn Druid",

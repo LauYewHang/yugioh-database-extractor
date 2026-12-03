@@ -1,15 +1,17 @@
 {
+    "password": 19153634,
+    "forbidden_limited_status": null,
     "name": "Patrician of Darkness",
     "filename": "Patrician_of_Darkness",
     "card_text": "You choose the attack targets for your opponent's attacks.",
     "release_date": "2003-06-06",
     "available_set": [
-        "LEGACY OF DARKNESS",
-        "ZOMBIE WORLD STRUCTURE DECK",
+        "SPEED DUEL: TRIALS OF THE KINGDOM",
         "DARK BEGINNING 2",
+        "LEGACY OF DARKNESS",
         "GOLD SERIES HAUNTED MINE",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "SPEED DUEL: TRIALS OF THE KINGDOM"
+        "ZOMBIE WORLD STRUCTURE DECK"
     ],
     "related_card": [],
     "attribute": "DARK",

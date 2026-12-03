@@ -1,0 +1,23 @@
+{
+    "password": 15800838,
+    "forbidden_limited_status": null,
+    "name": "Mind Crush",
+    "filename": "Mind_Crush",
+    "card_text": "Declare 1 card name; if that card is in your opponent's hand, they must discard all copies of it, otherwise you discard 1 random card.",
+    "release_date": 1096560000,
+    "available_set": [
+        "STRUCTURE DECK : LAIR OF DARKNESS",
+        "GATES OF THE UNDERWORLD STRUCTURE DECK",
+        "Speed Duel: Battle City Box",
+        "DARK REVELATION Volume 3",
+        "SOUL OF THE DUELIST",
+        "SPEED DUEL TOURNAMENT PACK 4",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
+        "STRUCTURE DECK: DARK WORLD",
+        "CHAMPION PACK GAME EIGHT",
+        "SPEED DUEL: STREETS OF BATTLE CITY"
+    ],
+    "related_card": [],
+    "spell_trap_type": 2,
+    "icon": 20
+}

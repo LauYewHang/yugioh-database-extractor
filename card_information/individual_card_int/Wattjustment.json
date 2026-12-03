@@ -1,0 +1,30 @@
+{
+    "password": 84428023,
+    "forbidden_limited_status": null,
+    "name": "Wattjustment",
+    "filename": "Wattjustment",
+    "card_text": "Equip only to a Level 3 or lower Thunder-Type monster. It gains 800 ATK, also its effects are negated. Each time it inflicts battle damage to your opponent: Draw 1 card.",
+    "release_date": 1289836800,
+    "available_set": [
+        "STARSTRIKE BLAST",
+        "BATTLE PACK 3 MONSTER LEAGUE"
+    ],
+    "related_card": [
+        56993276,
+        58924378,
+        2772236,
+        88205593,
+        97885363,
+        61380658,
+        29765339,
+        32061744,
+        53193261,
+        41790641,
+        24996659,
+        67752972,
+        56577312,
+        10113611
+    ],
+    "spell_trap_type": 1,
+    "icon": 23
+}

@@ -1,11 +1,13 @@
 {
+    "password": 70634245,
+    "forbidden_limited_status": null,
     "name": "Legendary Lord Six Samurai - Enishi",
     "filename": "Legendary_Lord_Six_Samurai___Enishi",
     "card_text": "1 Tuner + 1+ non-Tuner monsters\nWarrior monsters you control gain 500 ATK/DEF during the Battle Phase only. You can only use each of the following effects of \"Legendary Lord Six Samurai - Enishi\" once per turn. If this card is Synchro Summoned: You can banish any number of \"Six Samurai\" monsters from your GY, then target that many monsters your opponent controls; return those monsters to the hand. If this card is sent to the GY: You can Special Summon 1 of your banished \"Six Samurai\" monsters.",
     "release_date": "2024-10-11",
     "available_set": [
-        "RAGE OF THE ABYSS",
-        "2025 MEGA-PACK TIN"
+        "2025 MEGA-PACK TIN",
+        "RAGE OF THE ABYSS"
     ],
     "related_card": [
         "Anarchist Monk of the Six Samurai",

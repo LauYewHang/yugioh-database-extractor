@@ -1,0 +1,25 @@
+{
+    "password": 47598941,
+    "forbidden_limited_status": null,
+    "name": "Amorphage Lysis",
+    "filename": "Amorphage_Lysis",
+    "card_text": "All monsters on the field, except \"Amorphage\" monsters, lose 100 ATK and DEF for each \"Amorphage\" card on the field. If a card(s) in your Pendulum Zone is destroyed (except during the Damage Step): You can place 1 \"Amorphage\" Pendulum Monster from your Deck in your Pendulum Zone. You can only use this effect of \"Amorphage Lysis\" once per turn.",
+    "release_date": 1462464000,
+    "available_set": [
+        "SHINING VICTORIES"
+    ],
+    "related_card": [
+        33300669,
+        34522216,
+        69072185,
+        7305060,
+        50554729,
+        70917315,
+        6283472,
+        32687071,
+        79794767,
+        23160024
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

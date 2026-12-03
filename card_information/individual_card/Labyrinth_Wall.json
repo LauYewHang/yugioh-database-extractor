@@ -1,16 +1,18 @@
 {
+    "password": 67284908,
+    "forbidden_limited_status": null,
     "name": "Labyrinth Wall",
     "filename": "Labyrinth_Wall",
     "card_text": "These walls form a labyrinth with no exit for enemies.",
     "release_date": "2002-09-16",
     "available_set": [
-        "MAZE OF MEMORIES",
-        "DARK BEGINNING 1",
+        "SPELL RULER",
         "BATTLES OF LEGEND: MONSTER MAYHEM",
         "SPEED DUEL GX: MIDTERM PARADOX",
-        "SPELL RULER (LC01 25th Anniversary Edition)",
+        "MAZE OF MEMORIES",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "SPELL RULER"
+        "DARK BEGINNING 1",
+        "SPELL RULER (LC01 25th Anniversary Edition)"
     ],
     "related_card": [
         "Labyrinth Heavy Tank",

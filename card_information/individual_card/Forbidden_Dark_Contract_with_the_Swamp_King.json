@@ -1,12 +1,14 @@
 {
+    "password": 10833828,
+    "forbidden_limited_status": null,
     "name": "Forbidden Dark Contract with the Swamp King",
     "filename": "Forbidden_Dark_Contract_with_the_Swamp_King",
     "card_text": "Once per turn: You can Special Summon 1 \"D/D/D\" monster from your hand in Defense Position, but its effects are negated. Once per turn: You can Fusion Summon 1 Fiend-Type Fusion Monster from your Extra Deck, using monsters from your hand or field as Fusion Materials, including a monster Special Summoned by this card with the above effect. Once per turn, during your Standby Phase: Take 2000 damage.",
     "release_date": "2016-08-05",
     "available_set": [
-        "PENDULUM DOMINATION STRUCTURE DECK",
+        "2017 MEGA-TINS MEGA PACK",
         "THE DARK ILLUSION",
-        "2017 MEGA-TINS MEGA PACK"
+        "PENDULUM DOMINATION STRUCTURE DECK"
     ],
     "related_card": [
         "Contract Laundering",

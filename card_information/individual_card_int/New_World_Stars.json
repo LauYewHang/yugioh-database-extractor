@@ -1,0 +1,21 @@
+{
+    "password": 85407683,
+    "forbidden_limited_status": null,
+    "name": "New World Stars",
+    "filename": "New_World_Stars",
+    "card_text": "While you control \"Visas Starfrost\", the first time each monster you control would be destroyed by battle each turn, it is not destroyed. During your End Phase, if you control \"Visas Starfrost\": You can target 1 monster in your GY; shuffle it into the Deck, or, if you control a Tuner Synchro Monster, you can add it to your hand instead. You can only use this effect of \"New World Stars\" once per turn.",
+    "release_date": 1690473600,
+    "available_set": [
+        "DUELIST NEXUS",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
+    ],
+    "related_card": [
+        58019984,
+        7436169,
+        821049,
+        14391625,
+        56099748
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

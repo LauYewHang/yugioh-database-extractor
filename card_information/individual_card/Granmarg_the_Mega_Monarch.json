@@ -1,11 +1,13 @@
 {
+    "password": 15545291,
+    "forbidden_limited_status": null,
     "name": "Granmarg the Mega Monarch",
     "filename": "Granmarg_the_Mega_Monarch",
     "card_text": "You can Tribute Summon this card by Tributing 1 Tribute Summoned monster. When this card is Tribute Summoned: Target up to 2 Set cards on the field; destroy those targets. If this card was Tribute Summoned by Tributing an EARTH monster, add this additional effect.\n\u25cfAlso, draw 1 card after that.",
     "release_date": "2013-11-08",
     "available_set": [
-        "2014 MEGA-TINS MEGA PACK",
-        "SHADOW SPECTERS"
+        "SHADOW SPECTERS",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [],
     "attribute": "EARTH",

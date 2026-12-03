@@ -1,12 +1,14 @@
 {
+    "password": 36183881,
+    "forbidden_limited_status": null,
     "name": "Majespecter Tornado",
     "filename": "Majespecter_Tornado",
     "card_text": "Tribute 1 WIND Spellcaster monster, then target 1 monster your opponent controls; banish it.",
     "release_date": "2015-11-06",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
         "DIMENSION OF CHAOS",
-        "OTS TOURNAMENT PACK 24"
+        "OTS TOURNAMENT PACK 24",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Majespecter Cat - Nekomata",

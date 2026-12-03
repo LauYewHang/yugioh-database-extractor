@@ -1,17 +1,19 @@
 {
+    "password": 48976825,
+    "forbidden_limited_status": null,
     "name": "Burial from a Different Dimension",
     "filename": "Burial_from_a_Different_Dimension",
     "card_text": "Target up to 3 banished monsters; return them to the GY.",
     "release_date": "2007-02-07",
     "available_set": [
+        "THE SECRET FORCES",
+        "LOST SANCTUARY STRUCTURE DECK",
+        "STRUCTURE DECK: ZOMBIE HORDE",
+        "DINOSMASHER\u2019S FURY STRUCTURE DECK",
+        "DUELIST PACK - JADEN YUKI 2 -",
         "MAZE OF MEMORIES",
         "CHAMPION PACK GAME EIGHT",
-        "DINOSMASHER\u2019S FURY STRUCTURE DECK",
-        "LOST SANCTUARY STRUCTURE DECK",
-        "THE SECRET FORCES",
-        "DUEL TERMINAL 3",
-        "DUELIST PACK - JADEN YUKI 2 -",
-        "STRUCTURE DECK: ZOMBIE HORDE"
+        "DUEL TERMINAL 3"
     ],
     "related_card": [],
     "spell_trap_type": "Spell",

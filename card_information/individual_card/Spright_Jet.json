@@ -1,12 +1,14 @@
 {
+    "password": 13533678,
+    "forbidden_limited_status": null,
     "name": "Spright Jet",
     "filename": "Spright_Jet",
     "card_text": "If you control a Level/Rank 2 monster, you can Special Summon this card (from your hand). You can only Special Summon \"Spright Jet\" once per turn this way. If this card is Special Summoned: You can add 1 \"Spright\" Spell/Trap from your Deck to your hand. You can only use this effect of \"Spright Jet\" once per turn.",
     "release_date": "2022-08-05",
     "available_set": [
-        "POWER OF THE ELEMENTS",
+        "RARITY COLLECTION 5",
         "BATTLES OF LEGEND: TERMINAL REVENGE",
-        "RARITY COLLECTION 5"
+        "POWER OF THE ELEMENTS"
     ],
     "related_card": [
         "Gigantic Spright",

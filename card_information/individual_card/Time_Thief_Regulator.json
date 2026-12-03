@@ -1,11 +1,13 @@
 {
+    "password": 19891131,
+    "forbidden_limited_status": null,
     "name": "Time Thief Regulator",
     "filename": "Time_Thief_Regulator",
     "card_text": "If you control no other monsters: You can Tribute this card; Special Summon 2 \"Time Thief\" monsters with different names from your Deck in Defense Position, except \"Time Thief Regulator\". When an Xyz Monster you control is destroyed by battle, while this card is in your GY: You can Special Summon this card, but banish it when it leaves the field. You can only use each effect of \"Time Thief Regulator\" once per turn.",
     "release_date": "2019-02-01",
     "available_set": [
-        "2020 TIN OF LOST MEMORIES",
         "GHOSTS FROM THE PAST",
+        "2020 TIN OF LOST MEMORIES",
         "SAVAGE STRIKE"
     ],
     "related_card": [

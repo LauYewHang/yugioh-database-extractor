@@ -1,13 +1,15 @@
 {
+    "password": 53921056,
+    "forbidden_limited_status": null,
     "name": "General Gantala of the Ice Barrier",
     "filename": "General_Gantala_of_the_Ice_Barrier",
     "card_text": "Once per turn, during your End Phase: You can target 1 \"Ice Barrier\" monster in your GY, except \"General Gantala of the Ice Barrier\"; Special Summon it.",
     "release_date": "2011-01-28",
     "available_set": [
-        "STRUCTURE DECK: FREEZING CHAINS",
-        "DUEL TERMINAL 4",
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
         "HIDDEN ARSENAL CHAPTER 1",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "STRUCTURE DECK: FREEZING CHAINS",
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Blizzed, Defender of the Ice Barrier",

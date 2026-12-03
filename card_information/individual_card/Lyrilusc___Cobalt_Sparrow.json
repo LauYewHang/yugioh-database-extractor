@@ -1,11 +1,13 @@
 {
+    "password": 34550857,
+    "forbidden_limited_status": null,
     "name": "Lyrilusc - Cobalt Sparrow",
     "filename": "Lyrilusc___Cobalt_Sparrow",
     "card_text": "If this card is Special Summoned: You can add 1 Level 1 Winged Beast monster from your Deck to your hand. You can only use this effect of \"Lyrilusc - Cobalt Sparrow\" once per turn. A WIND Xyz Monster that was Summoned using this card on the field as material gains this effect.\n\u25cfYour opponent cannot target this card with card effects.",
     "release_date": "2017-05-05",
     "available_set": [
-        "MAXIMUM CRISIS",
-        "LEGENDARY DUELISTS: SYNCHRO STORM"
+        "LEGENDARY DUELISTS: SYNCHRO STORM",
+        "MAXIMUM CRISIS"
     ],
     "related_card": [
         "Lyrilusc - Assembled Nightingale",

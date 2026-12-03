@@ -1,11 +1,13 @@
 {
+    "password": 57134592,
+    "forbidden_limited_status": null,
     "name": "Salamangreat Raging Phoenix",
     "filename": "Salamangreat_Raging_Phoenix",
     "card_text": "2+ FIRE Effect Monsters\nIf this card is Link Summoned using \"Salamangreat Raging Phoenix\" as material: You can add 1 \"Salamangreat\" card from your Deck to your hand. If a face-up FIRE monster(s) you control is destroyed by battle or card effect while this card is in your GY: You can target 1 of those monsters; Special Summon this card, and if you do, this card gains ATK equal to that monster's ATK. You can only use each effect of \"Salamangreat Raging Phoenix\" once per turn.",
     "release_date": "2023-08-11",
     "available_set": [
-        "LEGENDARY DUELISTS: SOULBURNING VOLCANO",
-        "QUARTER CENTURY STAMPEDE"
+        "QUARTER CENTURY STAMPEDE",
+        "LEGENDARY DUELISTS: SOULBURNING VOLCANO"
     ],
     "related_card": [
         "Burning Draw",

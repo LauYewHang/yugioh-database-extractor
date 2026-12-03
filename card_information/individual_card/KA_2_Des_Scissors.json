@@ -1,11 +1,13 @@
 {
+    "password": 52768103,
+    "forbidden_limited_status": null,
     "name": "KA-2 Des Scissors",
     "filename": "KA_2_Des_Scissors",
     "card_text": "When this card destroys a monster and sends it to the Graveyard as a result of battle, inflict damage to your opponent's Life Points equal to the Level of the destroyed monster x 500 points.",
     "release_date": "2004-06-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
-        "ANCIENT SANCTUARY"
+        "ANCIENT SANCTUARY",
+        "DARK REVELATION Volume 2"
     ],
     "related_card": [],
     "attribute": "DARK",

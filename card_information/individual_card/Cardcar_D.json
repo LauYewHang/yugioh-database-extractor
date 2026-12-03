@@ -1,17 +1,19 @@
 {
+    "password": 45812361,
+    "forbidden_limited_status": null,
     "name": "Cardcar D",
     "filename": "Cardcar_D",
     "card_text": "Cannot be Special Summoned. During your Main Phase 1, if this card was Normal Summoned this turn: You can Tribute this card; draw 2 cards, then it becomes the End Phase. You cannot Special Summon during the turn you activate this effect.",
     "release_date": "2012-05-08",
     "available_set": [
-        "BATTLE PACK 2 WAR OF THE GIANTS",
-        "STARTER DECK - LINK STRIKE -",
-        "STAR PACK 2014",
+        "QUARTER CENTURY STAMPEDE",
         "THE SECRET FORCES",
+        "HIGH-SPEED RIDERS",
+        "STAR PACK 2014",
         "GALACTIC OVERLORD",
         "2-PLAYER STARTER SET",
-        "HIGH-SPEED RIDERS",
-        "QUARTER CENTURY STAMPEDE"
+        "STARTER DECK - LINK STRIKE -",
+        "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [],
     "attribute": "EARTH",

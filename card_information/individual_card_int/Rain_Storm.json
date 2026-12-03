@@ -1,0 +1,27 @@
+{
+    "password": 45653036,
+    "forbidden_limited_status": null,
+    "name": "Rain Storm",
+    "filename": "Rain_Storm",
+    "card_text": "Target 1 \"Cloudian\" monster you control; reduce its ATK by exactly 1000 or 2000, and if you do, apply the appropriate effect.\n\u25cf1000: Destroy 1 Spell/Trap your opponent controls.\n\u25cf2000: Destroy 2 cards your opponent controls.",
+    "release_date": 1194969600,
+    "available_set": [
+        "GLADIATOR'S ASSAULT",
+        "SPEED DUEL GX: DUELISTS OF SHADOWS"
+    ],
+    "related_card": [
+        17810268,
+        79703905,
+        43318266,
+        57610714,
+        83604828,
+        20003527,
+        83982270,
+        56597272,
+        80825553,
+        13474291,
+        16197610
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

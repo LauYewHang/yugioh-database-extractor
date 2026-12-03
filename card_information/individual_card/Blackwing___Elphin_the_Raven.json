@@ -1,16 +1,18 @@
 {
+    "password": 11613567,
+    "forbidden_limited_status": null,
     "name": "Blackwing - Elphin the Raven",
     "filename": "Blackwing___Elphin_the_Raven",
     "card_text": "If you control a \"Blackwing\" monster, you can Normal Summon this card without Tributing. When this card is Normal Summoned: You can target 1 monster your opponent controls; change that target's battle position.",
     "release_date": "2009-05-12",
     "available_set": [
-        "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "MAZE OF MEMORIES",
         "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2",
-        "RAGING BATTLE",
-        "EXCLUSIVE TINS 2009",
+        "DUELIST PACK - CROW -",
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
         "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS",
-        "DUELIST PACK - CROW -"
+        "EXCLUSIVE TINS 2009",
+        "MAZE OF MEMORIES",
+        "RAGING BATTLE"
     ],
     "related_card": [
         "Against the Wind",

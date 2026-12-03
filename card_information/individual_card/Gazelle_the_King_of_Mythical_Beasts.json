@@ -1,21 +1,23 @@
 {
+    "password": 5818798,
+    "forbidden_limited_status": null,
     "name": "Gazelle the King of Mythical Beasts",
     "filename": "Gazelle_the_King_of_Mythical_Beasts",
     "card_text": "This monster moves so fast that it looks like an illusion to mortal eyes.\n\n(This card is always treated as a \"Phantom Beast\" card.)",
     "release_date": "2002-06-26",
     "available_set": [
-        "DARK LEGENDS",
-        "STARTER DECK 2006",
-        "MAZE OF MILLENNIA",
-        "METAL RAIDERS",
         "YUGI'S LEGENDARY DECKS",
+        "METAL RAIDERS",
+        "Speed Duel: Battle City Box",
         "STARTER DECK YUGI Evolution",
         "DARK BEGINNING 2",
-        "Speed Duel: Battle City Box",
+        "DARK LEGENDS",
         "RETRO PACK",
+        "STARTER DECK 2006",
+        "MAZE OF MILLENNIA",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
         "STRUCTURE DECK : YUGI MUTO",
-        "METAL RAIDERS (LC01 25th Anniversary Edition)",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
     ],
     "related_card": [
         "Berfomet",

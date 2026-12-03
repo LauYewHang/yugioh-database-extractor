@@ -1,11 +1,13 @@
 {
+    "password": 49645921,
+    "forbidden_limited_status": null,
     "name": "Saber Beetle",
     "filename": "Saber_Beetle",
     "card_text": "During battle between this attacking card and a Defense Position monster whose DEF is lower than the ATK of this card, inflict the difference as Battle Damage to your opponent.",
     "release_date": "2006-02-18",
     "available_set": [
-        "5D's STARTER DECK 2009",
         "SHADOW OF INFINITY",
+        "5D's STARTER DECK 2009",
         "DARK REVELATION Volume 4"
     ],
     "related_card": [

@@ -1,14 +1,16 @@
 {
+    "password": 89386122,
+    "forbidden_limited_status": null,
     "name": "Ally of Justice Clausolas",
     "filename": "Ally_of_Justice_Clausolas",
     "card_text": "A mighty monster in Mist Valley, and the ultimate weapon designed from Claiomh Solais. Its surprise attacks from above baffle invaders.",
     "release_date": "2009-11-10",
     "available_set": [
-        "DUEL TERMINAL 1",
         "HIDDEN ARSENAL",
         "Speed Duel: Battle City Box",
         "2-PLAYER STARTER SET",
-        "HIDDEN ARSENAL CHAPTER 1"
+        "HIDDEN ARSENAL CHAPTER 1",
+        "DUEL TERMINAL 1"
     ],
     "related_card": [
         "Ally of Justice Thunder Armor",

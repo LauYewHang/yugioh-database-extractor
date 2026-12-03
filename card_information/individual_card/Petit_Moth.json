@@ -1,14 +1,16 @@
 {
+    "password": 58192742,
+    "forbidden_limited_status": null,
     "name": "Petit Moth",
     "filename": "Petit_Moth",
     "card_text": "This small but deadly creature is better off avoided.",
     "release_date": "2002-06-26",
     "available_set": [
+        "QUARTER CENTURY STAMPEDE",
+        "SPEED DUEL STARTER DECKS: ULTIMATE PREDATORS",
         "METAL RAIDERS",
         "DARK BEGINNING 1",
-        "SPEED DUEL STARTER DECKS: ULTIMATE PREDATORS",
-        "METAL RAIDERS (LC01 25th Anniversary Edition)",
-        "QUARTER CENTURY STAMPEDE"
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
     ],
     "related_card": [
         "Cocoon of Evolution",

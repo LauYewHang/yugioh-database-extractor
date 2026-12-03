@@ -1,14 +1,16 @@
 {
+    "password": 90809975,
+    "forbidden_limited_status": null,
     "name": "Toadally Awesome",
     "filename": "Toadally_Awesome",
     "card_text": "2 Level 2 Aqua monsters\nOnce per turn, during the Standby Phase: You can detach 1 material from this card; Special Summon 1 \"Frog\" monster from your Deck. Once per turn, when your opponent activates a Spell/Trap Card, or monster effect (Quick Effect): You can send 1 Aqua monster from your hand or face-up field to the GY; negate the activation, and if you do, destroy that card, then you can Set it to your field. If this card is sent to the GY: You can target 1 WATER monster in your GY; add it to your hand.",
     "release_date": "2016-11-04",
     "available_set": [
-        "INVASION: VENGEANCE",
         "MAGNIFICENT MAVENS",
-        "Gold Series: Maximum Gold",
+        "INVASION: VENGEANCE",
         "QUARTER CENTURY BONANZA",
-        "2017 MEGA-TINS MEGA PACK"
+        "2017 MEGA-TINS MEGA PACK",
+        "Gold Series: Maximum Gold"
     ],
     "related_card": [
         "Beelze Frog",

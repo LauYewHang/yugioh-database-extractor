@@ -1,0 +1,30 @@
+{
+    "password": 56111151,
+    "forbidden_limited_status": null,
+    "name": "Kyoutou Waterfront",
+    "filename": "Kyoutou_Waterfront",
+    "card_text": "Each time a card(s) is sent from the field to the GY, place 1 Kaiju Counter on this card for each sent card (max. 5). Once per turn, while 3 or more Kaiju Counters are on this card: You can add 1 \"Kaiju\" monster from your Deck to your hand. If this card would be destroyed by a card effect, you can remove 1 Kaiju Counter from this card instead.",
+    "release_date": 1438876800,
+    "available_set": [
+        "BATTLES OF LEGEND - CHAPTER 1",
+        "CLASH OF REBELLIONS",
+        "BATTLES OF LEGEND: RELENTLESS REVENGE",
+        "2016 MEGA-TINS MEGA PACK"
+    ],
+    "related_card": [
+        93332803,
+        36956512,
+        55063751,
+        99330325,
+        63941210,
+        81057455,
+        29726552,
+        28674152,
+        84769941,
+        29913783,
+        11163040,
+        48770333
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

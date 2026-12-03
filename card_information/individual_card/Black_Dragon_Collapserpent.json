@@ -1,18 +1,20 @@
 {
+    "password": 61901281,
+    "forbidden_limited_status": null,
     "name": "Black Dragon Collapserpent",
     "filename": "Black_Dragon_Collapserpent",
     "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by banishing 1 LIGHT monster from your GY. You can only Special Summon \"Black Dragon Collapserpent\" once per turn this way. If this card is sent from the field to the GY: You can add 1 \"White Dragon Wyverburster\" from your Deck to your hand.",
     "release_date": "2013-11-08",
     "available_set": [
-        "RISE OF THE TRUE DRAGONS STRUCTURE DECK",
         "BATTLES OF LEGEND: HERO'S REVENGE",
-        "SYNCHRON EXTREME STRUCTURE DECK",
-        "2014 MEGA-TINS MEGA PACK",
-        "SHADOW SPECTERS",
-        "ASTRAL PACK SIX",
+        "QUARTER CENTURY STAMPEDE",
         "MAXIMUM GOLD: EL DORADO",
         "STRUCTURE DECK: ALBAZ STRIKE",
-        "QUARTER CENTURY STAMPEDE"
+        "2014 MEGA-TINS MEGA PACK",
+        "SYNCHRON EXTREME STRUCTURE DECK",
+        "RISE OF THE TRUE DRAGONS STRUCTURE DECK",
+        "SHADOW SPECTERS",
+        "ASTRAL PACK SIX"
     ],
     "related_card": [
         "White Dragon Wyverburster"

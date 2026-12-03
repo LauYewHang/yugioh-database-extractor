@@ -1,0 +1,19 @@
+{
+    "password": 74926274,
+    "forbidden_limited_status": null,
+    "name": "Pendulum Rising",
+    "filename": "Pendulum_Rising",
+    "card_text": "Send 1 monster you control to the Graveyard; Special Summon from your Deck, 1 Pendulum Monster with the same Level as the sent monster's original Level, but destroy it during the End Phase. You can only activate 1 \"Pendulum Rising\" per turn.",
+    "release_date": 1431619200,
+    "available_set": [
+        "CROSSED SOULS",
+        "MASTER OF PENDULUM STRUCTURE DECK",
+        "2016 MEGA-TINS MEGA PACK"
+    ],
+    "related_card": [
+        37469904,
+        66150724
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

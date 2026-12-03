@@ -1,0 +1,23 @@
+{
+    "password": 22589918,
+    "forbidden_limited_status": null,
+    "name": "Reload",
+    "filename": "Reload",
+    "card_text": "Add all cards in your hand to your Deck and shuffle it. Then draw the same number of cards that you added to your Deck.",
+    "release_date": 1078070400,
+    "available_set": [
+        "INVASION OF CHAOS (LC01 25th Anniversary Edition)",
+        "STRUCTURE DECK LORD OF THE STORM",
+        "STRUCTURE DECK DRAGON'S ROAR",
+        "STRUCTURE DECK FURY FROM THE DEEP",
+        "INVASION OF CHAOS",
+        "STRUCTURE DECK ZOMBIE MADNESS",
+        "STRUCTURE DECK SPELLCASTER'S JUDGMENT",
+        "DARK REVELATION Volume 2",
+        "STRUCTURE DECK BLAZE OF DESTRUCTION",
+        "STRUCTURE DECK WARRIOR'S TRIUMPH"
+    ],
+    "related_card": [],
+    "spell_trap_type": 1,
+    "icon": 25
+}

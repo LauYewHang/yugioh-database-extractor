@@ -1,0 +1,34 @@
+{
+    "password": 61292243,
+    "forbidden_limited_status": null,
+    "name": "EMERGENCY!",
+    "filename": "EMERGENCY_",
+    "card_text": "(This card is always treated as a \"Rescue-ACE\" card.)\nSpecial Summon 1 \"Rescue-ACE\" monster from your Deck in Defense Position, then Tribute 1 \"Rescue-ACE\" monster from your hand or field. During your Main Phase: You can banish this card from your GY, then target 1 \"Rescue-ACE\" Trap in your GY; Set it. You can only use each effect of \"EMERGENCY!\" once per turn.",
+    "release_date": 1690473600,
+    "available_set": [
+        "OTS TOURNAMENT PACK 23",
+        "MAZE OF MILLENNIA",
+        "DUELIST NEXUS",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
+    ],
+    "related_card": [
+        26372118,
+        62777823,
+        99162522,
+        71948047,
+        99984170,
+        65734501,
+        2725599,
+        64612053,
+        90000652,
+        63899465,
+        37617348,
+        38339996,
+        91222209,
+        41443249,
+        47425162,
+        37495766
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

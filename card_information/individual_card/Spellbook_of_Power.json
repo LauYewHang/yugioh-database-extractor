@@ -1,11 +1,13 @@
 {
+    "password": 25123082,
+    "forbidden_limited_status": null,
     "name": "Spellbook of Power",
     "filename": "Spellbook_of_Power",
     "card_text": "Target 1 Spellcaster monster you control; this turn, it gains 1000 ATK. And if it does, each time it destroys an opponent's monster by battle this turn: You can add 1 \"Spellbook\" Spell from your Deck to your hand. You can only activate 1 \"Spellbook of Power\" per turn.",
     "release_date": "2012-08-28",
     "available_set": [
-        "ASTRAL PACK TWO",
         "STRUCTURE DECK: ORDER OF THE SPELLCASTERS",
+        "ASTRAL PACK TWO",
         "RETURN OF THE DUELIST"
     ],
     "related_card": [
@@ -16,7 +18,7 @@
         "Empress of Prophecy",
         "Fool of Prophecy",
         "Hermit of Prophecy",
-        "Hidden Spellbook (Updated from: Hidden Book of Spell)",
+        "Hidden Spellbook",
         "Hierophant of Prophecy",
         "High Priestess of Prophecy",
         "Justice of Prophecy",
@@ -35,7 +37,7 @@
         "Spellbook of the Grand Circle",
         "Spellbook of the Master",
         "Spellbook of Wisdom",
-        "Spellbook Organization (Updated from: Pigeonholing Books of Spell)",
+        "Spellbook Organization",
         "Spellbook Star Hall",
         "Strength of Prophecy",
         "Temperance of Prophecy",

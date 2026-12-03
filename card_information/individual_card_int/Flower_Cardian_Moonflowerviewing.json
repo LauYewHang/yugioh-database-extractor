@@ -1,0 +1,42 @@
+{
+    "password": 33541430,
+    "forbidden_limited_status": null,
+    "name": "Flower Cardian Moonflowerviewing",
+    "filename": "Flower_Cardian_Moonflowerviewing",
+    "card_text": "1 Tuner + 2 non-Tuner monsters\nOnce per turn, during your Main Phase: You can draw 1 card, and if you do, show it, then, if it is a \"Flower Cardian\" monster, you can Special Summon it, ignoring its Summoning conditions, and it can attack directly this turn. If you activated this effect, skip the Draw Phase of your next turn. When this card is used as Synchro Material, you can treat it and all other Synchro Materials (that have a Level) as Level 2 monsters.",
+    "release_date": 1525363200,
+    "available_set": [
+        "FLAMES OF DESTRUCTION"
+    ],
+    "related_card": [
+        3966653,
+        30382214,
+        5489987,
+        94388754,
+        87460579,
+        42291297,
+        21772453,
+        80630522,
+        16802689,
+        57261568,
+        81752019,
+        16024176,
+        54135423,
+        89818984,
+        17141718,
+        43413875,
+        78785392,
+        30786387,
+        26781870,
+        73271204,
+        16780318,
+        66171432
+    ],
+    "attribute": 12,
+    "attack": 2000,
+    "defense": 2000,
+    "monster_type": 15,
+    "monster_card_type": 1042,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

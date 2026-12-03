@@ -1,11 +1,13 @@
 {
+    "password": 24081957,
+    "forbidden_limited_status": null,
     "name": "Sinful Spoils of Subversion - Snake-Eye",
     "filename": "Sinful_Spoils_of_Subversion___Snake_Eye",
     "card_text": "Target 1 face-up monster on the field; place it face-up in its owner's Spell & Trap Zone as a Continuous Spell. You can only activate 1 \"Sinful Spoils of Subversion - Snake-Eye\" per turn.",
     "release_date": "2023-07-28",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "DUELIST NEXUS"
+        "DUELIST NEXUS",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [
         "Azamina Debtors",

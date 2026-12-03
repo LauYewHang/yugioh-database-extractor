@@ -1,11 +1,13 @@
 {
+    "password": 39972129,
+    "forbidden_limited_status": null,
     "name": "Number 64: Ronin Raccoon Sandayu",
     "filename": "Number_64__Ronin_Raccoon_Sandayu",
     "card_text": "2 Level 2 Beast-Type monsters\nOnce per turn: You can detach 1 Xyz Material from this card; Special Summon 1 \"Kagemusha Raccoon Token\" (Beast-Type/EARTH/Level 1/ATK ?/DEF 0). (When Summoned, its ATK becomes equal to the current ATK of the monster on the field that has the highest ATK. Your choice, if tied.) While you control another Beast-Type monster, this card cannot be destroyed by battle or card effects.",
     "release_date": "2013-11-08",
     "available_set": [
-        "2014 MEGA-TINS MEGA PACK",
-        "SHADOW SPECTERS"
+        "SHADOW SPECTERS",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Abyss Shark",

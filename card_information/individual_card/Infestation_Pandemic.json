@@ -1,11 +1,13 @@
 {
+    "password": 27541267,
+    "forbidden_limited_status": null,
     "name": "Infestation Pandemic",
     "filename": "Infestation_Pandemic",
     "card_text": "All face-up \"lswarm\" monsters you currently control are unaffected by other Spell/Trap effects this turn.",
     "release_date": "2013-02-01",
     "available_set": [
-        "DUEL TERMINAL 7B",
-        "HIDDEN ARSENAL 7 KNIGHT OF STARS"
+        "HIDDEN ARSENAL 7 KNIGHT OF STARS",
+        "DUEL TERMINAL 7B"
     ],
     "related_card": [
         "Evilswarm Azzathoth",

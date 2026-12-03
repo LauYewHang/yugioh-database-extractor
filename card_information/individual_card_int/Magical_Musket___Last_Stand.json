@@ -1,0 +1,29 @@
+{
+    "password": 29628180,
+    "forbidden_limited_status": null,
+    "name": "Magical Musket - Last Stand",
+    "filename": "Magical_Musket___Last_Stand",
+    "card_text": "When your opponent activates a Spell/Trap Card while you control a \"Magical Musket\" monster: Negate the activation, and if you do, destroy that card. You can only activate 1 \"Magical Musket - Last Stand\" per turn.",
+    "release_date": 1510848000,
+    "available_set": [
+        "SPIRIT WARRIORS"
+    ],
+    "related_card": [
+        47810543,
+        93356623,
+        66149377,
+        20745268,
+        92534075,
+        67901914,
+        30907810,
+        68024506,
+        32841045,
+        68246154,
+        5230799,
+        71791814,
+        31629407,
+        94418111
+    ],
+    "spell_trap_type": 2,
+    "icon": 21
+}

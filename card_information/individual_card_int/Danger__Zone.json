@@ -1,0 +1,31 @@
+{
+    "password": 15083304,
+    "forbidden_limited_status": null,
+    "name": "Danger! Zone",
+    "filename": "Danger__Zone",
+    "card_text": "Draw 3 cards, then discard 2 cards including at least 1 \"Danger!\" card, or, if you have no \"Danger!\" cards in your hand, show your entire hand and shuffle it into the Deck. You can only activate 1 \"Danger! Zone\" per turn.",
+    "release_date": 1532620800,
+    "available_set": [
+        "CYBERNETIC HORIZON"
+    ],
+    "related_card": [
+        43316238,
+        16209941,
+        23213239,
+        26302107,
+        57433966,
+        83928661,
+        52350806,
+        70711847,
+        83518674,
+        25140659,
+        90807199,
+        43694650,
+        99745551,
+        79698395,
+        52534264,
+        10312660
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

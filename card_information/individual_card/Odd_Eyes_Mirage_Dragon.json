@@ -1,12 +1,14 @@
 {
+    "password": 67754901,
+    "forbidden_limited_status": null,
     "name": "Odd-Eyes Mirage Dragon",
     "filename": "Odd_Eyes_Mirage_Dragon",
     "card_text": "While an \"Odd-Eyes\" card is in your Pendulum Zone (Quick Effect): You can target 1 \"Odd-Eyes\" monster you control; the first time it would be destroyed by battle or card effect this turn, it is not destroyed. You can only use this effect of \"Odd-Eyes Mirage Dragon\" once per turn.",
     "release_date": "2016-08-19",
     "available_set": [
         "LEGENDARY ARC-V DECKS",
-        "LEGENDARY DRAGON DECKS",
         "DRAGONS OF LEGEND: THE COMPLETE SERIES",
+        "LEGENDARY DRAGON DECKS",
         "DRAGONS OF LEGEND -UNLEASHED-"
     ],
     "related_card": [

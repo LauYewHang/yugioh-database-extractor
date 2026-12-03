@@ -1,0 +1,31 @@
+{
+    "password": 55496220,
+    "forbidden_limited_status": null,
+    "name": "Cipher Interference",
+    "filename": "Cipher_Interference",
+    "card_text": "During damage calculation, if your \"Cipher\" monster battles, while another monster with its same name is on the field: You can double the ATK of your battling \"Cipher\" monster until the end of the Battle Phase. You can only use this effect of \"Cipher Interference\" once per turn.",
+    "release_date": 1638460800,
+    "available_set": [
+        "BROTHERS OF LEGEND"
+    ],
+    "related_card": [
+        29092121,
+        99397762,
+        79094383,
+        58383100,
+        79853073,
+        98905,
+        21999001,
+        81974607,
+        63992027,
+        81881839,
+        2530830,
+        18963306,
+        28346136,
+        12632096,
+        47882565,
+        89571015
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

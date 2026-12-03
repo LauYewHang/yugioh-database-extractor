@@ -1,0 +1,35 @@
+{
+    "password": 18514525,
+    "forbidden_limited_status": null,
+    "name": "Prank-Kids Rocket Ride",
+    "filename": "Prank_Kids_Rocket_Ride",
+    "card_text": "2 \"Prank-Kids\" monsters\nIf this card is Fusion Summoned: You can have this card lose 1000 ATK this turn, also it can attack directly this turn. You can Tribute this card, then target 2 \"Prank-Kids\" non-Fusion Monsters with different names in your GY; Special Summon them, but they cannot attack this turn. You can only use each effect of \"Prank-Kids Rocket Ride\" once per turn.",
+    "release_date": 1542297600,
+    "available_set": [
+        "HIDDEN SUMMONERS",
+        "MAXIMUM GOLD: EL DORADO"
+    ],
+    "related_card": [
+        81997228,
+        43886072,
+        17382973,
+        55725117,
+        81119816,
+        18236002,
+        25725326,
+        79059098,
+        16269385,
+        15447747,
+        43664494,
+        70875686,
+        31440046,
+        44509529
+    ],
+    "attribute": 14,
+    "attack": 2000,
+    "defense": 0,
+    "monster_type": 4,
+    "monster_card_type": 10,
+    "level_rank_type": 1,
+    "level_rank_rating": 5
+}

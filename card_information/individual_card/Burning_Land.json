@@ -1,12 +1,14 @@
 {
+    "password": 24294108,
+    "forbidden_limited_status": null,
     "name": "Burning Land",
     "filename": "Burning_Land",
     "card_text": "When this card is activated: If there are any Field Spell Cards on the field, destroy them. During each player's Standby Phase: The turn player takes 500 damage.",
     "release_date": "2002-10-20",
     "available_set": [
         "PHARAOH'S SERVANT",
-        "YUGI'S LEGENDARY DECKS",
         "DARK BEGINNING 1",
+        "YUGI'S LEGENDARY DECKS",
         "PHARAOH'S SERVANT (LC01 25th Anniversary Edition)"
     ],
     "related_card": [],

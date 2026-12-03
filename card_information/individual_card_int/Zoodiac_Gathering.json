@@ -1,0 +1,30 @@
+{
+    "password": 98918572,
+    "forbidden_limited_status": null,
+    "name": "Zoodiac Gathering",
+    "filename": "Zoodiac_Gathering",
+    "card_text": "If a \"Zoodiac\" Xyz Monster you control would detach its Xyz Material(s) to activate an effect, you can detach Xyz Material(s) from another Xyz Monster(s) you control instead. You can only use this effect of \"Zoodiac Gathering\" once per turn. You can banish this card from your Graveyard, then target 2 \"Zoodiac\" Xyz Monsters you control; attach 1 of those monsters to the other monster as Xyz Material.",
+    "release_date": 1493913600,
+    "available_set": [
+        "MAXIMUM CRISIS"
+    ],
+    "related_card": [
+        675319,
+        46060017,
+        74393852,
+        85115440,
+        4367330,
+        41375811,
+        73881652,
+        48905153,
+        14970113,
+        20155904,
+        4145852,
+        78872731,
+        77150143,
+        11510448,
+        31755044
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

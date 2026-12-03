@@ -1,0 +1,19 @@
+{
+    "password": 83461421,
+    "forbidden_limited_status": null,
+    "name": "Pendulum Storm",
+    "filename": "Pendulum_Storm",
+    "card_text": "Destroy as many cards in the Pendulum Zones as possible, then you can destroy 1 Spell/Trap your opponent controls.",
+    "release_date": 1452787200,
+    "available_set": [
+        "BREAKERS OF SHADOW",
+        "LEGENDARY DRAGON DECKS",
+        "PENDULUM EVOLUTION"
+    ],
+    "related_card": [
+        37469904,
+        66150724
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

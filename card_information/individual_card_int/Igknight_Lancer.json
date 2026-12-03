@@ -1,0 +1,34 @@
+{
+    "password": 23296404,
+    "forbidden_limited_status": null,
+    "name": "Igknight Lancer",
+    "filename": "Igknight_Lancer",
+    "card_text": "While this card is in your hand: You can target 3 \"Igknight\" cards you control; destroy them, and if you do, Special Summon this card. Once per turn: You can target 1 other \"Igknight\" monster you control; return it to the hand, and if you do, place 1 Spell/Trap Card your opponent controls on the bottom of the Deck.",
+    "release_date": 1438876800,
+    "available_set": [
+        "CLASH OF REBELLIONS"
+    ],
+    "related_card": [
+        65872270,
+        67273917,
+        59785059,
+        61639289,
+        96802306,
+        50407691,
+        24019092,
+        76751255,
+        24131534,
+        97024987,
+        93662626,
+        38848158,
+        56347375,
+        79555535
+    ],
+    "attribute": 14,
+    "attack": 2600,
+    "defense": 1800,
+    "monster_type": 15,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 7
+}

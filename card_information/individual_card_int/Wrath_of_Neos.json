@@ -1,0 +1,23 @@
+{
+    "password": 52098461,
+    "forbidden_limited_status": null,
+    "name": "Wrath of Neos",
+    "filename": "Wrath_of_Neos",
+    "card_text": "Target 1 \"Elemental HERO Neos\" in your Monster Zone; shuffle that \"Elemental HERO Neos\" into the Deck, and if you do, destroy all cards on the field.",
+    "release_date": 1257782400,
+    "available_set": [
+        "HIDDEN ARSENAL",
+        "HIDDEN ARSENAL CHAPTER 1",
+        "DUEL TERMINAL 1"
+    ],
+    "related_card": [
+        64655485,
+        31111109,
+        89943723,
+        69884162,
+        13256226,
+        30875635
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

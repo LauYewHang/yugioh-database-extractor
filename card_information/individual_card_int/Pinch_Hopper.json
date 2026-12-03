@@ -1,0 +1,25 @@
+{
+    "password": 26185991,
+    "forbidden_limited_status": null,
+    "name": "Pinch Hopper",
+    "filename": "Pinch_Hopper",
+    "card_text": "When this card you control is sent to your GY: You can Special Summon 1 Insect monster from your hand.",
+    "release_date": 1078070400,
+    "available_set": [
+        "INVASION OF CHAOS (LC01 25th Anniversary Edition)",
+        "SPEED DUEL STARTER DECKS: ULTIMATE PREDATORS",
+        "DUELIST LEAGUE 13",
+        "INVASION OF CHAOS",
+        "DARK REVELATION Volume 2",
+        "SPEED DUEL: STREETS OF BATTLE CITY",
+        "LEGENDARY DUELISTS: ANCIENT MILLENNIUM"
+    ],
+    "related_card": [],
+    "attribute": 15,
+    "attack": 1000,
+    "defense": 1200,
+    "monster_type": 10,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

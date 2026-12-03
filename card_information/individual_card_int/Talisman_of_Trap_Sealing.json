@@ -1,0 +1,18 @@
+{
+    "password": 19312169,
+    "forbidden_limited_status": null,
+    "name": "Talisman of Trap Sealing",
+    "filename": "Talisman_of_Trap_Sealing",
+    "card_text": "Activate this card only if you control \"Sealmaster Meisei\". Trap Cards, and their effects on the field, cannot be activated. Negate all Trap effects on the field. If you do not control \"Sealmaster Meisei\", destroy this card.",
+    "release_date": 1086019200,
+    "available_set": [
+        "ANCIENT SANCTUARY",
+        "SPEED DUEL: STREETS OF BATTLE CITY",
+        "DARK REVELATION Volume 2"
+    ],
+    "related_card": [
+        2468169
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

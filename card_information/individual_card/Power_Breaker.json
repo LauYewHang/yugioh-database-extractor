@@ -1,13 +1,15 @@
 {
+    "password": 6903857,
+    "forbidden_limited_status": null,
     "name": "Power Breaker",
     "filename": "Power_Breaker",
     "card_text": "If this card in your possession is destroyed by your opponent's attack or card effect and sent to your Graveyard: Target 1 face-up Spell/Trap Card your opponent controls; destroy that target. If this card attacks, it is changed to Defense Position at the end of the Damage Step.",
     "release_date": "2010-11-16",
     "available_set": [
+        "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2",
         "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "STARSTRIKE BLAST",
         "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS",
-        "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2"
+        "STARSTRIKE BLAST"
     ],
     "related_card": [],
     "attribute": "EARTH",

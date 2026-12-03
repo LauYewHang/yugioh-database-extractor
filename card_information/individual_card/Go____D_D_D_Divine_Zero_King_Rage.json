@@ -1,11 +1,13 @@
 {
+    "password": 40227329,
+    "forbidden_limited_status": null,
     "name": "Go! - D/D/D Divine Zero King Rage",
     "filename": "Go____D_D_D_Divine_Zero_King_Rage",
     "card_text": "When this card declares an attack, if your opponent's LP is 4000 or less: You can make this card gain ATK equal to your opponent's LP, until the end of this turn. Cannot be destroyed by battle, also you take no damage from battles involving this card.\nYou can Tribute 1 other monster; apply 1 of these effects until the end of this turn.\n\u25cfThis card can attack directly.\n\u25cfYour opponent cannot activate cards or effects in the Spell & Trap Zones.\n\u25cfYour opponent cannot activate card effects in their hand or GY.",
     "release_date": "2020-06-02",
     "available_set": [
-        "Yu-Gi-Oh! ARC-V Manga Vol.7",
-        "GHOSTS FROM THE PAST: THE 2ND HAUNTING"
+        "GHOSTS FROM THE PAST: THE 2ND HAUNTING",
+        "Yu-Gi-Oh! ARC-V Manga Vol.7"
     ],
     "related_card": [
         "D/D Ark",

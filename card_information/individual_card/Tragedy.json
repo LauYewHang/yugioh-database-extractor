@@ -1,13 +1,15 @@
 {
+    "password": 35686187,
+    "forbidden_limited_status": null,
     "name": "Tragedy",
     "filename": "Tragedy",
     "card_text": "When a face-up Attack Position monster(s) your opponent controls is changed to face-up Defense Position: Destroy all Defense Position monsters your opponent controls.",
     "release_date": "2004-12-01",
     "available_set": [
-        "YUGI'S LEGENDARY DECKS",
-        "RISE OF DESTINY",
+        "DARK REVELATION Volume 3",
         "The Lost Art Promotion",
-        "DARK REVELATION Volume 3"
+        "YUGI'S LEGENDARY DECKS",
+        "RISE OF DESTINY"
     ],
     "related_card": [],
     "spell_trap_type": "Trap",

@@ -1,0 +1,22 @@
+{
+    "password": 13522325,
+    "forbidden_limited_status": null,
+    "name": "Spirit of Flames",
+    "filename": "Spirit_of_Flames",
+    "card_text": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by banishing 1 FIRE monster from your GY. Gains 300 ATK during your Battle Phase only.",
+    "release_date": 1046448000,
+    "available_set": [
+        "LABYRINTH OF NIGHTMARE",
+        "STRUCTURE DECK: FIRE KINGS",
+        "ONSLAUGHT OF THE FIRE KINGS STRUCTURE DECK",
+        "SPEED DUEL GX: DUEL ACADEMY BOX"
+    ],
+    "related_card": [],
+    "attribute": 14,
+    "attack": 1700,
+    "defense": 1000,
+    "monster_type": 4,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

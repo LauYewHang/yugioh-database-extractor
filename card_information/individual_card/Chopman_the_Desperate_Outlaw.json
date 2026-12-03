@@ -1,12 +1,14 @@
 {
+    "password": 40884383,
+    "forbidden_limited_status": null,
     "name": "Chopman the Desperate Outlaw",
     "filename": "Chopman_the_Desperate_Outlaw",
     "card_text": "When this card is Flip Summoned, you can equip 1 Equip Spell Card in your Graveyard to this card.",
     "release_date": "2004-03-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
         "INVASION OF CHAOS (LC01 25th Anniversary Edition)",
-        "INVASION OF CHAOS"
+        "INVASION OF CHAOS",
+        "DARK REVELATION Volume 2"
     ],
     "related_card": [],
     "attribute": "DARK",

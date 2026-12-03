@@ -1,0 +1,41 @@
+{
+    "password": 42544773,
+    "forbidden_limited_status": null,
+    "name": "Spenta, the Magistus Sealer",
+    "filename": "Spenta__the_Magistus_Sealer",
+    "card_text": "You can discard this card, then activate 1 of these effects;\n\u25cfAdd 1 \"Magistus\" monster from your Deck to your hand, except \"Spenta, the Magistus Sealer\".\n\u25cfHalve the ATK of 1 monster your opponent controls until the end of this turn.\nYou can banish this card from your GY, then target 1 face-up monster you control; equip 1 \"Magistus\" monster from your Extra Deck or GY to it as an Equip Spell. You can only use each effect of \"Spenta, the Magistus Sealer\" once per turn.",
+    "release_date": 1770307200,
+    "available_set": [
+        "BURST PROTOCOL"
+    ],
+    "related_card": [
+        35877582,
+        34755994,
+        875572,
+        9505425,
+        20714553,
+        9482987,
+        38423248,
+        59080,
+        66532962,
+        34933456,
+        7548747,
+        327051,
+        8660395,
+        72498838,
+        74689476,
+        61159609,
+        61272280,
+        73664385,
+        95911373,
+        36099130,
+        37260677
+    ],
+    "attribute": 11,
+    "attack": 1000,
+    "defense": 1000,
+    "monster_type": 18,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

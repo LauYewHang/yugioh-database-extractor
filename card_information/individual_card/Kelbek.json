@@ -1,16 +1,18 @@
 {
+    "password": 54878498,
+    "forbidden_limited_status": null,
     "name": "Kelbek",
     "filename": "Kelbek",
     "card_text": "If this card is attacked by a monster, after damage calculation: Return that monster to the hand.",
     "release_date": "2003-12-01",
     "available_set": [
+        "SPEED DUEL: BATTLE CITY FINALS",
+        "DARK CRISIS",
+        "Speed Duel: Battle City Box",
         "DARK REVELATION Volume 1",
         "DARK CRISIS (LC01 25th Anniversary Edition)",
         "DARK CRISIS (Reprint)",
-        "Speed Duel: Battle City Box",
-        "SPEED DUEL: BATTLE CITY FINALS",
-        "DUEL TERMINAL 5B",
-        "DARK CRISIS"
+        "DUEL TERMINAL 5B"
     ],
     "related_card": [],
     "attribute": "EARTH",

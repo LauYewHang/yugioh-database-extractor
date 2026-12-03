@@ -1,11 +1,13 @@
 {
+    "password": 34103656,
+    "forbidden_limited_status": null,
     "name": "Lemuria, the Forgotten City",
     "filename": "Lemuria__the_Forgotten_City",
     "card_text": "(This card is always treated as \"Umi\".)\nAll WATER monsters gain 200 ATK/DEF. Once per turn, during your Main Phase: You can have all WATER monsters you currently control gain Levels equal to the number of WATER monsters you currently control, until the end of this turn.",
     "release_date": "2012-11-09",
     "available_set": [
-        "ABYSS RISING",
-        "LEGENDARY DUELISTS: DUELS FROM THE DEEP"
+        "LEGENDARY DUELISTS: DUELS FROM THE DEEP",
+        "ABYSS RISING"
     ],
     "related_card": [
         "A Legendary Ocean",

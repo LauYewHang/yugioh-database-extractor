@@ -1,12 +1,14 @@
 {
+    "password": 20700531,
+    "forbidden_limited_status": null,
     "name": "Pilgrim of the Ice Barrier",
     "filename": "Pilgrim_of_the_Ice_Barrier",
     "card_text": "Cannot be destroyed by battle with a monster that has 1900 or more ATK.",
     "release_date": "2010-05-25",
     "available_set": [
-        "HIDDEN ARSENAL 2",
+        "DUEL TERMINAL 2",
         "HIDDEN ARSENAL CHAPTER 1",
-        "DUEL TERMINAL 2"
+        "HIDDEN ARSENAL 2"
     ],
     "related_card": [
         "Caravan of the Ice Barrier",

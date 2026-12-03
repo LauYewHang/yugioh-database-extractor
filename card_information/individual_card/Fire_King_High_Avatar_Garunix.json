@@ -1,12 +1,14 @@
 {
+    "password": 23015896,
+    "forbidden_limited_status": null,
     "name": "Fire King High Avatar Garunix",
     "filename": "Fire_King_High_Avatar_Garunix",
     "card_text": "Once per turn, during the next Standby Phase after this card was destroyed by card effect and sent to the GY: Special Summon this card from the GY. If you do: Destroy all other monsters on the field. When this card is destroyed by battle and sent to the GY: You can Special Summon 1 \"Fire King\" monster from your Deck, except \"Fire King High Avatar Garunix\".",
     "release_date": "2013-02-08",
     "available_set": [
-        "ONSLAUGHT OF THE FIRE KINGS STRUCTURE DECK",
+        "QUARTER CENTURY STAMPEDE",
         "STRUCTURE DECK: FIRE KINGS",
-        "QUARTER CENTURY STAMPEDE"
+        "ONSLAUGHT OF THE FIRE KINGS STRUCTURE DECK"
     ],
     "related_card": [
         "Circle of the Fire Kings",

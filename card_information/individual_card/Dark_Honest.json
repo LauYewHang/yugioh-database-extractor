@@ -1,12 +1,14 @@
 {
+    "password": 26914168,
+    "forbidden_limited_status": null,
     "name": "Dark Honest",
     "filename": "Dark_Honest",
     "card_text": "Once per turn, during your Main Phase: You can return this face-up card to the hand. During the Damage Step, when your DARK monster battles an opponent's monster (Quick Effect): You can send this card from your hand to the GY; that opponent's monster loses ATK equal to its own ATK, until the end of this turn.",
     "release_date": "2021-06-04",
     "available_set": [
         "LIGHTNING OVERDRIVE",
-        "2022 TIN OF THE PHARAOH'S GODS",
-        "VALIANT SMASHERS"
+        "VALIANT SMASHERS",
+        "2022 TIN OF THE PHARAOH'S GODS"
     ],
     "related_card": [],
     "attribute": "DARK",

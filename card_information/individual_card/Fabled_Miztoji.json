@@ -1,12 +1,14 @@
 {
+    "password": 8316661,
+    "forbidden_limited_status": null,
     "name": "Fabled Miztoji",
     "filename": "Fabled_Miztoji",
     "card_text": "You can send this card from your hand to the GY, then target 1 non-Tuner \"Fabled\" monster you control; that monster is treated as a Tuner while face-up on the field.",
     "release_date": "2010-09-25",
     "available_set": [
-        "DUEL TERMINAL 3",
+        "HIDDEN ARSENAL CHAPTER 1",
         "HIDDEN ARSENAL 3",
-        "HIDDEN ARSENAL CHAPTER 1"
+        "DUEL TERMINAL 3"
     ],
     "related_card": [
         "Fabled Andwraith",

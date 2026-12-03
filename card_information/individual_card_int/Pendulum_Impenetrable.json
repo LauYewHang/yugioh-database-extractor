@@ -1,0 +1,18 @@
+{
+    "password": 60434189,
+    "forbidden_limited_status": null,
+    "name": "Pendulum Impenetrable",
+    "filename": "Pendulum_Impenetrable",
+    "card_text": "This turn, cards in Pendulum Zones cannot be destroyed by your opponent's card effects, also negate any effect activated by your opponent that targeted a card(s) in the Pendulum Zones.",
+    "release_date": 1429200000,
+    "available_set": [
+        "LEGENDARY DRAGON DECKS",
+        "WORLD SUPERSTARS"
+    ],
+    "related_card": [
+        37469904,
+        66150724
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

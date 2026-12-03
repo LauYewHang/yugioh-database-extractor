@@ -1,0 +1,41 @@
+{
+    "password": 40939228,
+    "forbidden_limited_status": null,
+    "name": "Shooting Majestic Star Dragon",
+    "filename": "Shooting_Majestic_Star_Dragon",
+    "card_text": "\"Majestic Dragon\" + 1+ non-Tuners, including a Dragon Synchro Monster\nMust first be Synchro Summoned. Once per turn: You can negate the effects of 1 Effect Monster your opponent controls. Gains 1 additional attack each Battle Phase for every monster in your GY that is \"Stardust Dragon\" or is a Synchro Monster that mentions it. Once per turn, when your opponent activates a card or effect (Quick Effect): You can banish this card (until the End Phase), and if you do, negate the activation, and if you do that, banish that card.",
+    "release_date": 1628784000,
+    "available_set": [
+        "BATTLES OF LEGEND: GLORIOUS GALLERY",
+        "WINNER'S PACK 2026-2027",
+        "DAWN OF MAJESTY"
+    ],
+    "related_card": [
+        30983281,
+        365213,
+        291414,
+        20007374,
+        26387390,
+        63144961,
+        21159309,
+        98020526,
+        7841112,
+        36521459,
+        24696097,
+        44508094,
+        61257789,
+        37750912,
+        80244114,
+        37799519,
+        68543408,
+        58120309,
+        43834302
+    ],
+    "attribute": 16,
+    "attack": 4000,
+    "defense": 3300,
+    "monster_type": 1,
+    "monster_card_type": 18,
+    "level_rank_type": 1,
+    "level_rank_rating": 11
+}

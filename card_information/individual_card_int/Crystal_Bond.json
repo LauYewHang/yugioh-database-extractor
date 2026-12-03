@@ -1,0 +1,37 @@
+{
+    "password": 9334391,
+    "forbidden_limited_status": null,
+    "name": "Crystal Bond",
+    "filename": "Crystal_Bond",
+    "card_text": "Add 1 \"Crystal Beast\" monster from your Deck to your hand, and place 1 \"Crystal Beast\" monster with a different name from your Deck face-up in your Spell & Trap Zone as a Continuous Spell. You can only activate 1 \"Crystal Bond\" per turn.",
+    "release_date": 1519315200,
+    "available_set": [
+        "LEGENDARY DUELISTS: ANCIENT MILLENNIUM",
+        "STRUCTURE DECK: LEGEND OF THE CRYSTAL BEASTS",
+        "LEGENDARY DUELISTS: SEASON 1",
+        "MAGNIFICENT MAVENS"
+    ],
+    "related_card": [
+        18847598,
+        19963185,
+        45236142,
+        46358784,
+        83575471,
+        71620241,
+        72843899,
+        69937550,
+        32933942,
+        21698716,
+        68215963,
+        36795102,
+        32710364,
+        7093411,
+        95600067,
+        87475570,
+        3574681,
+        63945693,
+        10938846
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

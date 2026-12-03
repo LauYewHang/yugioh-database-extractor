@@ -1,11 +1,13 @@
 {
+    "password": 9418534,
+    "forbidden_limited_status": null,
     "name": "Jinzo - Returner",
     "filename": "Jinzo___Returner",
     "card_text": "This card can attack directly. When this card is sent to the GY: You can target 1 \"Jinzo\" in your GY; Special Summon it, but destroy it during your End Phase.",
     "release_date": "2008-05-13",
     "available_set": [
-        "SPEED DUEL: STREETS OF BATTLE CITY",
         "LEGENDARY DUELISTS: RAGE OF RA",
+        "SPEED DUEL: STREETS OF BATTLE CITY",
         "LIGHT OF DESTRUCTION"
     ],
     "related_card": [

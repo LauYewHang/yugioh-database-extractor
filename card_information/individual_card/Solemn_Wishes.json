@@ -1,12 +1,14 @@
 {
+    "password": 35346968,
+    "forbidden_limited_status": null,
     "name": "Solemn Wishes",
     "filename": "Solemn_Wishes",
     "card_text": "Each time you draw a card(s), you gain 500 LP.",
     "release_date": "2002-10-20",
     "available_set": [
         "PHARAOH'S SERVANT",
-        "SPEED DUEL: STREETS OF BATTLE CITY",
         "DARK BEGINNING 1",
+        "SPEED DUEL: STREETS OF BATTLE CITY",
         "PHARAOH'S SERVANT (LC01 25th Anniversary Edition)"
     ],
     "related_card": [],

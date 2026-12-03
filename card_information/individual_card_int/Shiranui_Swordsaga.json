@@ -1,0 +1,30 @@
+{
+    "password": 26326541,
+    "forbidden_limited_status": null,
+    "name": "Shiranui Swordsaga",
+    "filename": "Shiranui_Swordsaga",
+    "card_text": "1 Tuner + 1+ non-Tuner monsters\nYou can only Special Summon \"Shiranui Swordsaga(s)\" once per turn. If this card is Special Summoned: You can target 1 monster on the field; change its battle position. If this card is banished: You can Special Summon 1 \"Shiranui Token\" (Zombie/FIRE/Level 1/ATK 0/DEF 0). You can only use this effect of \"Shiranui Swordsaga\" once per turn.",
+    "release_date": 1548950400,
+    "available_set": [
+        "SAVAGE STRIKE"
+    ],
+    "related_card": [
+        62219643,
+        13965201,
+        35818851,
+        62038047,
+        94801854,
+        79783880,
+        99423156,
+        4333086,
+        59843383,
+        5177985
+    ],
+    "attribute": 14,
+    "attack": 1900,
+    "defense": 0,
+    "monster_type": 2,
+    "monster_card_type": 18,
+    "level_rank_type": 1,
+    "level_rank_rating": 5
+}

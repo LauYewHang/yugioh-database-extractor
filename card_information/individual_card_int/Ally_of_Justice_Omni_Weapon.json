@@ -1,0 +1,25 @@
+{
+    "password": 45450218,
+    "forbidden_limited_status": null,
+    "name": "Ally of Justice Omni-Weapon",
+    "filename": "Ally_of_Justice_Omni_Weapon",
+    "card_text": "If this card destroys a LIGHT monster by battle and sends it to the GY: Draw 1 card, then if you drew a Level 4 or lower DARK monster, you can reveal that card and Special Summon it.",
+    "release_date": 1285344000,
+    "available_set": [
+        "HIDDEN ARSENAL CHAPTER 1",
+        "HIDDEN ARSENAL 3",
+        "DUEL TERMINAL 3"
+    ],
+    "related_card": [
+        71438011,
+        82377606,
+        95621257
+    ],
+    "attribute": 12,
+    "attack": 2200,
+    "defense": 800,
+    "monster_type": 7,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 5
+}

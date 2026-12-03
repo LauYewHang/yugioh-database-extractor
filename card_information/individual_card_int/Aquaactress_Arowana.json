@@ -1,0 +1,27 @@
+{
+    "password": 92053608,
+    "forbidden_limited_status": null,
+    "name": "Aquaactress Arowana",
+    "filename": "Aquaactress_Arowana",
+    "card_text": "Once per turn: You can add 1 \"Aquaactress\" monster from your Deck to your hand.",
+    "release_date": 1437062400,
+    "available_set": [
+        "DRAGONS OF LEGEND: THE COMPLETE SERIES",
+        "DRAGONS OF LEGEND 2"
+    ],
+    "related_card": [
+        28325165,
+        66668900,
+        39260991,
+        91831066,
+        65446452,
+        29047353
+    ],
+    "attribute": 13,
+    "attack": 2000,
+    "defense": 2000,
+    "monster_type": 14,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

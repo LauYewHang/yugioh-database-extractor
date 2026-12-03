@@ -1,14 +1,16 @@
 {
+    "password": 13331639,
+    "forbidden_limited_status": null,
     "name": "Supreme King Z-ARC",
     "filename": "Supreme_King_Z_ARC",
     "card_text": "4 Dragon monsters (1 Fusion, 1 Synchro, 1 Xyz, and 1 Pendulum)\nMust be Fusion Summoned. If this card is Special Summoned: Destroy all cards your opponent controls. Cannot be destroyed by your opponent's card effects. Your opponent cannot target this card with card effects. When this card destroys an opponent's monster by battle: You can Special Summon 1 \"Supreme King Dragon\" monster from your Deck or Extra Deck. If this card in the Monster Zone is destroyed by battle or card effect: You can place this card in your Pendulum Zone.",
     "release_date": "2017-05-05",
     "available_set": [
+        "QUARTER CENTURY STAMPEDE",
         "BATTLES OF LEGEND: GLORIOUS GALLERY",
         "2018 MEGA-TINS MEGA PACK",
-        "MAXIMUM CRISIS",
         "LEGENDARY DUELISTS: MAGICAL HERO",
-        "QUARTER CENTURY STAMPEDE"
+        "MAXIMUM CRISIS"
     ],
     "related_card": [
         "Astrograph Sorcerer",

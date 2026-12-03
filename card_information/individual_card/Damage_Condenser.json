@@ -1,12 +1,14 @@
 {
+    "password": 28378427,
+    "forbidden_limited_status": null,
     "name": "Damage Condenser",
     "filename": "Damage_Condenser",
     "card_text": "When you take battle damage: Discard 1 card; Special Summon 1 monster from your Deck with ATK less than or equal to the battle damage you took, in Attack Position.",
     "release_date": "2006-02-18",
     "available_set": [
-        "SPEED DUEL GX: DUEL ACADEMY BOX",
         "SAGA OF BLUE-EYES WHITE DRAGON STRUCTURE DECK",
         "SHADOW OF INFINITY",
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
         "DARK REVELATION Volume 4",
         "DUEL TERMINAL 3"
     ],

@@ -1,13 +1,15 @@
 {
+    "password": 24073068,
+    "forbidden_limited_status": null,
     "name": "Gouki Suprex",
     "filename": "Gouki_Suprex",
     "card_text": "When this card is Normal Summoned: You can Special Summon 1 \"Gouki\" monster from your hand. If this card is sent from the field to the GY: You can add 1 \"Gouki\" card from your Deck to your hand, except \"Gouki Suprex\". You can only use this effect of \"Gouki Suprex\" once per turn.",
     "release_date": "2017-08-04",
     "available_set": [
-        "2018 MEGA-TINS MEGA PACK",
         "CODE OF THE DUELIST",
-        "STAR PACK: VRAINS",
-        "2025 MEGA-PACK TIN"
+        "2018 MEGA-TINS MEGA PACK",
+        "2025 MEGA-PACK TIN",
+        "STAR PACK: VRAINS"
     ],
     "related_card": [
         "Gouki Bearhug",

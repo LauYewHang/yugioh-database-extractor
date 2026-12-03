@@ -1,11 +1,13 @@
 {
+    "password": 81167171,
+    "forbidden_limited_status": null,
     "name": "Hero Spirit",
     "filename": "Hero_Spirit",
     "card_text": "During the Battle Phase, if an \"Elemental HERO\" monster you controlled was destroyed by battle this turn: Make the Battle Damage from 1 of your opponent's monsters 0.",
     "release_date": "2007-03-09",
     "available_set": [
-        "DUELIST PACK SPECIAL EDITION",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK"
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "DUELIST PACK SPECIAL EDITION"
     ],
     "related_card": [
         "Contrast HERO Chaos",

@@ -1,0 +1,23 @@
+{
+    "password": 54582424,
+    "forbidden_limited_status": null,
+    "name": "Blue Mountain Butterspy",
+    "filename": "Blue_Mountain_Butterspy",
+    "card_text": "Cannot be Normal Summoned/Set. When you Normal Summon a Warrior monster: You can Special Summon this card from your hand. Cannot be used as Synchro Material.",
+    "release_date": 1373558400,
+    "available_set": [
+        "LEGENDARY HERO DECKS",
+        "NUMBER HUNTERS"
+    ],
+    "related_card": [
+        16366944,
+        75797046
+    ],
+    "attribute": 12,
+    "attack": 0,
+    "defense": 1700,
+    "monster_type": 15,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

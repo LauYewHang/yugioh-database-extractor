@@ -1,18 +1,20 @@
 {
+    "password": 89312388,
+    "forbidden_limited_status": null,
     "name": "Elemental HERO Prisma",
     "filename": "Elemental_HERO_Prisma",
     "card_text": "Once per turn: You can reveal 1 Fusion Monster from your Extra Deck, then send 1 of the Fusion Materials whose name is mentioned on that card from your Deck to the GY; this card's name becomes the sent monster's until the End Phase.",
     "release_date": "2008-03-23",
     "available_set": [
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "GOLD SERIES 3",
-        "QUARTER CENTURY BONANZA",
-        "PREMIUM GOLD: RETURN OF THE BLING",
-        "FUSION ENFORCERS",
-        "DUELIST PACK COLLECTION - JADEN YUKI - TIN",
         "RA YELLOW MEGA PACK",
         "SPEED DUEL GX: MIDTERM DESTRUCTION",
+        "GOLD SERIES 3",
+        "PREMIUM GOLD: RETURN OF THE BLING",
+        "DUELIST PACK COLLECTION - JADEN YUKI - TIN",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "QUARTER CENTURY BONANZA",
         "BATTLES OF LEGEND - CHAPTER 1",
+        "FUSION ENFORCERS",
         "DUEL TERMINAL 3"
     ],
     "related_card": [

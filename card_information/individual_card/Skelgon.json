@@ -1,11 +1,13 @@
 {
+    "password": 32355828,
+    "forbidden_limited_status": null,
     "name": "Skelgon",
     "filename": "Skelgon",
     "card_text": "\"The Snake Hair\" + \"Blackland Fire Dragon\"",
     "release_date": "2014-07-25",
     "available_set": [
-        "ASTRAL PACK FIVE",
-        "BATTLES OF LEGEND: TERMINAL REVENGE"
+        "BATTLES OF LEGEND: TERMINAL REVENGE",
+        "ASTRAL PACK FIVE"
     ],
     "related_card": [
         "Blackland Fire Dragon",

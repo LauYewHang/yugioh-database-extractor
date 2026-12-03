@@ -1,4 +1,6 @@
 {
+    "password": 10928224,
+    "forbidden_limited_status": null,
     "name": "Amazoness Baby Tiger",
     "filename": "Amazoness_Baby_Tiger",
     "card_text": "This card's name becomes \"Amazoness Tiger\" while on the field or in the GY. If an \"Amazoness\" monster is Normal or Special Summoned to your field while this card is in your hand or GY: You can Special Summon this card. You can only use this effect of \"Amazoness Baby Tiger\" once per turn. Gains 100 ATK for each \"Amazoness\" card in your GY.",
@@ -8,7 +10,7 @@
         "LEGENDARY DUELISTS"
     ],
     "related_card": [
-        "Amazoness Archer (Updated from: Amazon Archer)",
+        "Amazoness Archer",
         "Amazoness Archers",
         "Amazoness Augusta",
         "Amazoness Blowpiper",

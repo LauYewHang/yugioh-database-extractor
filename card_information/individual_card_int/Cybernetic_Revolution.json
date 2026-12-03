@@ -1,0 +1,24 @@
+{
+    "password": 18597560,
+    "forbidden_limited_status": null,
+    "name": "Cybernetic Revolution",
+    "filename": "Cybernetic_Revolution",
+    "card_text": "Tribute 1 \"Cyber Dragon\"; Special Summon 1 Fusion Monster from your Extra Deck that lists a \"Cyber Dragon\" monster as material, but it cannot attack directly, and is destroyed during the End Phase of the next turn. You can only activate 1 \"Cybernetic Revolution\" per turn.",
+    "release_date": 1538064000,
+    "available_set": [
+        "LEGENDARY DUELISTS: WHITE DRAGON ABYSS",
+        "LEGENDARY DUELISTS: SEASON 2",
+        "STRUCTURE DECK: CYBER STRIKE"
+    ],
+    "related_card": [
+        79229522,
+        64599569,
+        23893227,
+        1546123,
+        74157028,
+        56100345,
+        82428674
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

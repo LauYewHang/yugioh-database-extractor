@@ -1,11 +1,13 @@
 {
+    "password": 6218704,
+    "forbidden_limited_status": null,
     "name": "Odd-Eyes Arcray Dragon",
     "filename": "Odd_Eyes_Arcray_Dragon",
     "card_text": "4 Dragon monsters (1 Fusion, 1 Synchro, 1 Xyz, and 1 Pendulum)\n(This card is always treated as \"Supreme King Z-ARC\".)\nThis face-down card in the Extra Deck must first be either Fusion Summoned, or Special Summoned by Tributing 1 Level 12 DARK \"Supreme King Z-ARC\". If this card is Special Summoned from the Extra Deck: You can place 1 Pendulum Monster from your Deck in your Pendulum Zone. If this card in the Monster Zone is destroyed: You can place this card in your Pendulum Zone.",
     "release_date": "2023-10-20",
     "available_set": [
-        "RARITY COLLECTION 5",
-        "AGE OF OVERLORD"
+        "AGE OF OVERLORD",
+        "RARITY COLLECTION 5"
     ],
     "related_card": [
         "Astrograph Sorcerer",

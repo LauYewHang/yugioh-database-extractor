@@ -1,0 +1,24 @@
+{
+    "password": 66403530,
+    "forbidden_limited_status": null,
+    "name": "Topologic Zeroboros",
+    "filename": "Topologic_Zeroboros",
+    "card_text": "2+ Effect Monsters\nYou cannot Summon/Set monsters to any Extra Monster Zone this card points to. Gains 200 ATK for each banished card. If another monster is Special Summoned to a zone a Link Monster points to, while this monster is on the field: Banish all cards on the field. Once per turn, during the Standby Phase of the next turn after this card was banished by its own effect: Special Summon this banished card.",
+    "release_date": 1565884800,
+    "available_set": [
+        "BATTLES OF LEGEND: ARMAGEDDON",
+        "CROSSOVER BREAKERS",
+        "STRUCTURE DECK: ROKKET REVOLT"
+    ],
+    "related_card": [
+        67288539,
+        41348446
+    ],
+    "attribute": 12,
+    "attack": 3000,
+    "defense": null,
+    "monster_type": 27,
+    "monster_card_type": 8194,
+    "link_rating": 4,
+    "link_arrow": 650
+}

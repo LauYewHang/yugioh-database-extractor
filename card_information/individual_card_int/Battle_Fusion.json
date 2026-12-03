@@ -1,0 +1,36 @@
+{
+    "password": 43225434,
+    "forbidden_limited_status": null,
+    "name": "Battle Fusion",
+    "filename": "Battle_Fusion",
+    "card_text": "When an attack is declared involving a Fusion Monster you control and an opponent's monster: That monster you control gains ATK equal to the ATK of the opponent's monster, until the end of the Damage Step. You can only activate 1 \"Battle Fusion\" per turn.",
+    "release_date": 1398355200,
+    "available_set": [
+        "DRAGONS OF LEGEND",
+        "DRAGONS OF LEGEND: THE COMPLETE SERIES",
+        "FUSION ENFORCERS"
+    ],
+    "related_card": [
+        3410461,
+        44352516,
+        18438874,
+        82896870,
+        43698897,
+        43331750,
+        35622739,
+        39049051,
+        48048590,
+        43227,
+        25586143,
+        61677004,
+        70369116,
+        89176044,
+        80831721,
+        96227613,
+        15839054,
+        40237839,
+        1948619
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

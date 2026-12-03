@@ -1,12 +1,14 @@
 {
+    "password": 99348756,
+    "forbidden_limited_status": null,
     "name": "Valkyrian Knight",
     "filename": "Valkyrian_Knight",
     "card_text": "Monsters your opponent controls cannot target Warrior monsters for attacks, except \"Valkyrian Knight\". When this card is destroyed by battle and sent to the GY: You can banish this card and 1 Warrior monster from your GY, then target 1 Level 5 or higher Warrior monster in your GY; Special Summon that target.",
     "release_date": "2013-01-25",
     "available_set": [
-        "LEGENDARY DECKS II",
+        "SPEED DUEL: BATTLE CITY FINALS",
         "COSMO BLAZER",
-        "SPEED DUEL: BATTLE CITY FINALS"
+        "LEGENDARY DECKS II"
     ],
     "related_card": [],
     "attribute": "FIRE",

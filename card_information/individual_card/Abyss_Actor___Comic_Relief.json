@@ -1,11 +1,13 @@
 {
+    "password": 15308295,
+    "forbidden_limited_status": null,
     "name": "Abyss Actor - Comic Relief",
     "filename": "Abyss_Actor___Comic_Relief",
     "card_text": "You take no battle damage from attacks involving this card. Once per turn, during your Standby Phase: Give control of this card to your opponent. Once per turn, if control of this face-up card changes: Activate this effect; the owner of this card can destroy 1 Set \"Abyss Script\" Spell in their Spell & Trap Zone.",
     "release_date": "2018-09-28",
     "available_set": [
-        "LEGENDARY DUELISTS: SEASON 2",
-        "LEGENDARY DUELISTS: WHITE DRAGON ABYSS"
+        "LEGENDARY DUELISTS: WHITE DRAGON ABYSS",
+        "LEGENDARY DUELISTS: SEASON 2"
     ],
     "related_card": [
         "Abyss Actor - Curtain Raiser",

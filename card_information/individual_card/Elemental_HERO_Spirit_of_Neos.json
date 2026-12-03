@@ -1,12 +1,14 @@
 {
+    "password": 13256226,
+    "forbidden_limited_status": null,
     "name": "Elemental HERO Spirit of Neos",
     "filename": "Elemental_HERO_Spirit_of_Neos",
     "card_text": "When an opponent's monster declares an attack: You can Special Summon this card from your hand in Defense Position, and if you do, it cannot be destroyed by battle. If this card is Special Summoned: You can add from your Deck to your hand 1 \"Polymerization\" or 1 Spell/Trap that mentions an \"Elemental HERO\" monster's card name. During your Main Phase: You can shuffle this card into the Deck, and if you do, Special Summon 1 \"Elemental HERO\" Normal Monster from your Deck. You can only use each effect of \"Elemental HERO Spirit of Neos\" once per turn.",
     "release_date": "2022-08-05",
     "available_set": [
-        "POWER OF THE ELEMENTS",
         "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
-        "2025 MEGA-PACK TIN"
+        "2025 MEGA-PACK TIN",
+        "POWER OF THE ELEMENTS"
     ],
     "related_card": [
         "A Hero Lives",

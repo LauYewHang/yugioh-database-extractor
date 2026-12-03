@@ -1,4 +1,6 @@
 {
+    "password": 87608852,
+    "forbidden_limited_status": null,
     "name": "Temperance of Prophecy",
     "filename": "Temperance_of_Prophecy",
     "card_text": "During your Main Phase, if you have activated a \"Spellbook\" Spell Card previously this turn: You can Tribute this card; Special Summon 1 Level 5 or higher LIGHT or DARK Spellcaster-Type monster from your Deck. You cannot Special Summon another Level 5 or higher monster during the turn you activate this effect.",
@@ -7,7 +9,7 @@
         "RETURN OF THE DUELIST"
     ],
     "related_card": [
-        "Hidden Spellbook (Updated from: Hidden Book of Spell)",
+        "Hidden Spellbook",
         "Spellbook Library of the Crescent",
         "Spellbook Library of the Heliosphere",
         "Spellbook Magician of Prophecy",
@@ -22,7 +24,7 @@
         "Spellbook of the Grand Circle",
         "Spellbook of the Master",
         "Spellbook of Wisdom",
-        "Spellbook Organization (Updated from: Pigeonholing Books of Spell)",
+        "Spellbook Organization",
         "Spellbook Star Hall",
         "Stoic of Prophecy",
         "The Grand Spellbook Tower"

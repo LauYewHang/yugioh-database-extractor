@@ -1,0 +1,25 @@
+{
+    "password": 1539051,
+    "forbidden_limited_status": null,
+    "name": "Space Gift",
+    "filename": "Space_Gift",
+    "card_text": "Draw 1 card for each different \"Neo-Spacian\" name on the monsters you control.",
+    "release_date": 1210608000,
+    "available_set": [
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "OTS TOURNAMENT PACK 8",
+        "LIGHT OF DESTRUCTION"
+    ],
+    "related_card": [
+        54959865,
+        17955766,
+        43237273,
+        89621922,
+        17732278,
+        80344569,
+        78734254,
+        13857930
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

@@ -1,13 +1,15 @@
 {
+    "password": 47436247,
+    "forbidden_limited_status": null,
     "name": "Shien's Dojo",
     "filename": "Shien_s_Dojo",
     "card_text": "Each time a \"Six Samurai\" monster(s) is Normal or Special Summoned, place 1 Bushido Counter on this card. You can send this card to the GY; Special Summon 1 \"Six Samurai\" or \"Shien\" Effect Monster from your Main Deck, whose Level is less than or equal to the number of Bushido Counters on this card.",
     "release_date": "2011-05-10",
     "available_set": [
-        "SPIRIT WARRIORS",
-        "SAMURAI WARLORDS STRUCTURE DECK",
+        "QUARTER CENTURY STAMPEDE",
         "EXTREME VICTORY",
-        "QUARTER CENTURY STAMPEDE"
+        "SAMURAI WARLORDS STRUCTURE DECK",
+        "SPIRIT WARRIORS"
     ],
     "related_card": [
         "Anarchist Monk of the Six Samurai",

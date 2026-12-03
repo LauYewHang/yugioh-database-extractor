@@ -1,0 +1,43 @@
+{
+    "password": 79519259,
+    "forbidden_limited_status": null,
+    "name": "Nightwinged Cleric",
+    "filename": "Nightwinged_Cleric",
+    "card_text": "1 Tuner + 1+ non-Tuners\nIf this card is Special Summoned: You can Set 1 \"Assault Mode Activate\" from your hand, Deck, or GY. It can be activated this turn. You can discard 1 card; add to your hand or Special Summon 1 monster from your Deck that mentions \"Assault Mode Activate\", also you cannot Special Summon from the Extra Deck for the rest of this turn, except Synchro Monsters. You can only use each effect of \"Nightwinged Cleric\" once per turn.",
+    "release_date": 1770307200,
+    "available_set": [
+        "BURST PROTOCOL"
+    ],
+    "related_card": [
+        40048324,
+        14553285,
+        3431737,
+        86098176,
+        77036039,
+        80280737,
+        88332693,
+        74431740,
+        56252810,
+        39015,
+        18711696,
+        38898779,
+        50604072,
+        1764972,
+        91002901,
+        37169670,
+        23219323,
+        49826746,
+        74644400,
+        77336644,
+        82323997,
+        61257789,
+        47027714
+    ],
+    "attribute": 16,
+    "attack": 2500,
+    "defense": 2500,
+    "monster_type": 18,
+    "monster_card_type": 18,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

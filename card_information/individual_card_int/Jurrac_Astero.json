@@ -1,0 +1,42 @@
+{
+    "password": 52553102,
+    "forbidden_limited_status": null,
+    "name": "Jurrac Astero",
+    "filename": "Jurrac_Astero",
+    "card_text": "1 Tuner + 1+ non-Tuner Dinosaur monsters\nIf this card is Synchro Summoned: You can Set 1 \"Jurrac\" Spell/Trap from your Deck or GY. Once per turn, when your opponent would Special Summon a monster(s) (Quick Effect): You can banish 2 Dinosaur monsters from your GY; negate the Summon, and if you do, destroy that monster(s). During your opponent's turn (Quick Effect): You can banish 2 \"Jurrac\" monsters from your GY, including this card; Special Summon 1 \"Jurrac Meteor\" from your Extra Deck (this is treated as a Synchro Summon).",
+    "release_date": 1749744000,
+    "available_set": [
+        "BATTLES OF LEGEND: MONSTER MAYHEM"
+    ],
+    "related_card": [
+        80727721,
+        8594079,
+        17948378,
+        43332022,
+        80032567,
+        11012887,
+        16111820,
+        71106375,
+        5479217,
+        93170499,
+        17548456,
+        36717258,
+        23927545,
+        45711266,
+        44689688,
+        48411996,
+        20568404,
+        85028288,
+        62701967,
+        59312550,
+        65961683,
+        89948817
+    ],
+    "attribute": 14,
+    "attack": 2500,
+    "defense": 2300,
+    "monster_type": 9,
+    "monster_card_type": 18,
+    "level_rank_type": 1,
+    "level_rank_rating": 10
+}

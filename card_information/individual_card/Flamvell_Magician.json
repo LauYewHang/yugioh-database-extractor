@@ -1,12 +1,14 @@
 {
+    "password": 95621257,
+    "forbidden_limited_status": null,
     "name": "Flamvell Magician",
     "filename": "Flamvell_Magician",
     "card_text": "Gains 400 ATK while you control an \"Ally of Justice\" monster.",
     "release_date": "2009-11-10",
     "available_set": [
-        "DUEL TERMINAL 1",
         "HIDDEN ARSENAL",
-        "HIDDEN ARSENAL CHAPTER 1"
+        "HIDDEN ARSENAL CHAPTER 1",
+        "DUEL TERMINAL 1"
     ],
     "related_card": [
         "Ally of Justice Catastor",

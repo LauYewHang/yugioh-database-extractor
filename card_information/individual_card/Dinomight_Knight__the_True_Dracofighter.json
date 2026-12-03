@@ -1,12 +1,14 @@
 {
+    "password": 58984738,
+    "forbidden_limited_status": null,
     "name": "Dinomight Knight, the True Dracofighter",
     "filename": "Dinomight_Knight__the_True_Dracofighter",
     "card_text": "To Tribute Summon this card face-up, you can Tribute a Continuous Spell/Trap you control, instead of a monster. Once per turn, when your opponent activates a card or effect while you control this Tribute Summoned monster (Quick Effect): You can take 1 \"True Draco\" or \"True King\" Continuous Trap from your Deck, and either activate it or add it to your hand.",
     "release_date": "2017-05-05",
     "available_set": [
-        "MAXIMUM CRISIS",
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
         "FISTS OF THE GADGETS",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "MAXIMUM CRISIS"
     ],
     "related_card": [
         "Disciples of the True Dracophoenix",

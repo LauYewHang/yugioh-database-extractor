@@ -1,12 +1,14 @@
 {
+    "password": 66399675,
+    "forbidden_limited_status": null,
     "name": "Gishki Chain",
     "filename": "Gishki_Chain",
     "card_text": "If this card is Normal Summoned: Look at the top 3 cards of your Deck, you can reveal 1 Ritual Monster or 1 Ritual Spell Card among them and add it to your hand, also after that, place any remaining cards on the top of your Deck in any order.",
     "release_date": "2011-09-29",
     "available_set": [
         "DUEL TERMINAL 5B",
-        "HIDDEN ARSENAL 5 STEELSWARM INVASION",
-        "THE SECRET FORCES"
+        "THE SECRET FORCES",
+        "HIDDEN ARSENAL 5 STEELSWARM INVASION"
     ],
     "related_card": [
         "Aquamirror Illusion",

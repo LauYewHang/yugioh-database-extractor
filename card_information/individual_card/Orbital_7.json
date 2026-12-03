@@ -1,11 +1,13 @@
 {
+    "password": 71071546,
+    "forbidden_limited_status": null,
     "name": "Orbital 7",
     "filename": "Orbital_7",
     "card_text": "When this card is flipped face-up: Place 1 You Got It Boss! Counter on it. You can remove all You Got It Boss! Counters on this card; its ATK becomes 2000. After you change this card's ATK with this effect, it cannot attack your opponent directly for the rest of this turn, and is sent to the GY during the End Phase. You can Tribute this card to target 1 \"Photon\" or \"Galaxy\" monster in your GY; add that target to your hand.",
     "release_date": "2013-01-25",
     "available_set": [
-        "COSMO BLAZER",
-        "QUARTER CENTURY STAMPEDE"
+        "QUARTER CENTURY STAMPEDE",
+        "COSMO BLAZER"
     ],
     "related_card": [
         "Eternal Galaxy",

@@ -1,0 +1,34 @@
+{
+    "password": 72330894,
+    "forbidden_limited_status": 1,
+    "name": "Simorgh, Bird of Sovereignty",
+    "filename": "Simorgh__Bird_of_Sovereignty",
+    "card_text": "2+ monsters, including a Winged Beast monster\nCannot be used as Link Material. Your opponent cannot target this card or a Winged Beast monster(s) this card points to with card effects. If this card would be destroyed by battle, you can destroy 1 other \"Simorgh\" card you control instead. During the End Phase: You can Special Summon 1 Winged Beast monster from your hand or Deck, with a Level equal to or lower than the total number of unused Spell & Trap Zones on the field. You can only use this effect of \"Simorgh, Bird of Sovereignty\" once per turn.",
+    "release_date": 1584633600,
+    "available_set": [
+        "DUEL OVERLOAD"
+    ],
+    "related_card": [
+        11366199,
+        92223430,
+        22586618,
+        28617139,
+        64002884,
+        57823578,
+        86489182,
+        50820852,
+        96214561,
+        23619206,
+        14989021,
+        52843699,
+        59707204,
+        95192919
+    ],
+    "attribute": 16,
+    "attack": 2400,
+    "defense": null,
+    "monster_type": 16,
+    "monster_card_type": 8194,
+    "link_rating": 3,
+    "link_arrow": 14
+}

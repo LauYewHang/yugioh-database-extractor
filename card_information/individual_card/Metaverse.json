@@ -1,16 +1,18 @@
 {
+    "password": 89208725,
+    "forbidden_limited_status": null,
     "name": "Metaverse",
     "filename": "Metaverse",
     "card_text": "Take 1 Field Spell from your Deck, and either activate it or add it to your hand.",
     "release_date": "2017-10-20",
     "available_set": [
-        "STRUCTURE DECK: LEGEND OF THE CRYSTAL BEASTS",
-        "CIRCUIT BREAK",
         "STRUCTURE DECK: SPIRIT CHARMERS",
         "OTS TOURNAMENT PACK 11",
+        "STRUCTURE DECK: ZOMBIE HORDE",
         "Speed Duel: Battle City Box",
+        "CIRCUIT BREAK",
         "SPEED DUEL TOURNAMENT PACK 4",
-        "STRUCTURE DECK: ZOMBIE HORDE"
+        "STRUCTURE DECK: LEGEND OF THE CRYSTAL BEASTS"
     ],
     "related_card": [],
     "spell_trap_type": "Trap",

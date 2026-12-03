@@ -1,11 +1,13 @@
 {
+    "password": 12694768,
+    "forbidden_limited_status": null,
     "name": "Abaki",
     "filename": "Abaki",
     "card_text": "When this card is destroyed and sent to the Graveyard by battle, both players take 500 damage.",
     "release_date": "2006-11-15",
     "available_set": [
-        "STARTER DECK SYRUS TRUESDALE",
-        "CYBERDARK IMPACT"
+        "CYBERDARK IMPACT",
+        "STARTER DECK SYRUS TRUESDALE"
     ],
     "related_card": [],
     "attribute": "FIRE",

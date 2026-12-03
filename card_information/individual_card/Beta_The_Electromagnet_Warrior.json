@@ -1,11 +1,13 @@
 {
+    "password": 79418928,
+    "forbidden_limited_status": null,
     "name": "Beta The Electromagnet Warrior",
     "filename": "Beta_The_Electromagnet_Warrior",
     "card_text": "If this card is Normal or Special Summoned: You can add 1 Level 4 or lower \"Magnet Warrior\" monster from your Deck to your hand, except \"Beta The Electromagnet Warrior\". You can only use this effect of \"Beta The Electromagnet Warrior\" once per turn. During your opponent's turn (Quick Effect): You can Tribute this card; Special Summon 1 Level 4 \"Magnet Warrior\" monster from your Deck.",
     "release_date": "2016-10-21",
     "available_set": [
-        "MAZE OF MUERTOS",
-        "STRUCTURE DECK : YUGI MUTO"
+        "STRUCTURE DECK : YUGI MUTO",
+        "MAZE OF MUERTOS"
     ],
     "related_card": [
         "Alpha The Electromagnet Warrior",

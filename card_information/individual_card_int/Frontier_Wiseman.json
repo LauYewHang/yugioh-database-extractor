@@ -1,0 +1,23 @@
+{
+    "password": 38742075,
+    "forbidden_limited_status": null,
+    "name": "Frontier Wiseman",
+    "filename": "Frontier_Wiseman",
+    "card_text": "Negate any Spell effects that target a Warrior-Type monster you control, and if you do, destroy that card.",
+    "release_date": 1054828800,
+    "available_set": [
+        "LEGACY OF DARKNESS",
+        "DARK BEGINNING 2",
+        "BATTLE PACK 3 MONSTER LEAGUE"
+    ],
+    "related_card": [
+        80071763
+    ],
+    "attribute": 15,
+    "attack": 1600,
+    "defense": 800,
+    "monster_type": 18,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

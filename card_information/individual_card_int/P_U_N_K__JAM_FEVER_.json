@@ -1,0 +1,36 @@
+{
+    "password": 11441009,
+    "forbidden_limited_status": null,
+    "name": "P.U.N.K. JAM FEVER!",
+    "filename": "P_U_N_K__JAM_FEVER_",
+    "card_text": "2 Level 8 monsters\nOnce per turn, you can also Xyz Summon \"P.U.N.K. JAM FEVER!\" by using a \"P.U.N.K.\" Fusion or Synchro Monster you control. You can pay 600 LP, then detach 1 material from this card; draw 1 card. When another monster's effect is activated and you have a Level 3 Psychic monster in your GY (Quick Effect): You can detach 1 material from this card; negate the activation, and if you do, destroy that monster. You can only use each effect of \"P.U.N.K. JAM FEVER!\" once per turn.",
+    "release_date": 1749744000,
+    "available_set": [
+        "BATTLES OF LEGEND: MONSTER MAYHEM"
+    ],
+    "related_card": [
+        17691568,
+        50642380,
+        81192859,
+        43685562,
+        82041999,
+        70070211,
+        6609736,
+        55920742,
+        81914447,
+        75046994,
+        19535693,
+        28403802,
+        49370016,
+        44708154,
+        18313046,
+        13258285
+    ],
+    "attribute": 11,
+    "attack": 2800,
+    "defense": 600,
+    "monster_type": 21,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 8
+}

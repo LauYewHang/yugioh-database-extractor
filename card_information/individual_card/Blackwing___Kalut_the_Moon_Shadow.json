@@ -1,16 +1,18 @@
 {
+    "password": 85215458,
+    "forbidden_limited_status": null,
     "name": "Blackwing - Kalut the Moon Shadow",
     "filename": "Blackwing___Kalut_the_Moon_Shadow",
     "card_text": "During the Damage Step, when your \"Blackwing\" monster battles (Quick Effect): You can send this card from your hand to the GY; that monster gains 1400 ATK until the end of this turn.",
     "release_date": "2009-05-12",
     "available_set": [
-        "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "MAZE OF MEMORIES",
-        "GOLD SERIES 3",
-        "QUARTER CENTURY BONANZA",
         "DUELIST LEAGUE 2",
-        "RAGING BATTLE",
-        "ASTRAL PACK FOUR"
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "GOLD SERIES 3",
+        "ASTRAL PACK FOUR",
+        "MAZE OF MEMORIES",
+        "QUARTER CENTURY BONANZA",
+        "RAGING BATTLE"
     ],
     "related_card": [
         "Against the Wind",

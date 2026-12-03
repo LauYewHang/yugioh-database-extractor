@@ -1,11 +1,13 @@
 {
+    "password": 6021033,
+    "forbidden_limited_status": null,
     "name": "Doomkaiser Dragon",
     "filename": "Doomkaiser_Dragon",
     "card_text": "\"Plaguespreader Zombie\" + 1+ non-Tuner Zombie monsters\nWhen this card is Special Summoned: You can target 1 Zombie monster in your opponent's GY; Special Summon that target to your field in Attack Position, but destroy it when this card leaves the field.",
     "release_date": "2008-11-18",
     "available_set": [
-        "DUELIST LEAGUE 16",
         "CROSSROADS OF CHAOS",
+        "DUELIST LEAGUE 16",
         "BATTLES OF LEGEND: CRYSTAL REVENGE"
     ],
     "related_card": [

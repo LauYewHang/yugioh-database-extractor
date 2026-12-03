@@ -1,0 +1,29 @@
+{
+    "password": 81945678,
+    "forbidden_limited_status": null,
+    "name": "Joker's Wild",
+    "filename": "Joker_s_Wild",
+    "card_text": "During the Main or Battle Phase: Send 1 Spell from your Deck to the GY that mentions all of \"Queen's Knight\", \"King's Knight\", and \"Jack's Knight\"; this effect becomes that card's activation effect. During the End Phase, if this card is in your GY: You can target 1 LIGHT Warrior monster in your GY; shuffle it into the Deck, and if you do, add this card to your hand. You can only use each effect of \"Joker's Wild\" once per turn.",
+    "release_date": 1625760000,
+    "available_set": [
+        "SPEED DUEL: BATTLE CITY FINALS",
+        "KING'S COURT"
+    ],
+    "related_card": [
+        6150044,
+        93880808,
+        28340377,
+        29062925,
+        56673112,
+        90876561,
+        29284413,
+        92067220,
+        64788463,
+        25652259,
+        58415502,
+        11020863,
+        55557574
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

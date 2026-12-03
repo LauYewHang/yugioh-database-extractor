@@ -1,16 +1,18 @@
 {
+    "password": 1784619,
+    "forbidden_limited_status": null,
     "name": "Uraby",
     "filename": "Uraby",
     "card_text": "Fast on its feet, this dinosaur rips enemies to shreds with its sharp claws.",
     "release_date": "2002-03-08",
     "available_set": [
+        "SPEED DUEL STARTER DECKS: ULTIMATE PREDATORS",
+        "LEGEND OF BLUE EYES WHITE DRAGON",
+        "STARTER DECK KAIBA",
+        "STARTER DECK KAIBA Evolution",
         "STARTER DECK PEGASUS",
         "DARK BEGINNING 1",
-        "SPEED DUEL STARTER DECKS: ULTIMATE PREDATORS",
-        "STARTER DECK KAIBA",
-        "LEGEND OF BLUE EYES WHITE DRAGON (LC01 25th Anniversary Edition)",
-        "STARTER DECK KAIBA Evolution",
-        "LEGEND OF BLUE EYES WHITE DRAGON"
+        "LEGEND OF BLUE EYES WHITE DRAGON (LC01 25th Anniversary Edition)"
     ],
     "related_card": [],
     "attribute": "EARTH",

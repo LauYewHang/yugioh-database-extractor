@@ -1,14 +1,16 @@
 {
+    "password": 9742784,
+    "forbidden_limited_status": null,
     "name": "Jet Synchron",
     "filename": "Jet_Synchron",
     "card_text": "If this card is sent to the GY as Synchro Material: You can add 1 \"Junk\" monster from your Deck to your hand. If this card is in your GY: You can send 1 card from your hand to the GY; Special Summon this card, but banish it when it leaves the field. You can only use 1 \"Jet Synchron\" effect per turn, and only once that turn.",
     "release_date": "2015-08-28",
     "available_set": [
-        "MAZE OF MILLENNIA",
-        "Legendary 5D's Decks",
-        "OTS TOURNAMENT PACK 9",
-        "SYNCHRON EXTREME STRUCTURE DECK",
         "Phantom Revenge",
+        "Legendary 5D's Decks",
+        "SYNCHRON EXTREME STRUCTURE DECK",
+        "OTS TOURNAMENT PACK 9",
+        "MAZE OF MILLENNIA",
         "LEGENDARY DUELISTS: MAGICAL HERO"
     ],
     "related_card": [

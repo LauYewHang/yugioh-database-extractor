@@ -1,18 +1,20 @@
 {
+    "password": 69279219,
+    "forbidden_limited_status": null,
     "name": "My Body as a Shield",
     "filename": "My_Body_as_a_Shield",
     "card_text": "When your opponent activates a Spell/Trap Card or monster effect that would destroy a monster(s) on the field: Pay 1500 LP; negate the activation, and if you do, destroy it.",
     "release_date": "2003-10-10",
     "available_set": [
-        "DARK REVELATION Volume 1",
-        "OTS TOURNAMENT PACK 10",
-        "GOLD SERIES 3",
-        "CHAMPION PACK GAME ONE",
-        "PREMIUM GOLD: RETURN OF THE BLING",
         "DUEL TERMINAL 5A",
+        "GOLD SERIES 3",
         "TURBO PACK BOOSTER TWO",
+        "PREMIUM GOLD: RETURN OF THE BLING",
+        "DARK REVELATION Volume 1",
         "MAGICIAN'S FORCE",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
+        "OTS TOURNAMENT PACK 10",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
+        "CHAMPION PACK GAME ONE"
     ],
     "related_card": [],
     "spell_trap_type": "Spell",

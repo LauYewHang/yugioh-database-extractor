@@ -1,11 +1,13 @@
 {
+    "password": 88032368,
+    "forbidden_limited_status": null,
     "name": "Second Booster",
     "filename": "Second_Booster",
     "card_text": "You can Tribute this card to select 1 face-up Attack Position monster you control. The selected monster gains 1500 ATK until the End Phase.",
     "release_date": "2010-05-11",
     "available_set": [
-        "THE SHINING DARKNESS",
-        "DUELIST PACK - YUSEI 3 -"
+        "DUELIST PACK - YUSEI 3 -",
+        "THE SHINING DARKNESS"
     ],
     "related_card": [],
     "attribute": "FIRE",

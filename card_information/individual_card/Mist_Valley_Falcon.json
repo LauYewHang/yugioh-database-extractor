@@ -1,14 +1,16 @@
 {
+    "password": 82199284,
+    "forbidden_limited_status": null,
     "name": "Mist Valley Falcon",
     "filename": "Mist_Valley_Falcon",
     "card_text": "Cannot declare an attack unless you return 1 card you control to the hand.",
     "release_date": "2010-05-25",
     "available_set": [
+        "BATTLE PACK 3 MONSTER LEAGUE",
         "HIDDEN ARSENAL 2",
-        "DUEL TERMINAL 2",
-        "DRAGUNITY LEGION STRUCTURE DECK",
         "HIDDEN ARSENAL CHAPTER 1",
-        "BATTLE PACK 3 MONSTER LEAGUE"
+        "DRAGUNITY LEGION STRUCTURE DECK",
+        "DUEL TERMINAL 2"
     ],
     "related_card": [
         "Mist Condor",

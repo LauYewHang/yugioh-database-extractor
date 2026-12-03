@@ -1,15 +1,17 @@
 {
+    "password": 90238142,
+    "forbidden_limited_status": null,
     "name": "Harpie Channeler",
     "filename": "Harpie_Channeler",
     "card_text": "You can discard 1 \"Harpie\" card; Special Summon 1 \"Harpie\" monster from your Deck in Defense Position, except \"Harpie Channeler\". You can only use this effect of \"Harpie Channeler\" once per turn. While you control a Dragon monster, this card's Level becomes 7. This card's name becomes \"Harpie Lady\" while on the field or in the GY.",
     "release_date": "2013-05-17",
     "available_set": [
+        "QUARTER CENTURY STAMPEDE",
         "2014 MEGA-TINS MEGA PACK",
         "SPEED DUEL: BATTLE CITY FINALS",
         "LEGENDARY DUELISTS: SEASON 2",
-        "LORD OF THE TACHYON GALAXY",
         "The Lost Art Promotion",
-        "QUARTER CENTURY STAMPEDE"
+        "LORD OF THE TACHYON GALAXY"
     ],
     "related_card": [
         "Alluring Mirror Split",

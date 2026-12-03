@@ -1,0 +1,37 @@
+{
+    "password": 47222536,
+    "forbidden_limited_status": null,
+    "name": "Dark Magical Circle",
+    "filename": "Dark_Magical_Circle",
+    "card_text": "When this card is activated: Look at the top 3 cards of your Deck, then you can reveal 1 of them that is \"Dark Magician\" or a Spell/Trap that mentions \"Dark Magician\", and add it to your hand, also place the remaining cards on top of your Deck in any order. If \"Dark Magician\" is Normal or Special Summoned to your field (except during the Damage Step): You can target 1 card your opponent controls; banish it. You can only use each effect of \"Dark Magical Circle\" once per turn.",
+    "release_date": 1470326400,
+    "available_set": [
+        "THE DARK ILLUSION",
+        "OTS TOURNAMENT PACK 18",
+        "DUEL POWER",
+        "MAZE OF MUERTOS",
+        "LEGENDARY DUELISTS: MAGICAL HERO",
+        "LEGENDARY DUELISTS: SEASON 3",
+        "2017 MEGA-TINS MEGA PACK",
+        "LEGENDARY DRAGON DECKS"
+    ],
+    "related_card": [
+        54878729,
+        41735184,
+        71440209,
+        41350417,
+        46986414,
+        59400890,
+        41721210,
+        342673,
+        88570003,
+        12266229,
+        47963370,
+        35191415,
+        7084129,
+        23020408,
+        3078380
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

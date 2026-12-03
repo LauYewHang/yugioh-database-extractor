@@ -1,0 +1,27 @@
+{
+    "password": 50185950,
+    "forbidden_limited_status": null,
+    "name": "Relinkuriboh",
+    "filename": "Relinkuriboh",
+    "card_text": "If this card is Tributed: Draw 1 card. If your monster would be destroyed by battle, you can banish this card from your GY instead.",
+    "release_date": 1461081600,
+    "available_set": [
+        "INVASION: VENGEANCE SPECIAL EDITION",
+        "STRUCTURE DECK : LAIR OF DARKNESS",
+        "ADVENT CALENDAR 2019",
+        "SHONEN JUMP membership Promotional Card - April 2016 -"
+    ],
+    "related_card": [
+        85787173,
+        71036835,
+        78355370,
+        88232397
+    ],
+    "attribute": 12,
+    "attack": 300,
+    "defense": 200,
+    "monster_type": 3,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 1
+}

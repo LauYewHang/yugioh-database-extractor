@@ -1,11 +1,13 @@
 {
+    "password": 14812659,
+    "forbidden_limited_status": null,
     "name": "Risebell the Star Psycher",
     "filename": "Risebell_the_Star_Psycher",
     "card_text": "Once per turn, during either player's turn: You can target 1 face-up monster on the field; increase its Level by 1.",
     "release_date": "2013-11-08",
     "available_set": [
-        "2014 MEGA-TINS MEGA PACK",
-        "SHADOW SPECTERS"
+        "SHADOW SPECTERS",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [],
     "attribute": "WIND",

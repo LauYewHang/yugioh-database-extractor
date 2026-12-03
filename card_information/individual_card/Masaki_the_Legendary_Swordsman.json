@@ -1,15 +1,17 @@
 {
+    "password": 44287299,
+    "forbidden_limited_status": null,
     "name": "Masaki the Legendary Swordsman",
     "filename": "Masaki_the_Legendary_Swordsman",
     "card_text": "Legendary swordmaster Masaki is a veteran of over 100 battles.",
     "release_date": "2002-03-08",
     "available_set": [
-        "STARTER DECK JOEY",
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "DARK BEGINNING 1",
         "SPEED DUEL STARTER DECK: DUELISTS OF TOMORROW",
-        "LEGEND OF BLUE EYES WHITE DRAGON (LC01 25th Anniversary Edition)",
-        "LEGEND OF BLUE EYES WHITE DRAGON"
+        "LEGEND OF BLUE EYES WHITE DRAGON",
+        "STARTER DECK JOEY",
+        "DARK BEGINNING 1",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "LEGEND OF BLUE EYES WHITE DRAGON (LC01 25th Anniversary Edition)"
     ],
     "related_card": [
         "Flame Swordsman"

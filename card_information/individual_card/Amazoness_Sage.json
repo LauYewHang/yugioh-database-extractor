@@ -1,14 +1,16 @@
 {
+    "password": 53162898,
+    "forbidden_limited_status": null,
     "name": "Amazoness Sage",
     "filename": "Amazoness_Sage",
     "card_text": "At the end of the Damage Step, if this card attacked and is still on the field: Target 1 Spell/Trap your opponent controls; destroy that target.",
     "release_date": "2010-08-17",
     "available_set": [
-        "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "SUPER STARTER SPACE-TIME SHOWDOWN Power-Up Pack",
         "SPEED DUEL STARTER DECK: DUELISTS OF TOMORROW",
+        "BATTLE PACK EPIC DAWN",
+        "SUPER STARTER SPACE-TIME SHOWDOWN Power-Up Pack",
         "DUELIST REVOLUTION",
-        "BATTLE PACK EPIC DAWN"
+        "SPEED DUEL GX: DUELISTS OF SHADOWS"
     ],
     "related_card": [
         "Amazoness Archers",

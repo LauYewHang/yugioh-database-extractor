@@ -1,0 +1,20 @@
+{
+    "password": 55501446,
+    "forbidden_limited_status": null,
+    "name": "Lightserpent",
+    "filename": "Lightserpent",
+    "card_text": "If this card is sent from the hand to the GY: You can Special Summon this card from your GY. Cannot be used as Synchro Material.",
+    "release_date": 1321286400,
+    "available_set": [
+        "PHOTON SHOCKWAVE",
+        "ANCIENT\u3000GUARDIANS"
+    ],
+    "related_card": [],
+    "attribute": 11,
+    "attack": 1200,
+    "defense": 800,
+    "monster_type": 20,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

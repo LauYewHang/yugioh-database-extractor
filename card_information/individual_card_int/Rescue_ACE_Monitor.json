@@ -1,0 +1,37 @@
+{
+    "password": 91222209,
+    "forbidden_limited_status": null,
+    "name": "Rescue-ACE Monitor",
+    "filename": "Rescue_ACE_Monitor",
+    "card_text": "If this card is Normal or Special Summoned: You can add 1 \"Rescue-ACE\" Trap from your Deck to your hand. When your opponent activates a monster effect on the field (Quick Effect): You can Tribute this card from your hand or face-up field, then target 1 \"Rescue-ACE\" monster in your GY, except \"Rescue-ACE Monitor\"; Special Summon it. You can only use each effect of \"Rescue-ACE Monitor\" once per turn.",
+    "release_date": 1674144000,
+    "available_set": [
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
+        "AMAZING DEFENDERS"
+    ],
+    "related_card": [
+        26372118,
+        62777823,
+        61292243,
+        99162522,
+        71948047,
+        99984170,
+        65734501,
+        2725599,
+        64612053,
+        90000652,
+        63899465,
+        37617348,
+        38339996,
+        41443249,
+        47425162,
+        37495766
+    ],
+    "attribute": 14,
+    "attack": 1800,
+    "defense": 1800,
+    "monster_type": 15,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

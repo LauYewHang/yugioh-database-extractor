@@ -1,0 +1,40 @@
+{
+    "password": 16589042,
+    "forbidden_limited_status": null,
+    "name": "Swift Gaia the Fierce Knight",
+    "filename": "Swift_Gaia_the_Fierce_Knight",
+    "card_text": "If this is the only card in your hand, you can Normal Summon this card without Tributing.",
+    "release_date": 1093968000,
+    "available_set": [
+        "DUEL TERMINAL - PREVIEW WAVE 2",
+        "Speed Duel: Battle City Box",
+        "DARK BEGINNING 2",
+        "COLLECTIBLE TIN SERIES 1",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
+        "DUEL TERMINAL 1",
+        "RETRO PACK 2",
+        "ASTRAL PACK EIGHT",
+        "STRUCTURE DECK WARRIOR'S TRIUMPH"
+    ],
+    "related_card": [
+        7913375,
+        32360466,
+        54484652,
+        38695361,
+        66889139,
+        34130561,
+        15989522,
+        2106266,
+        40089744,
+        88901771,
+        2519690,
+        49328340
+    ],
+    "attribute": 12,
+    "attack": 2300,
+    "defense": 2100,
+    "monster_type": 15,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 7
+}

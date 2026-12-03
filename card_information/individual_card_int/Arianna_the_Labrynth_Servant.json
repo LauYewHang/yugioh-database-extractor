@@ -1,0 +1,35 @@
+{
+    "password": 1225009,
+    "forbidden_limited_status": null,
+    "name": "Arianna the Labrynth Servant",
+    "filename": "Arianna_the_Labrynth_Servant",
+    "card_text": "If this card is Normal or Special Summoned: You can add 1 \"Labrynth\" card from your Deck to your hand, except \"Arianna the Labrynth Servant\". If another monster(s) leaves the field by your Normal Trap effect (except during the Damage Step): You can draw 1 card, then you can apply this effect.\n\u25cfFrom your hand, either Special Summon 1 Fiend monster, or Set 1 Spell/Trap.\nYou can only use 1 \"Arianna the Labrynth Servant\" effect per turn, and only once that turn.",
+    "release_date": 1661443200,
+    "available_set": [
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "TACTICAL MASTERS"
+    ],
+    "related_card": [
+        75730490,
+        73602965,
+        92714517,
+        32785578,
+        48745395,
+        68779682,
+        37629703,
+        2511,
+        33407125,
+        69895264,
+        74018812,
+        81497285,
+        2347656,
+        5380979
+    ],
+    "attribute": 12,
+    "attack": 1600,
+    "defense": 2100,
+    "monster_type": 3,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

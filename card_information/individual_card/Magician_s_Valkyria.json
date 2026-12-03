@@ -1,16 +1,18 @@
 {
+    "password": 80304126,
+    "forbidden_limited_status": null,
     "name": "Magician's Valkyria",
     "filename": "Magician_s_Valkyria",
     "card_text": "Monsters your opponent controls cannot target face-up Spellcaster monsters for attacks, except this one.",
     "release_date": "2008-08-05",
     "available_set": [
-        "STARTER DECK YUGI RELOADED",
-        "CHAMPION PACK GAME EIGHT",
-        "LEGENDARY DECKS II",
-        "SPEED DUEL: BATTLE CITY FINALS",
-        "SHONEN JUMP Promotional Card - November 2006 -",
         "SHONEN JUMP FIFTH ANNIVERSARY COLLECTOR\u2019S EDITION Promotional Card",
-        "COLLECTIBLE TIN 2010 WAVE 2"
+        "SPEED DUEL: BATTLE CITY FINALS",
+        "COLLECTIBLE TIN 2010 WAVE 2",
+        "CHAMPION PACK GAME EIGHT",
+        "SHONEN JUMP Promotional Card - November 2006 -",
+        "STARTER DECK YUGI RELOADED",
+        "LEGENDARY DECKS II"
     ],
     "related_card": [],
     "attribute": "LIGHT",

@@ -1,0 +1,22 @@
+{
+    "password": 8662794,
+    "forbidden_limited_status": null,
+    "name": "Codebreaker Zero Day",
+    "filename": "Codebreaker_Zero_Day",
+    "card_text": "All Link Monsters pointing to this card lose 1000 ATK, except \"Codebreaker\" Link Monsters. If a \"Codebreaker\" Link Monster(s) on the field is destroyed by battle or card effect, while this card is on the field: Destroy this card. If this card is destroyed by battle or card effect: You can add 1 \"Codebreaker Zero Day\" from your Deck to your hand.",
+    "release_date": 1588262400,
+    "available_set": [
+        "ETERNITY CODE"
+    ],
+    "related_card": [
+        48736598,
+        84121193
+    ],
+    "attribute": 12,
+    "attack": 1800,
+    "defense": 0,
+    "monster_type": 15,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

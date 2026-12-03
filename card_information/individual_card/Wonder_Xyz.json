@@ -1,11 +1,13 @@
 {
+    "password": 73860462,
+    "forbidden_limited_status": null,
     "name": "Wonder Xyz",
     "filename": "Wonder_Xyz",
     "card_text": "Immediately after this effect resolves, Xyz Summon 1 Xyz Monster using monsters you control as Materials.",
     "release_date": "2016-05-06",
     "available_set": [
-        "SHINING VICTORIES",
-        "2017 MEGA-TINS MEGA PACK"
+        "2017 MEGA-TINS MEGA PACK",
+        "SHINING VICTORIES"
     ],
     "related_card": [
         "Astraltopia",

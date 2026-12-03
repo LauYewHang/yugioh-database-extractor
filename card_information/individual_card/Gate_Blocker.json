@@ -1,12 +1,14 @@
 {
+    "password": 8102334,
+    "forbidden_limited_status": null,
     "name": "Gate Blocker",
     "filename": "Gate_Blocker",
     "card_text": "Negate the effects of your opponent's Field Spells. Your opponent cannot place counters on cards on the field. Your opponent cannot target other monsters you control with card effects.",
     "release_date": "2014-04-25",
     "available_set": [
         "DRAGONS OF LEGEND",
-        "Duel Devastator",
-        "DRAGONS OF LEGEND: THE COMPLETE SERIES"
+        "DRAGONS OF LEGEND: THE COMPLETE SERIES",
+        "Duel Devastator"
     ],
     "related_card": [],
     "attribute": "EARTH",

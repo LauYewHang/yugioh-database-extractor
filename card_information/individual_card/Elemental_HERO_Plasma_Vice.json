@@ -1,14 +1,16 @@
 {
+    "password": 60493189,
+    "forbidden_limited_status": null,
     "name": "Elemental HERO Plasma Vice",
     "filename": "Elemental_HERO_Plasma_Vice",
     "card_text": "\"Elemental HERO Sparkman\" + \"Elemental HERO Bladedge\"\nMust be Fusion Summoned. If this card attacks a Defense Position monster, inflict piercing battle damage. You can discard 1 card, then target 1 Attack Position monster your opponent controls; destroy that target.",
     "release_date": "2007-11-14",
     "available_set": [
         "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "GLADIATOR'S ASSAULT",
         "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "COLLECTIBLE TIN SERIES 4 WAVE 2",
-        "SPEED DUEL TOURNAMENT PACK 5",
-        "GLADIATOR'S ASSAULT"
+        "SPEED DUEL TOURNAMENT PACK 5"
     ],
     "related_card": [
         "A Hero Lives",

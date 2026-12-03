@@ -1,14 +1,16 @@
 {
+    "password": 44178886,
+    "forbidden_limited_status": null,
     "name": "Ehren, Lightsworn Monk",
     "filename": "Ehren__Lightsworn_Monk",
     "card_text": "If this card attacks a Defense Position monster, before damage calculation: Shuffle that monster into the Deck. Once per turn, during your End Phase: Send the top 3 cards of your Deck to the Graveyard.",
     "release_date": "2008-05-13",
     "available_set": [
+        "LIGHT OF DESTRUCTION",
         "RISE OF THE TRUE DRAGONS STRUCTURE DECK",
-        "REALM OF LIGHT STRUCTURE DECK",
         "DUEL TERMINAL 7B",
-        "COLLECTIBLE TIN 2011 WAVE 2",
-        "LIGHT OF DESTRUCTION"
+        "REALM OF LIGHT STRUCTURE DECK",
+        "COLLECTIBLE TIN 2011 WAVE 2"
     ],
     "related_card": [
         "Aurkus, Lightsworn Druid",

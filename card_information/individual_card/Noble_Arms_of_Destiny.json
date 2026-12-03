@@ -1,11 +1,13 @@
 {
+    "password": 7452945,
+    "forbidden_limited_status": null,
     "name": "Noble Arms of Destiny",
     "filename": "Noble_Arms_of_Destiny",
     "card_text": "You can only control 1 face-up \"Noble Arms of Destiny\". Equip only to a Warrior-Type monster. Once per turn, the equipped monster cannot be destroyed by battle or by card effects. If this face-up card on the field is destroyed and sent to the Graveyard: You can target 1 Warrior-Type \"Noble Knight\" monster you control; equip this card to that target. You can only use this effect of \"Noble Arms of Destiny\" once per turn.",
     "release_date": "2013-05-17",
     "available_set": [
-        "LORD OF THE TACHYON GALAXY",
-        "NOBLE KNIGHTS OF THE ROUND TABLE BOX SET"
+        "NOBLE KNIGHTS OF THE ROUND TABLE BOX SET",
+        "LORD OF THE TACHYON GALAXY"
     ],
     "related_card": [
         "Artorigus, King of the Noble Knights",

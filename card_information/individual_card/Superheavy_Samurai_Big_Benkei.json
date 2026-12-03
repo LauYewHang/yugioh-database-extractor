@@ -1,13 +1,15 @@
 {
+    "password": 3117804,
+    "forbidden_limited_status": null,
     "name": "Superheavy Samurai Big Benkei",
     "filename": "Superheavy_Samurai_Big_Benkei",
     "card_text": "When this card is Normal or Special Summoned: You can change its battle position. \"Superheavy Samurai\" monsters you control can attack while in face-up Defense Position. If they do, apply their DEF for damage calculation.",
     "release_date": "2014-08-15",
     "available_set": [
         "DUELIST ALLIANCE",
+        "STAR PACK ARC-V",
         "2015 MEGA-TINS MEGA PACK",
-        "ASTRAL PACK SIX",
-        "STAR PACK ARC-V"
+        "ASTRAL PACK SIX"
     ],
     "related_card": [
         "Superheavy Samurai Battleball",

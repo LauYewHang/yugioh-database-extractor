@@ -1,0 +1,37 @@
+{
+    "password": 72218246,
+    "forbidden_limited_status": null,
+    "name": "Crossrose Dragon",
+    "filename": "Crossrose_Dragon",
+    "card_text": "2 monsters with different Types\nDuring the Main Phase (Quick Effect): You can Tribute this card and 1 Plant monster; Special Summon 1 \"Rose\" Synchro Monster or 1 Plant Synchro Monster from your Extra Deck (this is treated as a Synchro Summon). If a monster(s) you control is destroyed by card effect, while this card is in your GY (except during the Damage Step): You can banish this card; Special Summon 1 \"Rose Dragon\" monster from your GY. You can only use each effect of \"Crossrose Dragon\" once per turn.",
+    "release_date": 1584633600,
+    "available_set": [
+        "LEGENDARY DUELISTS: SEASON 2",
+        "Legendary 5D's Decks",
+        "DUEL OVERLOAD"
+    ],
+    "related_card": [
+        38148100,
+        73580471,
+        69053263,
+        33698022,
+        98884569,
+        6560411,
+        76524506,
+        53325667,
+        33955120,
+        26118970,
+        93708824,
+        40139997,
+        4290468,
+        84335863,
+        12213463
+    ],
+    "attribute": 12,
+    "attack": 800,
+    "defense": null,
+    "monster_type": 1,
+    "monster_card_type": 8194,
+    "link_rating": 2,
+    "link_arrow": 20
+}

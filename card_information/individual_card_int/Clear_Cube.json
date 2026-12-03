@@ -1,0 +1,26 @@
+{
+    "password": 33506331,
+    "forbidden_limited_status": null,
+    "name": "Clear Cube",
+    "filename": "Clear_Cube",
+    "card_text": "You are unaffected by the effects of \"Clear World\". During your Main Phase, you can Normal Summon 1 monster that mentions \"Clear World\", in addition to your Normal Summon/Set. (You can only gain this effect once per turn.) If this face-up card in its owner's control leaves the field by an opponent's card: You can Special Summon 1 monster that mentions \"Clear World\" from your Deck.",
+    "release_date": 1741881600,
+    "available_set": [
+        "MAZE OF THE MASTER"
+    ],
+    "related_card": [
+        70717628,
+        7102732,
+        97811903,
+        70095046,
+        6089145,
+        33900648
+    ],
+    "attribute": 12,
+    "attack": 0,
+    "defense": 0,
+    "monster_type": 7,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 1
+}

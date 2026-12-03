@@ -1,11 +1,13 @@
 {
+    "password": 86321248,
+    "forbidden_limited_status": null,
     "name": "Ancient Gear Gadjiltron Chimera",
     "filename": "Ancient_Gear_Gadjiltron_Chimera",
     "card_text": "This card gains the appropriate effects if you Normal Summon it by Tributing these monsters.\n\u25cfGreen Gadget: This card gains 300 ATK.\n\u25cfRed Gadget: If this card inflicts battle damage to your opponent by a direct attack: Inflict 500 damage to your opponent.\n\u25cfYellow Gadget: If this card destroys an opponent's monster by battle: Inflict 700 damage to your opponent.",
     "release_date": "2007-01-17",
     "available_set": [
-        "MACHINE REACTOR STRUCTURE DECK",
         "STRUCTURE DECK MACHINE RE-VOLT",
+        "MACHINE REACTOR STRUCTURE DECK",
         "GEARGIA RAMPAGE STRUCTURE DECK"
     ],
     "related_card": [

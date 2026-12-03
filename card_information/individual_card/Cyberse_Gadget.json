@@ -1,11 +1,13 @@
 {
+    "password": 645087,
+    "forbidden_limited_status": null,
     "name": "Cyberse Gadget",
     "filename": "Cyberse_Gadget",
     "card_text": "When this card is Normal Summoned: You can target 1 Level 2 or lower monster in your GY; Special Summon it in Defense Position, but its effects are negated. If this card is sent from the field to the GY: You can Special Summon 1 \"Gadget Token\" (Cyberse/LIGHT/Level 2/ATK 0/DEF 0). You can only use this effect of \"Cyberse Gadget\" once per turn.",
     "release_date": "2018-08-10",
     "available_set": [
-        "GENESIS IMPACT",
         "STRUCTURE DECK: POWERCODE LINK",
+        "GENESIS IMPACT",
         "MAXIMUM GOLD: EL DORADO"
     ],
     "related_card": [

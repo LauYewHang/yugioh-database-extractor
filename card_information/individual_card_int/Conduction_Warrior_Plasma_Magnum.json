@@ -1,0 +1,39 @@
+{
+    "password": 47247792,
+    "forbidden_limited_status": null,
+    "name": "Conduction Warrior Plasma Magnum",
+    "filename": "Conduction_Warrior_Plasma_Magnum",
+    "card_text": "2 EARTH Rock monsters\nFace-up monsters on the field become EARTH. You can only use each of the following effects of \"Conduction Warrior Plasma Magnum\" once per turn. If this card is Fusion Summoned: You can add 1 \"Magnet\" Normal, Quick-Play, or Field Spell from your Deck to your hand. You can send 1 Level 8 \"Magna Warrior\" monster from your Deck to the GY; immediately after this effect resolves, Normal Summon 1 Level 4 or lower \"Magnet Warrior\" monster.",
+    "release_date": 1770307200,
+    "available_set": [
+        "BURST PROTOCOL"
+    ],
+    "related_card": [
+        42023223,
+        99785935,
+        42901635,
+        79418928,
+        39256679,
+        12262393,
+        52566270,
+        15502037,
+        11549357,
+        65514302,
+        94940436,
+        54734082,
+        80352158,
+        86289475,
+        87814728,
+        51826619,
+        4740489,
+        24431911,
+        75347539
+    ],
+    "attribute": 15,
+    "attack": 2300,
+    "defense": 2800,
+    "monster_type": 6,
+    "monster_card_type": 10,
+    "level_rank_type": 1,
+    "level_rank_rating": 7
+}

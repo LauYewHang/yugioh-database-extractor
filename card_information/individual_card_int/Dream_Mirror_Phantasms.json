@@ -1,0 +1,32 @@
+{
+    "password": 62171834,
+    "forbidden_limited_status": null,
+    "name": "Dream Mirror Phantasms",
+    "filename": "Dream_Mirror_Phantasms",
+    "card_text": "When this card is activated: You can add 1 \"Dream Mirror\" monster from your Deck to your hand. If \"Dream Mirror of Joy\" is in a Field Zone, all monsters you control gain 500 ATK/DEF. If \"Dream Mirror of Terror\" is in a Field Zone, all monsters your opponent controls lose 500 ATK/DEF. You can only activate 1 \"Dream Mirror Phantasms\" per turn.",
+    "release_date": 1571932800,
+    "available_set": [
+        "CHAOS IMPACT"
+    ],
+    "related_card": [
+        37444964,
+        25964547,
+        98570539,
+        74665651,
+        1050355,
+        61459246,
+        81038234,
+        75888208,
+        49389190,
+        38267552,
+        1872843,
+        18189187,
+        90176467,
+        35187185,
+        37678339,
+        99792080,
+        62393472
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

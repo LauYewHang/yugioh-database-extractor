@@ -1,0 +1,33 @@
+{
+    "password": 99162522,
+    "forbidden_limited_status": null,
+    "name": "EXTINGUISH!",
+    "filename": "EXTINGUISH_",
+    "card_text": "(This card is always treated as a \"Rescue-ACE\" card.)\nIf you control a \"Rescue-ACE\" monster: Target 1 Effect Monster your opponent controls; destroy it, then, if you currently control \"Rescue-ACE Hydrant\", your opponent cannot activate the effects of that destroyed monster, or of monsters with its same original name, this turn.",
+    "release_date": 1674144000,
+    "available_set": [
+        "MAZE OF MILLENNIA",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
+        "AMAZING DEFENDERS"
+    ],
+    "related_card": [
+        26372118,
+        62777823,
+        61292243,
+        71948047,
+        99984170,
+        65734501,
+        2725599,
+        64612053,
+        90000652,
+        63899465,
+        37617348,
+        38339996,
+        91222209,
+        41443249,
+        47425162,
+        37495766
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

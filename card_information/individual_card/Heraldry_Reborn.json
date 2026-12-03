@@ -1,11 +1,13 @@
 {
+    "password": 84220251,
+    "forbidden_limited_status": null,
     "name": "Heraldry Reborn",
     "filename": "Heraldry_Reborn",
     "card_text": "Target 1 \"Heraldic Beast\" monster in your GY; Special Summon it.",
     "release_date": "2013-01-25",
     "available_set": [
-        "COSMO BLAZER",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "COSMO BLAZER"
     ],
     "related_card": [
         "Augmented Heraldry",

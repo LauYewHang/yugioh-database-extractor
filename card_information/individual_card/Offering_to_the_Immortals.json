@@ -1,12 +1,14 @@
 {
+    "password": 82340056,
+    "forbidden_limited_status": null,
     "name": "Offering to the Immortals",
     "filename": "Offering_to_the_Immortals",
     "card_text": "When your opponent's monster declares a direct attack while you have 3000 or less LP: Negate the attack, and if you do, Special Summon 2 \"Ceremonial Tokens\" (Rock/EARTH/Level 1/ATK 0/DEF 0), and if you do that, add 1 \"Earthbound Immortal\" card from your Deck to your hand. \"Ceremonial Tokens\" cannot be Tributed, except for a Tribute Summon of an \"Earthbound Immortal\" monster, and cannot be used as Synchro Material.",
     "release_date": "2010-02-16",
     "available_set": [
         "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "LEGENDARY DUELISTS: SEASON 3",
-        "ABSOLUTE POWERFORCE"
+        "ABSOLUTE POWERFORCE",
+        "LEGENDARY DUELISTS: SEASON 3"
     ],
     "related_card": [
         "Earthbound Immortal Aslla piscu",

@@ -1,13 +1,15 @@
 {
+    "password": 84687358,
+    "forbidden_limited_status": null,
     "name": "Mirror Force Dragon",
     "filename": "Mirror_Force_Dragon",
     "card_text": "Must be Special Summoned with \"The Fang of Critias\", using \"Mirror Force\". When a monster(s) you control is targeted for an attack or by an opponent's card effect (except during the Damage Step): You can destroy all cards your opponent controls.",
     "release_date": "2015-07-17",
     "available_set": [
         "DRAGONS OF LEGEND: THE COMPLETE SERIES",
+        "DRAGONS OF LEGEND -UNLEASHED-",
         "LEGENDARY COLLECTION KAIBA MEGA PACK",
         "LEGENDARY DRAGON DECKS",
-        "DRAGONS OF LEGEND -UNLEASHED-",
         "DRAGONS OF LEGEND 2"
     ],
     "related_card": [

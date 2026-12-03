@@ -1,12 +1,14 @@
 {
+    "password": 40110009,
+    "forbidden_limited_status": null,
     "name": "Dragonmaid Changeover",
     "filename": "Dragonmaid_Changeover",
     "card_text": "Fusion Summon 1 Dragon Fusion Monster from your Extra Deck, using monsters from your hand or field as material. While this card is in your GY: You can target 1 \"Dragonmaid\" monster you control; add this card to your hand, and if you do, return that monster to the hand. You can only use this effect of \"Dragonmaid Changeover\" once per turn.",
     "release_date": "2019-11-22",
     "available_set": [
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
         "MYSTIC FIGHTERS",
-        "MAGNIFICENT MAVENS",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "MAGNIFICENT MAVENS"
     ],
     "related_card": [
         "Chamber Dragonmaid",

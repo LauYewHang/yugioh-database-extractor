@@ -1,0 +1,26 @@
+{
+    "password": 90664684,
+    "forbidden_limited_status": null,
+    "name": "Ryu-Ge End",
+    "filename": "Ryu_Ge_End",
+    "card_text": "Your opponent cannot target \"Ryu-Ge\" monsters you control with card effects. You can only use each of the following effects of \"Ryu-Ge End\" once per turn. If a \"Ryu-Ge\" Pendulum Monster is in your field or face-up Extra Deck: You can shuffle 2 \"Ryu-Ge\" monsters from your hand, GY, and/or banishment into the Main Deck, then target 1 monster on the field; destroy it. If this card is destroyed: You can Set 1 non-Continuous \"Ryu-Ge\" Trap from your Deck, GY, or banishment.",
+    "release_date": 1746115200,
+    "available_set": [
+        "ALLIANCE INSIGHT"
+    ],
+    "related_card": [
+        56499179,
+        20904475,
+        93509766,
+        82661630,
+        28669235,
+        55154344,
+        29882827,
+        81549048,
+        55276522,
+        92487128,
+        56322832
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

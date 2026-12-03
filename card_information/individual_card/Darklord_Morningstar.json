@@ -1,11 +1,13 @@
 {
+    "password": 25451652,
+    "forbidden_limited_status": null,
     "name": "Darklord Morningstar",
     "filename": "Darklord_Morningstar",
     "card_text": "Cannot be Special Summoned. If this card is Tribute Summoned: You can Special Summon \"Darklord\" monsters from your hand and/or Deck, up to the number of Effect Monsters your opponent controls. While you control another \"Darklord\" monster, your opponent cannot target this card with card effects. Once per turn: You can send cards from the top of your Deck to the GY, equal to the number of \"Darklord\" monsters on the field, and if you do, gain 500 LP for each \"Darklord\" card sent to the GY by this effect.",
     "release_date": "2016-11-18",
     "available_set": [
-        "MAZE OF MUERTOS",
         "DESTINY SOLDIERS",
+        "MAZE OF MUERTOS",
         "Gold Series: Maximum Gold"
     ],
     "related_card": [
@@ -24,10 +26,10 @@
         "Darklord Eveningstar",
         "Darklord Gulgolet",
         "Darklord Ixchel",
-        "Darklord Marie (Updated from: Marie the Fallen One)",
+        "Darklord Marie",
         "Darklord Nasten",
         "Darklord Nergal",
-        "Darklord Nurse Reficule (Updated from: Nurse Reficule the Fallen One)",
+        "Darklord Nurse Reficule",
         "Darklord Rebellion",
         "Darklord Superbia",
         "Darklord Tezcatlipoca",

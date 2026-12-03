@@ -1,14 +1,16 @@
 {
+    "password": 440556,
+    "forbidden_limited_status": "Forbidden",
     "name": "Bahamut Shark",
     "filename": "Bahamut_Shark",
     "card_text": "2 Level 4 WATER monsters\nOnce per turn: You can detach 1 material from this card; Special Summon 1 Rank 3 or lower WATER Xyz Monster from your Extra Deck. This card cannot attack for the rest of this turn.",
     "release_date": "2012-11-09",
     "available_set": [
         "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "PREMIUM GOLD: INFINITE GOLD",
-        "OTS TOURNAMENT PACK 13",
+        "LEGENDARY DUELISTS: DUELS FROM THE DEEP",
         "ABYSS RISING",
-        "LEGENDARY DUELISTS: DUELS FROM THE DEEP"
+        "OTS TOURNAMENT PACK 13",
+        "PREMIUM GOLD: INFINITE GOLD"
     ],
     "related_card": [],
     "attribute": "WATER",

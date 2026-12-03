@@ -1,0 +1,40 @@
+{
+    "password": 85970321,
+    "forbidden_limited_status": null,
+    "name": "Yosenju Izna",
+    "filename": "Yosenju_Izna",
+    "card_text": "Once per turn, during the End Phase, if this card was Normal Summoned this turn: Return it to the hand. You can only use each of the following effects of \"Yosenju Izna\" once per turn.\n\u25cfYou can discard this card; this turn, your opponent cannot activate cards or effects when a \"Yosenju\" monster(s) is Normal or Special Summoned.\n\u25cfIf you control another \"Yosenju\" monster: You can draw 1 card.",
+    "release_date": 1564156800,
+    "available_set": [
+        "RISING RAMPAGE"
+    ],
+    "related_card": [
+        62681049,
+        93368494,
+        21364070,
+        27918963,
+        79861914,
+        65247798,
+        92246806,
+        28630501,
+        23740893,
+        49249907,
+        39853199,
+        61884774,
+        69838592,
+        58981727,
+        65025250,
+        91420254,
+        25244515,
+        54880296,
+        54903668,
+        10612222
+    ],
+    "attribute": 16,
+    "attack": 800,
+    "defense": 1200,
+    "monster_type": 12,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

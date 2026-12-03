@@ -1,13 +1,15 @@
 {
+    "password": 80549379,
+    "forbidden_limited_status": null,
     "name": "Dragunity Javelin",
     "filename": "Dragunity_Javelin",
     "card_text": "If this face-up card is destroyed while in a Monster Zone, you can equip it to 1 Winged Beast \"Dragunity\" monster you control, instead of sending it to the GY.",
     "release_date": "2011-01-28",
     "available_set": [
-        "DUEL TERMINAL 4",
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
         "HIDDEN ARSENAL CHAPTER 1",
         "DRAGUNITY LEGION STRUCTURE DECK",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Dragon Mastery",

@@ -1,0 +1,39 @@
+{
+    "password": 56105047,
+    "forbidden_limited_status": null,
+    "name": "Gogogo Ghost",
+    "filename": "Gogogo_Ghost",
+    "card_text": "If this card is Special Summoned: You can target 1 \"Gogogo Golem\" in your Graveyard; Special Summon that target in face-up Defense Position, then change this card to Defense Position. You can only use the effect of \"Gogogo Ghost\" once per turn.",
+    "release_date": 1359043200,
+    "available_set": [
+        "COSMO BLAZER"
+    ],
+    "related_card": [
+        59724555,
+        9491461,
+        12908094,
+        88917691,
+        91718579,
+        39695323,
+        19667590,
+        35886170,
+        62476815,
+        2948263,
+        59911557,
+        63583431,
+        64283880,
+        55088578,
+        6595475,
+        26493435,
+        85119159,
+        8512558,
+        23720856
+    ],
+    "attribute": 12,
+    "attack": 1900,
+    "defense": 0,
+    "monster_type": 2,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

@@ -1,0 +1,32 @@
+{
+    "password": 38606913,
+    "forbidden_limited_status": null,
+    "name": "Cubic Causality",
+    "filename": "Cubic_Causality",
+    "card_text": "Distribute a number of Cubic Counters on face-up monsters your opponent controls, up to the number of \"Cubic\" monsters you control. (Monsters with a Cubic Counter cannot attack, also negate their effects.) You can banish this card from your GY, then target 1 \"Cubic\" monster you control; this turn, each time it destroys a monster by battle that has a Cubic Counter, inflict damage to your opponent equal to the original ATK of that destroyed monster. You can only use each effect of \"Cubic Causality\" once per turn.",
+    "release_date": 1584633600,
+    "available_set": [
+        "DUEL OVERLOAD"
+    ],
+    "related_card": [
+        78509901,
+        4998619,
+        30270176,
+        72664875,
+        2434862,
+        1218214,
+        9659580,
+        8837932,
+        71442223,
+        35058588,
+        41114306,
+        20137754,
+        40392714,
+        3775068,
+        34325937,
+        15610297,
+        77387463
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

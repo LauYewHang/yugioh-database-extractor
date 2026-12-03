@@ -1,11 +1,13 @@
 {
+    "password": 76348260,
+    "forbidden_limited_status": null,
     "name": "Mimir of the Nordic Ascendant",
     "filename": "Mimir_of_the_Nordic_Ascendant",
     "card_text": "Once per turn, at the start of your Standby Phase, if you control a \"Nordic\" monster and this card is in your GY: You can send 1 Spell from your hand to the GY; Special Summon this card.",
     "release_date": "2011-02-08",
     "available_set": [
-        "LEGENDARY HERO DECKS",
         "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "LEGENDARY HERO DECKS",
         "STORM OF RAGNAROK"
     ],
     "related_card": [

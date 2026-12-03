@@ -1,13 +1,15 @@
 {
+    "password": 29826127,
+    "forbidden_limited_status": null,
     "name": "The Forces of Darkness",
     "filename": "The_Forces_of_Darkness",
     "card_text": "Target 2 \"Dark World\" monsters in your GY; add those targets to your hand.",
     "release_date": "2005-11-05",
     "available_set": [
-        "STRUCTURE DECK: DARK WORLD",
+        "GATES OF THE UNDERWORLD STRUCTURE DECK",
         "ELEMENTAL ENERGY",
         "DARK REVELATION Volume 4",
-        "GATES OF THE UNDERWORLD STRUCTURE DECK",
+        "STRUCTURE DECK: DARK WORLD",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK"
     ],
     "related_card": [

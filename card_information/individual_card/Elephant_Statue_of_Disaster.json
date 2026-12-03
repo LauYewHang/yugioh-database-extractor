@@ -1,13 +1,15 @@
 {
+    "password": 12160911,
+    "forbidden_limited_status": null,
     "name": "Elephant Statue of Disaster",
     "filename": "Elephant_Statue_of_Disaster",
     "card_text": "If this card is sent from your hand to your GY by an opponent's card effect: Inflict 2000 damage to your opponent.",
     "release_date": "2004-06-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
         "ANCIENT SANCTUARY",
         "TURBO PACK BOOSTER EIGHT",
-        "OTS TOURNAMENT PACK 20"
+        "OTS TOURNAMENT PACK 20",
+        "DARK REVELATION Volume 2"
     ],
     "related_card": [],
     "attribute": "EARTH",

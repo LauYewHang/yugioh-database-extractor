@@ -1,12 +1,14 @@
 {
+    "password": 62312469,
+    "forbidden_limited_status": null,
     "name": "Dark Doriado",
     "filename": "Dark_Doriado",
     "card_text": "If this card is Normal or Special Summoned: You can choose 4 monsters from your Deck (1 EARTH, 1 WATER, 1 FIRE, and 1 WIND), then place them on top of the Deck in any order.",
     "release_date": "2016-01-15",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
+        "STRUCTURE DECK: SPIRIT CHARMERS",
         "BREAKERS OF SHADOW",
-        "STRUCTURE DECK: SPIRIT CHARMERS"
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [],
     "attribute": "DARK",

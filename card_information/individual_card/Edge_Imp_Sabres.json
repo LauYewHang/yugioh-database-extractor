@@ -1,14 +1,16 @@
 {
+    "password": 30068120,
+    "forbidden_limited_status": null,
     "name": "Edge Imp Sabres",
     "filename": "Edge_Imp_Sabres",
     "card_text": "If this card is in your GY: You can place 1 card from your hand on the top of the Deck; Special Summon this card in Defense Position. You can only use this effect of \"Edge Imp Sabres\" once per turn.",
     "release_date": "2014-11-07",
     "available_set": [
         "THE NEW CHALLENGERS SUPER EDITION",
-        "FUSION ENFORCERS",
         "STAR PACK ARC-V",
         "The Lost Art Promotion",
-        "THE NEW CHALLENGERS"
+        "THE NEW CHALLENGERS",
+        "FUSION ENFORCERS"
     ],
     "related_card": [
         "Dangerous Frightfur Nightmary",

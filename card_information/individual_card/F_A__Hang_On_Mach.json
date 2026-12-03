@@ -1,11 +1,13 @@
 {
+    "password": 93449450,
+    "forbidden_limited_status": null,
     "name": "F.A. Hang On Mach",
     "filename": "F_A__Hang_On_Mach",
     "card_text": "Gains ATK equal to its Level x 300. Unaffected by activated effects from an opponent's monster whose original Level/Rank is lower than this card's Level. Each time a \"F.A.\" Spell/Trap Card or effect is activated: You can increase this card's Level by 1. If this card is Level 7 or higher, any card sent to your opponent's GY is banished instead.",
     "release_date": "2017-08-04",
     "available_set": [
-        "2018 MEGA-TINS MEGA PACK",
-        "CODE OF THE DUELIST"
+        "CODE OF THE DUELIST",
+        "2018 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "F.A. Auto Navigator",

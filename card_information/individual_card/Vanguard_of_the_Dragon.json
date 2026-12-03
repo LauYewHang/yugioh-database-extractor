@@ -1,13 +1,15 @@
 {
+    "password": 77135531,
+    "forbidden_limited_status": null,
     "name": "Vanguard of the Dragon",
     "filename": "Vanguard_of_the_Dragon",
     "card_text": "You can send 1 Dragon monster from your hand to the GY; this card gains 300 ATK. When this card you control is sent to your GY by an opponent's card effect: You can target 1 Dragon Normal Monster in either GY; Special Summon that target.",
     "release_date": "2009-05-12",
     "available_set": [
-        "SPEED DUEL GX: DUELISTS OF SHADOWS",
         "STARTER DECK KAIBA RELOADED",
-        "BATTLE PACK 3 MONSTER LEAGUE",
-        "RAGING BATTLE"
+        "SPEED DUEL GX: DUELISTS OF SHADOWS",
+        "RAGING BATTLE",
+        "BATTLE PACK 3 MONSTER LEAGUE"
     ],
     "related_card": [],
     "attribute": "EARTH",

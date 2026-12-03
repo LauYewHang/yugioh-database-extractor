@@ -1,11 +1,13 @@
 {
+    "password": 29415459,
+    "forbidden_limited_status": null,
     "name": "Mekk-Knight Yellow Star",
     "filename": "Mekk_Knight_Yellow_Star",
     "card_text": "If 2 or more cards are in the same column, you can Special Summon this card (from your hand) in that column. You can only Special Summon \"Mekk-Knight Yellow Star\" once per turn this way. You can banish 1 \"Mekk-Knight\" monster from your GY, then target 1 Spell/Trap in this card's column; destroy it.",
     "release_date": "2018-02-02",
     "available_set": [
-        "2018 MEGA-TINS MEGA PACK",
         "EXTREME FORCE",
+        "2018 MEGA-TINS MEGA PACK",
         "MAZE OF MEMORIES"
     ],
     "related_card": [

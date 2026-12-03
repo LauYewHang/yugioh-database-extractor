@@ -1,11 +1,13 @@
 {
+    "password": 875572,
+    "forbidden_limited_status": null,
     "name": "Crowley, the Gifted Magistus",
     "filename": "Crowley__the_Gifted_Magistus",
     "card_text": "If this face-up card is used as Fusion Material, its name can be treated as \"Aleister the Invoker\". You can only use each of the following effects of \"Crowley, the Gifted Magistus\" once per turn. If this card is added to your hand, except by drawing it: You can Special Summon it. If this card is Normal or Special Summoned (except during the Damage Step): You can Fusion Summon 1 \"Magistus\" or \"Invoked\" Fusion Monster from your Extra Deck, using monsters from your hand or field.",
     "release_date": "2025-06-13",
     "available_set": [
-        "MAGNIFICENT MONSTERS",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "MAGNIFICENT MONSTERS"
     ],
     "related_card": [
         "Aiwass, the Magistus Spell Spirit",

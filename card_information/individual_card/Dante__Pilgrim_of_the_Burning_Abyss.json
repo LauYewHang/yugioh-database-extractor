@@ -1,11 +1,13 @@
 {
+    "password": 18386170,
+    "forbidden_limited_status": null,
     "name": "Dante, Pilgrim of the Burning Abyss",
     "filename": "Dante__Pilgrim_of_the_Burning_Abyss",
     "card_text": "3 \"Burning Abyss\" monsters with different names\nMust be Fusion Summoned and cannot be Special Summoned by other ways. Cannot be targeted by an opponent's card effects. Once per turn, during either player's turn: You can send 1 \"Burning Abyss\" card from your hand to the Graveyard; draw 1 card. If this card is destroyed by battle and sent to the Graveyard, or if this card you control is sent to your Graveyard by an opponent's card effect: You can send 1 random card from your opponent's hand to the Graveyard.",
     "release_date": "2015-05-15",
     "available_set": [
-        "PREMIUM GOLD: INFINITE GOLD",
-        "CROSSED SOULS"
+        "CROSSED SOULS",
+        "PREMIUM GOLD: INFINITE GOLD"
     ],
     "related_card": [
         "Alich, Malebranche of the Burning Abyss",

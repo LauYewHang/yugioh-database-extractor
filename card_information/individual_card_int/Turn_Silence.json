@@ -1,0 +1,29 @@
+{
+    "password": 5786513,
+    "forbidden_limited_status": null,
+    "name": "Turn Silence",
+    "filename": "Turn_Silence",
+    "card_text": "Target 1 face-up monster you control; increase its Level by 3, also if you activated this card in response to your opponent's monster effect activation, while you control \"Shining Sarcophagus\" and a monster that mentions it, negate that opponent's effect. During damage calculation, if your monster that mentions \"Shining Sarcophagus\" battles: You can banish this card from your GY; end the Battle Phase. You can only activate 1 \"Turn Silence\" per turn.",
+    "release_date": 1714060800,
+    "available_set": [
+        "LEGACY OF DESTRUCTION",
+        "2025 MEGA-PACK TIN"
+    ],
+    "related_card": [
+        53008933,
+        59016454,
+        2501624,
+        342673,
+        78679226,
+        92110878,
+        2333466,
+        38505587,
+        79791878,
+        65726770,
+        39321065,
+        27157727,
+        32270212
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

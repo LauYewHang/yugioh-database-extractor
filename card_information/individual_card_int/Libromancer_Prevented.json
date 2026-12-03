@@ -1,0 +1,30 @@
+{
+    "password": 14478717,
+    "forbidden_limited_status": null,
+    "name": "Libromancer Prevented",
+    "filename": "Libromancer_Prevented",
+    "card_text": "If you control a \"Libromancer\" monster: You can target 1 face-up monster your opponent controls; this turn, that face-up monster cannot be used as material for a Fusion, Synchro, Xyz, or Link Summon. You can only use this effect of \"Libromancer Prevented\" once per turn. Once per turn, during the End Phase, if you control no \"Libromancer\" Ritual Monsters: Send this card to the GY.",
+    "release_date": 1652976000,
+    "available_set": [
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "DIMENSION FORCE"
+    ],
+    "related_card": [
+        19516687,
+        41085464,
+        88083109,
+        71406430,
+        16312943,
+        88106656,
+        45001322,
+        18890039,
+        46123974,
+        44889144,
+        82128978,
+        52707042,
+        84121302,
+        15590355
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

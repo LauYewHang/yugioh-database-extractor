@@ -1,0 +1,23 @@
+{
+    "password": 17449108,
+    "forbidden_limited_status": null,
+    "name": "Nobleman of Extermination",
+    "filename": "Nobleman_of_Extermination",
+    "card_text": "Target 1 face-down Spell/Trap on the field; destroy that target, and if you do, banish it, then, if it was a Trap, each player reveals their Main Deck, then banishes all cards from it with that card's name.",
+    "release_date": 1035043200,
+    "available_set": [
+        "DUELIST LEAGUE 2",
+        "DUEL TERMINAL - PREVIEW WAVE 2",
+        "TOURNAMENT PACK 4",
+        "Speed Duel: Battle City Box",
+        "SPEED DUEL TOURNAMENT PACK 6",
+        "DUEL TERMINAL - PREVIEW WAVE 1",
+        "PHARAOH'S SERVANT (LC01 25th Anniversary Edition)",
+        "DUEL TERMINAL 1",
+        "DARK BEGINNING 1",
+        "PHARAOH'S SERVANT"
+    ],
+    "related_card": [],
+    "spell_trap_type": 1,
+    "icon": 20
+}

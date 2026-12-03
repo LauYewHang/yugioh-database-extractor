@@ -1,11 +1,13 @@
 {
+    "password": 73783043,
+    "forbidden_limited_status": null,
     "name": "R-Genex Accelerator",
     "filename": "R_Genex_Accelerator",
     "card_text": "When a \"Genex\" monster is added from your Deck to your hand, you can reveal that monster to Special Summon it.",
     "release_date": "2010-09-25",
     "available_set": [
-        "DUEL TERMINAL 3",
-        "HIDDEN ARSENAL 3"
+        "HIDDEN ARSENAL 3",
+        "DUEL TERMINAL 3"
     ],
     "related_card": [
         "Arms of Genex Return Zero",

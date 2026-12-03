@@ -1,12 +1,14 @@
 {
+    "password": 72171665,
+    "forbidden_limited_status": null,
     "name": "Magical Broker",
     "filename": "Magical_Broker",
     "card_text": "While you control a Continuous Spell/Trap, this card cannot be destroyed by battle or card effects. During your opponent's turn (Quick Effect): You can send 1 face-up Continuous Spell/Trap you control to the GY; draw 1 card. You can only use this effect of \"Magical Broker\" once per turn.",
     "release_date": "2020-11-06",
     "available_set": [
-        "2-PLAYER STARTER SET",
         "2021 TIN OF ANCIENT BATTLES",
-        "PHANTOM RAGE"
+        "PHANTOM RAGE",
+        "2-PLAYER STARTER SET"
     ],
     "related_card": [],
     "attribute": "DARK",

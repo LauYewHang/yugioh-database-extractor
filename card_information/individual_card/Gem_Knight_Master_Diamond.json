@@ -1,14 +1,16 @@
 {
+    "password": 39512984,
+    "forbidden_limited_status": "Limited",
     "name": "Gem-Knight Master Diamond",
     "filename": "Gem_Knight_Master_Diamond",
     "card_text": "3 \"Gem-Knight\" monsters\nMust first be Fusion Summoned. Gains 100 ATK for each \"Gem-\" monster in your GY. Once per turn: You can banish 1 Level 7 or lower \"Gem-Knight\" Fusion Monster from your GY; until the End Phase, this card's name becomes that monster's original name, also replace this effect with that monster's original effects.",
     "release_date": "2013-02-01",
     "available_set": [
-        "STAR PACK ARC-V",
-        "BATTLES OF LEGEND: MONSTER MAYHEM",
-        "DUEL TERMINAL 7B",
+        "QUARTER CENTURY STAMPEDE",
         "HIDDEN ARSENAL 7 KNIGHT OF STARS",
-        "QUARTER CENTURY STAMPEDE"
+        "STAR PACK ARC-V",
+        "DUEL TERMINAL 7B",
+        "BATTLES OF LEGEND: MONSTER MAYHEM"
     ],
     "related_card": [
         "Absorb Fusion",

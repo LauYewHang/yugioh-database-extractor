@@ -1,14 +1,16 @@
 {
+    "password": 32909498,
+    "forbidden_limited_status": null,
     "name": "Kashtira Fenrir",
     "filename": "Kashtira_Fenrir",
     "card_text": "If you control no monsters, you can Special Summon this card (from your hand). You can only use each of the following effects of \"Kashtira Fenrir\" once per turn. During your Main Phase: You can add 1 \"Kashtira\" monster from your Deck to your hand. When this card declares an attack, or if your opponent activates a monster effect (except during the Damage Step): You can target 1 face-up card your opponent controls; banish it, face-down.",
     "release_date": "2022-10-21",
     "available_set": [
-        "DARKWING BLAST",
-        "WINNER'S PACK 2026-2027",
         "OTS TOURNAMENT PACK 21",
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
         "RARITY COLLECTION 5",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "DARKWING BLAST",
+        "WINNER'S PACK 2026-2027"
     ],
     "related_card": [
         "Kashtira Akstra",

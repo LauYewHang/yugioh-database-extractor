@@ -1,11 +1,13 @@
 {
+    "password": 21454943,
+    "forbidden_limited_status": null,
     "name": "Psychic Commander",
     "filename": "Psychic_Commander",
     "card_text": "When a Psychic-Type monster you control battles, during the Damage Step you can pay Life Points in multiples of 100 (max. 500) to have the monster it's battling lose that much ATK and DEF, until the End Phase.",
     "release_date": "2008-09-02",
     "available_set": [
-        "THE DUELIST GENESIS",
-        "TURBO PACK BOOSTER FOUR"
+        "TURBO PACK BOOSTER FOUR",
+        "THE DUELIST GENESIS"
     ],
     "related_card": [],
     "attribute": "EARTH",

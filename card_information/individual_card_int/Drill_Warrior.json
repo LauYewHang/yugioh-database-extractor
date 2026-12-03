@@ -1,0 +1,38 @@
+{
+    "password": 3429238,
+    "forbidden_limited_status": null,
+    "name": "Drill Warrior",
+    "filename": "Drill_Warrior",
+    "card_text": "\"Drill Synchron\" + 1+ non-Tuner monsters\nOnce per turn, during your Main Phase 1: You can halve this card's ATK, and if you do, it can attack your opponent directly this turn. Once per turn: You can discard 1 card, and if you do, banish this card. During your next Standby Phase: Special Summon this card banished by this effect, then add 1 monster from your GY to your hand.",
+    "release_date": 1266249600,
+    "available_set": [
+        "DUELIST PACK - YUSEI 3 -",
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "ABSOLUTE POWERFORCE",
+        "QUARTER CENTURY BONANZA",
+        "DUELIST REVOLUTION SPECIAL EDITION"
+    ],
+    "related_card": [
+        56286179,
+        35756798,
+        17201951,
+        91215724,
+        39520293,
+        73218792,
+        36736723,
+        57458399,
+        84664085,
+        16449363,
+        42711820,
+        63184227,
+        74892653,
+        23442438
+    ],
+    "attribute": 15,
+    "attack": 2400,
+    "defense": 2000,
+    "monster_type": 15,
+    "monster_card_type": 18,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

@@ -1,12 +1,14 @@
 {
+    "password": 55610199,
+    "forbidden_limited_status": null,
     "name": "Gem-Knight Lady Rose Diamond",
     "filename": "Gem_Knight_Lady_Rose_Diamond",
     "card_text": "1 \"Gem-Knight\" monster + 1 Fairy monster\nOnce per opponent's turn, the first time a \"Gem-Knight\" monster(s) you control would be destroyed by card effect, it is not destroyed. During your turn, when your opponent activates a monster effect (Quick Effect): You can banish 1 \"Gem-Knight\" card from your GY, then target 1 face-up card your opponent controls; destroy it.",
     "release_date": "2022-08-05",
     "available_set": [
-        "POWER OF THE ELEMENTS",
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
         "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "POWER OF THE ELEMENTS"
     ],
     "related_card": [
         "Absorb Fusion",

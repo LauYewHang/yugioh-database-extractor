@@ -1,0 +1,29 @@
+{
+    "password": 30284022,
+    "forbidden_limited_status": null,
+    "name": "Dark World Puppetry",
+    "filename": "Dark_World_Puppetry",
+    "card_text": "Target up to 3 cards in any GY(s); banish them, then discard 1 Fiend monster. During your Main Phase, except the turn this card was sent to the GY: You can banish this card from your GY, then target 1 of your banished Fiend monsters; add it to your hand. You can only activate 1 \"Dark World Puppetry\" per turn.",
+    "release_date": 1669910400,
+    "available_set": [
+        "STRUCTURE DECK: DARK WORLD"
+    ],
+    "related_card": [
+        7623640,
+        98696958,
+        65956182,
+        76672730,
+        10131855,
+        3167439,
+        93431518,
+        77895328,
+        34230233,
+        3289027,
+        41406613,
+        5498296,
+        60228941,
+        29826127
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

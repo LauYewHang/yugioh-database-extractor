@@ -1,12 +1,14 @@
 {
+    "password": 8561192,
+    "forbidden_limited_status": null,
     "name": "Leo, the Keeper of the Sacred Tree",
     "filename": "Leo__the_Keeper_of_the_Sacred_Tree",
     "card_text": "1 Tuner + 1+ non-Tuner monsters\nYour opponent cannot target this card with card effects, except during your Main Phase 2.",
     "release_date": "2014-01-24",
     "available_set": [
         "LEGENDARY HERO DECKS",
-        "LEGACY OF THE VALIANT",
-        "ASTRAL PACK SEVEN"
+        "ASTRAL PACK SEVEN",
+        "LEGACY OF THE VALIANT"
     ],
     "related_card": [],
     "attribute": "EARTH",

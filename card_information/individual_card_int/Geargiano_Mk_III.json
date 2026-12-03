@@ -1,0 +1,32 @@
+{
+    "password": 45286019,
+    "forbidden_limited_status": null,
+    "name": "Geargiano Mk-III",
+    "filename": "Geargiano_Mk_III",
+    "card_text": "When this card is Special Summoned by the effect of a \"Geargia\" card: You can Special Summon 1 \"Geargia\" monster from your hand or Graveyard in Defense Position, except \"Geargiano Mk-III\", but its effects are negated. You can only use this effect of \"Geargiano Mk-III\" once per turn. You cannot Special Summon monsters the turn you activate this effect, except \"Geargia\" monsters.",
+    "release_date": 1413475200,
+    "available_set": [
+        "GEARGIA RAMPAGE STRUCTURE DECK"
+    ],
+    "related_card": [
+        28912357,
+        29087919,
+        47030842,
+        6148016,
+        19891310,
+        92693205,
+        71786742,
+        1045143,
+        923596,
+        73428497,
+        72370114,
+        47687766
+    ],
+    "attribute": 15,
+    "attack": 1000,
+    "defense": 1000,
+    "monster_type": 7,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

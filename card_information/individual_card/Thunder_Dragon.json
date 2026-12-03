@@ -1,18 +1,20 @@
 {
+    "password": 31786629,
+    "forbidden_limited_status": null,
     "name": "Thunder Dragon",
     "filename": "Thunder_Dragon",
     "card_text": "You can discard this card; add up to 2 \"Thunder Dragon\" from your Deck to your hand.",
     "release_date": "2002-06-26",
     "available_set": [
-        "DARK LEGENDS",
-        "HIDDEN SUMMONERS",
         "CHAMPION PACK GAME TWO",
         "METAL RAIDERS",
-        "OTS ULTIMATE TOURNAMENT PACK 1",
         "DARK BEGINNING 2",
+        "DARK LEGENDS",
+        "OTS ULTIMATE TOURNAMENT PACK 1",
         "RETRO PACK",
-        "METAL RAIDERS (LC01 25th Anniversary Edition)",
-        "LEGENDARY COLLECTION KAIBA MEGA PACK"
+        "HIDDEN SUMMONERS",
+        "LEGENDARY COLLECTION KAIBA MEGA PACK",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
     ],
     "related_card": [
         "Thunder Dragon Colossus",

@@ -1,0 +1,38 @@
+{
+    "password": 74431740,
+    "forbidden_limited_status": null,
+    "name": "Assault Reboot",
+    "filename": "Assault_Reboot",
+    "card_text": "Tribute 1 \"/Assault Mode\" monster; Special Summon 1 \"/Assault Mode\" monster from your Deck with a different name in Defense Position, ignoring its Summoning conditions. You can banish this card from your GY, then target any number of cards in your GY, with different names, that are \"Assault Mode Activate\" and/or specifically list \"Assault Mode Activate\" in their text, except \"Assault Reboot\"; shuffle them into the Deck. You can only use each effect of \"Assault Reboot\" once per turn.",
+    "release_date": 1556812800,
+    "available_set": [
+        "DARK NEOSTORM"
+    ],
+    "related_card": [
+        40048324,
+        14553285,
+        3431737,
+        86098176,
+        77036039,
+        80280737,
+        88332693,
+        56252810,
+        39015,
+        18711696,
+        38898779,
+        50604072,
+        1764972,
+        91002901,
+        37169670,
+        23219323,
+        49826746,
+        79519259,
+        74644400,
+        77336644,
+        82323997,
+        61257789,
+        47027714
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

@@ -1,15 +1,17 @@
 {
+    "password": 44763025,
+    "forbidden_limited_status": "Forbidden",
     "name": "Delinquent Duo",
     "filename": "Delinquent_Duo",
     "card_text": "Pay 1000 LP; your opponent discards 1 random card, and if they have any other cards in their hand, discard 1 more card of their choice.",
     "release_date": "2002-09-16",
     "available_set": [
-        "DARK BEGINNING 1",
-        "SPELL RULER (LC01 25th Anniversary Edition)",
-        "LEGENDARY COLLECTION KAIBA MEGA PACK",
+        "QUARTER CENTURY STAMPEDE",
         "SPELL RULER",
         "MAGNIFICENT MONSTERS",
-        "QUARTER CENTURY STAMPEDE"
+        "LEGENDARY COLLECTION KAIBA MEGA PACK",
+        "DARK BEGINNING 1",
+        "SPELL RULER (LC01 25th Anniversary Edition)"
     ],
     "related_card": [],
     "spell_trap_type": "Spell",

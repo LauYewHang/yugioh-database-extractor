@@ -1,13 +1,15 @@
 {
+    "password": 94664694,
+    "forbidden_limited_status": null,
     "name": "Mad Archfiend",
     "filename": "Mad_Archfiend",
     "card_text": "If this card attacks a Defense Position monster, inflict piercing battle damage to your opponent. If this face-up Attack Position card is targeted for an attack: Change it to Defense Position.",
     "release_date": "2008-11-18",
     "available_set": [
-        "2-PLAYER STARTER DECK YUYA & DECLAN (UK)",
-        "DUEL TERMINAL 2",
         "CROSSROADS OF CHAOS",
-        "STARTER DECK DARK LEGION (US)"
+        "DUEL TERMINAL 2",
+        "STARTER DECK DARK LEGION (US)",
+        "2-PLAYER STARTER DECK YUYA & DECLAN (UK)"
     ],
     "related_card": [
         "Archfiend Black Skull Dragon",

@@ -1,15 +1,17 @@
 {
+    "password": 30860696,
+    "forbidden_limited_status": null,
     "name": "Rocket Warrior",
     "filename": "Rocket_Warrior",
     "card_text": "During your Battle Phase, this card cannot be destroyed by battle, also you take no damage from battles involving this card. If this card attacks a monster, after damage calculation: That attack target loses 500 ATK until the end of this turn.",
     "release_date": "2005-09-01",
     "available_set": [
-        "COLLECTIBLE TIN SERIES 2",
         "SPEED DUEL: STREETS OF BATTLE CITY",
-        "LEGENDARY DECKS II",
         "Speed Duel: Battle City Box",
+        "COLLECTIBLE TIN SERIES 2",
         "DUELIST PACK - BATTLE CITY -",
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK"
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "LEGENDARY DECKS II"
     ],
     "related_card": [],
     "attribute": "LIGHT",

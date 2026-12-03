@@ -1,13 +1,15 @@
 {
+    "password": 91350799,
+    "forbidden_limited_status": null,
     "name": "Madolche Hootcake",
     "filename": "Madolche_Hootcake",
     "card_text": "If this card in your possession is destroyed by an opponent's card and sent to your GY: Shuffle this card into the Deck. You can target 1 monster in your GY; banish it, and if you do, Special Summon 1 \"Madolche\" monster from your Deck, except \"Madolche Hootcake\". You can only use this effect of \"Madolche Hootcake\" once per turn.",
     "release_date": "2013-05-17",
     "available_set": [
+        "QUARTER CENTURY STAMPEDE",
         "LORD OF THE TACHYON GALAXY",
-        "2014 MEGA-TINS MEGA PACK",
         "Gold Series: Maximum Gold",
-        "QUARTER CENTURY STAMPEDE"
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Madolche Anjelly",

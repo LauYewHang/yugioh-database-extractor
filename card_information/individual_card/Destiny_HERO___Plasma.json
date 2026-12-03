@@ -1,16 +1,18 @@
 {
+    "password": 83965310,
+    "forbidden_limited_status": null,
     "name": "Destiny HERO - Plasma",
     "filename": "Destiny_HERO___Plasma",
     "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by Tributing 3 monsters. Negate the effects of face-up monsters while your opponent controls them. Once per turn: You can target 1 monster your opponent controls; equip that target to this card (max. 1). Gains ATK equal to half the original ATK of the monster equipped to it by this effect.",
     "release_date": "2007-08-29",
     "available_set": [
-        "SPEED DUEL GX: DUEL ACADEMY BOX",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "LEGENDARY HERO DECKS",
-        "RA YELLOW MEGA PACK",
-        "COLLECTIBLE TIN SERIES 4 WAVE 1",
         "MAXIMUM GOLD: EL DORADO",
-        "DESTINY SOLDIERS"
+        "RA YELLOW MEGA PACK",
+        "DESTINY SOLDIERS",
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "COLLECTIBLE TIN SERIES 4 WAVE 1",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "LEGENDARY HERO DECKS"
     ],
     "related_card": [
         "Apparition",

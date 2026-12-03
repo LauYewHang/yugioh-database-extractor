@@ -1,12 +1,14 @@
 {
+    "password": 96099959,
+    "forbidden_limited_status": null,
     "name": "X-Saber Palomuro",
     "filename": "X_Saber_Palomuro",
     "card_text": "When another \"Saber\" monster you control is destroyed by battle and sent to the GY, while this card is in your GY: You can pay 500 LP; Special Summon this card.",
     "release_date": "2010-01-29",
     "available_set": [
+        "DUEL TERMINAL 1",
         "LEGENDARY MODERN DECKS 2026",
-        "THE SHINING DARKNESS",
-        "DUEL TERMINAL 1"
+        "THE SHINING DARKNESS"
     ],
     "related_card": [
         "At One With the Sword",

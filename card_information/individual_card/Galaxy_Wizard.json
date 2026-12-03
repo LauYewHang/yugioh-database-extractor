@@ -1,12 +1,14 @@
 {
+    "password": 98555327,
+    "forbidden_limited_status": null,
     "name": "Galaxy Wizard",
     "filename": "Galaxy_Wizard",
     "card_text": "Once per turn: You can increase this card's Level by 4 until the end of this turn. You can Tribute this card; add 1 \"Galaxy\" card from your Deck to your hand, except \"Galaxy Wizard\".",
     "release_date": "2013-03-08",
     "available_set": [
         "LEGENDARY DUELISTS: SEASON 2",
-        "OTS TOURNAMENT PACK 9",
-        "ZEXAL COLLECTION TIN"
+        "ZEXAL COLLECTION TIN",
+        "OTS TOURNAMENT PACK 9"
     ],
     "related_card": [
         "Accellight",

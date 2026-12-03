@@ -1,0 +1,27 @@
+{
+    "password": 1490690,
+    "forbidden_limited_status": null,
+    "name": "Canopic Protector",
+    "filename": "Canopic_Protector",
+    "card_text": "Once per Chain, when your opponent activates a card or effect: You can Special Summon 1 \"Horus\" monster from your hand or GY, but for the rest of this turn, you cannot Special Summon monsters with the same original name by the effect of \"Canopic Protector\". If this card is sent from the hand or field to the GY: You can Set this card, but banish it when it leaves the field. You can only use this effect of \"Canopic Protector\" once per turn.",
+    "release_date": 1697731200,
+    "available_set": [
+        "AGE OF OVERLORD",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
+    ],
+    "related_card": [
+        66214679,
+        11335209,
+        47330808,
+        99307040,
+        75830094,
+        11224103,
+        48229808,
+        9264485,
+        84941194,
+        36898537,
+        74725513
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

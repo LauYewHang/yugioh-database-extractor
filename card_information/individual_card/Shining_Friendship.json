@@ -1,11 +1,13 @@
 {
+    "password": 82085619,
+    "forbidden_limited_status": null,
     "name": "Shining Friendship",
     "filename": "Shining_Friendship",
     "card_text": "The peacemaker among monsters.",
     "release_date": "2002-09-01",
     "available_set": [
-        "TOURNAMENT PACK 1ST SEASON",
-        "DARK BEGINNING 2"
+        "DARK BEGINNING 2",
+        "TOURNAMENT PACK 1ST SEASON"
     ],
     "related_card": [],
     "attribute": "LIGHT",

@@ -1,11 +1,13 @@
 {
+    "password": 51097887,
+    "forbidden_limited_status": null,
     "name": "Tri-Brigade Airborne Assault",
     "filename": "Tri_Brigade_Airborne_Assault",
     "card_text": "Target 1 Beast, Beast-Warrior, or Winged Beast monster you control; Special Summon 1 Beast, Beast-Warrior, or Winged Beast monster from your Deck, in Defense Position, with a different Type and with ATK less than or equal to that monster, but its effects are negated until the end of this turn, also you cannot Special Summon monsters from the Extra Deck for the rest of this turn, except Link Monsters. You can only activate 1 \"Tri-Brigade Airborne Assault\" per turn.",
     "release_date": "2020-10-31",
     "available_set": [
-        "PHANTOM RAGE",
         "2021 TIN OF ANCIENT BATTLES",
+        "PHANTOM RAGE",
         "PHANTOM RAGE Core Booster Premiere!"
     ],
     "related_card": [

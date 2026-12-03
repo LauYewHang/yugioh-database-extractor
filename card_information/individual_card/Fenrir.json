@@ -1,13 +1,15 @@
 {
+    "password": 218704,
+    "forbidden_limited_status": null,
     "name": "Fenrir",
     "filename": "Fenrir",
     "card_text": "This card cannot be Normal Summoned or Set. This card can only be Special Summoned by removing 2 WATER monsters in your Graveyard from play. When this card destroys an opponent's monster as a result of battle, your opponent skips his/her next Draw Phase.",
     "release_date": "2004-03-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
-        "STRUCTURE DECK FURY FROM THE DEEP",
         "INVASION OF CHAOS (LC01 25th Anniversary Edition)",
-        "INVASION OF CHAOS"
+        "STRUCTURE DECK FURY FROM THE DEEP",
+        "INVASION OF CHAOS",
+        "DARK REVELATION Volume 2"
     ],
     "related_card": [],
     "attribute": "WATER",

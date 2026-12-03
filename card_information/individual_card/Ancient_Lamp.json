@@ -1,15 +1,17 @@
 {
+    "password": 54912977,
+    "forbidden_limited_status": null,
     "name": "Ancient Lamp",
     "filename": "Ancient_Lamp",
     "card_text": "During your Main Phase: You can Special Summon \"La Jinn the Mystical Genie of the Lamp\" from your hand. This card must be face-up on the field to activate and to resolve this effect. Before damage calculation, if this card is being attacked by an opponent's monster, and was face-down at the start of the Damage Step: You can target 1 monster your opponent controls, except the attacking monster; change the attack target to that opponent's monster and perform damage calculation.",
     "release_date": "2006-02-18",
     "available_set": [
         "25TH ANNIVERSARY ULTIMATE KAIBA SET",
-        "DARK LEGENDS",
         "SHADOW OF INFINITY Sneak Peek",
-        "LEGENDARY DECKS II",
         "SPEED DUEL: BATTLE CITY FINALS",
+        "DARK LEGENDS",
         "RETRO PACK",
+        "LEGENDARY DECKS II",
         "DUELIST PACK - KAIBA -"
     ],
     "related_card": [

@@ -1,11 +1,13 @@
 {
+    "password": 74952447,
+    "forbidden_limited_status": null,
     "name": "Testudo erat Numen",
     "filename": "Testudo_erat_Numen",
     "card_text": "Neither player can Special Summon monsters with 1800 or more ATK.",
     "release_date": "2010-05-11",
     "available_set": [
-        "THE SHINING DARKNESS",
-        "OTS TOURNAMENT PACK 21"
+        "OTS TOURNAMENT PACK 21",
+        "THE SHINING DARKNESS"
     ],
     "related_card": [],
     "attribute": "WATER",

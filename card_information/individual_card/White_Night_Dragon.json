@@ -1,15 +1,17 @@
 {
+    "password": 79473793,
+    "forbidden_limited_status": null,
     "name": "White Night Dragon",
     "filename": "White_Night_Dragon",
     "card_text": "During either player's turn, when a Spell/Trap Card that targets this card is activated: Negate the activation, and if you do, destroy it. When another face-up monster you control is targeted for an attack: You can send 1 Spell/Trap Card you control to the Graveyard; change the attack target to this card.",
     "release_date": "2009-09-01",
     "available_set": [
+        "BATTLE PACK EPIC DAWN",
         "RISE OF THE TRUE DRAGONS STRUCTURE DECK",
         "ANCIENT PROPHECY",
         "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "DUEL TERMINAL 4",
-        "BATTLE PACK EPIC DAWN",
-        "BATTLE PACK 2 WAR OF THE GIANTS"
+        "BATTLE PACK 2 WAR OF THE GIANTS",
+        "DUEL TERMINAL 4"
     ],
     "related_card": [],
     "attribute": "WATER",

@@ -1,0 +1,32 @@
+{
+    "password": 71155456,
+    "forbidden_limited_status": null,
+    "name": "Trirealm Rift Heavens",
+    "filename": "Trirealm_Rift_Heavens",
+    "card_text": "If this card is Normal or Special Summoned: Banish (face-down) 2 cards from the top of your Deck. You can only use each of the following effects of \"Trirealm Rift Heavens\" once per turn. If this card is in your hand and you control a \"Trirealm Rift\" monster: You can Special Summon this card. During your Main Phase: You can add up to 2 of your face-down banished \"Trirealm Rift\" Spells/Traps with different names to your hand, also you cannot activate non-\"Trirealm Rift\" cards or effects for the rest of this turn.",
+    "release_date": "2026-12-04",
+    "available_set": [
+        "GLORIOUS VICTORS"
+    ],
+    "related_card": [
+        "Trirealm Rift Blaze",
+        "Trirealm Rift Blizzards",
+        "Trirealm Rift Darkness",
+        "Trirealm Rift Delectation",
+        "Trirealm Rift Gorging Gorge",
+        "Trirealm Rift Havocs",
+        "Trirealm Rift Hollows",
+        "Trirealm Rift Savage Storms",
+        "Trirealm Rift Verdict",
+        "Trirealm Rift Vilvortex"
+    ],
+    "attribute": "LIGHT",
+    "attack": 1200,
+    "defense": 200,
+    "monster_type": "Psychic",
+    "monster_card_type": [
+        "Effect"
+    ],
+    "level_rank_type": "Level",
+    "level_rank_rating": 2
+}

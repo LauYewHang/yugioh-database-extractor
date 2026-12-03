@@ -1,0 +1,35 @@
+{
+    "password": 12804701,
+    "forbidden_limited_status": null,
+    "name": "Aroma Healing",
+    "filename": "Aroma_Healing",
+    "card_text": "Gain 1000 LP for each \"Aroma\" monster you control with a different name. You can banish this card from your GY, then target 1 \"Aroma\" monster in your GY; Special Summon it (but banish it when it leaves the field), then gain 500 LP. You can only use 1 \"Aroma Healing\" effect per turn, and only once that turn.",
+    "release_date": 1707408000,
+    "available_set": [
+        "PHANTOM NIGHTMARE"
+    ],
+    "related_card": [
+        25861589,
+        5050644,
+        29189613,
+        21452275,
+        85967160,
+        22174866,
+        96789758,
+        14169843,
+        40663548,
+        58569561,
+        73167098,
+        24689197,
+        30989084,
+        16759958,
+        21200905,
+        38148100,
+        79656239,
+        15177750,
+        28265983,
+        92266279
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

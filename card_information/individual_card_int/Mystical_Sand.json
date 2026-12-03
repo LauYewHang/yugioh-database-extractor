@@ -1,0 +1,23 @@
+{
+    "password": 32751480,
+    "forbidden_limited_status": null,
+    "name": "Mystical Sand",
+    "filename": "Mystical_Sand",
+    "card_text": "\"Giant Soldier of Stone\" + \"Ancient Elf\"",
+    "release_date": 1354204800,
+    "available_set": [
+        "GHOSTS FROM THE PAST: THE 2ND HAUNTING",
+        "ASTRAL PACK ONE"
+    ],
+    "related_card": [
+        93221206,
+        13039848
+    ],
+    "attribute": 15,
+    "attack": 2100,
+    "defense": 1700,
+    "monster_type": 6,
+    "monster_card_type": 8,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

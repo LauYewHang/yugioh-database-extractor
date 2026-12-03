@@ -1,12 +1,14 @@
 {
+    "password": 24433920,
+    "forbidden_limited_status": null,
     "name": "Pendulum Machine",
     "filename": "Pendulum_Machine",
     "card_text": "A horrible torture machine with a large pendulum blade.",
     "release_date": "2011-07-01",
     "available_set": [
         "MILLENNIUM PACK",
-        "GOLD SERIES 4 PYRAMIDS EDITION",
-        "SPEED DUEL: SCARS OF BATTLE"
+        "SPEED DUEL: SCARS OF BATTLE",
+        "GOLD SERIES 4 PYRAMIDS EDITION"
     ],
     "related_card": [],
     "attribute": "DARK",

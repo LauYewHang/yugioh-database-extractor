@@ -1,0 +1,41 @@
+{
+    "password": 59805313,
+    "forbidden_limited_status": null,
+    "name": "Volcanic Rimfire",
+    "filename": "Volcanic_Rimfire",
+    "card_text": "If this card is sent to the GY: You can activate 1 of these effects (but you can only use each effect of \"Volcanic Rimfire\" once per turn);\n\u25cfBanish this card from your GY, and if you do, send 1 \"Volcanic\" monster from your Deck to the GY, except \"Volcanic Rimfire\".\n\u25cfBanish 1 \"Blaze Accelerator\" card from your face-up field or GY, and if you do, place 1 \"Blaze Accelerator\" Continuous Spell/Trap from your hand or Deck face-up on your field.",
+    "release_date": 1691683200,
+    "available_set": [
+        "LEGENDARY DUELISTS: SOULBURNING VOLCANO"
+    ],
+    "related_card": [
+        69537999,
+        52198054,
+        4059313,
+        11654067,
+        21420702,
+        81020140,
+        85250352,
+        66436257,
+        32543380,
+        58143766,
+        46412900,
+        54514594,
+        84138874,
+        63014935,
+        33112041,
+        33725271,
+        76459806,
+        69750546,
+        33365932,
+        17415895,
+        22411609
+    ],
+    "attribute": 14,
+    "attack": 300,
+    "defense": 0,
+    "monster_type": 4,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 1
+}

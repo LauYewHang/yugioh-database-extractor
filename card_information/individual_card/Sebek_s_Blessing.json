@@ -1,12 +1,14 @@
 {
+    "password": 22537443,
+    "forbidden_limited_status": null,
     "name": "Sebek's Blessing",
     "filename": "Sebek_s_Blessing",
     "card_text": "If your monster inflicts battle damage to your opponent by a direct attack: Gain the same amount of LP.",
     "release_date": "2004-06-29",
     "available_set": [
         "Yu-Gi-Oh! POWER OF CHAOS JOEY THE PASSION Bundles",
-        "STRUCTURE DECK DINOSAUR'S RAGE",
-        "SPEED DUEL STARTER DECK: DESTINY MASTERS"
+        "SPEED DUEL STARTER DECK: DESTINY MASTERS",
+        "STRUCTURE DECK DINOSAUR'S RAGE"
     ],
     "related_card": [],
     "spell_trap_type": "Spell",

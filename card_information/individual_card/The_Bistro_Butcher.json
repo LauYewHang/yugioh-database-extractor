@@ -1,12 +1,14 @@
 {
+    "password": 71107816,
+    "forbidden_limited_status": null,
     "name": "The Bistro Butcher",
     "filename": "The_Bistro_Butcher",
     "card_text": "When this card inflicts Battle Damage to your opponent's Life Points, your opponent draws 2 cards from their Deck.",
     "release_date": "2002-06-26",
     "available_set": [
         "METAL RAIDERS",
-        "METAL RAIDERS (LC01 25th Anniversary Edition)",
-        "DARK BEGINNING 2"
+        "DARK BEGINNING 2",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
     ],
     "related_card": [],
     "attribute": "DARK",

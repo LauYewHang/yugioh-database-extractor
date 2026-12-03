@@ -1,11 +1,13 @@
 {
+    "password": 3790062,
+    "forbidden_limited_status": null,
     "name": "Number 65: Djinn Buster",
     "filename": "Number_65__Djinn_Buster",
     "card_text": "2 Level 2 DARK monsters\nWhen your opponent activates a monster effect (Quick Effect): You can detach 2 materials from this card; negate the activation, and if you do, inflict 500 damage to your opponent.",
     "release_date": "2013-11-08",
     "available_set": [
-        "SHADOW SPECTERS",
-        "BATTLES OF LEGEND: MONSTROUS REVENGE"
+        "BATTLES OF LEGEND: MONSTROUS REVENGE",
+        "SHADOW SPECTERS"
     ],
     "related_card": [
         "Abyss Shark",

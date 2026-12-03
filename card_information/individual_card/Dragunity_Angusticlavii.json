@@ -1,12 +1,14 @@
 {
+    "password": 88361177,
+    "forbidden_limited_status": null,
     "name": "Dragunity Angusticlavii",
     "filename": "Dragunity_Angusticlavii",
     "card_text": "If this card attacks a Defense Position monster while equipped with a Dragon \"Dragunity\" monster, inflict piercing battle damage.",
     "release_date": "2011-01-28",
     "available_set": [
-        "DUEL TERMINAL 4",
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
         "HIDDEN ARSENAL CHAPTER 1",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Dragon Mastery",

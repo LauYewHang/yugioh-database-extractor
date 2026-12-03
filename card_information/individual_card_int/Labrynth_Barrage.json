@@ -1,0 +1,27 @@
+{
+    "password": 68779682,
+    "forbidden_limited_status": null,
+    "name": "Labrynth Barrage",
+    "filename": "Labrynth_Barrage",
+    "card_text": "When you activate a Set Normal Trap Card, except \"Labrynth Barrage\": This effect becomes that Normal Trap's effect when that card is activated, also until the end of your opponent's next turn after this card resolves, your opponent takes no effect damage from your card effects.",
+    "release_date": 1661443200,
+    "available_set": [
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "TACTICAL MASTERS"
+    ],
+    "related_card": [
+        1225009,
+        73602965,
+        92714517,
+        32785578,
+        37629703,
+        2511,
+        33407125,
+        69895264,
+        74018812,
+        81497285,
+        5380979
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

@@ -1,0 +1,33 @@
+{
+    "password": 40669071,
+    "forbidden_limited_status": null,
+    "name": "Excode Talker",
+    "filename": "Excode_Talker",
+    "card_text": "2+ Cyberse monsters\nWhen this card is Link Summoned: You can choose unused Main Monster Zones equal to the number of monsters currently in the Extra Monster Zones; those zones cannot be used while this monster is face-up on the field. You can only use this effect of \"Excode Talker\" once per turn. Monsters this card points to gain 500 ATK, also they cannot be destroyed by card effects.",
+    "release_date": 1517500800,
+    "available_set": [
+        "EXTREME FORCE",
+        "MAXIMUM GOLD: EL DORADO"
+    ],
+    "related_card": [
+        37119142,
+        30114823,
+        33750856,
+        75130221,
+        60018643,
+        7403341,
+        34010534,
+        86607583,
+        2347477,
+        70238111,
+        77189532,
+        96380700
+    ],
+    "attribute": 16,
+    "attack": 2300,
+    "defense": null,
+    "monster_type": 27,
+    "monster_card_type": 8194,
+    "link_rating": 3,
+    "link_arrow": 336
+}

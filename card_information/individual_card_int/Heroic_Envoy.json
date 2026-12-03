@@ -1,0 +1,39 @@
+{
+    "password": 45337544,
+    "forbidden_limited_status": null,
+    "name": "Heroic Envoy",
+    "filename": "Heroic_Envoy",
+    "card_text": "Add 1 \"Heroic\" monster from your Deck to your hand. If your LP are 500 or less: You can banish this card from your GY, then target 1 \"Heroic\" card in your GY; add it to your hand. You can only use each effect of \"Heroic Envoy\" once per turn.",
+    "release_date": 1652976000,
+    "available_set": [
+        "DIMENSION FORCE"
+    ],
+    "related_card": [
+        21924381,
+        32175429,
+        92609670,
+        65848811,
+        28194325,
+        89774530,
+        34143852,
+        71549257,
+        18548966,
+        61132951,
+        50491121,
+        52370835,
+        1833916,
+        26885836,
+        97453744,
+        60645181,
+        48009503,
+        23848752,
+        74593218,
+        14301396,
+        53466826,
+        95920682,
+        49551909,
+        63504681
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

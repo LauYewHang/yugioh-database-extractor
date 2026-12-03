@@ -1,11 +1,13 @@
 {
+    "password": 73104892,
+    "forbidden_limited_status": null,
     "name": "Maple Maiden",
     "filename": "Maple_Maiden",
     "card_text": "1 Tuner + 1+ non-Tuner monsters\nIf this card is Special Summoned: You can declare 1 Attribute; this card gains the following effect.\n\u25cfAll face-up monsters become that Attribute.\nYou can target 1 monster in your opponent's Main Monster Zone; your opponent must send 1 card from among its adjacent Monster Zones or Spell & Trap Zones to the GY. You can only use each effect of \"Maple Maiden\" once per turn.",
     "release_date": "2022-02-11",
     "available_set": [
-        "BATTLE OF CHAOS",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "BATTLE OF CHAOS"
     ],
     "related_card": [],
     "attribute": "WIND",

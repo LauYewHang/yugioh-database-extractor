@@ -1,0 +1,24 @@
+{
+    "password": 20858318,
+    "forbidden_limited_status": null,
+    "name": "Dark Scorpion Combination",
+    "filename": "Dark_Scorpion_Combination",
+    "card_text": "You can only activate this card when there are \"Don Zaloog\", \"Dark Scorpion - Cliff the Trap Remover\", \"Dark Scorpion - Chick the Yellow\", \"Dark Scorpion - Gorg the Strong\", and \"Dark Scorpion - Meanae the Thorn\" face-up on your side of the field. During this turn, any of these 5 cards can attack your opponent's Life Points directly. In that case, the Battle Damage inflicted to your opponent by each of those cards becomes 400 points.",
+    "release_date": 1070208000,
+    "available_set": [
+        "DARK CRISIS",
+        "DARK REVELATION Volume 1",
+        "DARK CRISIS (LC01 25th Anniversary Edition)",
+        "DARK CRISIS (Reprint)"
+    ],
+    "related_card": [
+        61587183,
+        6967870,
+        48768179,
+        74153887,
+        76922029,
+        68191243
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

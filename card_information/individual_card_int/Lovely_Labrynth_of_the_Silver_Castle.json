@@ -1,0 +1,35 @@
+{
+    "password": 2347656,
+    "forbidden_limited_status": null,
+    "name": "Lovely Labrynth of the Silver Castle",
+    "filename": "Lovely_Labrynth_of_the_Silver_Castle",
+    "card_text": "Your opponent cannot activate monster effects in response to the activation of your Normal Trap Cards. You can only use each of the following effects of \"Lovely Labrynth of the Silver Castle\" once per turn. You can target 1 Normal Trap in your GY; Set it to your field, but it cannot be activated unless you control a Fiend monster. If another monster(s) leaves the field by your Normal Trap effect (except during the Damage Step): You can destroy 1 card in your opponent's hand (at random) or their field.",
+    "release_date": 1661443200,
+    "available_set": [
+        "QUARTER CENTURY STAMPEDE",
+        "TACTICAL MASTERS",
+        "MAGNIFICENT MAESTROS",
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "RARITY COLLECTION 5"
+    ],
+    "related_card": [
+        1225009,
+        73602965,
+        92714517,
+        32785578,
+        37629703,
+        2511,
+        33407125,
+        69895264,
+        74018812,
+        81497285,
+        5380979
+    ],
+    "attribute": 12,
+    "attack": 2900,
+    "defense": 1900,
+    "monster_type": 3,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

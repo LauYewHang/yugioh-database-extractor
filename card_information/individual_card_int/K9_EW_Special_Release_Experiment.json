@@ -1,0 +1,28 @@
+{
+    "password": 26585784,
+    "forbidden_limited_status": null,
+    "name": "K9-EW Special Release Experiment",
+    "filename": "K9_EW_Special_Release_Experiment",
+    "card_text": "Special Summon 1 \"K9\" monster from your hand or GY, then you can Special Summon 1 \"K9\" Xyz Monster from your Extra Deck, by using that monster as material (this is treated as an Xyz Summon), but destroy the monster Special Summoned from the Extra Deck, during the End Phase of the next turn. During the End Phase: You can banish this card from your GY, then target 1 \"K9\" Quick-Play Spell in your GY; Set it. You can only use each effect of \"K9-EW Special Release Experiment\" once per turn.",
+    "release_date": 1753977600,
+    "available_set": [
+        "Justice Hunters"
+    ],
+    "related_card": [
+        80181649,
+        47960073,
+        27420823,
+        92248362,
+        28642461,
+        55031170,
+        67515699,
+        27308231,
+        31286915,
+        90303227,
+        53792930,
+        54919528,
+        91025875
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

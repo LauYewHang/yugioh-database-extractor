@@ -1,0 +1,24 @@
+{
+    "password": 73714736,
+    "forbidden_limited_status": null,
+    "name": "Flame Swordsrealm",
+    "filename": "Flame_Swordsrealm",
+    "card_text": "Your opponent cannot activate cards or effects when you Normal Summon a FIRE Warrior monster. Once per turn: You can send 1 monster from your hand or face-up field to the GY; Special Summon 1 \"Flame Swordsman\" from your Extra Deck. (This is treated as a Fusion Summon.) Once per turn, when a monster declares an attack: You can target 1 Warrior monster you control; until the end of this turn, it loses exactly 1000 ATK, but all other monsters you currently control gain 1000 ATK.",
+    "release_date": 1705593600,
+    "available_set": [
+        "MAZE OF MILLENNIA"
+    ],
+    "related_card": [
+        94979322,
+        36319131,
+        35697544,
+        1047075,
+        8080257,
+        45231177,
+        73936388,
+        9102835,
+        37531679
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

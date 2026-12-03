@@ -1,11 +1,13 @@
 {
+    "password": 6142488,
+    "forbidden_limited_status": null,
     "name": "Fluffal Mouse",
     "filename": "Fluffal_Mouse",
     "card_text": "During your Main Phase: You can Special Summon up to 2 copies of \"Fluffal Mouse\" from your Deck. This effect can only be used once while this card is face-up on the field. You cannot Special Summon monsters from the Extra Deck the turn you activate this effect, except \"Frightfur\" monsters.",
     "release_date": "2015-08-07",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "CLASH OF REBELLIONS"
+        "CLASH OF REBELLIONS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Dangerous Frightfur Nightmary",

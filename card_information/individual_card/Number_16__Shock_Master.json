@@ -1,12 +1,14 @@
 {
+    "password": 54719828,
+    "forbidden_limited_status": "Forbidden",
     "name": "Number 16: Shock Master",
     "filename": "Number_16__Shock_Master",
     "card_text": "3 Level 4 monsters\nOnce per turn: You can detach 1 Xyz Material from this card to declare 1 card type (Monster, Spell, or Trap); that type of card (if Spell or Trap) cannot be activated, or (if Monster) cannot activate its effects, until the end of your opponent's next turn.",
     "release_date": "2012-05-30",
     "available_set": [
         "COLLECTIBLE TIN 2012 WAVE 2",
-        "SHONEN JUMP ALPHA membership Promotional Card - April 2012 -",
-        "QUARTER CENTURY STAMPEDE"
+        "QUARTER CENTURY STAMPEDE",
+        "SHONEN JUMP ALPHA membership Promotional Card - April 2012 -"
     ],
     "related_card": [
         "Abyss Shark",

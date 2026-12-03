@@ -1,0 +1,26 @@
+{
+    "password": 64998567,
+    "forbidden_limited_status": null,
+    "name": "Curse of Diabell",
+    "filename": "Curse_of_Diabell",
+    "card_text": "If you control 2 or more \"Diabell\" monsters: Send 1 monster you control to the GY; destroy all face-up cards your opponent controls. If this card is sent to the GY, or banished, from the hand or Deck: You can add 1 \"Diabell\" Spell/Trap from your Deck to your hand, except \"Curse of Diabell\". You can only use each effect of \"Curse of Diabell\" once per turn.",
+    "release_date": 1746115200,
+    "available_set": [
+        "ALLIANCE INSIGHT",
+        "MAGNIFICENT MAESTROS"
+    ],
+    "related_card": [
+        14307929,
+        72270339,
+        23151193,
+        53765052,
+        60145298,
+        78293584,
+        65289956,
+        39881252,
+        90386276,
+        27260347
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

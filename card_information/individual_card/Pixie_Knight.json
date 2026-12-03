@@ -1,11 +1,13 @@
 {
+    "password": 35429292,
+    "forbidden_limited_status": null,
     "name": "Pixie Knight",
     "filename": "Pixie_Knight",
     "card_text": "When this card is sent to the Graveyard as a result of battle, your opponent selects 1 Spell Card from your Graveyard, and places that card on the top of your Deck.",
     "release_date": "2003-10-10",
     "available_set": [
-        "DARK REVELATION Volume 1",
-        "MAGICIAN'S FORCE"
+        "MAGICIAN'S FORCE",
+        "DARK REVELATION Volume 1"
     ],
     "related_card": [],
     "attribute": "LIGHT",

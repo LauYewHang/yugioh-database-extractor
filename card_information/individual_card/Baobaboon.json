@@ -1,12 +1,14 @@
 {
+    "password": 55705473,
+    "forbidden_limited_status": null,
     "name": "Baobaboon",
     "filename": "Baobaboon",
     "card_text": "If this card is Normal or Special Summoned: You can draw 1 card, then place 1 card from your hand on either the top or bottom of your Deck. If this card is destroyed by battle or card effect: You can Special Summon any number of \"Baobaboon\" from your Deck.",
     "release_date": "2017-03-17",
     "available_set": [
+        "RAGING TEMPEST SPECIAL EDITION",
         "2018 MEGA-TINS MEGA PACK",
-        "MAXIMUM CRISIS",
-        "RAGING TEMPEST SPECIAL EDITION"
+        "MAXIMUM CRISIS"
     ],
     "related_card": [],
     "attribute": "DARK",

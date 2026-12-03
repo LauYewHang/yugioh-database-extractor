@@ -1,0 +1,42 @@
+{
+    "password": 21364070,
+    "forbidden_limited_status": null,
+    "name": "Mayosenju Hitot",
+    "filename": "Mayosenju_Hitot",
+    "card_text": "Cannot be Special Summoned, except by Pendulum Summon. If this card is Normal or Special Summoned: You can target 1 card your opponent controls; return it to the hand. Each time a card(s) on the field is returned to the hand or Main Deck by your card effect, while this card is on the field: All \"Yosenju\" monsters you currently control gain 500 ATK. Once per turn, during the End Phase, if this card was Special Summoned this turn: Return it to the hand.",
+    "release_date": 1564156800,
+    "available_set": [
+        "RISING RAMPAGE"
+    ],
+    "related_card": [
+        62681049,
+        93368494,
+        27918963,
+        79861914,
+        85970321,
+        65247798,
+        92246806,
+        28630501,
+        23740893,
+        49249907,
+        39853199,
+        61884774,
+        69838592,
+        58981727,
+        65025250,
+        91420254,
+        25244515,
+        54880296,
+        54903668,
+        10612222
+    ],
+    "attribute": 16,
+    "attack": 2000,
+    "defense": 3000,
+    "monster_type": 11,
+    "monster_card_type": 4098,
+    "level_rank_type": 1,
+    "level_rank_rating": 10,
+    "pendulum_effect": "You can target 1 \"Yosenju\" card in your Pendulum Zone; for the rest of this turn, its Pendulum Scale becomes 11, also you cannot Special Summon monsters, except \"Yosenju\" monsters (even if this card leaves the field). During your End Phase: Return this card to the hand. You can only use each Pendulum Effect of \"Mayosenju Hitot\" once per turn.",
+    "pendulum_scale": 3
+}

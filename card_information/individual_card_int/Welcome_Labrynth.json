@@ -1,0 +1,32 @@
+{
+    "password": 5380979,
+    "forbidden_limited_status": null,
+    "name": "Welcome Labrynth",
+    "filename": "Welcome_Labrynth",
+    "card_text": "Special Summon 1 \"Labrynth\" monster from your Deck, also until the end of the next turn after this card resolves, you cannot Special Summon from the Deck or Extra Deck, except Fiend monsters. If a monster leaves the field by your Normal Trap effect, while this card is in your GY, except the turn it was sent there: You can Set this card. You can only use each effect of \"Welcome Labrynth\" once per turn.",
+    "release_date": 1661443200,
+    "available_set": [
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "TACTICAL MASTERS",
+        "WINNER'S PACK 2026-2027",
+        "BATTLES OF LEGEND: MONSTROUS REVENGE"
+    ],
+    "related_card": [
+        75730490,
+        1225009,
+        73602965,
+        92714517,
+        32785578,
+        48745395,
+        68779682,
+        37629703,
+        2511,
+        33407125,
+        69895264,
+        74018812,
+        81497285,
+        2347656
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

@@ -1,12 +1,14 @@
 {
+    "password": 85545073,
+    "forbidden_limited_status": null,
     "name": "Frightfur Bear",
     "filename": "Frightfur_Bear",
     "card_text": "\"Edge Imp Sabres\" + \"Fluffal Bear\"\nWhen this card destroys an opponent's monster by battle and sends it to the Graveyard: You can equip that monster to this card as an Equip Spell Card with this effect.\n\u25cfThe equipped monster gains 1000 ATK.",
     "release_date": "2014-11-07",
     "available_set": [
-        "2015 MEGA-TINS MEGA PACK",
         "STAR PACK ARC-V",
-        "THE NEW CHALLENGERS"
+        "THE NEW CHALLENGERS",
+        "2015 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Dangerous Frightfur Nightmary",

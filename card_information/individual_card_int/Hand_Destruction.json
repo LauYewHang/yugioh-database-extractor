@@ -1,0 +1,19 @@
+{
+    "password": 74519184,
+    "forbidden_limited_status": null,
+    "name": "Hand Destruction",
+    "filename": "Hand_Destruction",
+    "card_text": "Each player sends 2 cards from their hand to the GY, then draws 2 cards.",
+    "release_date": 1201276800,
+    "available_set": [
+        "STRUCTURE DECK : LAIR OF DARKNESS",
+        "TURBO PACK BOOSTER ONE",
+        "ONSLAUGHT OF THE FIRE KINGS STRUCTURE DECK",
+        "RISE OF THE TRUE DRAGONS STRUCTURE DECK",
+        "MACHINA MAYHEM STRUCTURE DECK",
+        "DUELIST PACK - JESSE ANDERSON -"
+    ],
+    "related_card": [],
+    "spell_trap_type": 1,
+    "icon": 25
+}

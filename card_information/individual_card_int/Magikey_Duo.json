@@ -1,0 +1,30 @@
+{
+    "password": 51510279,
+    "forbidden_limited_status": null,
+    "name": "Magikey Duo",
+    "filename": "Magikey_Duo",
+    "card_text": "You can target 1 Normal Monster or 1 \"Magikey\" monster in your GY; add it to your hand, then you can apply 1 of these effects.\n\u25cfFusion Summon 1 \"Magikey\" Fusion Monster from your Extra Deck in Defense Position, using monsters from your hand or field as Fusion Material.\n\u25cfRitual Summon 1 \"Magikey\" Ritual Monster from your hand in Defense Position, by Tributing monsters from your hand or field whose total Levels equal or exceed its Level.",
+    "release_date": 1628784000,
+    "available_set": [
+        "DAWN OF MAJESTY",
+        "2022 TIN OF THE PHARAOH'S GODS"
+    ],
+    "related_card": [
+        98234196,
+        54408264,
+        45655875,
+        26988374,
+        71159974,
+        69522668,
+        40493210,
+        99426088,
+        45877457,
+        19489718,
+        68300121,
+        98904974,
+        35815783,
+        15983048
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

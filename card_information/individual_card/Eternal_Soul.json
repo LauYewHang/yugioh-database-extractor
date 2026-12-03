@@ -1,14 +1,16 @@
 {
+    "password": 48680970,
+    "forbidden_limited_status": null,
     "name": "Eternal Soul",
     "filename": "Eternal_Soul",
     "card_text": "Every \"Dark Magician\" in your Monster Zone is unaffected by your opponent's card effects. If this face-up card leaves the field: Destroy all monsters you control. You can only use the following effect of \"Eternal Soul\" once per turn. You can activate 1 of these effects;\n\u25cfSpecial Summon 1 \"Dark Magician\" from your hand or GY.\n\u25cfAdd 1 \"Dark Magic Attack\" or \"Thousand Knives\" from your Deck to your hand.",
     "release_date": "2016-10-07",
     "available_set": [
-        "DEMO PROGRESSION SET 2026",
-        "LEGENDARY DECKS II",
-        "LEGENDARY DRAGON DECKS",
+        "QUARTER CENTURY STAMPEDE",
         "DUEL POWER",
-        "QUARTER CENTURY STAMPEDE"
+        "DEMO PROGRESSION SET 2026",
+        "LEGENDARY DRAGON DECKS",
+        "LEGENDARY DECKS II"
     ],
     "related_card": [
         "Chronicle Sorceress",

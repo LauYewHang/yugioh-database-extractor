@@ -1,11 +1,13 @@
 {
+    "password": 99984170,
+    "forbidden_limited_status": null,
     "name": "RESCUE!",
     "filename": "RESCUE_",
     "card_text": "(This card is always treated as a \"Rescue-ACE\" card.)\nTarget 1 \"Rescue-ACE\" monster in your GY, or if you control \"Rescue-ACE Hydrant\", you can target 1 monster in your opponent's GY instead; Special Summon it to your field. You can only activate 1 \"RESCUE!\" per turn.",
     "release_date": "2023-01-20",
     "available_set": [
-        "AMAZING DEFENDERS",
-        "MAZE OF MILLENNIA"
+        "MAZE OF MILLENNIA",
+        "AMAZING DEFENDERS"
     ],
     "related_card": [
         "ALERT!",

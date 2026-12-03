@@ -1,12 +1,14 @@
 {
+    "password": 59546528,
+    "forbidden_limited_status": null,
     "name": "Dance Princess of the Ice Barrier",
     "filename": "Dance_Princess_of_the_Ice_Barrier",
     "card_text": "Once per turn, if you control another \"Ice Barrier\" monster: You can reveal any number of \"Ice Barrier\" monsters in your hand, then target an equal number of Set Spells/Traps your opponent controls; return those targets to the hand.",
     "release_date": "2010-11-16",
     "available_set": [
+        "HIDDEN ARSENAL CHAPTER 1",
         "STRUCTURE DECK: FREEZING CHAINS",
-        "STARSTRIKE BLAST",
-        "HIDDEN ARSENAL CHAPTER 1"
+        "STARSTRIKE BLAST"
     ],
     "related_card": [
         "Blizzed, Defender of the Ice Barrier",

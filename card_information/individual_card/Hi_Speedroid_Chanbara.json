@@ -1,14 +1,16 @@
 {
+    "password": 42110604,
+    "forbidden_limited_status": null,
     "name": "Hi-Speedroid Chanbara",
     "filename": "Hi_Speedroid_Chanbara",
     "card_text": "1 Tuner + 1+ non-Tuner monsters\nThis card can make a second attack during each Battle Phase. At the start of the Damage Step, if this card battles: It gains 200 ATK. If this card is sent to the GY: You can target 1 of your banished \"Speedroid\" cards; add it to your hand. You can only Special Summon \"Hi-Speedroid Chanbara(s)\" once per turn.",
     "release_date": "2015-10-02",
     "available_set": [
-        "OTS TOURNAMENT PACK 12",
-        "SHADOWS IN VALHALLA",
-        "LEGENDARY ARC-V DECKS",
         "HIGH-SPEED RIDERS",
-        "LEGENDARY DUELISTS: SYNCHRO STORM"
+        "SHADOWS IN VALHALLA",
+        "LEGENDARY DUELISTS: SYNCHRO STORM",
+        "LEGENDARY ARC-V DECKS",
+        "OTS TOURNAMENT PACK 12"
     ],
     "related_card": [
         "Ambulanceroid",

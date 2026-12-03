@@ -1,15 +1,17 @@
 {
+    "password": 10526791,
+    "forbidden_limited_status": null,
     "name": "Elemental HERO Wildedge",
     "filename": "Elemental_HERO_Wildedge",
     "card_text": "\"Elemental HERO Wildheart\" + \"Elemental HERO Bladedge\"\nMust be Fusion Summoned. This card can attack all monsters your opponent controls, once each.",
     "release_date": "2005-11-05",
     "available_set": [
-        "Mattel Action Figure Series 2",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "ELEMENTAL ENERGY",
         "SPEED DUEL GX: MIDTERM DESTRUCTION",
         "DARK REVELATION Volume 4",
-        "DUELIST PACK - JADEN YUKI 2 -"
+        "Mattel Action Figure Series 2",
+        "DUELIST PACK - JADEN YUKI 2 -",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK"
     ],
     "related_card": [
         "A Hero Lives",

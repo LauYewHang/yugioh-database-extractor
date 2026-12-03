@@ -1,0 +1,30 @@
+{
+    "password": 64961254,
+    "forbidden_limited_status": null,
+    "name": "Goddess Verdande's Guidance",
+    "filename": "Goddess_Verdande_s_Guidance",
+    "card_text": "When this card is activated: If all monsters you control are \"Valkyrie\" monsters (min. 1), you can add 1 \"Goddess Urd's Verdict\" from your Deck to your hand. Once per turn: You can declare 1 type of card (Monster, Spell, or Trap); reveal the top card of your opponent's Deck and if it was the declared type, they Set it to their field. Otherwise, they add it to their hand. You can only activate 1 \"Goddess Verdande's Guidance\" per turn.",
+    "release_date": 1534435200,
+    "available_set": [
+        "SHADOWS IN VALHALLA"
+    ],
+    "related_card": [
+        39299733,
+        38576155,
+        91969909,
+        65687442,
+        2204038,
+        19190082,
+        3026686,
+        83705073,
+        66809920,
+        46701379,
+        44163252,
+        97854941,
+        81558967,
+        30411385,
+        45584727
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

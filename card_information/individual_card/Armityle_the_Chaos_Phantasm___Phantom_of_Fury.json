@@ -1,4 +1,6 @@
 {
+    "password": 60110982,
+    "forbidden_limited_status": null,
     "name": "Armityle the Chaos Phantasm - Phantom of Fury",
     "filename": "Armityle_the_Chaos_Phantasm___Phantom_of_Fury",
     "card_text": "\"Uria, Lord of Searing Flames\" + \"Hamon, Lord of Striking Thunder\" + \"Raviel, Lord of Phantasms\"\nThis card's name becomes \"Armityle the Chaos Phantasm\" while on the field. Once per turn, during your Main Phase: You can give control of this card to your opponent. Once per turn, during the End Phase, if this card's control was changed this turn: Banish all cards you control, then the owner of this card can Special Summon 1 \"Armityle the Chaos Phantasm\" from their Extra Deck, ignoring its Summoning conditions.",
@@ -7,7 +9,7 @@
         "PHANTOM RAGE"
     ],
     "related_card": [
-        "Armityle the Chaos Phantasm (Updated from: Armityle the Chaos Phantom)",
+        "Armityle the Chaos Phantasm",
         "Dark Beckoning Beast",
         "Dimension Fusion Destruction",
         "Fallen Paradise",

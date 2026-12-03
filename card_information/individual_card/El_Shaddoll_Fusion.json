@@ -1,15 +1,17 @@
 {
+    "password": 6417578,
+    "forbidden_limited_status": null,
     "name": "El Shaddoll Fusion",
     "filename": "El_Shaddoll_Fusion",
     "card_text": "Fusion Summon 1 \"Shaddoll\" Fusion Monster from your Extra Deck, using monsters from your hand or field. You can only activate 1 \"El Shaddoll Fusion\" per turn.",
     "release_date": "2014-11-07",
     "available_set": [
-        "BATTLES OF LEGEND: GLORIOUS GALLERY",
         "2015 MEGA-TINS MEGA PACK",
         "THE NEW CHALLENGERS SUPER EDITION",
+        "BATTLES OF LEGEND: GLORIOUS GALLERY",
+        "DUEL POWER",
         "STRUCTURE DECK: SHADDOLL SHOWDOWN",
-        "THE NEW CHALLENGERS",
-        "DUEL POWER"
+        "THE NEW CHALLENGERS"
     ],
     "related_card": [
         "Alba-Lenatus the Abyss Dragon",

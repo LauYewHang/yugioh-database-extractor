@@ -1,14 +1,16 @@
 {
+    "password": 56840427,
+    "forbidden_limited_status": null,
     "name": "Number C39: Utopia Ray",
     "filename": "Number_C39__Utopia_Ray",
     "card_text": "3 Level 4 LIGHT monsters\nYou can also Xyz Summon this card by using a \"Number 39: Utopia\" you control as material. (Transfer its materials to this card.) You can detach 1 material from this card; it gains 500 ATK until the end of this turn, and if it does, 1 monster your opponent controls loses 1000 ATK until the end of this turn. You must have 1000 LP or less to activate and to resolve this effect.",
     "release_date": "2012-01-24",
     "available_set": [
-        "KING'S COURT",
-        "SUPER STARTER V FOR VICTORY",
+        "QUARTER CENTURY STAMPEDE",
         "STAR PACK 2014",
         "ORDER OF CHAOS",
-        "QUARTER CENTURY STAMPEDE"
+        "KING'S COURT",
+        "SUPER STARTER V FOR VICTORY"
     ],
     "related_card": [
         "Abyss Shark",

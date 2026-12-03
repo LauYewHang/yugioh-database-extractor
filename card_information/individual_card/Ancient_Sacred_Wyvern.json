@@ -1,11 +1,13 @@
 {
+    "password": 25958491,
+    "forbidden_limited_status": null,
     "name": "Ancient Sacred Wyvern",
     "filename": "Ancient_Sacred_Wyvern",
     "card_text": "1 LIGHT Tuner + 1 or more non-Tuner monsters\nWhile your LP is higher than your opponent's, this card gains ATK equal to the difference. While your LP is lower than your opponent's, this card loses ATK equal to the difference. When this card is destroyed by battle and sent to the Graveyard: You can pay 1000 LP; Special Summon this card.",
     "release_date": "2009-09-01",
     "available_set": [
-        "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "ANCIENT PROPHECY"
+        "ANCIENT PROPHECY",
+        "LEGENDARY COLLECTION 5D's MEGA PACK"
     ],
     "related_card": [],
     "attribute": "LIGHT",

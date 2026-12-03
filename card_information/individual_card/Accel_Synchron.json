@@ -1,12 +1,14 @@
 {
+    "password": 37675907,
+    "forbidden_limited_status": null,
     "name": "Accel Synchron",
     "filename": "Accel_Synchron",
     "card_text": "1 Tuner + 1+ non-Tuner monsters\nOnce per turn: You can send 1 \"Synchron\" monster from your Deck to the GY, then activate 1 of these effects;\n\u25cfIncrease this card's Level by the Level of the sent monster.\n\u25cfReduce this card's Level by the Level of the sent monster.\nDuring your opponent's Main Phase, you can (Quick Effect): Immediately after this effect resolves, Synchro Summon using this card you control. You can only Synchro Summon \"Accel Synchron\" once per turn.",
     "release_date": "2015-08-28",
     "available_set": [
-        "LEGENDARY DUELISTS: SEASON 3",
+        "SYNCHRON EXTREME STRUCTURE DECK",
         "LEGENDARY DUELISTS: MAGICAL HERO",
-        "SYNCHRON EXTREME STRUCTURE DECK"
+        "LEGENDARY DUELISTS: SEASON 3"
     ],
     "related_card": [
         "Assault Sonic Warrior",

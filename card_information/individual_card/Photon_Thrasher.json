@@ -1,18 +1,20 @@
 {
+    "password": 65367484,
+    "forbidden_limited_status": null,
     "name": "Photon Thrasher",
     "filename": "Photon_Thrasher",
     "card_text": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) while you control no monsters. Cannot attack if you control another monster.",
     "release_date": "2012-01-24",
     "available_set": [
-        "BATTLE PACK 2 WAR OF THE GIANTS",
-        "ASTRAL PACK ONE",
-        "GHOSTS FROM THE PAST",
-        "STARTER DECK - LINK STRIKE -",
+        "QUARTER CENTURY STAMPEDE",
+        "OTS TOURNAMENT PACK 4",
         "STAR PACK 2014",
+        "ASTRAL PACK ONE",
         "ORDER OF CHAOS",
         "LEGENDARY DUELISTS: WHITE DRAGON ABYSS",
-        "OTS TOURNAMENT PACK 4",
-        "QUARTER CENTURY STAMPEDE"
+        "GHOSTS FROM THE PAST",
+        "STARTER DECK - LINK STRIKE -",
+        "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [
         "Accellight",

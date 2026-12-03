@@ -1,0 +1,31 @@
+{
+    "password": 27623932,
+    "forbidden_limited_status": null,
+    "name": "Thunder Discharge",
+    "filename": "Thunder_Discharge",
+    "card_text": "If you control an \"Adventurer Token\": You can target 1 monster you control equipped with an Equip Card that mentions \"Adventurer Token\"; destroy as many monsters your opponent controls as possible with ATK less than or equal to that monster, then you can equip 1 Equip Spell that mentions \"Adventurer Token\" from your hand or GY to 1 monster you control. You can only activate 1 \"Thunder Discharge\" per turn.",
+    "release_date": 1643299200,
+    "available_set": [
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "THE GRAND CREATORS",
+        "BATTLES OF LEGEND: MONSTROUS REVENGE"
+    ],
+    "related_card": [
+        64018647,
+        54092240,
+        34690953,
+        38745520,
+        65952776,
+        39568067,
+        91228233,
+        42198835,
+        66078354,
+        3285551,
+        92341815,
+        2563463,
+        30680659,
+        64230128
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

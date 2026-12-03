@@ -1,0 +1,32 @@
+{
+    "password": 13140300,
+    "forbidden_limited_status": null,
+    "name": "Hieratic Seal of the Sun Dragon Overlord",
+    "filename": "Hieratic_Seal_of_the_Sun_Dragon_Overlord",
+    "card_text": "A mysterious engraved Hieratic relic. It was thought to be a simple stone, but it was actually infused with the power of a sun-wielding dragon. Aeons passed, and the power of the relic grew and grew until it finally shone like the sun itself.",
+    "release_date": 1336406400,
+    "available_set": [
+        "GALACTIC OVERLORD"
+    ],
+    "related_card": [
+        30794966,
+        4022819,
+        78033100,
+        31516413,
+        3300267,
+        53670497,
+        11975962,
+        25377819,
+        39680372,
+        47360060,
+        51365514,
+        64514622
+    ],
+    "attribute": 11,
+    "attack": 0,
+    "defense": 0,
+    "monster_type": 1,
+    "monster_card_type": 1,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

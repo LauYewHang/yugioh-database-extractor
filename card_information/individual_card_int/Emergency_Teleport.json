@@ -1,0 +1,27 @@
+{
+    "password": 67723438,
+    "forbidden_limited_status": null,
+    "name": "Emergency Teleport",
+    "filename": "Emergency_Teleport",
+    "card_text": "Special Summon 1 Level 3 or lower Psychic monster from your hand or Deck, but banish it during the End Phase of this turn.",
+    "release_date": 1220284800,
+    "available_set": [
+        "HIGH-SPEED RIDERS",
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "LEGENDARY MODERN DECKS 2026",
+        "GHOSTS FROM THE PAST",
+        "THE GRAND CREATORS",
+        "THE DUELIST GENESIS",
+        "GLORIOUS VICTORS",
+        "OTS Tournament Pack 29",
+        "25TH ANNIVERSARY RARITY COLLECTION 2",
+        "PREMIUM GOLD: INFINITE GOLD"
+    ],
+    "related_card": [
+        33171768,
+        62606805,
+        5848934
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

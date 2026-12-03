@@ -1,0 +1,40 @@
+{
+    "password": 3026686,
+    "forbidden_limited_status": null,
+    "name": "Valkyrie Dritte",
+    "filename": "Valkyrie_Dritte",
+    "card_text": "If this card is Normal or Special Summoned: You can add 1 \"Valkyrie\" card from your Deck to your hand, except \"Valkyrie Dritte\". You can only use this effect of \"Valkyrie Dritte\" once per turn. Gains 200 ATK for each of your opponent's banished monsters.",
+    "release_date": 1534435200,
+    "available_set": [
+        "SHADOWS IN VALHALLA"
+    ],
+    "related_card": [
+        43341600,
+        17956906,
+        39299733,
+        38576155,
+        91969909,
+        64961254,
+        18478530,
+        92182447,
+        72083436,
+        65687442,
+        2204038,
+        19190082,
+        83705073,
+        66809920,
+        46701379,
+        44163252,
+        97854941,
+        81558967,
+        30411385,
+        45584727
+    ],
+    "attribute": 11,
+    "attack": 1000,
+    "defense": 1600,
+    "monster_type": 17,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

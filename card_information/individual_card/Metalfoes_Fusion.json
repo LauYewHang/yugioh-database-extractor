@@ -1,11 +1,13 @@
 {
+    "password": 73594093,
+    "forbidden_limited_status": null,
     "name": "Metalfoes Fusion",
     "filename": "Metalfoes_Fusion",
     "card_text": "Fusion Summon 1 \"Metalfoes\" Fusion Monster from your Extra Deck, using monsters from your hand or field as Fusion Materials. If this card is in your GY: You can shuffle it into the Deck, then draw 1 card. You can only use this effect of \"Metalfoes Fusion\" once per turn.",
     "release_date": "2016-08-05",
     "available_set": [
-        "THE DARK ILLUSION",
         "2017 MEGA-TINS MEGA PACK",
+        "THE DARK ILLUSION",
         "GHOSTS FROM THE PAST"
     ],
     "related_card": [

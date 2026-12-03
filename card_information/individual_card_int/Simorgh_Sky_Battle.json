@@ -1,0 +1,29 @@
+{
+    "password": 57823578,
+    "forbidden_limited_status": null,
+    "name": "Simorgh Sky Battle",
+    "filename": "Simorgh_Sky_Battle",
+    "card_text": "Winged Beast monsters you control cannot be targeted by your opponent's card effects, or their monsters' attacks, except your Winged Beast monster(s) with the highest ATK. You can send to the GY, this card and 2 \"Simorgh\" monsters you control with different original Attributes whose original Levels are 7 or higher; return as many cards on the field to the hand as possible, and if you do, take 500 damage for each card returned to the hand, then inflict damage to your opponent equal to the damage you took. You can only use this effect of \"Simorgh Sky Battle\" once per turn.",
+    "release_date": 1564156800,
+    "available_set": [
+        "RISING RAMPAGE"
+    ],
+    "related_card": [
+        11366199,
+        92223430,
+        22586618,
+        28617139,
+        64002884,
+        86489182,
+        50820852,
+        96214561,
+        23619206,
+        14989021,
+        52843699,
+        59707204,
+        72330894,
+        95192919
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

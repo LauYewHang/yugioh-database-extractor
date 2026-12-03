@@ -1,0 +1,19 @@
+{
+    "password": 2191144,
+    "forbidden_limited_status": null,
+    "name": "Night Papilloperative",
+    "filename": "Night_Papilloperative",
+    "card_text": "3 Level 4 monsters\nOnce per turn: You can detach 1 Xyz Material from this card; this card gains 300 ATK for each Xyz Material attached to a monster on the field.",
+    "release_date": 1373558400,
+    "available_set": [
+        "NUMBER HUNTERS"
+    ],
+    "related_card": [],
+    "attribute": 12,
+    "attack": 2600,
+    "defense": 2000,
+    "monster_type": 15,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 4
+}

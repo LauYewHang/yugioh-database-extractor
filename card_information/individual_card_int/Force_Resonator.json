@@ -1,0 +1,35 @@
+{
+    "password": 40583194,
+    "forbidden_limited_status": null,
+    "name": "Force Resonator",
+    "filename": "Force_Resonator",
+    "card_text": "You can send this face-up card you control to the Graveyard, then target 1 face-up monster you control; if it attacks this turn, your opponent cannot activate cards or effects that target a monster(s) until the end of the Damage Step.",
+    "release_date": 1304956800,
+    "available_set": [
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "EXTREME VICTORY"
+    ],
+    "related_card": [
+        13764881,
+        3294539,
+        34761841,
+        83445539,
+        19434243,
+        41197012,
+        66141736,
+        45313993,
+        59593925,
+        23008320,
+        8559524,
+        15576074,
+        77360173,
+        68490573
+    ],
+    "attribute": 13,
+    "attack": 500,
+    "defense": 500,
+    "monster_type": 3,
+    "monster_card_type": 1026,
+    "level_rank_type": 1,
+    "level_rank_rating": 2
+}

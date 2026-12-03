@@ -1,0 +1,37 @@
+{
+    "password": 67584223,
+    "forbidden_limited_status": null,
+    "name": "Tessera the Primal Squire",
+    "filename": "Tessera_the_Primal_Squire",
+    "card_text": "You can reveal 1 \"Monarch\" Spell/Trap in your hand; Special Summon this card from your hand. During your Main Phase, you can: Immediately after this effect resolves, Tribute Summon 1 monster. If this card is sent to the GY: You can Special Summon 1 monster with 800 ATK/1000 DEF from your Deck, also you cannot Special Summon from the Extra Deck for the rest of this turn. You can only use each effect of \"Tessera the Primal Squire\" once per turn.",
+    "release_date": 1751558400,
+    "available_set": [
+        "DUELIST'S ADVANCE"
+    ],
+    "related_card": [
+        84171830,
+        18235309,
+        99940363,
+        19870120,
+        59983249,
+        22842126,
+        98552723,
+        61466310,
+        5795980,
+        33609262,
+        8522996,
+        26822796,
+        48716527,
+        63899196,
+        9283801,
+        79844764,
+        54241725
+    ],
+    "attribute": 11,
+    "attack": 800,
+    "defense": 1000,
+    "monster_type": 15,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 1
+}

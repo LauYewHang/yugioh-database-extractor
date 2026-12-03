@@ -1,0 +1,14 @@
+{
+    "password": 72453068,
+    "forbidden_limited_status": null,
+    "name": "Loss Time",
+    "filename": "Loss_Time",
+    "card_text": "If your opponent's LP is 4000 or higher, your LP become 1000 less than theirs. You can only activate 1 \"Loss Time\" per turn.",
+    "release_date": 1548950400,
+    "available_set": [
+        "SAVAGE STRIKE"
+    ],
+    "related_card": [],
+    "spell_trap_type": 2,
+    "icon": 20
+}

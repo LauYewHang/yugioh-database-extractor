@@ -1,12 +1,14 @@
 {
+    "password": 63477921,
+    "forbidden_limited_status": null,
     "name": "Cyber Summon Blaster",
     "filename": "Cyber_Summon_Blaster",
     "card_text": "Each time a Machine monster(s) is Special Summoned, while this card is already face-up in your Spell & Trap Zone: Inflict 300 damage to your opponent.",
     "release_date": "2006-08-16",
     "available_set": [
-        "STRUCTURE DECK: MECHANIZED MADNESS",
         "DUELIST LEAGUE 18",
-        "POWER OF THE DUELIST"
+        "POWER OF THE DUELIST",
+        "STRUCTURE DECK: MECHANIZED MADNESS"
     ],
     "related_card": [
         "Attachment Cybern",

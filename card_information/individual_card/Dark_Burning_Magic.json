@@ -1,11 +1,13 @@
 {
+    "password": 75190122,
+    "forbidden_limited_status": null,
     "name": "Dark Burning Magic",
     "filename": "Dark_Burning_Magic",
     "card_text": "If you control monsters whose original names are \"Dark Magician\" and \"Dark Magician Girl\": Destroy all cards your opponent controls.",
     "release_date": "2016-10-07",
     "available_set": [
-        "LEGENDARY DECKS II",
-        "QUARTER CENTURY STAMPEDE"
+        "QUARTER CENTURY STAMPEDE",
+        "LEGENDARY DECKS II"
     ],
     "related_card": [
         "Bond Between Teacher and Student",

@@ -1,11 +1,13 @@
 {
+    "password": 52823314,
+    "forbidden_limited_status": null,
     "name": "Tour Bus From the Underworld",
     "filename": "Tour_Bus_From_the_Underworld",
     "card_text": "When this card is sent to the Graveyard: Target 1 monster in either player's Graveyard, except \"Tour Bus From the Underworld\"; shuffle that target into the Deck.",
     "release_date": "2012-01-24",
     "available_set": [
-        "ORDER OF CHAOS",
-        "BATTLE PACK 2 WAR OF THE GIANTS"
+        "BATTLE PACK 2 WAR OF THE GIANTS",
+        "ORDER OF CHAOS"
     ],
     "related_card": [],
     "attribute": "DARK",

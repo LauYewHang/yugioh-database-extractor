@@ -1,11 +1,13 @@
 {
+    "password": 83107873,
+    "forbidden_limited_status": null,
     "name": "Thunder Dragonhawk",
     "filename": "Thunder_Dragonhawk",
     "card_text": "You can discard this card; Special Summon 1 of your \"Thunder Dragon\" monsters that is banished or in your GY, except \"Thunder Dragonhawk\". If this card is banished, or sent from the field to the GY: You can shuffle any number of cards from your hand into the Deck, then draw the same number of cards. You can only use 1 \"Thunder Dragonhawk\" effect per turn, and only once that turn.",
     "release_date": "2018-10-19",
     "available_set": [
-        "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
         "MAZE OF THE MASTER",
+        "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
         "SOUL FUSION"
     ],
     "related_card": [

@@ -1,11 +1,13 @@
 {
+    "password": 44771289,
+    "forbidden_limited_status": null,
     "name": "The Terminus of the Burning Abyss",
     "filename": "The_Terminus_of_the_Burning_Abyss",
     "card_text": "Fusion Summon 1 \"Burning Abyss\" Fusion Monster from your Extra Deck, using monsters from your hand or field as Fusion Materials. During your Main Phase, except the turn this card was sent to the Graveyard: You can banish this card from your Graveyard, then target 1 \"Burning Abyss\" monster on the field; it gains 800 ATK and DEF until the end of your opponent's next turn.",
     "release_date": "2015-05-15",
     "available_set": [
-        "PREMIUM GOLD: INFINITE GOLD",
-        "CROSSED SOULS"
+        "CROSSED SOULS",
+        "PREMIUM GOLD: INFINITE GOLD"
     ],
     "related_card": [
         "Alich, Malebranche of the Burning Abyss",

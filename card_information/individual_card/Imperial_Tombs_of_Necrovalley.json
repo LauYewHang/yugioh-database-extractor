@@ -1,4 +1,6 @@
 {
+    "password": 90434657,
+    "forbidden_limited_status": null,
     "name": "Imperial Tombs of Necrovalley",
     "filename": "Imperial_Tombs_of_Necrovalley",
     "card_text": "When a Spell/Trap Card, or monster effect, is activated, while both a \"Gravekeeper's\" monster and \"Necrovalley\" are on the field: Negate the activation, and if you do, destroy it. You can only activate 1 \"Imperial Tombs of Necrovalley\" per turn.",
@@ -6,8 +8,8 @@
     "available_set": [
         "OTS TOURNAMENT PACK 9",
         "LEGACY OF THE VALIANT",
-        "2014 MEGA-TINS MEGA PACK",
-        "Gold Series: Maximum Gold"
+        "Gold Series: Maximum Gold",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Gravekeeper's Ambusher",

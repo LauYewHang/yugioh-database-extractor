@@ -1,0 +1,42 @@
+{
+    "password": 73787254,
+    "forbidden_limited_status": null,
+    "name": "Saber Vault",
+    "filename": "Saber_Vault",
+    "card_text": "Each face-up \"X-Saber\" monster on the field gains 100 ATK x its Level, and loses 100 DEF x its Level.",
+    "release_date": 1273507200,
+    "available_set": [
+        "THE SHINING DARKNESS"
+    ],
+    "related_card": [
+        53388413,
+        72867001,
+        4423206,
+        35037880,
+        90508760,
+        23115241,
+        53100061,
+        45462306,
+        50604950,
+        8252010,
+        96099959,
+        23093604,
+        9978697,
+        63612442,
+        80108118,
+        26993374,
+        83810690,
+        5998840,
+        31383545,
+        42737833,
+        51808422,
+        78422252,
+        42024143,
+        77330185,
+        52352005,
+        2203790,
+        87292536
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

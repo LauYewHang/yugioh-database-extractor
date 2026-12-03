@@ -1,11 +1,13 @@
 {
+    "password": 37752990,
+    "forbidden_limited_status": null,
     "name": "Dinomist Ceratops",
     "filename": "Dinomist_Ceratops",
     "card_text": "If all monsters you control are \"Dinomist\" monsters (min. 1), and none are \"Dinomist Ceratops\", you can Special Summon this card (from your hand).",
     "release_date": "2016-01-15",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "BREAKERS OF SHADOW"
+        "BREAKERS OF SHADOW",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Dinomic Powerload",

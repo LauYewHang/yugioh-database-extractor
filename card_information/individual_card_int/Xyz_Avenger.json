@@ -1,0 +1,28 @@
+{
+    "password": 86062400,
+    "forbidden_limited_status": null,
+    "name": "Xyz Avenger",
+    "filename": "Xyz_Avenger",
+    "card_text": "This card is unaffected by the effects of Xyz Monsters. When this card is destroyed by battle with an Xyz Monster and sent to the Graveyard: Activate 1 of these effects, depending on the Rank of the Xyz Monster that destroyed this card;\n\u25cfRank 3 or lower: Your opponent sends 1 card from their Extra Deck to the Graveyard.\n\u25cfRank 4: Choose 1 card in your opponent's Extra Deck and send it to the Graveyard.\n\u25cfRank 5 or higher: Your opponent sends as many cards from their Extra Deck to the Graveyard as possible, but not more than the Xyz Monster's Rank.",
+    "release_date": 1390492800,
+    "available_set": [
+        "LEGACY OF THE VALIANT"
+    ],
+    "related_card": [
+        69852487,
+        35989913,
+        67630394,
+        88917691,
+        87890143,
+        90315086,
+        31398842,
+        43150717
+    ],
+    "attribute": 12,
+    "attack": 1800,
+    "defense": 700,
+    "monster_type": 3,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

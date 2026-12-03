@@ -1,0 +1,27 @@
+{
+    "password": 46001505,
+    "forbidden_limited_status": null,
+    "name": "Champion's Pulse",
+    "filename": "Champion_s_Pulse",
+    "card_text": "Activate 1 of these effects;\n\u25cfDuring your opponent's Battle Phase: Your opponent gains 1000 LP, then end the Battle Phase.\n\u25cfWhen your opponent activates a monster effect, while they control more cards than you do: Special Summon 1 \"Red Dragon Archfiend\" or \"Hot Red Dragon Archfiend\" from your Extra Deck or GY, and if you do, negate that effect, and if you do that, destroy that card.\nYou can only activate 1 \"Champion's Pulse\" per turn.",
+    "release_date": 1780588800,
+    "available_set": [
+        "BATTLES OF LEGEND: GLORIOUS GALLERY"
+    ],
+    "related_card": [
+        99398682,
+        98173209,
+        56838842,
+        24662957,
+        39765958,
+        70902743,
+        50056656,
+        80666118,
+        87451661,
+        62991792,
+        67809530,
+        98396890
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

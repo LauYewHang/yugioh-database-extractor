@@ -1,0 +1,32 @@
+{
+    "password": 49328340,
+    "forbidden_limited_status": null,
+    "name": "Spiral Spear Strike",
+    "filename": "Spiral_Spear_Strike",
+    "card_text": "If \"Gaia The Fierce Knight\", \"Swift Gaia the Fierce Knight\", or \"Gaia the Dragon Champion\" you control attacks a Defense Position monster, inflict piercing battle damage to your opponent. If \"Gaia the Dragon Champion\" inflicts battle damage with this effect: Draw 2 cards, then discard 1 card.",
+    "release_date": 1109606400,
+    "available_set": [
+        "MILLENNIUM PACK",
+        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM",
+        "DARK REVELATION Volume 3",
+        "FLAMING ETERNITY",
+        "SPEED DUEL TOURNAMENT PACK 7"
+    ],
+    "related_card": [
+        29904964,
+        7841921,
+        61525276,
+        66889139,
+        6368038,
+        50354944,
+        34130561,
+        15989522,
+        73129314,
+        8910971,
+        2519690,
+        33318980,
+        16589042
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

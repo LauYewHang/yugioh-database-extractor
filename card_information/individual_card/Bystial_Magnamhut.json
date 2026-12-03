@@ -1,13 +1,15 @@
 {
+    "password": 33854624,
+    "forbidden_limited_status": "Limited",
     "name": "Bystial Magnamhut",
     "filename": "Bystial_Magnamhut",
     "card_text": "You can target 1 LIGHT or DARK monster in either GY; banish it, and if you do, Special Summon this card from your hand. This is a Quick Effect if your opponent controls a monster. If this card is Special Summoned: You can activate this effect; during the End Phase of this turn, add 1 Dragon monster from your Deck or GY to your hand, except \"Bystial Magnamhut\". You can only use each effect of \"Bystial Magnamhut\" once per turn.",
     "release_date": "2022-10-21",
     "available_set": [
-        "DARKWING BLAST",
-        "2025 MEGA-PACK TIN",
+        "THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)",
         "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
-        "THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)"
+        "2025 MEGA-PACK TIN",
+        "DARKWING BLAST"
     ],
     "related_card": [
         "Branded Beast",

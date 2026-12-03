@@ -1,0 +1,15 @@
+{
+    "password": 70278545,
+    "forbidden_limited_status": null,
+    "name": "Pot of Generosity",
+    "filename": "Pot_of_Generosity",
+    "card_text": "Return 2 cards from your hand to your Deck. Then shuffle your Deck.",
+    "release_date": 1123257600,
+    "available_set": [
+        "CYBERNETIC REVOLUTION",
+        "DARK REVELATION Volume 4"
+    ],
+    "related_card": [],
+    "spell_trap_type": 1,
+    "icon": 20
+}

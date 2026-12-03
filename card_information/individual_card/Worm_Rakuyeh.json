@@ -1,11 +1,13 @@
 {
+    "password": 17649753,
+    "forbidden_limited_status": null,
     "name": "Worm Rakuyeh",
     "filename": "Worm_Rakuyeh",
     "card_text": "This card can only declare an attack the turn this card is flipped face-up. If this card attacks, it is changed to face-down Defense Position at the end of the Battle Phase.",
     "release_date": "2010-05-25",
     "available_set": [
-        "HIDDEN ARSENAL 2",
-        "DUEL TERMINAL 2"
+        "DUEL TERMINAL 2",
+        "HIDDEN ARSENAL 2"
     ],
     "related_card": [
         "Worm Call",

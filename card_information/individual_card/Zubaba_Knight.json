@@ -1,4 +1,6 @@
 {
+    "password": 97896503,
+    "forbidden_limited_status": null,
     "name": "Zubaba Knight",
     "filename": "Zubaba_Knight",
     "card_text": "At the start of the Damage Step, if this card attacks a face-up Defense Position monster: Destroy that monster.",
@@ -6,11 +8,11 @@
     "available_set": [
         "STARTER DECK XYZ SYMPHONY",
         "NUMBER HUNTERS",
-        "SUPER STARTER V FOR VICTORY",
         "DUELIST LEAGUE 15",
-        "STAR PACK 2013",
         "STARTER DECK DAWN OF THE XYZ",
-        "BATTLE PACK 2 WAR OF THE GIANTS"
+        "SUPER STARTER V FOR VICTORY",
+        "BATTLE PACK 2 WAR OF THE GIANTS",
+        "STAR PACK 2013"
     ],
     "related_card": [
         "Dodododo Warrior",

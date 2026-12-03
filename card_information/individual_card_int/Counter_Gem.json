@@ -1,0 +1,39 @@
+{
+    "password": 11136371,
+    "forbidden_limited_status": null,
+    "name": "Counter Gem",
+    "filename": "Counter_Gem",
+    "card_text": "Send all cards in your Spell & Trap Zone to the GY. Place as many \"Crystal Beast\" monsters as possible from your GY face-up in your Spell & Trap Zone as Continuous Spells. During the End Phase of this turn, destroy all \"Crystal Beast\" cards you control.",
+    "release_date": 1201276800,
+    "available_set": [
+        "STRUCTURE DECK: LEGEND OF THE CRYSTAL BEASTS",
+        "DUELIST PACK - JESSE ANDERSON -",
+        "LEGENDARY DUELISTS: SEASON 1"
+    ],
+    "related_card": [
+        18847598,
+        19963185,
+        45236142,
+        46358784,
+        83575471,
+        71620241,
+        72843899,
+        69937550,
+        32933942,
+        21698716,
+        68215963,
+        36795102,
+        32710364,
+        7093411,
+        95600067,
+        24220368,
+        45662855,
+        39512984,
+        25342956,
+        51831560,
+        24484270,
+        76614340
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

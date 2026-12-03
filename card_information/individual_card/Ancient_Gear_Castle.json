@@ -1,14 +1,16 @@
 {
+    "password": 92001300,
+    "forbidden_limited_status": null,
     "name": "Ancient Gear Castle",
     "filename": "Ancient_Gear_Castle",
     "card_text": "All \"Ancient Gear\" monsters gain 300 ATK. Each time a monster is Normal Summoned/Set, place 1 counter on this card. If you Tribute Summon an \"Ancient Gear\" monster face-up, you can Tribute this card instead, if the number of its counters is equal to or greater than the number of required Tribute(s).",
     "release_date": "2006-02-18",
     "available_set": [
         "SPEED DUEL GX: DUEL ACADEMY BOX",
-        "STRUCTURE DECK MACHINE RE-VOLT",
-        "MACHINE REACTOR STRUCTURE DECK",
+        "DARK REVELATION Volume 4",
         "SHADOW OF INFINITY",
-        "DARK REVELATION Volume 4"
+        "STRUCTURE DECK MACHINE RE-VOLT",
+        "MACHINE REACTOR STRUCTURE DECK"
     ],
     "related_card": [
         "Ancient Gear",

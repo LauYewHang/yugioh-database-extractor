@@ -1,11 +1,13 @@
 {
+    "password": 128454,
+    "forbidden_limited_status": null,
     "name": "Performapal Springoose",
     "filename": "Performapal_Springoose",
     "card_text": "You can banish this card from your Graveyard, then target 2 cards among the Pendulum Monsters you control and/or the \"Magician\" and \"Performapal\" cards in your Pendulum Zone; return both to the hand. You can only use this effect of \"Performapal Springoose\" once per turn.",
     "release_date": "2015-05-15",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "CROSSED SOULS"
+        "CROSSED SOULS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Acrobatic Magician",

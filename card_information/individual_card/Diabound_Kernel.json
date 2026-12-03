@@ -1,12 +1,14 @@
 {
+    "password": 51644030,
+    "forbidden_limited_status": null,
     "name": "Diabound Kernel",
     "filename": "Diabound_Kernel",
     "card_text": "When this card declares an attack: It gains 600 ATK. (Quick Effect): You can target 1 face-up monster your opponent controls; it loses ATK equal to this card's current ATK until the end of this turn, then banish this card until the Standby Phase of the next turn. You can only use this effect of \"Diabound Kernel\" once per turn.",
     "release_date": "2017-03-31",
     "available_set": [
         "DUELIST SAGA",
-        "LEGENDARY DUELISTS: SEASON 3",
-        "LEGENDARY DUELISTS: IMMORTAL DESTINY"
+        "LEGENDARY DUELISTS: IMMORTAL DESTINY",
+        "LEGENDARY DUELISTS: SEASON 3"
     ],
     "related_card": [],
     "attribute": "DARK",

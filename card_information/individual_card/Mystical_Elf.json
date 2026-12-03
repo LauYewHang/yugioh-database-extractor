@@ -1,23 +1,25 @@
 {
+    "password": 15025844,
+    "forbidden_limited_status": null,
     "name": "Mystical Elf",
     "filename": "Mystical_Elf",
     "card_text": "A delicate elf that lacks offense, but has a terrific defense backed by mystical power.",
     "release_date": "2002-03-08",
     "available_set": [
-        "SPEED DUEL: ATTACK FROM THE DEEP",
-        "DEMO DECK 2016 (UK)",
-        "STARTER DECK YUGI RELOADED",
+        "STARTER DECK SABER FORCE (US)",
         "YUGI'S LEGENDARY DECKS",
+        "SPEED DUEL: ATTACK FROM THE DEEP",
+        "LEGEND OF BLUE EYES WHITE DRAGON",
+        "SUPER STARTER SPACE-TIME SHOWDOWN",
+        "STARTER DECK YUGI Evolution",
+        "STARTER DECK YUGI",
         "2-PLAYER STARTER DECK YUYA & DECLAN (UK)",
         "SUPER STARTER V FOR VICTORY",
         "DARK BEGINNING 1",
-        "STARTER DECK YUGI Evolution",
-        "LEGEND OF BLUE EYES WHITE DRAGON",
-        "SUPER STARTER SPACE-TIME SHOWDOWN",
-        "STARTER DECK SABER FORCE (US)",
+        "DEMO DECK 2016 (UK)",
         "LEGEND OF BLUE EYES WHITE DRAGON (LC01 25th Anniversary Edition)",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
-        "STARTER DECK YUGI"
+        "STARTER DECK YUGI RELOADED",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
     ],
     "related_card": [
         "Kamionwizard"

@@ -1,11 +1,13 @@
 {
+    "password": 41307269,
+    "forbidden_limited_status": null,
     "name": "Superheavy Samurai Kabuto",
     "filename": "Superheavy_Samurai_Kabuto",
     "card_text": "If your opponent Special Summons a monster(s): You can change as many Attack Position \"Superheavy Samurai\" monsters you control as possible to Defense Position, and if you do, the ones changed by this effect gain 500 DEF until the end of this turn.",
     "release_date": "2014-11-07",
     "available_set": [
-        "2015 MEGA-TINS MEGA PACK",
-        "THE NEW CHALLENGERS"
+        "THE NEW CHALLENGERS",
+        "2015 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Superheavy Samurai Battleball",

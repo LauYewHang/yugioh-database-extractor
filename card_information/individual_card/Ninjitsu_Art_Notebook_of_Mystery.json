@@ -1,11 +1,13 @@
 {
+    "password": 95545183,
+    "forbidden_limited_status": null,
     "name": "Ninjitsu Art Notebook of Mystery",
     "filename": "Ninjitsu_Art_Notebook_of_Mystery",
     "card_text": "If your opponent controls a card: You can Set up to 1 \"Ninja\" monster, and up to 1 \"Ninjitsu Art\" Spell/Trap, except \"Ninjitsu Art Notebook of Mystery\". These cards come from your Deck and/or GY, but only 1 can come from each. If this Set card on the field is sent to the GY: You can target 1 face-up monster on the field; change it to face-down Defense Position. You can only use each effect of \"Ninjitsu Art Notebook of Mystery\" once per turn.",
     "release_date": "2022-10-21",
     "available_set": [
-        "DARKWING BLAST",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "DARKWING BLAST"
     ],
     "related_card": [
         "Air Armor Ninja",

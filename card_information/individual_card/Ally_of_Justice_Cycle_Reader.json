@@ -1,14 +1,16 @@
 {
+    "password": 8233522,
+    "forbidden_limited_status": null,
     "name": "Ally of Justice Cycle Reader",
     "filename": "Ally_of_Justice_Cycle_Reader",
     "card_text": "(Quick Effect): You can discard this card to the GY, then target up to 2 LIGHT monsters in your opponent's GY; banish those targets.",
     "release_date": "2010-09-25",
     "available_set": [
         "HIDDEN ARSENAL 3",
-        "DUEL TERMINAL 3",
-        "OTS TOURNAMENT PACK 3",
+        "2025 MEGA-PACK TIN",
         "HIDDEN ARSENAL CHAPTER 1",
-        "2025 MEGA-PACK TIN"
+        "OTS TOURNAMENT PACK 3",
+        "DUEL TERMINAL 3"
     ],
     "related_card": [
         "Ally of Justice Thunder Armor",

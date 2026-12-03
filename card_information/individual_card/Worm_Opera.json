@@ -1,11 +1,13 @@
 {
+    "password": 28465301,
+    "forbidden_limited_status": null,
     "name": "Worm Opera",
     "filename": "Worm_Opera",
     "card_text": "FLIP: All face-up monsters on the field loses 500 ATK, except Reptile-Type \"Worm\" monsters.",
     "release_date": "2010-05-25",
     "available_set": [
-        "HIDDEN ARSENAL 2",
-        "DUEL TERMINAL 2"
+        "DUEL TERMINAL 2",
+        "HIDDEN ARSENAL 2"
     ],
     "related_card": [
         "Aztekipede, the Worm Warrior",

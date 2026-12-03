@@ -1,12 +1,14 @@
 {
+    "password": 35800511,
+    "forbidden_limited_status": null,
     "name": "Superheavy Samurai Soulbuster Gauntlet",
     "filename": "Superheavy_Samurai_Soulbuster_Gauntlet",
     "card_text": "You can target 1 \"Superheavy Samurai\" monster you control; equip this monster from your hand or field to that target. It gains 400 DEF. During either player's Damage Step, when a Defense Position \"Superheavy Samurai\" monster you control battles an opponent's monster, and you have no Spell/Trap Cards in your Graveyard: You can send this card from your hand to the Graveyard; your battling monster's DEF becomes double its original DEF until the end of this turn.",
     "release_date": "2015-05-15",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
         "STAR PACK BATTLE ROYAL",
-        "CROSSED SOULS"
+        "CROSSED SOULS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Superheavy Samurai Battleball",

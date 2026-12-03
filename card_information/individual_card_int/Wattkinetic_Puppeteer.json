@@ -1,0 +1,35 @@
+{
+    "password": 88392300,
+    "forbidden_limited_status": null,
+    "name": "Wattkinetic Puppeteer",
+    "filename": "Wattkinetic_Puppeteer",
+    "card_text": "(Quick Effect): You can send this card from your hand or field to the GY, then target 1 monster your opponent controls; move that target to another of their Main Monster Zones.",
+    "release_date": 1517500800,
+    "available_set": [
+        "EXTREME FORCE",
+        "2018 MEGA-TINS MEGA PACK"
+    ],
+    "related_card": [
+        56993276,
+        58924378,
+        2772236,
+        88205593,
+        97885363,
+        61380658,
+        29765339,
+        32061744,
+        53193261,
+        41790641,
+        24996659,
+        67752972,
+        56577312,
+        10113611
+    ],
+    "attribute": 11,
+    "attack": 1800,
+    "defense": 0,
+    "monster_type": 21,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

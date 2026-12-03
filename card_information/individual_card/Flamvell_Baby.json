@@ -1,12 +1,14 @@
 {
+    "password": 13761956,
+    "forbidden_limited_status": null,
     "name": "Flamvell Baby",
     "filename": "Flamvell_Baby",
     "card_text": "You can send this card from your hand to the GY, then target 1 FIRE monster you control; that target gains 400 ATK.",
     "release_date": "2010-05-25",
     "available_set": [
-        "HIDDEN ARSENAL 2",
+        "DUEL TERMINAL 2",
         "HIDDEN ARSENAL CHAPTER 1",
-        "DUEL TERMINAL 2"
+        "HIDDEN ARSENAL 2"
     ],
     "related_card": [
         "Flamvell Archer",

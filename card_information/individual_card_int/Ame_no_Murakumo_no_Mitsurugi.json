@@ -1,0 +1,36 @@
+{
+    "password": 19899073,
+    "forbidden_limited_status": null,
+    "name": "Ame no Murakumo no Mitsurugi",
+    "filename": "Ame_no_Murakumo_no_Mitsurugi",
+    "card_text": "You can Ritual Summon this card with \"Mitsurugi Ritual\". If this card is Special Summoned: You can destroy all monsters your opponent controls. When your opponent activates a card or effect (Quick Effect): You can activate this effect; your opponent can discard 1 card, or that effect is negated. If this card is Tributed: You can add 1 \"Mitsurugi\" card from your Deck to your hand, except \"Ame no Murakumo no Mitsurugi\", then you can Special Summon this card. You can only use each effect of \"Ame no Murakumo no Mitsurugi\" once per turn.",
+    "release_date": 1737648000,
+    "available_set": [
+        "LIMITED PACK WORLD CHAMPIONSHIP 2026",
+        "LEGENDARY MODERN DECKS 2026 - bonus card",
+        "SUPREME DARKNESS",
+        "LEGENDARY MODERN DECKS 2026"
+    ],
+    "related_card": [
+        13332685,
+        55397172,
+        17954937,
+        76725398,
+        49721684,
+        76948970,
+        40543231,
+        82782870,
+        18176525,
+        45171524,
+        81560239,
+        12210097,
+        49604192
+    ],
+    "attribute": 12,
+    "attack": 3200,
+    "defense": 800,
+    "monster_type": 20,
+    "monster_card_type": 6,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

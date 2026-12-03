@@ -1,14 +1,16 @@
 {
+    "password": 15383415,
+    "forbidden_limited_status": null,
     "name": "Swarm of Scarabs",
     "filename": "Swarm_of_Scarabs",
     "card_text": "Once per turn: You can change this card to face-down Defense Position. If this card is Flip Summoned: Target 1 monster your opponent controls; destroy that target.",
     "release_date": "2003-07-18",
     "available_set": [
         "PHARAONIC GUARDIAN",
-        "DARK BEGINNING 2",
-        "Speed Duel: Battle City Box",
         "SPEED DUEL: BATTLE CITY FINALS",
+        "Speed Duel: Battle City Box",
         "GOLD SERIES",
+        "DARK BEGINNING 2",
         "ASTRAL PACK THREE"
     ],
     "related_card": [],

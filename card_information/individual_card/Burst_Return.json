@@ -1,11 +1,13 @@
 {
+    "password": 27191436,
+    "forbidden_limited_status": null,
     "name": "Burst Return",
     "filename": "Burst_Return",
     "card_text": "If you control a face-up \"Elemental HERO Burstinatrix\": Return all face-up \"Elemental HERO\" monsters on the field to the hand, except \"Elemental HERO Burstinatrix\".",
     "release_date": "2006-02-08",
     "available_set": [
-        "DUELIST PACK - JADEN YUKI -",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK"
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "DUELIST PACK - JADEN YUKI -"
     ],
     "related_card": [
         "Contrast HERO Chaos",

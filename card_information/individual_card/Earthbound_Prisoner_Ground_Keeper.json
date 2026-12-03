@@ -1,11 +1,13 @@
 {
+    "password": 46939151,
+    "forbidden_limited_status": null,
     "name": "Earthbound Prisoner Ground Keeper",
     "filename": "Earthbound_Prisoner_Ground_Keeper",
     "card_text": "If this card is Normal or Special Summoned: You can Special Summon 1 Level 5 or lower \"Earthbound\" monster from your Deck or GY, except \"Earthbound Prisoner Ground Keeper\", also you cannot Special Summon from the Extra Deck for the rest of this turn, except Fusion or Synchro Monsters. You can only use this effect of \"Earthbound Prisoner Ground Keeper\" once per turn. \"Earthbound\" monsters you control cannot be destroyed by battle or card effects while there is a card in a Field Zone.",
     "release_date": "2024-01-19",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "MAZE OF MILLENNIA"
+        "MAZE OF MILLENNIA",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [
         "Call of the Earthbound",

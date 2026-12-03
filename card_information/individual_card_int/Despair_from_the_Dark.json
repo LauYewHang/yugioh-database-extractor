@@ -1,0 +1,28 @@
+{
+    "password": 71200730,
+    "forbidden_limited_status": null,
+    "name": "Despair from the Dark",
+    "filename": "Despair_from_the_Dark",
+    "card_text": "If this card is sent from your hand or Deck to your GY by an opponent's card effect: Special Summon this card.",
+    "release_date": 1070208000,
+    "available_set": [
+        "SPEED DUEL: TRIALS OF THE KINGDOM",
+        "DARK CRISIS",
+        "DARK REVELATION Volume 1",
+        "MAGNIFICENT MAESTROS",
+        "SPEED DUEL TOURNAMENT PACK 6",
+        "STRUCTURE DECK ZOMBIE MADNESS",
+        "DARK CRISIS (LC01 25th Anniversary Edition)",
+        "GOLD SERIES HAUNTED MINE",
+        "DARK CRISIS (Reprint)",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK"
+    ],
+    "related_card": [],
+    "attribute": 12,
+    "attack": 2800,
+    "defense": 3000,
+    "monster_type": 2,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

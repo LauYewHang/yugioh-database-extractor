@@ -1,12 +1,14 @@
 {
+    "password": 13455953,
+    "forbidden_limited_status": null,
     "name": "Dverg of the Nordic Alfar",
     "filename": "Dverg_of_the_Nordic_Alfar",
     "card_text": "After you Normal Summon this card, you can Normal Summon 1 \"Nordic\" monster during your Main Phase this turn, in addition to your Normal Summon/Set. (You can only gain this effect once per turn.) If this face-up card on the field is sent to the GY: Target 1 \"Nordic Relic\" card in your GY; add that target to your hand.",
     "release_date": "2011-02-08",
     "available_set": [
-        "LEGENDARY HERO DECKS",
-        "LEGENDARY COLLECTION 5D's MEGA PACK",
         "STORM OF RAGNAROK",
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "LEGENDARY HERO DECKS",
         "OTS TOURNAMENT PACK 18"
     ],
     "related_card": [

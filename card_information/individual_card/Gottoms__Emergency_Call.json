@@ -1,14 +1,16 @@
 {
+    "password": 13504844,
+    "forbidden_limited_status": null,
     "name": "Gottoms' Emergency Call",
     "filename": "Gottoms__Emergency_Call",
     "card_text": "If an \"X-Saber\" monster is on the field: Target 2 \"X-Saber\" monsters in any GY(s); Special Summon both to your field.",
     "release_date": "2009-06-09",
     "available_set": [
+        "QUARTER CENTURY STAMPEDE",
         "LEGENDARY MODERN DECKS 2026",
-        "DUEL TERMINAL 7A",
         "5D's STARTER DECK 2009",
-        "TURBO PACK BOOSTER FOUR",
-        "QUARTER CENTURY STAMPEDE"
+        "DUEL TERMINAL 7A",
+        "TURBO PACK BOOSTER FOUR"
     ],
     "related_card": [
         "Commander Souza, Swordmaster",

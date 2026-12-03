@@ -1,12 +1,14 @@
 {
+    "password": 66661678,
+    "forbidden_limited_status": null,
     "name": "Royal Knight of the Ice Barrier",
     "filename": "Royal_Knight_of_the_Ice_Barrier",
     "card_text": "If this card is Tribute Summoned: Special Summon 1 \"Ice Coffin Token\" (Aqua/WATER/Level 1/ATK 1000/DEF 0) in Attack Position to your opponent's field. This Token cannot be Tributed for a Tribute Summon.",
     "release_date": "2010-01-29",
     "available_set": [
-        "DUEL TERMINAL 1",
+        "HIDDEN ARSENAL CHAPTER 1",
         "STARSTRIKE BLAST",
-        "HIDDEN ARSENAL CHAPTER 1"
+        "DUEL TERMINAL 1"
     ],
     "related_card": [
         "Caravan of the Ice Barrier",

@@ -1,11 +1,13 @@
 {
+    "password": 99315585,
+    "forbidden_limited_status": null,
     "name": "The Phantom Knights of Cloven Helm",
     "filename": "The_Phantom_Knights_of_Cloven_Helm",
     "card_text": "If a \"Phantom Knights\" card(s) is sent to your GY: This card gains 500 ATK. You can banish this card from your GY; during the End Phase of this turn, add 1 \"Phantom Knights\" card from your GY to your hand. You can only use each effect of \"The Phantom Knights of Cloven Helm\" once per turn.",
     "release_date": "2016-02-12",
     "available_set": [
-        "LEGENDARY HERO DECKS",
-        "WING RAIDERS"
+        "WING RAIDERS",
+        "LEGENDARY HERO DECKS"
     ],
     "related_card": [
         "Dark Rebellion Xyz Dragon, Four Heavenly Dragons",

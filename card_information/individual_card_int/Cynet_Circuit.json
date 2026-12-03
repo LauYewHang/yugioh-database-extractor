@@ -1,0 +1,27 @@
+{
+    "password": 82886276,
+    "forbidden_limited_status": null,
+    "name": "Cynet Circuit",
+    "filename": "Cynet_Circuit",
+    "card_text": "Target 1 \"Firewall\" Link Monster you control; Special Summon any number of monsters from your GY to either player's zones linked to that monster. If your LP are 2000 or less: You can banish this card from your GY; return 1 \"Firewall\" Link Monster from your GY to your Extra Deck, then you can Special Summon that monster from your Extra Deck. You can only use each effect of \"Cynet Circuit\" once per turn.",
+    "release_date": 1683216000,
+    "available_set": [
+        "CYBERSTORM ACCESS",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
+    ],
+    "related_card": [
+        56337500,
+        20455229,
+        5043010,
+        68934651,
+        64211118,
+        21637210,
+        21065189,
+        86605184,
+        57940938,
+        16926971,
+        2347477
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

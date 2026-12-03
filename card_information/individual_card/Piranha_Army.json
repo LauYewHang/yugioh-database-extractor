@@ -1,11 +1,13 @@
 {
+    "password": 50823978,
+    "forbidden_limited_status": null,
     "name": "Piranha Army",
     "filename": "Piranha_Army",
     "card_text": "The Battle Damage this card inflicts by attacking your opponent's Life Points directly is doubled.",
     "release_date": "2004-06-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
-        "ANCIENT SANCTUARY"
+        "ANCIENT SANCTUARY",
+        "DARK REVELATION Volume 2"
     ],
     "related_card": [],
     "attribute": "WATER",

@@ -1,13 +1,15 @@
 {
+    "password": 28423537,
+    "forbidden_limited_status": null,
     "name": "Archfiend Emperor, the First Lord of Horror",
     "filename": "Archfiend_Emperor__the_First_Lord_of_Horror",
     "card_text": "You can Normal Summon this card without Tributing, but its original ATK/DEF become halved. If Summoned this way, this card is destroyed during the End Phase. You cannot Special Summon any monsters, except Fiend monsters. Once per turn: You can banish 1 \"Archfiend\" card from your hand or GY, then target 1 card on the field; destroy it.",
     "release_date": "2013-08-09",
     "available_set": [
-        "STRUCTURE DECK : LAIR OF DARKNESS",
-        "2014 MEGA-TINS MEGA PACK",
+        "JUDGMENT OF THE LIGHT",
         "JUDGMENT OF THE LIGHT DELUXE EDITION",
-        "JUDGMENT OF THE LIGHT"
+        "STRUCTURE DECK : LAIR OF DARKNESS",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "A Deal with Dark Ruler",

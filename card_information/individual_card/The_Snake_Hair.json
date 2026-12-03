@@ -1,11 +1,13 @@
 {
+    "password": 29491031,
+    "forbidden_limited_status": null,
     "name": "The Snake Hair",
     "filename": "The_Snake_Hair",
     "card_text": "A monster with a head of poison snakes. One look from this monster can turn an opponent to stone.",
     "release_date": "2013-10-11",
     "available_set": [
-        "SPEED DUEL: ARENA OF LOST SOULS",
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK"
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "SPEED DUEL: ARENA OF LOST SOULS"
     ],
     "related_card": [
         "Great Mammoth of Goldfine",

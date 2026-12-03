@@ -1,0 +1,25 @@
+{
+    "password": 75967082,
+    "forbidden_limited_status": null,
+    "name": "Short Circuit",
+    "filename": "Short_Circuit",
+    "card_text": "Activate only if you control 3 or more \"Batteryman\" monsters. Destroy all cards your opponent controls.",
+    "release_date": 1210608000,
+    "available_set": [
+        "LIGHT OF DESTRUCTION"
+    ],
+    "related_card": [
+        60549248,
+        63142001,
+        47346845,
+        19733961,
+        83446909,
+        55401221,
+        74730899,
+        19441018,
+        56839613,
+        44586426
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

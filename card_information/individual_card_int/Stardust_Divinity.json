@@ -1,0 +1,38 @@
+{
+    "password": "Stardust Divinity",
+    "forbidden_limited_status": null,
+    "name": "Stardust Divinity",
+    "filename": "Stardust_Divinity",
+    "card_text": "1 LIGHT Tuner + 2 or more non-Tuner Fairy-Type monsters\nThis card cannot be Special Summoned except by Synchro Summon. If this card attacks your opponent directly and reduces their Life Points to 0, you win the Match.",
+    "release_date": 1281801600,
+    "available_set": [
+        "Yu-Gi-Oh! WORLD CHAMPIONSHIP 2011",
+        "Yu-Gi-Oh! WORLD CHAMPIONSHIP 2010"
+    ],
+    "related_card": [
+        84012625,
+        35756798,
+        91215724,
+        39520293,
+        73218792,
+        26194151,
+        57458399,
+        84664085,
+        47264717,
+        76636978,
+        27196937,
+        37750912,
+        20590784,
+        26268488,
+        63184227,
+        35129241,
+        23442438
+    ],
+    "attribute": 11,
+    "attack": 3000,
+    "defense": 3000,
+    "monster_type": 17,
+    "monster_card_type": 18,
+    "level_rank_type": 1,
+    "level_rank_rating": 10
+}

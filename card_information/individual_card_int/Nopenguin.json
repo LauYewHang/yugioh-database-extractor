@@ -1,0 +1,38 @@
+{
+    "password": 32623004,
+    "forbidden_limited_status": null,
+    "name": "Nopenguin",
+    "filename": "Nopenguin",
+    "card_text": "During either player's turn, when an effect of a \"Penguin\" monster is activated: Special Summon this card from your Graveyard. You can only use this effect of \"Nopenguin\" once per turn. If a card would be returned from the field to the hand by the effect of a \"Penguin\" card, banish it instead.",
+    "release_date": 1400169600,
+    "available_set": [
+        "PRIMAL ORIGIN"
+    ],
+    "related_card": [
+        48531733,
+        12975671,
+        13241004,
+        5628232,
+        79169622,
+        99581584,
+        81306586,
+        91397409,
+        73640163,
+        36039163,
+        41255165,
+        93920745,
+        14761450,
+        69792699,
+        17679043,
+        76442347,
+        80893872,
+        6836211
+    ],
+    "attribute": 13,
+    "attack": 1600,
+    "defense": 100,
+    "monster_type": 14,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

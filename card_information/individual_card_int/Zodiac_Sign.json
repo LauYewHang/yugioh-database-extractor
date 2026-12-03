@@ -1,0 +1,31 @@
+{
+    "password": 675319,
+    "forbidden_limited_status": null,
+    "name": "Zodiac Sign",
+    "filename": "Zodiac_Sign",
+    "card_text": "All \"Zoodiac\" monsters you control gain 300 ATK and DEF. Monsters your opponent controls cannot target face-up Beast-Warrior-Type monsters you control for attacks, except the Beast-Warrior-Type monster you control with the highest ATK (either, if tied). Once per turn, if a \"Zoodiac\" monster(s) you control would be destroyed by card effect, you can destroy 1 monster in your hand or field instead of 1 \"Zoodiac\" monster.",
+    "release_date": 1486656000,
+    "available_set": [
+        "2017 MEGA-TINS MEGA PACK",
+        "RAGING TEMPEST"
+    ],
+    "related_card": [
+        46060017,
+        74393852,
+        85115440,
+        4367330,
+        41375811,
+        73881652,
+        48905153,
+        98918572,
+        14970113,
+        20155904,
+        4145852,
+        78872731,
+        77150143,
+        11510448,
+        31755044
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

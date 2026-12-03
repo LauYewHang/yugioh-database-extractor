@@ -1,0 +1,42 @@
+{
+    "password": 35146019,
+    "forbidden_limited_status": null,
+    "name": "Altergeist Manifestation",
+    "filename": "Altergeist_Manifestation",
+    "card_text": "Target 1 \"Altergeist\" monster in your GY; Special Summon it in Attack Position, and if you do, equip it with this card. When this card leaves the field, destroy that monster. You can banish this card from your GY, then target 1 \"Altergeist\" Trap in your GY; add it to your hand. You can only use this effect of \"Altergeist Manifestation\" once per turn.",
+    "release_date": 1517500800,
+    "available_set": [
+        "EXTREME FORCE",
+        "2018 MEGA-TINS MEGA PACK",
+        "BATTLES OF LEGEND - CHAPTER 1",
+        "BATTLES OF LEGEND: RELENTLESS REVENGE"
+    ],
+    "related_card": [
+        61470213,
+        80143954,
+        21187631,
+        86885905,
+        98753320,
+        12977245,
+        85673903,
+        2547033,
+        1508649,
+        76685519,
+        52927340,
+        27132400,
+        53143898,
+        25533642,
+        23790299,
+        42790071,
+        54126514,
+        57769391,
+        59185998,
+        93503294,
+        27541563,
+        22024279,
+        89538537,
+        53936268
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

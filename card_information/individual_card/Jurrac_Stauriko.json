@@ -1,13 +1,15 @@
 {
+    "password": 48411996,
+    "forbidden_limited_status": null,
     "name": "Jurrac Stauriko",
     "filename": "Jurrac_Stauriko",
     "card_text": "If this card is destroyed by battle: Special Summon 2 \"Jurrac Tokens\" (Dinosaur/FIRE/Level 1/ATK 0/DEF 0) in Defense Position. They cannot be Tributed for a Tribute Summon, except for a \"Jurrac\" monster.",
     "release_date": "2010-09-25",
     "available_set": [
-        "DUEL TERMINAL 3",
-        "HIDDEN ARSENAL 3",
         "SPEED DUEL: TRIALS OF THE KINGDOM",
-        "SPEED DUEL TOURNAMENT PACK 4"
+        "SPEED DUEL TOURNAMENT PACK 4",
+        "HIDDEN ARSENAL 3",
+        "DUEL TERMINAL 3"
     ],
     "related_card": [
         "Jurrac Aeolo",

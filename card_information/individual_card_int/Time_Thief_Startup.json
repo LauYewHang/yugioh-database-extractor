@@ -1,0 +1,29 @@
+{
+    "password": 10877309,
+    "forbidden_limited_status": null,
+    "name": "Time Thief Startup",
+    "filename": "Time_Thief_Startup",
+    "card_text": "Special Summon 1 \"Time Thief\" monster from your hand. During your Main Phase: You can banish this card from your GY, then target 1 \"Time Thief\" Xyz Monster you control; attach 3 \"Time Thief\" cards of different types (1 Monster, 1 Spell, and 1 Trap) from your GY to that monster as material. You can only use 1 \"Time Thief Startup\" effect per turn, and only once that turn.",
+    "release_date": 1580400000,
+    "available_set": [
+        "GHOSTS FROM THE PAST",
+        "IGNITION ASSAULT"
+    ],
+    "related_card": [
+        64730881,
+        82496097,
+        74578720,
+        91135480,
+        18678554,
+        81670445,
+        59208943,
+        42620460,
+        55285840,
+        19891131,
+        76587747,
+        52083044,
+        56308388
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

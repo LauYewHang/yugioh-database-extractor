@@ -1,11 +1,13 @@
 {
+    "password": 95841282,
+    "forbidden_limited_status": null,
     "name": "Cat's Ear Tribe",
     "filename": "Cat_s_Ear_Tribe",
     "card_text": "The original ATK of your opponent's monster(s) that battles with this card during his/her turn becomes 200 points during the Damage Step.",
     "release_date": "2003-10-10",
     "available_set": [
-        "DARK REVELATION Volume 1",
-        "MAGICIAN'S FORCE"
+        "MAGICIAN'S FORCE",
+        "DARK REVELATION Volume 1"
     ],
     "related_card": [],
     "attribute": "EARTH",

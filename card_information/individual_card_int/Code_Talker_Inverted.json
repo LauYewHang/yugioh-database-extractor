@@ -1,0 +1,35 @@
+{
+    "password": 45462149,
+    "forbidden_limited_status": null,
+    "name": "Code Talker Inverted",
+    "filename": "Code_Talker_Inverted",
+    "card_text": "2 Cyberse monsters\nIf this card is Link Summoned: You can Special Summon 1 Cyberse monster from your hand to your zone this card points to. You can only use this effect of \"Code Talker Inverted\" once per turn.",
+    "release_date": 1580400000,
+    "available_set": [
+        "2021 TIN OF ANCIENT BATTLES",
+        "MAXIMUM GOLD: EL DORADO",
+        "25TH ANNIVERSARY RARITY COLLECTION",
+        "IGNITION ASSAULT"
+    ],
+    "related_card": [
+        37119142,
+        30114823,
+        33750856,
+        75130221,
+        60018643,
+        7403341,
+        34010534,
+        86607583,
+        2347477,
+        70238111,
+        77189532,
+        96380700
+    ],
+    "attribute": 11,
+    "attack": 1300,
+    "defense": null,
+    "monster_type": 27,
+    "monster_card_type": 8194,
+    "link_rating": 2,
+    "link_arrow": 80
+}

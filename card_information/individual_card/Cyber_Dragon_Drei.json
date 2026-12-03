@@ -1,13 +1,15 @@
 {
+    "password": 59281922,
+    "forbidden_limited_status": null,
     "name": "Cyber Dragon Drei",
     "filename": "Cyber_Dragon_Drei",
     "card_text": "This card's name becomes \"Cyber Dragon\" while on the field or in the GY. When this card is Normal Summoned: You can make all \"Cyber Dragon\" you currently control become Level 5. You cannot Special Summon monsters the turn you activate this effect, except Machine monsters. If this card is banished: You can target 1 \"Cyber Dragon\" you control; it cannot be destroyed by battle or card effects this turn.",
     "release_date": "2014-02-07",
     "available_set": [
-        "LEGENDARY DRAGON DECKS",
-        "CYBER DRAGON REVOLUTION STRUCTURE DECK",
+        "LEGENDARY DUELISTS: WHITE DRAGON ABYSS",
         "STRUCTURE DECK: CYBER STRIKE",
-        "LEGENDARY DUELISTS: WHITE DRAGON ABYSS"
+        "CYBER DRAGON REVOLUTION STRUCTURE DECK",
+        "LEGENDARY DRAGON DECKS"
     ],
     "related_card": [
         "Armored Cybern",

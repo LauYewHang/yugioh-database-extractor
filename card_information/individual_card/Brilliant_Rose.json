@@ -1,11 +1,13 @@
 {
+    "password": 61011438,
+    "forbidden_limited_status": null,
     "name": "Brilliant Rose",
     "filename": "Brilliant_Rose",
     "card_text": "(This card is always treated as a \"Gem-Knight\" card.)\nYou can discard 1 \"Gem-Knight\" or \"Melodious\" card; Special Summon this card from your hand. You can only use this effect of \"Brilliant Rose\" once per turn. Once per turn: You can send 1 \"Gem-Knight\" or \"Melodious\" monster from your Extra Deck to the GY; until the End Phase, this card's name/Type/Attribute become the same as the original name/Type/Attribute of the monster sent to the GY to activate this effect.",
     "release_date": "2022-08-05",
     "available_set": [
-        "POWER OF THE ELEMENTS",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "POWER OF THE ELEMENTS"
     ],
     "related_card": [
         "Absorb Fusion",

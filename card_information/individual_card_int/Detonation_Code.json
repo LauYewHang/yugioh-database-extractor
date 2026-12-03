@@ -1,0 +1,20 @@
+{
+    "password": 41348446,
+    "forbidden_limited_status": null,
+    "name": "Detonation Code",
+    "filename": "Detonation_Code",
+    "card_text": "If you control a \"Topologic\" Link Monster: You can target 1 DARK non-Link Dragon, Machine, or Cyberse monster in your GY; Special Summon it. During the Standby Phase of the next turn after this card was banished from the Spell & Trap Zone: You can Set this card. You can only use each effect of \"Detonation Code\" once per turn.",
+    "release_date": 1636041600,
+    "available_set": [
+        "BURST OF DESTINY"
+    ],
+    "related_card": [
+        30064423,
+        5821478,
+        22593417,
+        72529749,
+        66403530
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

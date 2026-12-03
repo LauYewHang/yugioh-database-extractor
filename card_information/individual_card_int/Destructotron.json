@@ -1,0 +1,21 @@
+{
+    "password": 11232355,
+    "forbidden_limited_status": null,
+    "name": "Destructotron",
+    "filename": "Destructotron",
+    "card_text": "You can pay 1000 LP, then target 1 Set Spell/Trap your opponent controls; destroy that target. Once per turn, during the End Phase: Destroy this card. This card must be the only Psychic monster you control to activate and to resolve this effect.",
+    "release_date": 1220284800,
+    "available_set": [
+        "THE DUELIST GENESIS",
+        "SPEED DUEL: STREETS OF BATTLE CITY",
+        "BATTLE PACK 3 MONSTER LEAGUE"
+    ],
+    "related_card": [],
+    "attribute": 15,
+    "attack": 1600,
+    "defense": 400,
+    "monster_type": 21,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

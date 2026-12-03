@@ -1,12 +1,14 @@
 {
+    "password": 41098335,
+    "forbidden_limited_status": null,
     "name": "Ape Fighter",
     "filename": "Ape_Fighter",
     "card_text": "If this card destroys an opponent's monster by battle: This card gains 300 ATK. If this card does not attack during your turn, the ATK gained from this effect returns to 0 during the End Phase of that turn.",
     "release_date": "2010-12-07",
     "available_set": [
         "Yu-Gi-Oh! 5D's DuelTranser Bundles",
-        "BATTLE PACK EPIC DAWN",
-        "BATTLE PACK 2 WAR OF THE GIANTS"
+        "BATTLE PACK 2 WAR OF THE GIANTS",
+        "BATTLE PACK EPIC DAWN"
     ],
     "related_card": [],
     "attribute": "DARK",

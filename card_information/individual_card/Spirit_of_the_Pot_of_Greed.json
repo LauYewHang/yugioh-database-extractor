@@ -1,12 +1,14 @@
 {
+    "password": 4896788,
+    "forbidden_limited_status": null,
     "name": "Spirit of the Pot of Greed",
     "filename": "Spirit_of_the_Pot_of_Greed",
     "card_text": "If a player activates \"Pot of Greed\": Activate this effect; they can draw 1 card. This card must be in face-up Attack Position to activate and to resolve this effect.",
     "release_date": "2004-03-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
         "INVASION OF CHAOS (LC01 25th Anniversary Edition)",
-        "INVASION OF CHAOS"
+        "INVASION OF CHAOS",
+        "DARK REVELATION Volume 2"
     ],
     "related_card": [
         "Pot of Greed"

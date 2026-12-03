@@ -1,0 +1,38 @@
+{
+    "password": 71578874,
+    "forbidden_limited_status": null,
+    "name": "Performage Mirror Conductor",
+    "filename": "Performage_Mirror_Conductor",
+    "card_text": "Once per turn, during either player's turn: You can target 1 face-up monster on the field; switch its current ATK and DEF, then take 500 damage. This ATK and DEF change lasts until the end of this turn.",
+    "release_date": 1446739200,
+    "available_set": [
+        "DIMENSION OF CHAOS",
+        "2016 MEGA-TINS MEGA PACK"
+    ],
+    "related_card": [
+        79777187,
+        92530005,
+        6812770,
+        68819554,
+        7934362,
+        4807253,
+        7563579,
+        69655484,
+        4081665,
+        17016362,
+        33206889,
+        67696066,
+        34323367,
+        70417076,
+        93983867
+    ],
+    "attribute": 11,
+    "attack": 600,
+    "defense": 1400,
+    "monster_type": 18,
+    "monster_card_type": 4098,
+    "level_rank_type": 1,
+    "level_rank_rating": 4,
+    "pendulum_effect": "Once per turn: You can target 1 face-up Special Summoned monster on the field; its ATK and DEF become equal to its current ATK or DEF (whichever is lower) until the end of this turn (even if this card leaves the field).",
+    "pendulum_scale": 3
+}

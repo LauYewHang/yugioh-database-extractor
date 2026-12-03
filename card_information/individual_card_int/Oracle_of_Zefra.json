@@ -1,0 +1,34 @@
+{
+    "password": 32354768,
+    "forbidden_limited_status": null,
+    "name": "Oracle of Zefra",
+    "filename": "Oracle_of_Zefra",
+    "card_text": "When this card is activated: Add 1 \"Zefra\" monster from your Deck to your hand. When you Ritual Summon using a \"Zefra\" monster, or Special Summon using a \"Zefra\" monster as material, you can activate these effects depending on the monster Summoned, once per turn per effect:\n\u25cfRitual: Shuffle 1 monster on the field into the Deck.\n\u25cfFusion: Special Summon 1 monster from your hand.\n\u25cfSynchro: Choose 1 monster from your Deck and place it on top of your Deck.\n\u25cfXyz: Draw 1 card, then discard 1 card.\nYou can only activate 1 \"Oracle of Zefra\" per turn.",
+    "release_date": 1431619200,
+    "available_set": [
+        "CROSSED SOULS",
+        "MAXIMUM GOLD: EL DORADO",
+        "PENDULUM EVOLUTION"
+    ],
+    "related_card": [
+        98076754,
+        57777714,
+        23166823,
+        96223501,
+        95401059,
+        58016954,
+        22617205,
+        35561352,
+        85216896,
+        5255013,
+        74580251,
+        96073342,
+        29432356,
+        58990362,
+        84388461,
+        20773176,
+        21495657
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

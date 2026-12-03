@@ -1,15 +1,17 @@
 {
+    "password": 93346024,
+    "forbidden_limited_status": null,
     "name": "The Dragon Dwelling in the Cave",
     "filename": "The_Dragon_Dwelling_in_the_Cave",
     "card_text": "A huge dragon dwelling in a cave. It is horrible when it gets angry, although it is usually quiet. It is said to preserve certain treasures.",
     "release_date": "2003-06-06",
     "available_set": [
-        "LEGACY OF DARKNESS",
-        "5D's STARTER DECK 2009",
-        "STARTER DECK DARK LEGION (US)",
         "STARTER DECK KAIBA RELOADED",
+        "5D's STARTER DECK 2009",
         "STARTER DECK KAIBA Evolution",
-        "DEMO DECK 2026"
+        "LEGACY OF DARKNESS",
+        "DEMO DECK 2026",
+        "STARTER DECK DARK LEGION (US)"
     ],
     "related_card": [],
     "attribute": "WIND",

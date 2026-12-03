@@ -1,0 +1,29 @@
+{
+    "password": 13070280,
+    "forbidden_limited_status": null,
+    "name": "Play of the Tistina",
+    "filename": "Play_of_the_Tistina",
+    "card_text": "Special Summon 1 \"Tistina\" monster from your hand or GY in Defense Position, but return it to the hand during the End Phase. You can only activate 1 \"Play of the Tistina\" per turn.",
+    "release_date": 1697731200,
+    "available_set": [
+        "AGE OF OVERLORD"
+    ],
+    "related_card": [
+        58882608,
+        86999951,
+        59504256,
+        86553594,
+        12397569,
+        59069885,
+        87498729,
+        13510157,
+        30373970,
+        24892828,
+        86111442,
+        85277313,
+        50281477,
+        87676171
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

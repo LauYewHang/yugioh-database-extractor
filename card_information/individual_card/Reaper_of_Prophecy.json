@@ -1,4 +1,6 @@
 {
+    "password": 9560338,
+    "forbidden_limited_status": null,
     "name": "Reaper of Prophecy",
     "filename": "Reaper_of_Prophecy",
     "card_text": "When this card is Normal or Special Summoned: You can activate this effect; apply as many effects as possible, based on the number of \"Spellbook\" Spell Cards with different names in your Graveyard. You can only use the effect of \"Reaper of Prophecy\" once per turn.\n\u25cf3 or more: This card gains 600 ATK.\n\u25cf4 or more: Add 1 \"Spellbook\" Spell Card from your Deck to your hand.\n\u25cf5 or more: Special Summon 1 Level 5 or higher DARK Spellcaster-Type monster from your Deck.",
@@ -7,7 +9,7 @@
         "COSMO BLAZER"
     ],
     "related_card": [
-        "Hidden Spellbook (Updated from: Hidden Book of Spell)",
+        "Hidden Spellbook",
         "Spellbook Library of the Crescent",
         "Spellbook Library of the Heliosphere",
         "Spellbook Magician of Prophecy",
@@ -22,7 +24,7 @@
         "Spellbook of the Grand Circle",
         "Spellbook of the Master",
         "Spellbook of Wisdom",
-        "Spellbook Organization (Updated from: Pigeonholing Books of Spell)",
+        "Spellbook Organization",
         "Spellbook Star Hall",
         "The Grand Spellbook Tower"
     ],

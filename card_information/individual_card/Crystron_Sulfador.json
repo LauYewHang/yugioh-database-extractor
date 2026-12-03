@@ -1,11 +1,13 @@
 {
+    "password": 25865565,
+    "forbidden_limited_status": null,
     "name": "Crystron Sulfador",
     "filename": "Crystron_Sulfador",
     "card_text": "If this card is in your hand or GY: You can target 1 \"Crystron\" card you control; destroy it, and if you do, Special Summon this card, also you cannot Special Summon from the Extra Deck for the rest of this turn, except Machine monsters. If this card is Normal or Special Summoned: You can send up to 2 \"Crystron\" cards with different names from your Deck to the GY, except \"Crystron Sulfador\". You can only use each effect of \"Crystron Sulfador\" once per turn.",
     "release_date": "2025-01-24",
     "available_set": [
-        "OTS TOURNAMENT PACK 30",
-        "SUPREME DARKNESS"
+        "SUPREME DARKNESS",
+        "OTS TOURNAMENT PACK 30"
     ],
     "related_card": [
         "Crystolic Potential",

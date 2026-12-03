@@ -1,11 +1,13 @@
 {
+    "password": 30338466,
+    "forbidden_limited_status": null,
     "name": "Bujin Regalia - The Sword",
     "filename": "Bujin_Regalia___The_Sword",
     "card_text": "Activate 1 of these effects.\n\u25cfTarget 1 \"Bujin\" monster in your Graveyard; add that target to your hand.\n\u25cfTarget 1 of your banished \"Bujin\" monsters; send that target to the Graveyard.",
     "release_date": "2013-08-09",
     "available_set": [
-        "2014 MEGA-TINS MEGA PACK",
-        "JUDGMENT OF THE LIGHT"
+        "JUDGMENT OF THE LIGHT",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Bujin Arasuda",

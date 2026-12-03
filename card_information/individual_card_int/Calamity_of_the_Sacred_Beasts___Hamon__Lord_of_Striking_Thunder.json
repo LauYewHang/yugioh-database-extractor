@@ -1,0 +1,32 @@
+{
+    "password": 50251045,
+    "forbidden_limited_status": null,
+    "name": "Calamity of the Sacred Beasts - Hamon, Lord of Striking Thunder",
+    "filename": "Calamity_of_the_Sacred_Beasts___Hamon__Lord_of_Striking_Thunder",
+    "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned with the effect of a \"Sacred Beast\" card. You can reveal this card in your hand; add 1 \"Sacred Beast\" Spell from your Deck to your hand, then discard 1 card. You can only use this effect of \"Calamity of the Sacred Beasts - Hamon, Lord of Striking Thunder\" once per turn. Once per turn, if a monster(s) is sent to your opponent's GY: Inflict 1000 damage to your opponent. If this card is destroyed by battle or card effect: You can activate this effect; you take no damage this turn.",
+    "release_date": 1783008000,
+    "available_set": [
+        "CHAOS ORIGINS"
+    ],
+    "related_card": [
+        86132414,
+        53701259,
+        65861210,
+        23856331,
+        96345184,
+        59138498,
+        50147815,
+        38776201,
+        3441553,
+        1259915,
+        22734799,
+        7894706
+    ],
+    "attribute": 11,
+    "attack": 4000,
+    "defense": 4000,
+    "monster_type": 19,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 10
+}

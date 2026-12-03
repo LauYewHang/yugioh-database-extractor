@@ -1,12 +1,14 @@
 {
+    "password": 36629203,
+    "forbidden_limited_status": null,
     "name": "Ally of Justice Core Destroyer",
     "filename": "Ally_of_Justice_Core_Destroyer",
     "card_text": "At the start of the Damage Step, if this card battles a LIGHT monster: Destroy that monster.",
     "release_date": "2010-05-11",
     "available_set": [
+        "SPEED DUEL: SCARS OF BATTLE",
         "SPEED DUEL TOURNAMENT PACK 02",
-        "THE SHINING DARKNESS",
-        "SPEED DUEL: SCARS OF BATTLE"
+        "THE SHINING DARKNESS"
     ],
     "related_card": [
         "Ally of Justice Thunder Armor",

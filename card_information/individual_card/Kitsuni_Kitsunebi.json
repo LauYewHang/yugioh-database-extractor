@@ -1,11 +1,13 @@
 {
+    "password": 3361010,
+    "forbidden_limited_status": null,
     "name": "Kitsuni Kitsunebi",
     "filename": "Kitsuni_Kitsunebi",
     "card_text": "All face-up monsters on the field become FIRE. If your opponent has a FIRE monster on their field or in their GY, while this card is in your GY: You can Special Summon this card. You can only use this effect of \"Kitsuni Kitsunebi\" once per turn.",
     "release_date": "2023-05-05",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "CYBERSTORM ACCESS"
+        "CYBERSTORM ACCESS",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [],
     "attribute": "FIRE",

@@ -1,12 +1,14 @@
 {
+    "password": 46239604,
+    "forbidden_limited_status": null,
     "name": "Dupe Frog",
     "filename": "Dupe_Frog",
     "card_text": "This card's name becomes \"Des Frog\" while on the field. Monsters your opponent controls cannot target monsters for attacks, except this one. When this card is sent from the field to the GY: You can add 1 \"Frog\" monster from your Deck or GY to your hand, except \"Dupe Frog\".",
     "release_date": "2009-03-03",
     "available_set": [
-        "BATTLES OF LEGEND: GLORIOUS GALLERY",
-        "STRUCTURE DECK: FREEZING CHAINS",
         "OTS TOURNAMENT PACK 3",
+        "STRUCTURE DECK: FREEZING CHAINS",
+        "BATTLES OF LEGEND: GLORIOUS GALLERY",
         "CRIMSON CRISIS"
     ],
     "related_card": [

@@ -1,11 +1,13 @@
 {
+    "password": 38354937,
+    "forbidden_limited_status": null,
     "name": "Locomotion R-Genex",
     "filename": "Locomotion_R_Genex",
     "card_text": "1 \"Genex\" Tuner + 1 or more non-Tuner DARK monsters\nWhen this card is Synchro Summoned, take control of the face-up monster your opponent controls with the highest Level. (If it's a tie, you get to choose.)",
     "release_date": "2010-09-25",
     "available_set": [
-        "DUEL TERMINAL 3",
-        "HIDDEN ARSENAL 3"
+        "HIDDEN ARSENAL 3",
+        "DUEL TERMINAL 3"
     ],
     "related_card": [
         "Arms of Genex Return Zero",

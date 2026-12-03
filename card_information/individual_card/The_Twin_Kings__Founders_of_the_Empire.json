@@ -1,11 +1,13 @@
 {
+    "password": "The Twin Kings, Founders of the Empire",
+    "forbidden_limited_status": null,
     "name": "The Twin Kings, Founders of the Empire",
     "filename": "The_Twin_Kings__Founders_of_the_Empire",
     "card_text": "Cannot be Special Summoned, except by Pendulum Summon. Requires 3 Beast-Type Tributes to Normal Summon (cannot be Normal Set). If this card attacks your opponent directly and reduces their LP to 0, while you control no other monsters, you win the Match.",
     "release_date": "2014-08-10",
     "available_set": [
-        "Yu-Gi-Oh! WORLD CHAMPIONSHIP 2014",
-        "Yu-Gi-Oh! WORLD CHAMPIONSHIP 2015"
+        "Yu-Gi-Oh! WORLD CHAMPIONSHIP 2015",
+        "Yu-Gi-Oh! WORLD CHAMPIONSHIP 2014"
     ],
     "related_card": [],
     "attribute": "LIGHT",

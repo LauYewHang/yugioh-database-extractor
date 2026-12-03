@@ -1,0 +1,32 @@
+{
+    "password": 68721020,
+    "forbidden_limited_status": null,
+    "name": "Malefic Force",
+    "filename": "Malefic_Force",
+    "card_text": "Target 1 face-up monster on the field; equip this card to it with the following effects.\n\u25cfThe equipped monster is unaffected by Spell effects.\n\u25cfOnce per turn: You can destroy this card, and if you do, add 1 \"Malefic\" card from your Deck to your hand.\nIf a card is in the Field Zone: You can banish this card and 1 other \"Malefic\" card from your GY; destroy all monsters on the field. You can only use each effect of \"Malefic Force\" once per turn.",
+    "release_date": 1788451200,
+    "available_set": [
+        "MAGNIFICENT MONSTERS"
+    ],
+    "related_card": [
+        9433350,
+        53063039,
+        1710476,
+        81384993,
+        16958382,
+        5125629,
+        8310162,
+        48829461,
+        74509280,
+        598988,
+        55343236,
+        18378992,
+        36521459,
+        75223115,
+        37115575,
+        44763696,
+        27564031
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

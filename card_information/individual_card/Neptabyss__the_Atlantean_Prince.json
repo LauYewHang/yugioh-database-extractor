@@ -1,12 +1,14 @@
 {
+    "password": 21565445,
+    "forbidden_limited_status": null,
     "name": "Neptabyss, the Atlantean Prince",
     "filename": "Neptabyss__the_Atlantean_Prince",
     "card_text": "You can send 1 \"Atlantean\" monster from your Deck to the GY, except \"Neptabyss, the Atlantean Prince\"; add 1 \"Atlantean\" card from your Deck to your hand, except \"Neptabyss, the Atlantean Prince\". If this card is sent to the GY to activate a WATER monster's effect: Target 1 \"Atlantean\" monster in your GY, except \"Neptabyss, the Atlantean Prince\"; Special Summon it. You can only use each effect of \"Neptabyss, the Atlantean Prince\" once per turn.",
     "release_date": "2016-01-15",
     "available_set": [
         "2016 MEGA-TINS MEGA PACK",
-        "QUARTER CENTURY BONANZA",
-        "BREAKERS OF SHADOW"
+        "BREAKERS OF SHADOW",
+        "QUARTER CENTURY BONANZA"
     ],
     "related_card": [
         "Abyss-sting Triaina",

@@ -1,0 +1,26 @@
+{
+    "password": 82639107,
+    "forbidden_limited_status": null,
+    "name": "Convert Contact",
+    "filename": "Convert_Contact",
+    "card_text": "If you control no monsters: Send 2 \"Neo-Spacian\" monsters (1 from your hand and 1 from your Deck) to the GY, then draw 2 cards.",
+    "release_date": 1187107200,
+    "available_set": [
+        "SPEED DUEL GX: MIDTERM DESTRUCTION",
+        "TACTICAL EVOLUTION",
+        "BATTLES OF LEGEND: RELENTLESS REVENGE",
+        "DUELIST PACK - JADEN YUKI 3 -"
+    ],
+    "related_card": [
+        54959865,
+        17955766,
+        43237273,
+        89621922,
+        17732278,
+        80344569,
+        78734254,
+        13857930
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

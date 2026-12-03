@@ -1,11 +1,13 @@
 {
+    "password": 38049541,
+    "forbidden_limited_status": null,
     "name": "Genex Ally Chemistrer",
     "filename": "Genex_Ally_Chemistrer",
     "card_text": "You can declare 1 Attribute and discard this card to select 1 face-up \"Genex\" monster you control. That monster becomes that Attribute. This effect can be activated during either player's turn.",
     "release_date": "2011-01-28",
     "available_set": [
-        "DUEL TERMINAL 4",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Arms of Genex Return Zero",

@@ -1,14 +1,16 @@
 {
+    "password": 50913601,
+    "forbidden_limited_status": null,
     "name": "Mountain",
     "filename": "Mountain",
     "card_text": "All Dragon, Winged Beast, and Thunder monsters on the field gain 200 ATK/DEF.",
     "release_date": "2002-03-08",
     "available_set": [
-        "STARTER DECK JOEY",
         "SPEED DUEL STARTER DECK: DUELISTS OF TOMORROW",
-        "LEGEND OF BLUE EYES WHITE DRAGON (LC01 25th Anniversary Edition)",
+        "LEGEND OF BLUE EYES WHITE DRAGON",
+        "STARTER DECK JOEY",
         "STARTER DECK KAIBA Evolution",
-        "LEGEND OF BLUE EYES WHITE DRAGON"
+        "LEGEND OF BLUE EYES WHITE DRAGON (LC01 25th Anniversary Edition)"
     ],
     "related_card": [],
     "spell_trap_type": "Spell",

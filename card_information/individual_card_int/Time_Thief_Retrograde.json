@@ -1,0 +1,29 @@
+{
+    "password": 76587747,
+    "forbidden_limited_status": null,
+    "name": "Time Thief Retrograde",
+    "filename": "Time_Thief_Retrograde",
+    "card_text": "When a Spell/Trap Card is activated while you control a \"Time Thief\" Xyz Monster: Negate the activation, and if you do, attach that card to a \"Time Thief\" Xyz Monster you control as material. You can only activate 1 \"Time Thief Retrograde\" per turn.",
+    "release_date": 1580400000,
+    "available_set": [
+        "GHOSTS FROM THE PAST",
+        "IGNITION ASSAULT"
+    ],
+    "related_card": [
+        64730881,
+        82496097,
+        74578720,
+        91135480,
+        18678554,
+        81670445,
+        59208943,
+        42620460,
+        55285840,
+        19891131,
+        10877309,
+        52083044,
+        56308388
+    ],
+    "spell_trap_type": 2,
+    "icon": 21
+}

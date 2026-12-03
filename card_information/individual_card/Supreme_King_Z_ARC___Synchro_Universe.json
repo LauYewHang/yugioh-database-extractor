@@ -1,11 +1,13 @@
 {
+    "password": 48654267,
+    "forbidden_limited_status": null,
     "name": "Supreme King Z-ARC - Synchro Universe",
     "filename": "Supreme_King_Z_ARC___Synchro_Universe",
     "card_text": "1 Tuner + 1+ non-Tuner DARK Pendulum Monsters\nThis card's name becomes \"Supreme King Z-ARC\" while on the field. After damage calculation, if this card destroyed an opponent's monster by battle, OR when this card inflicts battle damage to your opponent: You can Special Summon up to 2 \"Supreme King Dragon\" monsters from your Deck, Extra Deck, and/or GY in Defense Position. If this card in the Monster Zone is destroyed by battle or card effect: You can place this card in your Pendulum Zone.",
     "release_date": "2024-04-26",
     "available_set": [
-        "2025 MEGA-PACK TIN",
-        "LEGACY OF DESTRUCTION"
+        "LEGACY OF DESTRUCTION",
+        "2025 MEGA-PACK TIN"
     ],
     "related_card": [
         "Astrograph Sorcerer",

@@ -1,14 +1,16 @@
 {
+    "password": 45627618,
+    "forbidden_limited_status": null,
     "name": "Odd-Eyes Rebellion Dragon",
     "filename": "Odd_Eyes_Rebellion_Dragon",
     "card_text": "2 Level 7 Dragon monsters\nIf you can Pendulum Summon Level 7, you can Pendulum Summon this face-up card in your Extra Deck. If this card is Xyz Summoned by using an Xyz Monster as material: Destroy as many Level 7 or lower monsters your opponent controls as possible, and if you do, inflict 1000 damage to your opponent for each card destroyed, also this card can make 3 attacks during each Battle Phase this turn. If this card in the Monster Zone is destroyed by battle or card effect: You can destroy as many cards in your Pendulum Zones as possible (min. 1), and if you do, place this card in your Pendulum Zone.",
     "release_date": "2015-08-07",
     "available_set": [
+        "BATTLES OF LEGEND: CRYSTAL REVENGE",
         "2016 MEGA-TINS MEGA PACK",
-        "STAR PACK BATTLE ROYAL",
-        "CLASH OF REBELLIONS",
         "LEGENDARY ARC-V DECKS",
-        "BATTLES OF LEGEND: CRYSTAL REVENGE"
+        "STAR PACK BATTLE ROYAL",
+        "CLASH OF REBELLIONS"
     ],
     "related_card": [
         "Horoscope Sorcerer, the Stargazer Magician",

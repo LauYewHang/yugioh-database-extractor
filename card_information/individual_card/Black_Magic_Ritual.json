@@ -1,14 +1,16 @@
 {
+    "password": 76792184,
+    "forbidden_limited_status": null,
     "name": "Black Magic Ritual",
     "filename": "Black_Magic_Ritual",
     "card_text": "This card is used to Ritual Summon \"Magician of Black Chaos\". You must also Tribute monsters from your hand or field whose total Levels equal 8 or more.",
     "release_date": "2007-07-26",
     "available_set": [
-        "YUGI'S LEGENDARY DECKS",
-        "PREMIUM PACK",
-        "SPEED DUEL TOURNAMENT PACK 6",
         "SPEED DUEL: TRIALS OF THE KINGDOM",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
+        "YUGI'S LEGENDARY DECKS",
+        "SPEED DUEL TOURNAMENT PACK 6",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
+        "PREMIUM PACK"
     ],
     "related_card": [
         "Magician of Black Chaos"

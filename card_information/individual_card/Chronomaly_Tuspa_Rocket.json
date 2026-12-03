@@ -1,11 +1,13 @@
 {
+    "password": 2089016,
+    "forbidden_limited_status": null,
     "name": "Chronomaly Tuspa Rocket",
     "filename": "Chronomaly_Tuspa_Rocket",
     "card_text": "If this card is Normal or Special Summoned: You can send 1 \"Chronomaly\" monster from your Deck or Extra Deck to the GY, then target 1 face-up monster on the field; it loses ATK equal to the Level/Rank of the monster sent to the GY x 200 until the end of this turn. A \"Number\" Xyz Monster that was Summoned using this card on the field as material gains this effect.\n\u25cfThis card can make up to 2 attacks on monsters during each Battle Phase.\nYou can only use each effect of \"Chronomaly Tuspa Rocket\" once per turn.",
     "release_date": "2020-01-31",
     "available_set": [
-        "IGNITION ASSAULT",
-        "BATTLES OF LEGEND - CHAPTER 1"
+        "BATTLES OF LEGEND - CHAPTER 1",
+        "IGNITION ASSAULT"
     ],
     "related_card": [
         "Chronomaly Acambaro Figures",

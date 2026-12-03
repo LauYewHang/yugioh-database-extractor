@@ -1,13 +1,15 @@
 {
+    "password": 98649372,
+    "forbidden_limited_status": null,
     "name": "Skull Kraken",
     "filename": "Skull_Kraken",
     "card_text": "When this card is Normal Summoned: You can target 1 face-up Spell Card your opponent controls; destroy that target. Once per turn: You can change the Battle Position of this card.",
     "release_date": "2011-08-16",
     "available_set": [
-        "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS",
         "GENERATION FORCE",
-        "STAR PACK 2013",
-        "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2"
+        "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2",
+        "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS",
+        "STAR PACK 2013"
     ],
     "related_card": [],
     "attribute": "DARK",

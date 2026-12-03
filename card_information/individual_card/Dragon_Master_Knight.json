@@ -1,14 +1,16 @@
 {
+    "password": 62873545,
+    "forbidden_limited_status": null,
     "name": "Dragon Master Knight",
     "filename": "Dragon_Master_Knight",
     "card_text": "\"Black Luster Soldier\" + \"Blue-Eyes Ultimate Dragon\"\nMust be Fusion Summoned. This card gains 500 ATK for each Dragon monster you control, except this card.",
     "release_date": "2009-07-28",
     "available_set": [
-        "LEGENDARY COLLECTION KAIBA MEGA PACK",
-        "DUELIST PACK - KAIBA -",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
         "DUELIST PACK - RIVALS OF THE PHARAOH -",
-        "RETRO PACK 2"
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
+        "LEGENDARY COLLECTION KAIBA MEGA PACK",
+        "RETRO PACK 2",
+        "DUELIST PACK - KAIBA -"
     ],
     "related_card": [
         "Black Luster Soldier",

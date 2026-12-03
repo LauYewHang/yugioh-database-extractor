@@ -1,0 +1,32 @@
+{
+    "password": 43215738,
+    "forbidden_limited_status": null,
+    "name": "Mementotlan Fracture Dance",
+    "filename": "Mementotlan_Fracture_Dance",
+    "card_text": "If you control a \"Memento\" monster: Target 1 card on the field; destroy it, then, if you control \"Mementoal Tecuhtlica - Combined Creation\", you can destroy 1 more card on the field. When an attack is declared involving your \"Memento\" monster and an opponent's monster: You can banish this card from your GY; all monsters your opponent currently controls lose 1000 ATK until the end of this turn. You can only use each effect of \"Mementotlan Fracture Dance\" once per turn.",
+    "release_date": 1700150400,
+    "available_set": [
+        "VALIANT SMASHERS"
+    ],
+    "related_card": [
+        23288411,
+        43338320,
+        14529511,
+        54207171,
+        54550967,
+        16227633,
+        80722024,
+        79600447,
+        18165869,
+        66518509,
+        52918032,
+        17943271,
+        81945676,
+        50042011,
+        81677154,
+        19181420,
+        55272555
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

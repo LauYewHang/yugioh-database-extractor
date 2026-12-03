@@ -1,0 +1,34 @@
+{
+    "password": 30013902,
+    "forbidden_limited_status": null,
+    "name": "Sunseed Shadow",
+    "filename": "Sunseed_Shadow",
+    "card_text": "If you control a Plant Normal Monster: You can Special Summon this card from your hand. You can banish this card from your GY, then target 1 linked Link-2 or lower \"Sunavalon\" or \"Sunvine\" monster you control; Special Summon 1 monster with the same name from your Extra Deck, but negate its effects, also you cannot Special Summon for the rest of this turn, except Plant monsters. You can only use each effect of \"Sunseed Shadow\" once per turn.",
+    "release_date": 1618502400,
+    "available_set": [
+        "GHOSTS FROM THE PAST"
+    ],
+    "related_card": [
+        54340229,
+        7984540,
+        39880350,
+        65285459,
+        93896655,
+        92770064,
+        44478599,
+        70473293,
+        28168762,
+        65563871,
+        53618293,
+        27946124,
+        53286626,
+        91557476
+    ],
+    "attribute": 15,
+    "attack": 0,
+    "defense": 400,
+    "monster_type": 13,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 1
+}

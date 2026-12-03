@@ -1,11 +1,13 @@
 {
+    "password": 42055234,
+    "forbidden_limited_status": null,
     "name": "Dragonmaid Tinkhec",
     "filename": "Dragonmaid_Tinkhec",
     "card_text": "Cannot be destroyed by card effects while you control a Fusion Monster. You can only use each of the following effects of \"Dragonmaid Tinkhec\" once per turn.\n\u25cf(Quick Effect): You can discard this card, then target 1 \"Dragonmaid\" monster you control; it gains 2000 ATK until the end of this turn.\n\u25cfAt the end of the Battle Phase: You can return this card to the hand, and if you do, Special Summon 1 Level 3 \"Dragonmaid\" monster from your hand.",
     "release_date": "2019-11-22",
     "available_set": [
-        "MYSTIC FIGHTERS",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "MYSTIC FIGHTERS"
     ],
     "related_card": [
         "Chamber Dragonmaid",

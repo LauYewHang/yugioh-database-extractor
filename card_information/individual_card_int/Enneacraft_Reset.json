@@ -1,0 +1,28 @@
+{
+    "password": 19504025,
+    "forbidden_limited_status": null,
+    "name": "Enneacraft Reset",
+    "filename": "Enneacraft_Reset",
+    "card_text": "Place 1 \"Enneapolis\" from your Deck or GY, face-up in your Field Zone, or if you control \"Enneapolis\", you can negate the effects of face-up cards your opponent controls, up to the number of cards in your Pendulum Zones, instead. If your opponent activates a card or effect, while this card is in your GY (except during the Damage Step): You can banish this card; change \"Enneacraft\" monsters you control to face-down Defense Position, up to the number of cards in your Pendulum Zones. You can only activate 1 \"Enneacraft Reset\" per turn.",
+    "release_date": 1778169600,
+    "available_set": [
+        "BLAZING DOMINION"
+    ],
+    "related_card": [
+        92171126,
+        29570824,
+        55965529,
+        82359538,
+        81237046,
+        28454232,
+        71801447,
+        54842941,
+        54020393,
+        80015408,
+        17621695,
+        56187077,
+        44716748
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

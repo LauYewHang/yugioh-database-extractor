@@ -1,15 +1,17 @@
 {
+    "password": 23008320,
+    "forbidden_limited_status": null,
     "name": "Resonator Call",
     "filename": "Resonator_Call",
     "card_text": "Add 1 \"Resonator\" monster from your Deck to your hand.",
     "release_date": "2011-05-10",
     "available_set": [
-        "LEGENDARY COLLECTION 5D's MEGA PACK",
         "DUELIST PACK - DIMENSIONAL GUARDIANS -",
-        "GHOSTS FROM THE PAST",
-        "EXTREME VICTORY",
+        "HIGH-SPEED RIDERS",
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
         "STRUCTURE DECK: THE CRIMSON KING",
-        "HIGH-SPEED RIDERS"
+        "GHOSTS FROM THE PAST",
+        "EXTREME VICTORY"
     ],
     "related_card": [
         "Barrier Resonator",

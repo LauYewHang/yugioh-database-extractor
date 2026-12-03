@@ -1,18 +1,20 @@
 {
+    "password": 63166095,
+    "forbidden_limited_status": "Semi-limited",
     "name": "Sky Striker Mobilize - Engage!",
     "filename": "Sky_Striker_Mobilize___Engage_",
     "card_text": "If you control no monsters in your Main Monster Zone: Add 1 \"Sky Striker\" card from your Deck to your hand, except \"Sky Striker Mobilize - Engage!\", then, if you have 3 or more Spells in your GY, you can draw 1 card.",
     "release_date": "2018-05-25",
     "available_set": [
+        "BATTLES OF LEGEND: HERO'S REVENGE",
+        "BATTLES OF LEGEND: MONSTROUS REVENGE",
+        "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
+        "DARK SAVIORS",
+        "MAGNIFICENT MONSTERS",
         "LEGENDARY MODERN DECKS 2026",
         "MAGNIFICENT MAVENS",
-        "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
-        "BATTLES OF LEGEND: HERO'S REVENGE",
-        "DARK SAVIORS",
-        "QUARTER CENTURY BONANZA",
         "LEGENDARY MODERN DECKS 2026 - bonus card",
-        "BATTLES OF LEGEND: MONSTROUS REVENGE",
-        "MAGNIFICENT MONSTERS"
+        "QUARTER CENTURY BONANZA"
     ],
     "related_card": [
         "Aileron",

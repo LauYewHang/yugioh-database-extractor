@@ -1,11 +1,13 @@
 {
+    "password": 52709508,
+    "forbidden_limited_status": null,
     "name": "Genex Ally Triforce",
     "filename": "Genex_Ally_Triforce",
     "card_text": "1 \"Genex\" Tuner + 1 or more non-Tuner monsters\nThis card's effects depend on the Attribute(s) of its non-Tuner Synchro Material Monsters.\n\u25cfEARTH: If this card attacks, your opponent cannot activate Spell/Trap Cards until the end of the Damage Step.\n\u25cfFIRE: If this card destroys a monster by battle, inflict damage to your opponent equal to the ATK of the destroyed monster.\n\u25cfLIGHT: Once per turn, you can select 1 LIGHT monster in your Graveyard and Special Summon it in face-down Defense Position.",
     "release_date": "2011-01-28",
     "available_set": [
-        "DUEL TERMINAL 4",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Arms of Genex Return Zero",

@@ -1,11 +1,13 @@
 {
+    "password": 15502037,
+    "forbidden_limited_status": null,
     "name": "Gamma The Electromagnet Warrior",
     "filename": "Gamma_The_Electromagnet_Warrior",
     "card_text": "If this card is Normal or Special Summoned: You can Special Summon 1 Level 4 or lower \"Magnet Warrior\" monster from your hand, except \"Gamma The Electromagnet Warrior\". You can only use this effect of \"Gamma The Electromagnet Warrior\" once per turn. During your opponent's turn (Quick Effect): You can Tribute this card; Special Summon 1 Level 4 \"Magnet Warrior\" monster from your Deck.",
     "release_date": "2016-10-21",
     "available_set": [
-        "MAZE OF MUERTOS",
-        "STRUCTURE DECK : YUGI MUTO"
+        "STRUCTURE DECK : YUGI MUTO",
+        "MAZE OF MUERTOS"
     ],
     "related_card": [
         "Alpha The Electromagnet Warrior",

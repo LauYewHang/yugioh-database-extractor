@@ -1,13 +1,15 @@
 {
+    "password": 96146814,
+    "forbidden_limited_status": null,
     "name": "A/D Changer",
     "filename": "A_D_Changer",
     "card_text": "You can banish this card from your Graveyard, then target 1 monster on the field; change its battle position.",
     "release_date": "2010-08-17",
     "available_set": [
-        "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS",
-        "DUELIST PACK - YUSEI 3 -",
         "DUELIST REVOLUTION",
-        "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2"
+        "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2",
+        "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS",
+        "DUELIST PACK - YUSEI 3 -"
     ],
     "related_card": [],
     "attribute": "LIGHT",

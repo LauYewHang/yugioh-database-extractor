@@ -1,18 +1,20 @@
 {
+    "password": 69031175,
+    "forbidden_limited_status": null,
     "name": "Blackwing Armor Master",
     "filename": "Blackwing_Armor_Master",
     "card_text": "1 \"Blackwing\" Tuner + 1+ non-Tuner monsters\nCannot be destroyed by battle, and you take no battle damage from attacks involving this card. At the end of the Damage Step, if this card attacked a monster: You can place 1 Wedge Counter on that monster (max. 1). You can remove all Wedge Counters from your opponent's monsters; the ATK and DEF of those monsters that had Wedge Counters become 0 until the end of this turn.",
     "release_date": "2009-03-03",
     "available_set": [
-        "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "25TH ANNIVERSARY TIN: DUELING HEROES",
         "Legendary 5D's Decks",
-        "PREMIUM GOLD",
-        "GOLD SERIES 3",
-        "BATTLE PACK TOURNAMENT",
-        "CRIMSON CRISIS",
         "DUELIST PACK - CROW -",
-        "BATTLES OF LEGEND: CRYSTAL REVENGE"
+        "CRIMSON CRISIS",
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "GOLD SERIES 3",
+        "PREMIUM GOLD",
+        "BATTLE PACK TOURNAMENT",
+        "BATTLES OF LEGEND: CRYSTAL REVENGE",
+        "25TH ANNIVERSARY TIN: DUELING HEROES"
     ],
     "related_card": [
         "Against the Wind",

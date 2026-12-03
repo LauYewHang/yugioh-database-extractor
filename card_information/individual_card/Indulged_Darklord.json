@@ -1,11 +1,13 @@
 {
+    "password": 82773292,
+    "forbidden_limited_status": null,
     "name": "Indulged Darklord",
     "filename": "Indulged_Darklord",
     "card_text": "If this card is Normal or Special Summoned: You can take 2 \"Darklord\" monsters from your hand or Deck with different Levels, except \"Indulged Darklord\", Special Summon 1 of them to your opponent's field in Defense Position and add the other to your hand, also you cannot activate monster effects for the rest of this turn, except Fairy monsters. You can only use this effect of \"Indulged Darklord\" once per turn.",
     "release_date": "2020-08-07",
     "available_set": [
-        "2021 TIN OF ANCIENT BATTLES",
-        "RISE OF THE DUELIST"
+        "RISE OF THE DUELIST",
+        "2021 TIN OF ANCIENT BATTLES"
     ],
     "related_card": [
         "Banishment of the Darklords",
@@ -23,11 +25,11 @@
         "Darklord Eveningstar",
         "Darklord Gulgolet",
         "Darklord Ixchel",
-        "Darklord Marie (Updated from: Marie the Fallen One)",
+        "Darklord Marie",
         "Darklord Morningstar",
         "Darklord Nasten",
         "Darklord Nergal",
-        "Darklord Nurse Reficule (Updated from: Nurse Reficule the Fallen One)",
+        "Darklord Nurse Reficule",
         "Darklord Rebellion",
         "Darklord Superbia",
         "Darklord Tezcatlipoca",

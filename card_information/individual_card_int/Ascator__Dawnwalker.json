@@ -1,0 +1,23 @@
+{
+    "password": 71821687,
+    "forbidden_limited_status": null,
+    "name": "Ascator, Dawnwalker",
+    "filename": "Ascator__Dawnwalker",
+    "card_text": "You can discard 1 card; Special Summon this card from your hand in Defense Position, then you can Special Summon 1 \"Fire Ant Ascator\" from your hand or Deck. You cannot Special Summon monsters from the Extra Deck the turn you activate this effect, except Synchro Monsters. You can only use this effect of \"Ascator, Dawnwalker\" once per turn.",
+    "release_date": 1569513600,
+    "available_set": [
+        "STRUCTURE DECK: THE CRIMSON KING",
+        "LEGENDARY DUELISTS: IMMORTAL DESTINY",
+        "LEGENDARY DUELISTS: SEASON 3"
+    ],
+    "related_card": [
+        78275321
+    ],
+    "attribute": 15,
+    "attack": 2300,
+    "defense": 1500,
+    "monster_type": 18,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 5
+}

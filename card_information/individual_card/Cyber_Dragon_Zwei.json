@@ -1,12 +1,14 @@
 {
+    "password": 5373478,
+    "forbidden_limited_status": null,
     "name": "Cyber Dragon Zwei",
     "filename": "Cyber_Dragon_Zwei",
     "card_text": "This card's name becomes \"Cyber Dragon\" while in the GY. Once per turn: You can reveal 1 Spell in your hand; this card's name becomes \"Cyber Dragon\" until the End Phase. If this card attacks an opponent's monster, it gains 300 ATK during the Damage Step only.",
     "release_date": "2010-02-16",
     "available_set": [
-        "LEGENDARY DRAGON DECKS",
-        "CYBER DRAGON REVOLUTION STRUCTURE DECK",
         "STRUCTURE DECK: CYBER STRIKE",
+        "CYBER DRAGON REVOLUTION STRUCTURE DECK",
+        "LEGENDARY DRAGON DECKS",
         "ABSOLUTE POWERFORCE"
     ],
     "related_card": [

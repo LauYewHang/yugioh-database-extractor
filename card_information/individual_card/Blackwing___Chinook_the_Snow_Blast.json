@@ -1,12 +1,14 @@
 {
+    "password": 34976176,
+    "forbidden_limited_status": null,
     "name": "Blackwing - Chinook the Snow Blast",
     "filename": "Blackwing___Chinook_the_Snow_Blast",
     "card_text": "You can send this card from your hand or field to the GY, then target 1 face-up monster your opponent controls; send 1 \"Blackwing\" Synchro Monster or 1 \"Black-Winged Dragon\" from your Extra Deck to the GY, and if you do, until the end of this turn, the targeted monster loses 700 ATK, also negate its effects. This is a Quick Effect if you control a DARK Synchro Monster. You can only use this effect of \"Blackwing - Chinook the Snow Blast\" once per turn.",
     "release_date": "2022-10-21",
     "available_set": [
-        "DARKWING BLAST",
+        "Legendary 5D's Decks",
         "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
-        "Legendary 5D's Decks"
+        "DARKWING BLAST"
     ],
     "related_card": [
         "Against the Wind",

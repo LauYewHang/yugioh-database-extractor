@@ -1,11 +1,13 @@
 {
+    "password": 73428497,
+    "forbidden_limited_status": null,
     "name": "Geargiarsenal",
     "filename": "Geargiarsenal",
     "card_text": "This card gains 200 ATK for each \"Geargia\" monster you control. You can Tribute this card; Special Summon 1 \"Geargia\" monster from your Deck in Defense Position, except \"Geargiarsenal\".",
     "release_date": "2012-08-28",
     "available_set": [
-        "ASTRAL PACK FIVE",
         "GEARGIA RAMPAGE STRUCTURE DECK",
+        "ASTRAL PACK FIVE",
         "RETURN OF THE DUELIST"
     ],
     "related_card": [

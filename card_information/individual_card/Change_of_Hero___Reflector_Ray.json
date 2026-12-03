@@ -1,11 +1,13 @@
 {
+    "password": 74095602,
+    "forbidden_limited_status": null,
     "name": "Change of Hero - Reflector Ray",
     "filename": "Change_of_Hero___Reflector_Ray",
     "card_text": "When an \"Elemental HERO\" Fusion Monster you control is destroyed by battle and sent to the Graveyard: Inflict damage to your opponent equal to its original Level \u00d7 300.",
     "release_date": "2007-02-28",
     "available_set": [
-        "STRIKE OF NEOS",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK"
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "STRIKE OF NEOS"
     ],
     "related_card": [
         "Contrast HERO Chaos",

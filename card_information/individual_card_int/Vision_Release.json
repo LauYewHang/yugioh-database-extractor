@@ -1,0 +1,26 @@
+{
+    "password": 19186123,
+    "forbidden_limited_status": null,
+    "name": "Vision Release",
+    "filename": "Vision_Release",
+    "card_text": "Target 1 \"Vision HERO\" Monster Card in your Spell & Trap Zone; Special Summon it. During your Main Phase, except the turn this card was sent to the GY: You can banish this card from your GY, then target 1 \"Vision HERO\" monster in your GY; add it to your hand.",
+    "release_date": 1562860800,
+    "available_set": [
+        "BATTLES OF LEGEND: HERO'S REVENGE",
+        "BATTLES OF LEGEND - CHAPTER 1"
+    ],
+    "related_card": [
+        45170821,
+        18094166,
+        54185227,
+        22865492,
+        61320914,
+        96693371,
+        83414006,
+        46759931,
+        27780618,
+        82697428
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

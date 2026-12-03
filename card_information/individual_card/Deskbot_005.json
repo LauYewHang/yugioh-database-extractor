@@ -1,11 +1,13 @@
 {
+    "password": 10117149,
+    "forbidden_limited_status": null,
     "name": "Deskbot 005",
     "filename": "Deskbot_005",
     "card_text": "If this card is Normal or Special Summoned: You can target 1 Spell/Trap Card on the field; destroy it. This card gains 500 ATK for each face-up \"Deskbot\" monster in your Extra Deck. If this card in the Pendulum Zone is destroyed: You can target 1 \"Deskbot\" monster in your Graveyard; Special Summon it. You can only use this effect of \"Deskbot 005\" once per turn.",
     "release_date": "2015-08-07",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "CLASH OF REBELLIONS"
+        "CLASH OF REBELLIONS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Deskbot 001",

@@ -1,0 +1,32 @@
+{
+    "password": 46060017,
+    "forbidden_limited_status": null,
+    "name": "Zoodiac Barrage",
+    "filename": "Zoodiac_Barrage",
+    "card_text": "You can target 1 face-up card you control; destroy it, and if you do, Special Summon 1 \"Zoodiac\" monster from your Deck. You can only use this effect of \"Zoodiac Barrage\" once per turn. If this card is destroyed by a card effect and sent to the GY: You can target 1 \"Zoodiac\" Xyz Monster you control; attach this card from your GY to that Xyz Monster as Xyz Material.",
+    "release_date": 1486656000,
+    "available_set": [
+        "2017 MEGA-TINS MEGA PACK",
+        "QUARTER CENTURY STAMPEDE",
+        "RAGING TEMPEST"
+    ],
+    "related_card": [
+        675319,
+        74393852,
+        85115440,
+        4367330,
+        41375811,
+        73881652,
+        48905153,
+        98918572,
+        14970113,
+        20155904,
+        4145852,
+        78872731,
+        77150143,
+        11510448,
+        31755044
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

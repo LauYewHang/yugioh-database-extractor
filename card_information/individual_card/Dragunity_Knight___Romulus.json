@@ -1,12 +1,14 @@
 {
+    "password": 11969228,
+    "forbidden_limited_status": null,
     "name": "Dragunity Knight - Romulus",
     "filename": "Dragunity_Knight___Romulus",
     "card_text": "2 Dragon and/or Winged Beast monsters, except Tokens\nIf this card is Link Summoned: You can add 1 \"Dragunity\" Spell/Trap or 1 \"Dragon Ravine\" from your Deck to your hand. If a Dragon monster(s) is Special Summoned from the Extra Deck to a zone this card points to (except during the Damage Step): You can Special Summon 1 Dragon or Winged Beast monster from your hand in Defense Position, but for the rest of this turn, its effects (if any) are negated and it cannot be used as Link Material. You can only use each effect of \"Dragunity Knight - Romulus\" once per turn.",
     "release_date": "2019-07-27",
     "available_set": [
         "RISING RAMPAGE",
-        "2020 TIN OF LOST MEMORIES",
-        "MAXIMUM GOLD: EL DORADO"
+        "MAXIMUM GOLD: EL DORADO",
+        "2020 TIN OF LOST MEMORIES"
     ],
     "related_card": [
         "Dragon Mastery",

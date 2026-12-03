@@ -1,12 +1,14 @@
 {
+    "password": 73417207,
+    "forbidden_limited_status": null,
     "name": "Mara of the Nordic Alfar",
     "filename": "Mara_of_the_Nordic_Alfar",
     "card_text": "When using this card as Synchro Material, the other Synchro Materials must be 2 \"Nordic\" monsters in your hand.",
     "release_date": "2011-05-10",
     "available_set": [
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
         "LEGENDARY HERO DECKS",
-        "EXTREME VICTORY",
-        "LEGENDARY COLLECTION 5D's MEGA PACK"
+        "EXTREME VICTORY"
     ],
     "related_card": [
         "Alviss of the Nordic Alfar",

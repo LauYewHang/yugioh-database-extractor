@@ -1,11 +1,13 @@
 {
+    "password": 1435851,
+    "forbidden_limited_status": null,
     "name": "Dragon Treasure",
     "filename": "Dragon_Treasure",
     "card_text": "A Dragon-Type monster equipped with this card increases its ATK and DEF by 300 points.",
     "release_date": "2002-03-08",
     "available_set": [
-        "STARTER DECK JOEY",
         "LEGEND OF BLUE EYES WHITE DRAGON (LC01 25th Anniversary Edition)",
+        "STARTER DECK JOEY",
         "LEGEND OF BLUE EYES WHITE DRAGON"
     ],
     "related_card": [],

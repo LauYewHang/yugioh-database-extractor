@@ -1,13 +1,15 @@
 {
+    "password": 22160245,
+    "forbidden_limited_status": null,
     "name": "Evil HERO Inferno Wing",
     "filename": "Evil_HERO_Inferno_Wing",
     "card_text": "\"Elemental HERO Avian\" + \"Elemental HERO Burstinatrix\"\nMust be Special Summoned with \"Dark Fusion\". If this card attacks a Defense Position monster, inflict piercing battle damage. If this card destroys a monster by battle and sends it to the GY: Inflict damage to your opponent equal to the original ATK or DEF (whichever is higher) of that monster in the GY.",
     "release_date": "2007-11-14",
     "available_set": [
-        "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "LEGENDARY DUELISTS: SEASON 3",
         "GLADIATOR'S ASSAULT",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK"
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "SPEED DUEL GX: DUELISTS OF SHADOWS",
+        "LEGENDARY DUELISTS: SEASON 3"
     ],
     "related_card": [
         "Apparition",

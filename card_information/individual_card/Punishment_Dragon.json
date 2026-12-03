@@ -1,11 +1,13 @@
 {
+    "password": 19959563,
+    "forbidden_limited_status": null,
     "name": "Punishment Dragon",
     "filename": "Punishment_Dragon",
     "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by possessing 4 or more banished \"Lightsworn\" monsters with different names. Once per turn (Quick Effect): You can pay 1000 LP; shuffle into the Decks, all cards in the GYs and all face-up banished cards, except \"Lightsworn\" monsters. Once per turn, if your \"Lightsworn\" monster's effect is activated: Send the top 4 cards of your Deck to the GY.",
     "release_date": "2017-08-04",
     "available_set": [
-        "QUARTER CENTURY BONANZA",
-        "CODE OF THE DUELIST"
+        "CODE OF THE DUELIST",
+        "QUARTER CENTURY BONANZA"
     ],
     "related_card": [
         "Aurkus, Lightsworn Druid",

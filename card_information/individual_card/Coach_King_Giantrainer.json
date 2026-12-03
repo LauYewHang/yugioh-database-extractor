@@ -1,13 +1,15 @@
 {
+    "password": 30741334,
+    "forbidden_limited_status": null,
     "name": "Coach King Giantrainer",
     "filename": "Coach_King_Giantrainer",
     "card_text": "3 Level 8 monsters\nYou can detach 1 material from this card; draw 1 card and reveal it, then if it was a monster, inflict 800 damage to your opponent. You cannot conduct your Battle Phase the turn you activate this effect. You can only use this effect of \"Coach King Giantrainer\" up to thrice per turn.",
     "release_date": "2013-07-12",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "OTS TOURNAMENT PACK 4",
         "NUMBER HUNTERS",
-        "STRUCTURE DECK: FIRE KINGS"
+        "STRUCTURE DECK: FIRE KINGS",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
+        "OTS TOURNAMENT PACK 4"
     ],
     "related_card": [],
     "attribute": "FIRE",

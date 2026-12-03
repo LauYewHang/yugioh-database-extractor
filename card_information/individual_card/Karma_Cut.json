@@ -1,15 +1,17 @@
 {
+    "password": 71587526,
+    "forbidden_limited_status": null,
     "name": "Karma Cut",
     "filename": "Karma_Cut",
     "card_text": "Discard 1 card, then target 1 face-up monster your opponent controls; banish that target, then banish all cards with the same name as that monster from your opponent's GY.",
     "release_date": "2006-02-18",
     "available_set": [
-        "THE DARK EMPEROR STRUCTURE DECK",
+        "QUARTER CENTURY STAMPEDE",
         "PREMIUM GOLD: RETURN OF THE BLING",
         "SHADOW OF INFINITY",
-        "DUEL TERMINAL 5B",
         "DARK REVELATION Volume 4",
-        "QUARTER CENTURY STAMPEDE"
+        "THE DARK EMPEROR STRUCTURE DECK",
+        "DUEL TERMINAL 5B"
     ],
     "related_card": [],
     "spell_trap_type": "Trap",

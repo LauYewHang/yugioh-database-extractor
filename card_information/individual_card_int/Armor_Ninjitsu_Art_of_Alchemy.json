@@ -1,0 +1,42 @@
+{
+    "password": 16272453,
+    "forbidden_limited_status": null,
+    "name": "Armor Ninjitsu Art of Alchemy",
+    "filename": "Armor_Ninjitsu_Art_of_Alchemy",
+    "card_text": "If you control a \"Ninjitsu Art\" card: Destroy as many other \"Ninjitsu Art\" cards you control as possible, then draw 2 cards.",
+    "release_date": 1327334400,
+    "available_set": [
+        "SHADOWS IN VALHALLA",
+        "ORDER OF CHAOS"
+    ],
+    "related_card": [
+        65150219,
+        2148918,
+        94670654,
+        56562619,
+        14568951,
+        26232916,
+        95027497,
+        37354507,
+        79324191,
+        95545183,
+        68038375,
+        89628781,
+        50766506,
+        63626024,
+        68441986,
+        13629812,
+        90200789,
+        70861343,
+        32939238,
+        58165765,
+        9597987,
+        79441381,
+        40945356,
+        99212922,
+        13298352,
+        90247311
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

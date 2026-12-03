@@ -1,11 +1,13 @@
 {
+    "password": 55787576,
+    "forbidden_limited_status": null,
     "name": "World Legacy - \"World Shield\"",
     "filename": "World_Legacy____World_Shield_",
     "card_text": "Unaffected by activated effects from any monster Special Summoned from the Extra Deck. Your opponent cannot target your \"World Legacy\" cards in this card's column with card effects, also they cannot be destroyed by your opponent's card effects. During the Standby Phase, if this card is in your GY: You can pay 1000 LP; Special Summon this card, then your opponent can Special Summon 1 monster from their hand or GY. You can only use this effect of \"World Legacy - \"World Shield\"\" once per turn.",
     "release_date": "2018-02-02",
     "available_set": [
-        "2018 MEGA-TINS MEGA PACK",
-        "EXTREME FORCE"
+        "EXTREME FORCE",
+        "2018 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Auram the World Chalice Blademaster",

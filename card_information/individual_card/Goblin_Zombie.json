@@ -1,19 +1,21 @@
 {
+    "password": 63665875,
+    "forbidden_limited_status": null,
     "name": "Goblin Zombie",
     "filename": "Goblin_Zombie",
     "card_text": "If this card inflicts battle damage to your opponent: Send the top card of their Deck to the GY. If this card is sent from the field to the GY: Add 1 Zombie monster with 1200 or less DEF from your Deck to your hand.",
     "release_date": "2008-02-13",
     "available_set": [
-        "SPEED DUEL: ATTACK FROM THE DEEP",
-        "GOLD SERIES 3",
-        "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "SPEED DUEL TOURNAMENT PACK 6",
-        "GOLD SERIES HAUNTED MINE",
         "CRIMSON CRISIS SPECIAL EDITION",
-        "DUEL TERMINAL 2",
+        "SPEED DUEL: ATTACK FROM THE DEEP",
+        "STRUCTURE DECK: ZOMBIE HORDE",
+        "GOLD SERIES 3",
         "PHANTOM DARKNESS",
+        "SPEED DUEL TOURNAMENT PACK 6",
+        "SPEED DUEL GX: DUELISTS OF SHADOWS",
+        "GOLD SERIES HAUNTED MINE",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "STRUCTURE DECK: ZOMBIE HORDE"
+        "DUEL TERMINAL 2"
     ],
     "related_card": [
         "Goblin Biker Big Gabonga",

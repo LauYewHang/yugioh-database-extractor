@@ -1,12 +1,14 @@
 {
+    "password": 54529134,
+    "forbidden_limited_status": null,
     "name": "Salamangreat Transcendence",
     "filename": "Salamangreat_Transcendence",
     "card_text": "Target 1 \"Salamangreat\" Link Monster you control; Special Summon 1 \"Salamangreat\" Link Monster with the same name from your Extra Deck, using that monster you control as the entire material. (This is treated as a Link Summon.) You can only activate 1 \"Salamangreat Transcendence\" per turn.",
     "release_date": "2019-10-25",
     "available_set": [
+        "CHAOS IMPACT",
         "LEGENDARY DUELISTS: SOULBURNING VOLCANO",
-        "2020 TIN OF LOST MEMORIES",
-        "CHAOS IMPACT"
+        "2020 TIN OF LOST MEMORIES"
     ],
     "related_card": [
         "Burning Draw",

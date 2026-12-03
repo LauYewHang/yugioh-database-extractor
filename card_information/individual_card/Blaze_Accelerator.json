@@ -1,14 +1,16 @@
 {
+    "password": 69537999,
+    "forbidden_limited_status": null,
     "name": "Blaze Accelerator",
     "filename": "Blaze_Accelerator",
     "card_text": "You can target 1 monster your opponent controls; send 1 Pyro monster with 500 or less ATK from your hand to the GY, and if you do, destroy that target. Your monsters cannot attack the turn you activate this effect.",
     "release_date": "2007-05-16",
     "available_set": [
-        "SPEED DUEL GX: DUEL ACADEMY BOX",
-        "FORCE OF THE BREAKER",
-        "LEGENDARY DUELISTS: SOULBURNING VOLCANO",
         "ONSLAUGHT OF THE FIRE KINGS STRUCTURE DECK",
-        "CHAMPION PACK GAME SIX"
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "LEGENDARY DUELISTS: SOULBURNING VOLCANO",
+        "CHAMPION PACK GAME SIX",
+        "FORCE OF THE BREAKER"
     ],
     "related_card": [
         "Blaze Accelerator Reload",

@@ -1,20 +1,22 @@
 {
+    "password": 9156135,
+    "forbidden_limited_status": null,
     "name": "Apprentice Magician",
     "filename": "Apprentice_Magician",
     "card_text": "If this card is Summoned: Target 1 face-up card on the field that you can place a Spell Counter on; place 1 Spell Counter on that target. When this card is destroyed by battle: You can Special Summon 1 Level 2 or lower Spellcaster monster from your Deck in face-down Defense Position.",
     "release_date": "2003-10-10",
     "available_set": [
+        "CHAMPION PACK GAME FOUR",
+        "SPEED DUEL: ATTACK FROM THE DEEP",
+        "SPELLCASTER'S COMMAND STRUCTURE DECK",
         "DARK REVELATION Volume 1",
         "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "MAGICIAN'S FORCE",
+        "BATTLE PACK TOURNAMENT",
         "STRUCTURE DECK: ORDER OF THE SPELLCASTERS",
-        "SPEED DUEL: ATTACK FROM THE DEEP",
         "STRUCTURE DECK SPELLCASTER'S JUDGMENT",
         "QUARTER CENTURY BONANZA",
-        "SPEED DUEL: STREETS OF BATTLE CITY",
-        "SPELLCASTER'S COMMAND STRUCTURE DECK",
-        "CHAMPION PACK GAME FOUR",
-        "BATTLE PACK TOURNAMENT",
-        "MAGICIAN'S FORCE"
+        "SPEED DUEL: STREETS OF BATTLE CITY"
     ],
     "related_card": [
         "Alchemist of Black Spells",

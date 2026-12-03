@@ -1,11 +1,13 @@
 {
+    "password": 38109772,
+    "forbidden_limited_status": null,
     "name": "Dragonic Knight",
     "filename": "Dragonic_Knight",
     "card_text": "When the effect of an opponent's monster is activated that targets and destroys a card(s) you control, you can send the targeted card(s) to the Graveyard to Special Summon this card from your hand.",
     "release_date": "2010-08-31",
     "available_set": [
-        "COLLECTIBLE TIN 2010 WAVE 1",
-        "SHONEN JUMP Promotional Card - September 2008 -"
+        "SHONEN JUMP Promotional Card - September 2008 -",
+        "COLLECTIBLE TIN 2010 WAVE 1"
     ],
     "related_card": [],
     "attribute": "FIRE",

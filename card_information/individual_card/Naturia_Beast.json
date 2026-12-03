@@ -1,18 +1,20 @@
 {
+    "password": 33198837,
+    "forbidden_limited_status": "Forbidden",
     "name": "Naturia Beast",
     "filename": "Naturia_Beast",
     "card_text": "1 EARTH Tuner + 1+ non-Tuner EARTH monsters\nWhen a Spell Card is activated (Quick Effect): You can send the top 2 cards of your Deck to the GY; negate the activation, and if you do, destroy it. This card must be face-up on the field to activate and to resolve this effect.",
     "release_date": "2010-05-25",
     "available_set": [
         "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "LEGENDARY MODERN DECKS 2026",
-        "HIDDEN ARSENAL 2",
-        "QUARTER CENTURY BONANZA",
         "PREMIUM GOLD: RETURN OF THE BLING",
-        "GOLD SERIES HAUNTED MINE",
-        "DUEL TERMINAL 2",
+        "HIDDEN ARSENAL 2",
+        "LEGENDARY MODERN DECKS 2026",
         "DUEL POWER",
-        "HIDDEN ARSENAL CHAPTER 1"
+        "HIDDEN ARSENAL CHAPTER 1",
+        "QUARTER CENTURY BONANZA",
+        "GOLD SERIES HAUNTED MINE",
+        "DUEL TERMINAL 2"
     ],
     "related_card": [
         "Barkion's Bark",

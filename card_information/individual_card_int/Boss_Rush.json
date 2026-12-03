@@ -1,0 +1,28 @@
+{
+    "password": 66947414,
+    "forbidden_limited_status": null,
+    "name": "Boss Rush",
+    "filename": "Boss_Rush",
+    "card_text": "Activate only if you did not Normal Summon/Set this turn. You cannot Normal Summon/Set. During the End Phase, if a face-up \"B.E.S.\" monster(s) you control was destroyed and sent to the GY this turn while this card was face-up in your Spell & Trap Zone: You can Special Summon 1 \"B.E.S.\" monster from your Deck.",
+    "release_date": 1131120000,
+    "available_set": [
+        "DARK REVELATION Volume 4",
+        "ELEMENTAL ENERGY",
+        "OTS TOURNAMENT PACK 30"
+    ],
+    "related_card": [
+        975299,
+        14148099,
+        75937826,
+        82821760,
+        84257883,
+        15317640,
+        22790789,
+        5121528,
+        44954628,
+        4909946,
+        41516133
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

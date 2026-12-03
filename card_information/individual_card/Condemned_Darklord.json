@@ -1,11 +1,13 @@
 {
+    "password": 35306215,
+    "forbidden_limited_status": null,
     "name": "Condemned Darklord",
     "filename": "Condemned_Darklord",
     "card_text": "2 Fairy monsters\nYou can Tribute Summon Fairy monsters that require 2 Tributes by banishing 2 monsters from your GY instead of Tributing (it is still treated as a Tribute Summon). You can discard 1 card; take 1 \"Darklord\" monster from your Deck, and either add it to your hand or send it to the GY. You can only use this effect of \"Condemned Darklord\" once per turn. Once per turn, during your End Phase: Gain 500 LP for each Fairy monster on the field.",
     "release_date": "2020-03-20",
     "available_set": [
-        "MAZE OF MUERTOS",
-        "DUEL OVERLOAD"
+        "DUEL OVERLOAD",
+        "MAZE OF MUERTOS"
     ],
     "related_card": [
         "Banishment of the Darklords",
@@ -22,11 +24,11 @@
         "Darklord Eveningstar",
         "Darklord Gulgolet",
         "Darklord Ixchel",
-        "Darklord Marie (Updated from: Marie the Fallen One)",
+        "Darklord Marie",
         "Darklord Morningstar",
         "Darklord Nasten",
         "Darklord Nergal",
-        "Darklord Nurse Reficule (Updated from: Nurse Reficule the Fallen One)",
+        "Darklord Nurse Reficule",
         "Darklord Rebellion",
         "Darklord Superbia",
         "Darklord Tezcatlipoca",

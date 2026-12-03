@@ -1,0 +1,20 @@
+{
+    "password": 21558682,
+    "forbidden_limited_status": null,
+    "name": "Jam Defender",
+    "filename": "Jam_Defender",
+    "card_text": "When an opponent's monster declares an attack on a monster you control: You can target 1 \"Revival Jam\" you control; switch the attack target to that target.",
+    "release_date": 1046448000,
+    "available_set": [
+        "LABYRINTH OF NIGHTMARE",
+        "SPEED DUEL: STREETS OF BATTLE CITY",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "DARK BEGINNING 1",
+        "RETRO PACK 2"
+    ],
+    "related_card": [
+        31709826
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

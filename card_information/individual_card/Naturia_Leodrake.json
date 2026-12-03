@@ -1,12 +1,14 @@
 {
+    "password": 16527176,
+    "forbidden_limited_status": null,
     "name": "Naturia Leodrake",
     "filename": "Naturia_Leodrake",
     "card_text": "1 EARTH Tuner + 1+ non-Tuner EARTH monsters",
     "release_date": "2010-05-25",
     "available_set": [
-        "HIDDEN ARSENAL 2",
+        "DUEL TERMINAL 2",
         "HIDDEN ARSENAL CHAPTER 1",
-        "DUEL TERMINAL 2"
+        "HIDDEN ARSENAL 2"
     ],
     "related_card": [
         "Barkion's Bark",

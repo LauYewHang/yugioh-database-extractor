@@ -1,12 +1,14 @@
 {
+    "password": 87649699,
+    "forbidden_limited_status": null,
     "name": "Naturia Ragweed",
     "filename": "Naturia_Ragweed",
     "card_text": "When your opponent draws a card(s) (except during the Draw Phase or Damage Step): You can send this card from the field to the GY; draw 2 cards.",
     "release_date": "2011-01-28",
     "available_set": [
-        "DUEL TERMINAL 4",
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
         "HIDDEN ARSENAL CHAPTER 1",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Barkion's Bark",

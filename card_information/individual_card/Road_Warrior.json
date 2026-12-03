@@ -1,12 +1,14 @@
 {
+    "password": 2322421,
+    "forbidden_limited_status": null,
     "name": "Road Warrior",
     "filename": "Road_Warrior",
     "card_text": "\"Road Synchron\" + 2 or more non-Tuner monsters\nOnce per turn: You can Special Summon 1 Level 2 or lower Warrior or Machine-Type monster from your Deck.",
     "release_date": "2009-06-09",
     "available_set": [
         "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "5D's STARTER DECK 2009",
-        "DUELIST PACK - YUSEI 2 -"
+        "DUELIST PACK - YUSEI 2 -",
+        "5D's STARTER DECK 2009"
     ],
     "related_card": [
         "Final Cross",

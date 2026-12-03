@@ -1,15 +1,17 @@
 {
+    "password": 38342335,
+    "forbidden_limited_status": null,
     "name": "Knightmare Unicorn",
     "filename": "Knightmare_Unicorn",
     "card_text": "2+ monsters with different names\nIf this card is Link Summoned: You can discard 1 card, then target 1 card on the field; shuffle it into the Deck, then, if this card was co-linked when this effect was activated, you can draw 1 card. You can only use this effect of \"Knightmare Unicorn\" once per turn. While any co-linked \"Knightmare\" monsters are on the field, for your normal draw in your Draw Phase, draw 1 card for each different card name among those co-linked \"Knightmare\" monsters, instead of drawing just 1 card.",
     "release_date": "2018-05-04",
     "available_set": [
-        "GENESIS IMPACT",
         "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
+        "MAXIMUM GOLD: EL DORADO",
         "25TH ANNIVERSARY RARITY COLLECTION",
-        "FLAMES OF DESTRUCTION",
         "BATTLES OF LEGEND: MONSTER MAYHEM",
-        "MAXIMUM GOLD: EL DORADO"
+        "FLAMES OF DESTRUCTION",
+        "GENESIS IMPACT"
     ],
     "related_card": [
         "Knightmare Cerberus",

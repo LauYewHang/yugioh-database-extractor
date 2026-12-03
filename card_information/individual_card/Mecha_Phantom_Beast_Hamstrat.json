@@ -1,12 +1,14 @@
 {
+    "password": 66200210,
+    "forbidden_limited_status": null,
     "name": "Mecha Phantom Beast Hamstrat",
     "filename": "Mecha_Phantom_Beast_Hamstrat",
     "card_text": "When this card is flipped face-up: Special Summon 2 \"Mecha Phantom Beast Tokens\" (Machine-Type/WIND/Level 3/ATK 0/DEF 0). This card's Level is increased by the total Levels of all \"Mecha Phantom Beast Tokens\" you control. While you control a Token, this card cannot be destroyed by battle or card effects. You can Tribute 1 Token, then target 1 \"Mecha Phantom Beast\" monster in your Graveyard; Special Summon that target. You can only use this effect of \"Mecha Phantom Beast Hamstrat\" once per turn.",
     "release_date": "2013-05-17",
     "available_set": [
         "LORD OF THE TACHYON GALAXY",
-        "2014 MEGA-TINS MEGA PACK",
-        "BATTLE PACK 2 WAR OF THE GIANTS"
+        "BATTLE PACK 2 WAR OF THE GIANTS",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Aerial Recharge",

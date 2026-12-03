@@ -1,14 +1,16 @@
 {
+    "password": 61831093,
+    "forbidden_limited_status": null,
     "name": "Greenkappa",
     "filename": "Greenkappa",
     "card_text": "FLIP: Target 2 Set Spell/Trap Cards on the field; destroy those targets.",
     "release_date": "2004-10-01",
     "available_set": [
+        "HOBBY LEAGUE 1",
+        "BATTLE PACK EPIC DAWN",
         "DUEL TERMINAL 6B",
         "DARK BEGINNING 2",
-        "HOBBY LEAGUE 1",
-        "TURBO PACK BOOSTER SIX",
-        "BATTLE PACK EPIC DAWN"
+        "TURBO PACK BOOSTER SIX"
     ],
     "related_card": [],
     "attribute": "DARK",

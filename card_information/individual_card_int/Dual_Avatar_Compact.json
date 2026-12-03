@@ -1,0 +1,27 @@
+{
+    "password": 75157704,
+    "forbidden_limited_status": null,
+    "name": "Dual Avatar Compact",
+    "filename": "Dual_Avatar_Compact",
+    "card_text": "During the Main Phase: Banish 1 \"Dual Avatar\" Spell/Trap from your GY, except \"Dual Avatar Compact\"; this card's effect becomes that Spell/Trap's effect when that card is activated. You can only activate 1 \"Dual Avatar Compact\" per turn.",
+    "release_date": 1604592000,
+    "available_set": [
+        "PHANTOM RAGE"
+    ],
+    "related_card": [
+        33026283,
+        284224,
+        28798938,
+        44644529,
+        49158617,
+        7631534,
+        11759079,
+        60237530,
+        85360035,
+        87669904,
+        49752795,
+        13764602
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

@@ -1,0 +1,38 @@
+{
+    "password": 73640163,
+    "forbidden_limited_status": null,
+    "name": "Penguin Cleric",
+    "filename": "Penguin_Cleric",
+    "card_text": "If a \"Penguin\" monster(s) is sent from your Monster Zone to your GY by an opponent's card, even during the Damage Step: You can target 1 of them; discard this card, and if you do, Special Summon that monster in face-down Defense Position. You can only use this effect of \"Penguin Cleric\" once per turn. Once per turn: You can target 1 \"Penguin\" monster you control; it gains 600 ATK until the end of the turn, and you gain 600 LP.",
+    "release_date": 1636041600,
+    "available_set": [
+        "BURST OF DESTINY"
+    ],
+    "related_card": [
+        48531733,
+        12975671,
+        13241004,
+        5628232,
+        79169622,
+        99581584,
+        81306586,
+        32623004,
+        91397409,
+        36039163,
+        41255165,
+        93920745,
+        14761450,
+        69792699,
+        17679043,
+        76442347,
+        80893872,
+        6836211
+    ],
+    "attribute": 13,
+    "attack": 600,
+    "defense": 1700,
+    "monster_type": 14,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

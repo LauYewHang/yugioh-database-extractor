@@ -1,11 +1,13 @@
 {
+    "password": 96055137,
+    "forbidden_limited_status": null,
     "name": "Infernoid Sjette",
     "filename": "Infernoid_Sjette",
     "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand or GY) by banishing 2 \"Infernoid\" monsters from your hand or GY while the total Levels and Ranks of all Effect Monsters you control are 8 or lower. When this card declares an attack: You can banish 1 monster from your opponent's Extra Deck (their choice). Once per turn (Quick Effect): You can Tribute 1 monster, then target 1 card in your opponent's GY; banish it.",
     "release_date": "2015-05-15",
     "available_set": [
-        "BATTLES OF LEGEND: TERMINAL REVENGE",
-        "CROSSED SOULS"
+        "CROSSED SOULS",
+        "BATTLES OF LEGEND: TERMINAL REVENGE"
     ],
     "related_card": [
         "Eye of the Void",

@@ -1,0 +1,28 @@
+{
+    "password": 99414629,
+    "forbidden_limited_status": null,
+    "name": "Dinomorphia Brute",
+    "filename": "Dinomorphia_Brute",
+    "card_text": "Pay half your LP; destroy 1 \"Dinomorphia\" monster you control and 1 card your opponent controls. When your opponent activates a card or effect, while your LP are 2000 or less: You can banish this card from your GY; you take no effect damage from your opponent's card effects this turn. You can only activate 1 \"Dinomorphia Brute\" per turn.",
+    "release_date": 1644508800,
+    "available_set": [
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "BATTLE OF CHAOS"
+    ],
+    "related_card": [
+        52020510,
+        38628859,
+        26631975,
+        78420796,
+        7336745,
+        48832775,
+        28292031,
+        92798873,
+        25419323,
+        52807032,
+        74936480,
+        92133240
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

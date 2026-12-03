@@ -1,0 +1,23 @@
+{
+    "password": 11228035,
+    "forbidden_limited_status": null,
+    "name": "Xyz Soul",
+    "filename": "Xyz_Soul",
+    "card_text": "Target 1 Xyz Monster in either player's Graveyard; all monsters you currently control gain ATK equal to its Rank x 200, then you can shuffle it into the Extra Deck. This ATK increase lasts until the End Phase.",
+    "release_date": 1346083200,
+    "available_set": [
+        "RETURN OF THE DUELIST"
+    ],
+    "related_card": [
+        69852487,
+        35989913,
+        67630394,
+        88917691,
+        87890143,
+        90315086,
+        31398842,
+        43150717
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

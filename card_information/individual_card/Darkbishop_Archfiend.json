@@ -1,14 +1,16 @@
 {
+    "password": 35798491,
+    "forbidden_limited_status": null,
     "name": "Darkbishop Archfiend",
     "filename": "Darkbishop_Archfiend",
     "card_text": "Once per turn, during your Standby Phase, you must pay 500 LP (this is not optional), or this card is destroyed. When resolving an opponent's card effect that targets an \"Archfiend\" monster you control, roll a six-sided die and negate that effect if you roll a 1, 3, or 6, and if you do, destroy that card.",
     "release_date": "2003-12-01",
     "available_set": [
+        "DARK CRISIS",
         "DARK REVELATION Volume 1",
-        "DARK CRISIS (LC01 25th Anniversary Edition)",
-        "DARK CRISIS (Reprint)",
         "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "DARK CRISIS"
+        "DARK CRISIS (LC01 25th Anniversary Edition)",
+        "DARK CRISIS (Reprint)"
     ],
     "related_card": [
         "A Deal with Dark Ruler",

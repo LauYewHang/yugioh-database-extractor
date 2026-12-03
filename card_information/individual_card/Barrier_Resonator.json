@@ -1,12 +1,14 @@
 {
+    "password": 89127526,
+    "forbidden_limited_status": null,
     "name": "Barrier Resonator",
     "filename": "Barrier_Resonator",
     "card_text": "(Quick Effect): You can send this card from your hand to the GY, then target 1 Tuner you control; this turn, it cannot be destroyed by battle, also you take no battle damage from attacks involving it.",
     "release_date": "2011-02-08",
     "available_set": [
         "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "2-PLAYER STARTER SET",
-        "STORM OF RAGNAROK"
+        "STORM OF RAGNAROK",
+        "2-PLAYER STARTER SET"
     ],
     "related_card": [
         "Chain Resonator",

@@ -1,0 +1,30 @@
+{
+    "password": 31548215,
+    "forbidden_limited_status": null,
+    "name": "Gravedigger's Trap Hole",
+    "filename": "Gravedigger_s_Trap_Hole",
+    "card_text": "When your opponent activates a monster effect in their hand or GY, or when your opponent's banished monster effect is activated: Negate its effect, and if you do, inflict 2000 damage to your opponent.",
+    "release_date": 1588262400,
+    "available_set": [
+        "STRUCTURE DECK: BEWARE OF TRAPTRIX",
+        "2021 TIN OF ANCIENT BATTLES",
+        "ETERNITY CODE"
+    ],
+    "related_card": [
+        75294187,
+        75416738,
+        55428242,
+        952523,
+        45803070,
+        88078306,
+        82738277,
+        91812341,
+        28201945,
+        49027020,
+        6511113,
+        73639099,
+        28868394
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

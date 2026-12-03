@@ -1,0 +1,43 @@
+{
+    "password": 97021916,
+    "forbidden_limited_status": null,
+    "name": "Dark Resonator",
+    "filename": "Dark_Resonator",
+    "card_text": "The first time this card would be destroyed by battle each turn, it is not destroyed.",
+    "release_date": 1220284800,
+    "available_set": [
+        "HIGH-SPEED RIDERS",
+        "DUELIST PACK - DIMENSIONAL GUARDIANS -",
+        "DUEL TERMINAL - PREVIEW WAVE 2",
+        "BATTLE PACK EPIC DAWN",
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "2-PLAYER STARTER SET",
+        "STRUCTURE DECK: THE CRIMSON KING",
+        "THE DUELIST GENESIS",
+        "DUEL TERMINAL 1",
+        "BATTLE PACK 2 WAR OF THE GIANTS"
+    ],
+    "related_card": [
+        13764881,
+        3294539,
+        34761841,
+        83445539,
+        19434243,
+        41197012,
+        66141736,
+        45313993,
+        59593925,
+        23008320,
+        8559524,
+        15576074,
+        77360173,
+        68490573
+    ],
+    "attribute": 12,
+    "attack": 1300,
+    "defense": 300,
+    "monster_type": 3,
+    "monster_card_type": 1026,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

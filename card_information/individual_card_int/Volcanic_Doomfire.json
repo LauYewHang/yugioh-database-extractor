@@ -1,0 +1,35 @@
+{
+    "password": 32543380,
+    "forbidden_limited_status": null,
+    "name": "Volcanic Doomfire",
+    "filename": "Volcanic_Doomfire",
+    "card_text": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by sending 1 \"Tri-Blaze Accelerator\" you control to the GY. During your opponent's Battle Phase, all Attack Position monsters your opponent controls that can attack must attack this card. If this card destroys a monster by battle and sends it to the GY: Destroy as many monsters your opponent controls as possible, and if you do, inflict 500 damage to your opponent for each monster destroyed by this effect.",
+    "release_date": 1179244800,
+    "available_set": [
+        "FORCE OF THE BREAKER",
+        "LEGENDARY DUELISTS: SOULBURNING VOLCANO",
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "COLLECTIBLE TIN SERIES 4 WAVE 2"
+    ],
+    "related_card": [
+        52198054,
+        11654067,
+        21420702,
+        81020140,
+        85250352,
+        58143766,
+        46412900,
+        54514594,
+        84138874,
+        33725271,
+        59805313,
+        22411609
+    ],
+    "attribute": 14,
+    "attack": 3000,
+    "defense": 1800,
+    "monster_type": 4,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

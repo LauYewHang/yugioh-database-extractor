@@ -1,14 +1,16 @@
 {
+    "password": 96945958,
+    "forbidden_limited_status": null,
     "name": "Speedroid CarTurbo",
     "filename": "Speedroid_CarTurbo",
     "card_text": "If you control a WIND monster: You can Special Summon this card from your hand, also you cannot activate monster effects for the rest of this turn, except WIND monsters. You can banish this card and 1 \"Speedroid\" monster from your GY; all WIND monsters you currently control gain 800 ATK until the end of this turn. You can only use each effect of \"Speedroid CarTurbo\" once per turn.",
     "release_date": "2020-08-07",
     "available_set": [
+        "LEGENDARY DUELISTS: SYNCHRO STORM",
         "OTS TOURNAMENT PACK 27",
-        "RISE OF THE DUELIST",
-        "LEGENDARY ARC-V DECKS",
         "2021 TIN OF ANCIENT BATTLES",
-        "LEGENDARY DUELISTS: SYNCHRO STORM"
+        "LEGENDARY ARC-V DECKS",
+        "RISE OF THE DUELIST"
     ],
     "related_card": [
         "Ambulanceroid",

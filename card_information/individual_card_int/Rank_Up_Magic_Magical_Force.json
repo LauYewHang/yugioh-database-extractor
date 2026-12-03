@@ -1,0 +1,37 @@
+{
+    "password": 32044231,
+    "forbidden_limited_status": null,
+    "name": "Rank-Up-Magic Magical Force",
+    "filename": "Rank_Up_Magic_Magical_Force",
+    "card_text": "Target 1 Rank 4 Spellcaster Xyz Monster in your GY; Special Summon it (but negate its effects), then Special Summon 1 Rank 5 Spellcaster Xyz Monster from your Extra Deck, by using it as material, and if you do, attach this card to the Summoned monster (this is treated as an Xyz Summon). You can only activate 1 \"Rank-Up-Magic Magical Force\" per turn.",
+    "release_date": 1741881600,
+    "available_set": [
+        "MAZE OF THE MASTER"
+    ],
+    "related_card": [
+        30761649,
+        76290637,
+        59479050,
+        51543904,
+        6165656,
+        52653092,
+        69655484,
+        32875265,
+        87091930,
+        8617563,
+        51814159,
+        79985120,
+        83236601,
+        36429703,
+        41201386,
+        87609391,
+        49082032,
+        23153227,
+        83293635,
+        78449284,
+        62623659,
+        4647954
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

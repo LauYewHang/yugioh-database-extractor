@@ -1,11 +1,13 @@
 {
+    "password": 86483512,
+    "forbidden_limited_status": null,
     "name": "Virtual World Roshi - Laolao",
     "filename": "Virtual_World_Roshi___Laolao",
     "card_text": "If this card is in your hand: You can target 1 \"Virtual World\" card you control; send 1 \"Virtual World\" card of a different type (Monster, Spell, Trap) from your Deck to the GY, and if you do, Special Summon this card, then, you can Special Summon 1 \"Virtual World\" monster from your GY in Defense Position, with a different name than the card sent to the GY, but negate its effects. For the rest of this turn, you can only Special Summon Level/Rank 3 or higher monsters. You can only use this effect of \"Virtual World Roshi - Laolao\" once per turn.",
     "release_date": "2020-11-06",
     "available_set": [
-        "PHANTOM RAGE",
-        "2021 TIN OF ANCIENT BATTLES"
+        "2021 TIN OF ANCIENT BATTLES",
+        "PHANTOM RAGE"
     ],
     "related_card": [
         "Virtual World Beast - Jiujiu",

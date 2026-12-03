@@ -1,13 +1,15 @@
 {
+    "password": 57662975,
+    "forbidden_limited_status": null,
     "name": "Darkstorm Dragon",
     "filename": "Darkstorm_Dragon",
     "card_text": "This card is treated as a Normal Monster while face-up on the field or in the Graveyard. While this card is a Normal Monster on the field, you can Normal Summon it to have it become an Effect Monster with this effect.\n\u25cfOnce per turn: You can send 1 face-up Spell/Trap Card you control to the Graveyard; destroy all Spell and Trap Cards on the field.",
     "release_date": "2012-01-24",
     "available_set": [
-        "RISE OF THE TRUE DRAGONS STRUCTURE DECK",
-        "OTS TOURNAMENT PACK 3",
         "SAGA OF BLUE-EYES WHITE DRAGON STRUCTURE DECK",
-        "ORDER OF CHAOS"
+        "ORDER OF CHAOS",
+        "OTS TOURNAMENT PACK 3",
+        "RISE OF THE TRUE DRAGONS STRUCTURE DECK"
     ],
     "related_card": [],
     "attribute": "DARK",

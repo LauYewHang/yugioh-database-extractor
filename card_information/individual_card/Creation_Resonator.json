@@ -1,12 +1,14 @@
 {
+    "password": 5780210,
+    "forbidden_limited_status": null,
     "name": "Creation Resonator",
     "filename": "Creation_Resonator",
     "card_text": "If you control a Level 8 or higher Synchro Monster, you can Special Summon this card (from your hand).",
     "release_date": "2010-11-16",
     "available_set": [
+        "STRUCTURE DECK: THE CRIMSON KING",
         "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "STARSTRIKE BLAST",
-        "STRUCTURE DECK: THE CRIMSON KING"
+        "STARSTRIKE BLAST"
     ],
     "related_card": [
         "Chain Resonator",

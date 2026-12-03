@@ -1,0 +1,36 @@
+{
+    "password": 24175232,
+    "forbidden_limited_status": null,
+    "name": "Cerulean Sacred Phoenix of Nephthys",
+    "filename": "Cerulean_Sacred_Phoenix_of_Nephthys",
+    "card_text": "You can Ritual Summon this card with \"Rebirth of Nephthys\". You can only use each of the following effects of \"Cerulean Sacred Phoenix of Nephthys\" once per turn.\n\u25cfDuring your Main Phase: You can destroy \"Nephthys\" cards in your hand and/or face-up field, then destroy an equal number of monsters your opponent controls.\n\u25cfDuring your next Standby Phase after this card was destroyed by battle or card effect and sent to the GY: You can Special Summon this card from the GY.",
+    "release_date": 1542297600,
+    "available_set": [
+        "HIDDEN SUMMONERS"
+    ],
+    "related_card": [
+        82832464,
+        24226942,
+        25397880,
+        8454126,
+        38107923,
+        51782995,
+        88176533,
+        98999181,
+        98446407,
+        50847759,
+        52904476,
+        72355272,
+        87054946,
+        50669347,
+        23459650,
+        61441708
+    ],
+    "attribute": 14,
+    "attack": 3000,
+    "defense": 1000,
+    "monster_type": 16,
+    "monster_card_type": 6,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

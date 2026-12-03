@@ -1,11 +1,13 @@
 {
+    "password": 60228941,
+    "forbidden_limited_status": null,
     "name": "Snoww, Unlight of Dark World",
     "filename": "Snoww__Unlight_of_Dark_World",
     "card_text": "If this card is discarded to the GY by card effect: If it was discarded from your hand to your GY by an opponent's card effect, you can target 1 monster in your opponent's GY; add 1 \"Dark World\" card from your Deck to your hand, then Special Summon that target (if any) in Defense Position.",
     "release_date": "2011-10-18",
     "available_set": [
-        "GATES OF THE UNDERWORLD STRUCTURE DECK",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "GATES OF THE UNDERWORLD STRUCTURE DECK",
         "STRUCTURE DECK: DARK WORLD"
     ],
     "related_card": [

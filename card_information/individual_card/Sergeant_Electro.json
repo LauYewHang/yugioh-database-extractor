@@ -1,13 +1,15 @@
 {
+    "password": 43359262,
+    "forbidden_limited_status": null,
     "name": "Sergeant Electro",
     "filename": "Sergeant_Electro",
     "card_text": "Once per turn: You can target 1 Set card in your opponent's Spell & Trap Zone; while this card is face-up on the field, its target(s) cannot be activated.",
     "release_date": "2011-11-15",
     "available_set": [
+        "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2",
         "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS",
-        "PHOTON SHOCKWAVE",
         "LEGENDARY DUELISTS",
-        "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2"
+        "PHOTON SHOCKWAVE"
     ],
     "related_card": [],
     "attribute": "FIRE",

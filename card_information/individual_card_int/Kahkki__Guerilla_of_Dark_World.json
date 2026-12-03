@@ -1,0 +1,36 @@
+{
+    "password": 25847467,
+    "forbidden_limited_status": null,
+    "name": "Kahkki, Guerilla of Dark World",
+    "filename": "Kahkki__Guerilla_of_Dark_World",
+    "card_text": "If this card is discarded to the GY by card effect: Target 1 monster on the field; destroy it.",
+    "release_date": 1172592000,
+    "available_set": [
+        "GATES OF THE UNDERWORLD STRUCTURE DECK",
+        "STRIKE OF NEOS",
+        "STRUCTURE DECK: DARK WORLD"
+    ],
+    "related_card": [
+        7623640,
+        98696958,
+        65956182,
+        76672730,
+        10131855,
+        3167439,
+        93431518,
+        77895328,
+        34230233,
+        3289027,
+        41406613,
+        5498296,
+        60228941,
+        29826127
+    ],
+    "attribute": 12,
+    "attack": 300,
+    "defense": 500,
+    "monster_type": 3,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 2
+}

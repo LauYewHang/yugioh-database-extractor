@@ -1,0 +1,32 @@
+{
+    "password": 27755794,
+    "forbidden_limited_status": null,
+    "name": "Radiant Typhoon Meghala",
+    "filename": "Radiant_Typhoon_Meghala",
+    "card_text": "If you have \"Mystical Space Typhoon\" in your GY, or your opponent controls no Spells/Traps, you can Special Summon this card (from your hand). You can only Special Summon \"Radiant Typhoon Meghala\" once per turn this way. If a \"Radiant Typhoon\" Quick-Play Spell Card or \"Mystical Space Typhoon\" is activated (except during the Damage Step): You can Special Summon 1 \"Radiant Typhoon\" monster from your Deck with a different name than the monsters you control, also you cannot Special Summon for the rest of this turn, except WIND monsters. You can only use this effect of \"Radiant Typhoon Meghala\" once per turn.",
+    "release_date": 1758816000,
+    "available_set": [
+        "DOOM OF DIMENSIONS"
+    ],
+    "related_card": [
+        5318639,
+        25940932,
+        67115133,
+        54143349,
+        85315450,
+        16922142,
+        53813120,
+        94103142,
+        80538047,
+        39341885,
+        53927851,
+        20508881
+    ],
+    "attribute": 16,
+    "attack": 500,
+    "defense": 1500,
+    "monster_type": 17,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

@@ -1,16 +1,18 @@
 {
+    "password": 46668237,
+    "forbidden_limited_status": null,
     "name": "Green Baboon, Defender of the Forest",
     "filename": "Green_Baboon__Defender_of_the_Forest",
     "card_text": "When a face-up Beast monster you control is destroyed and sent to the GY, while this card is in your hand or GY (except during the Damage Step): You can pay 1000 LP; Special Summon this card.",
     "release_date": "2007-07-15",
     "available_set": [
-        "DARK LEGENDS",
-        "Speed Duel: Battle City Box",
         "SHONEN JUMP Subscription Promotional Card - July 2007 -",
-        "DUEL TERMINAL 3",
-        "COLLECTIBLE TIN 2010 WAVE 1",
+        "Speed Duel: Battle City Box",
+        "DARK LEGENDS",
         "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
-        "RETRO PACK 2"
+        "RETRO PACK 2",
+        "DUEL TERMINAL 3",
+        "COLLECTIBLE TIN 2010 WAVE 1"
     ],
     "related_card": [],
     "attribute": "EARTH",

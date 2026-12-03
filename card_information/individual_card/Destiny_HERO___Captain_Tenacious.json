@@ -1,13 +1,15 @@
 {
+    "password": 77608643,
+    "forbidden_limited_status": null,
     "name": "Destiny HERO - Captain Tenacious",
     "filename": "Destiny_HERO___Captain_Tenacious",
     "card_text": "Once per turn, during your Standby Phase: You can target 1 \"Destiny HERO\" monster in your Graveyard that was destroyed by battle since your last Standby Phase, if you controlled this face-up card when the target was destroyed; Special Summon that target.",
     "release_date": "2006-05-17",
     "available_set": [
-        "DARK REVELATION Volume 4",
-        "ENEMY OF JUSTICE",
         "DUELIST PACK - ASTER PHOENIX -",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK"
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "ENEMY OF JUSTICE",
+        "DARK REVELATION Volume 4"
     ],
     "related_card": [
         "Apparition",

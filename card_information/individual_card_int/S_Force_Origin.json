@@ -1,0 +1,34 @@
+{
+    "password": 99199231,
+    "forbidden_limited_status": null,
+    "name": "S-Force Origin",
+    "filename": "S_Force_Origin",
+    "card_text": "Special Summon 1 \"S-Force\" monster from your hand, GY, or banishment, but banish it when it leaves the field. If another card is banished, while this card is in your GY (except during the Damage Step): You can banish this card; take 2 \"S-Force\" cards from your Deck, except \"S-Force Origin\", banish 1 of them, and send the other to the GY. You can only use each effect of \"S-Force Origin\" once per turn.",
+    "release_date": 1783008000,
+    "available_set": [
+        "CHAOS ORIGINS"
+    ],
+    "related_card": [
+        23377425,
+        55049722,
+        65479980,
+        91864689,
+        21368442,
+        35334193,
+        27383719,
+        4611341,
+        67216732,
+        20515672,
+        95974848,
+        58363151,
+        58589739,
+        22180094,
+        53782828,
+        69761020,
+        19951423,
+        82977464,
+        11642993
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

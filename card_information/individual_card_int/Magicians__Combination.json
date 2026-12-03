@@ -1,0 +1,33 @@
+{
+    "password": 86509711,
+    "forbidden_limited_status": null,
+    "name": "Magicians' Combination",
+    "filename": "Magicians__Combination",
+    "card_text": "Once per turn, when a card or effect is activated (except during the Damage Step): You can Tribute 1 \"Dark Magician\" or 1 \"Dark Magician Girl\"; Special Summon 1 \"Dark Magician\" or 1 \"Dark Magician Girl\" from your hand or GY, with a different name from the Tributed monster, and if you do, negate that activated effect. If this face-up card is sent from the Spell & Trap Zone to the GY: You can destroy 1 card on the field.",
+    "release_date": 1579190400,
+    "available_set": [
+        "LEGENDARY DUELISTS: MAGICAL HERO",
+        "LEGENDARY DUELISTS: SEASON 3"
+    ],
+    "related_card": [
+        54878729,
+        41735184,
+        71440209,
+        41350417,
+        46986414,
+        38033121,
+        2501624,
+        59400890,
+        41721210,
+        342673,
+        88570003,
+        12266229,
+        47963370,
+        35191415,
+        7084129,
+        23020408,
+        3078380
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

@@ -1,12 +1,14 @@
 {
+    "password": 51409648,
+    "forbidden_limited_status": null,
     "name": "Rindbrumm the Striking Dragon",
     "filename": "Rindbrumm_the_Striking_Dragon",
     "card_text": "\"Fallen of Albaz\" + 1 Beast, Beast-Warrior, or Winged Beast monster\nWhen a Fusion, Synchro, Xyz, or Link Monster's effect is activated (Quick Effect): You can negate that effect, then you can return 1 monster from the field to the hand. During your opponent's turn, while this card is in your GY (Quick Effect): You can target 1 \"Fallen of Albaz\" in your GY; Special Summon either that monster or this card, and banish the other. You can only use each effect of \"Rindbrumm the Striking Dragon\" once per turn.",
     "release_date": "2023-02-10",
     "available_set": [
-        "PHOTON HYPERNOVA",
+        "THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)",
         "25TH ANNIVERSARY RARITY COLLECTION 2",
-        "THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)"
+        "PHOTON HYPERNOVA"
     ],
     "related_card": [
         "Albaz the Ashen",

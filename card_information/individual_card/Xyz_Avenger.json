@@ -1,4 +1,6 @@
 {
+    "password": 86062400,
+    "forbidden_limited_status": null,
     "name": "Xyz Avenger",
     "filename": "Xyz_Avenger",
     "card_text": "This card is unaffected by the effects of Xyz Monsters. When this card is destroyed by battle with an Xyz Monster and sent to the Graveyard: Activate 1 of these effects, depending on the Rank of the Xyz Monster that destroyed this card;\n\u25cfRank 3 or lower: Your opponent sends 1 card from their Extra Deck to the Graveyard.\n\u25cfRank 4: Choose 1 card in your opponent's Extra Deck and send it to the Graveyard.\n\u25cfRank 5 or higher: Your opponent sends as many cards from their Extra Deck to the Graveyard as possible, but not more than the Xyz Monster's Rank.",

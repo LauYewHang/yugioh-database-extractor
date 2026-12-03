@@ -1,0 +1,17 @@
+{
+    "password": 99173029,
+    "forbidden_limited_status": null,
+    "name": "Spiritual Energy Settle Machine",
+    "filename": "Spiritual_Energy_Settle_Machine",
+    "card_text": "As long as this card remains face-up on the field, all Spirit monsters remain face-up on the field and do not return to their owners' hands during the End Phase even if they are Normal Summoned or flipped face-up. Discard 1 card from your hand during each of your End Phases. If you do not, destroy this card. When this card is removed from the field, all face-up Spirit monsters return to the owners' hands.",
+    "release_date": 1054828800,
+    "available_set": [
+        "LEGACY OF DARKNESS",
+        "DARK BEGINNING 2"
+    ],
+    "related_card": [
+        33325951
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

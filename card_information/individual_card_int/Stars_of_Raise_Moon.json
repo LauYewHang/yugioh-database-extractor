@@ -1,0 +1,25 @@
+{
+    "password": 46983930,
+    "forbidden_limited_status": null,
+    "name": "Stars of Raise Moon",
+    "filename": "Stars_of_Raise_Moon",
+    "card_text": "Place 1 \"Raise Moon\" card from your Deck on top of your Deck, except \"Stars of Raise Moon\" (each unique card name can only be placed once per turn, by you, by this effect of \"Stars of Raise Moon\"), also for the rest of this turn after this card resolves, neither player can add cards from their Main Deck to their hand, except by drawing them. You can banish this card from your GY, then activate 1 of these effects;\n\u25cfEach player draws 1 card.\n\u25cfIf you control a Spellcaster \"Raise Moon\" Xyz Monster: Draw 1 card.",
+    "release_date": 1796313600,
+    "available_set": [
+        "GLORIOUS VICTORS"
+    ],
+    "related_card": [
+        11333460,
+        73090586,
+        75934716,
+        10611873,
+        47828069,
+        72978038,
+        74212164,
+        9484285,
+        47605577,
+        9362643
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

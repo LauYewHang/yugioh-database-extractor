@@ -1,15 +1,17 @@
 {
+    "password": 59755122,
+    "forbidden_limited_status": null,
     "name": "Dragunity Phalanx",
     "filename": "Dragunity_Phalanx",
     "card_text": "Once per turn, while this card is equipped to a monster: You can Special Summon this equipped card.",
     "release_date": "2010-09-25",
     "available_set": [
-        "OTS ULTIMATE TOURNAMENT PACK 1",
-        "GHOSTS FROM THE PAST",
         "HIDDEN ARSENAL 3",
+        "OTS ULTIMATE TOURNAMENT PACK 1",
+        "HIDDEN ARSENAL CHAPTER 1",
+        "GHOSTS FROM THE PAST",
         "LEGENDARY COLLECTION KAIBA MEGA PACK",
-        "DUEL TERMINAL 3",
-        "HIDDEN ARSENAL CHAPTER 1"
+        "DUEL TERMINAL 3"
     ],
     "related_card": [
         "Dragon Mastery",

@@ -1,0 +1,33 @@
+{
+    "password": 75119040,
+    "forbidden_limited_status": null,
+    "name": "Tindangle Acute Cerberus",
+    "filename": "Tindangle_Acute_Cerberus",
+    "card_text": "3 \"Tindangle\" monsters\nGains 3000 ATK if you have 3 or more \"Tindangle\" monsters with different names in your GY, including \"Tindangle Base Gardna\". Gains 500 ATK for each \"Tindangle\" monster it points to. At the end of the Battle Phase, if this card declared an attack: You can Special Summon 1 \"Tindangle Token\" (Fiend/DARK/Level 1/ATK 0/DEF 0).",
+    "release_date": 1517500800,
+    "available_set": [
+        "EXTREME FORCE"
+    ],
+    "related_card": [
+        9547962,
+        59490397,
+        63053267,
+        19671102,
+        68860936,
+        94365540,
+        99157310,
+        12678601,
+        31759689,
+        94142993,
+        24158464,
+        67744384,
+        11375683
+    ],
+    "attribute": 12,
+    "attack": 0,
+    "defense": null,
+    "monster_type": 3,
+    "monster_card_type": 8194,
+    "link_rating": 3,
+    "link_arrow": 266
+}

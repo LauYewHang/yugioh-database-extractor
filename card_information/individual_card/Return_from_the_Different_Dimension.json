@@ -1,14 +1,16 @@
 {
+    "password": 27174286,
+    "forbidden_limited_status": "Forbidden",
     "name": "Return from the Different Dimension",
     "filename": "Return_from_the_Different_Dimension",
     "card_text": "Pay half your LP; Special Summon as many of your banished monsters as possible. During the End Phase, banish all monsters that were Special Summoned by this effect.",
     "release_date": "2004-08-01",
     "available_set": [
-        "THE DARK EMPEROR STRUCTURE DECK",
-        "EXCLUSIVE PACK",
-        "QUARTER CENTURY BONANZA",
-        "LOST SANCTUARY STRUCTURE DECK",
         "CHAMPION PACK GAME FOUR",
+        "LOST SANCTUARY STRUCTURE DECK",
+        "EXCLUSIVE PACK",
+        "THE DARK EMPEROR STRUCTURE DECK",
+        "QUARTER CENTURY BONANZA",
         "DUELIST PACK - KAIBA -"
     ],
     "related_card": [],

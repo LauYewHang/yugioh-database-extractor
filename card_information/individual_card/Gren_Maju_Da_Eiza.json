@@ -1,17 +1,20 @@
 {
+    "password": 36584821,
+    "forbidden_limited_status": null,
     "name": "Gren Maju Da Eiza",
     "filename": "Gren_Maju_Da_Eiza",
     "card_text": "This card's ATK/DEF become the number of your banished cards x 400.",
     "release_date": "2004-03-01",
     "available_set": [
-        "THE DARK EMPEROR STRUCTURE DECK",
-        "OTS TOURNAMENT PACK 12",
+        "QUARTER CENTURY STAMPEDE",
+        "INVASION OF CHAOS (LC01 25th Anniversary Edition)",
+        "INVASION OF CHAOS",
         "SPEED DUEL GX: DUELISTS OF SHADOWS",
         "DARK REVELATION Volume 2",
+        "THE DARK EMPEROR STRUCTURE DECK",
+        "GLORIOUS VICTORS",
         "BATTLES OF LEGEND - CHAPTER 1",
-        "INVASION OF CHAOS",
-        "INVASION OF CHAOS (LC01 25th Anniversary Edition)",
-        "QUARTER CENTURY STAMPEDE"
+        "OTS TOURNAMENT PACK 12"
     ],
     "related_card": [],
     "attribute": "FIRE",

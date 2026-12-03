@@ -1,0 +1,33 @@
+{
+    "password": 23299957,
+    "forbidden_limited_status": null,
+    "name": "Vehicroid Connection Zone",
+    "filename": "Vehicroid_Connection_Zone",
+    "card_text": "Fusion Summon 1 \"Vehicroid\" Fusion Monster from your Extra Deck, using monsters from your hand or field as Fusion Materials, and if you do, it cannot be destroyed by card effects, and its effects cannot be negated.",
+    "release_date": 1155657600,
+    "available_set": [
+        "POWER OF THE DUELIST",
+        "LEGENDARY DUELISTS: SEASON 1",
+        "SPEED DUEL GX: MIDTERM PARADOX",
+        "LEGENDARY DUELISTS"
+    ],
+    "related_card": [
+        36378213,
+        73333463,
+        54702678,
+        9069157,
+        70628672,
+        984114,
+        44139064,
+        71340250,
+        24311595,
+        98049038,
+        17745969,
+        3897065,
+        36256625,
+        97705809,
+        50684552
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

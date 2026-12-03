@@ -1,12 +1,14 @@
 {
+    "password": 18489208,
+    "forbidden_limited_status": null,
     "name": "Cursed Fig",
     "filename": "Cursed_Fig",
     "card_text": "When this card is destroyed by battle and sent to the Graveyard: Target 2 Set Spell/Trap Cards on the field; while this card is in the Graveyard, those Set cards cannot be activated.",
     "release_date": "2008-11-18",
     "available_set": [
+        "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2",
         "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS",
-        "CROSSROADS OF CHAOS",
-        "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2"
+        "CROSSROADS OF CHAOS"
     ],
     "related_card": [],
     "attribute": "WATER",

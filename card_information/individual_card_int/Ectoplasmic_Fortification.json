@@ -1,0 +1,19 @@
+{
+    "password": 16734927,
+    "forbidden_limited_status": null,
+    "name": "Ectoplasmic Fortification",
+    "filename": "Ectoplasmic_Fortification",
+    "card_text": "Activate 1 of these effects;\n\u25cfIf you control no monsters: Add 1 Level 6 Zombie monster or 1 \"Call of the Forgotten\" from your Deck to your hand.\n\u25cfZombie monsters you control gain 400 ATK, then you can draw cards equal to the number of \"Call of the Haunted\" you control.\nYou can only activate 1 \"Ectoplasmic Fortification\" per turn.",
+    "release_date": 1771516800,
+    "available_set": [
+        "MAZE OF MUERTOS"
+    ],
+    "related_card": [
+        80749819,
+        97077563,
+        17856505,
+        54077752
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

@@ -1,11 +1,13 @@
 {
+    "password": 6625096,
+    "forbidden_limited_status": null,
     "name": "Beautunaful Princess",
     "filename": "Beautunaful_Princess",
     "card_text": "When this card is Normal or Special Summoned: You can banish this card; Special Summon 1 Level 4 or lower Fish monster from your Deck, except \"Beautunaful Princess\". You can only use this effect of \"Beautunaful Princess\" once per turn.",
     "release_date": "2014-05-16",
     "available_set": [
-        "MAGNIFICENT MAVENS",
-        "PRIMAL ORIGIN"
+        "PRIMAL ORIGIN",
+        "MAGNIFICENT MAVENS"
     ],
     "related_card": [],
     "attribute": "WATER",

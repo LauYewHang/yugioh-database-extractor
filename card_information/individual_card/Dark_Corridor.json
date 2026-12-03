@@ -1,11 +1,13 @@
 {
+    "password": 98696958,
+    "forbidden_limited_status": null,
     "name": "Dark Corridor",
     "filename": "Dark_Corridor",
     "card_text": "Add 1 \"Dark World\" monster from your Deck to your hand, then discard 1 card. You can only activate 1 \"Dark Corridor\" per turn.",
     "release_date": "2023-07-28",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "DUELIST NEXUS"
+        "DUELIST NEXUS",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [
         "Beiige, Vanguard of Dark World",

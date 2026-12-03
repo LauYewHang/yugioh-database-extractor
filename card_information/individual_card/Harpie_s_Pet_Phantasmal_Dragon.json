@@ -1,12 +1,14 @@
 {
+    "password": 85909450,
+    "forbidden_limited_status": null,
     "name": "Harpie's Pet Phantasmal Dragon",
     "filename": "Harpie_s_Pet_Phantasmal_Dragon",
     "card_text": "3 Level 4 WIND monsters\nThis card's effects can only be applied/resolved while it has material. This card can attack your opponent directly. Your opponent cannot target any \"Harpie\" monsters with effects or for attacks. During each of your End Phases: Detach 1 material from this card.",
     "release_date": "2013-05-17",
     "available_set": [
         "LORD OF THE TACHYON GALAXY",
-        "2014 MEGA-TINS MEGA PACK",
-        "Gold Series: Maximum Gold"
+        "Gold Series: Maximum Gold",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Alluring Mirror Split",

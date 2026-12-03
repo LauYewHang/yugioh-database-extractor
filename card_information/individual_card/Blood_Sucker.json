@@ -1,11 +1,13 @@
 {
+    "password": 97783659,
+    "forbidden_limited_status": null,
     "name": "Blood Sucker",
     "filename": "Blood_Sucker",
     "card_text": "If this card inflicts battle damage to your opponent: Send the top card of their Deck to the GY.",
     "release_date": "2011-02-08",
     "available_set": [
-        "SPEED DUEL: TRIALS OF THE KINGDOM",
-        "STORM OF RAGNAROK"
+        "STORM OF RAGNAROK",
+        "SPEED DUEL: TRIALS OF THE KINGDOM"
     ],
     "related_card": [],
     "attribute": "DARK",

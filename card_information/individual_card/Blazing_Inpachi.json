@@ -1,15 +1,17 @@
 {
+    "password": 5464695,
+    "forbidden_limited_status": null,
     "name": "Blazing Inpachi",
     "filename": "Blazing_Inpachi",
     "card_text": "A wicked wooden spirit now burning in flames. Its fire attack is powerful, but it will soon be nothing but ashes.",
     "release_date": "2004-03-01",
     "available_set": [
+        "INVASION OF CHAOS (LC01 25th Anniversary Edition)",
         "SPEED DUEL GX: DUEL ACADEMY BOX",
         "5D's STARTER DECK DUELIST TOOLBOX",
-        "DARK REVELATION Volume 2",
-        "STRUCTURE DECK BLAZE OF DESTRUCTION",
         "INVASION OF CHAOS",
-        "INVASION OF CHAOS (LC01 25th Anniversary Edition)"
+        "DARK REVELATION Volume 2",
+        "STRUCTURE DECK BLAZE OF DESTRUCTION"
     ],
     "related_card": [],
     "attribute": "FIRE",

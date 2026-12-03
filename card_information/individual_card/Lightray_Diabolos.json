@@ -1,11 +1,13 @@
 {
+    "password": 30126992,
+    "forbidden_limited_status": null,
     "name": "Lightray Diabolos",
     "filename": "Lightray_Diabolos",
     "card_text": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by having 5 or more LIGHT monsters with different names in your Graveyard. Once per turn: You can banish 1 LIGHT monster from your Graveyard, then target 1 Set card your opponent controls; reveal that target, then place that target on either the top or bottom of the Deck.",
     "release_date": "2012-05-08",
     "available_set": [
-        "REALM OF LIGHT STRUCTURE DECK",
-        "GALACTIC OVERLORD"
+        "GALACTIC OVERLORD",
+        "REALM OF LIGHT STRUCTURE DECK"
     ],
     "related_card": [],
     "attribute": "LIGHT",

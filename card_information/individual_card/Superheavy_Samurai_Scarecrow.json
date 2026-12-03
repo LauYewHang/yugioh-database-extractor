@@ -1,11 +1,13 @@
 {
+    "password": 33918636,
+    "forbidden_limited_status": "Forbidden",
     "name": "Superheavy Samurai Scarecrow",
     "filename": "Superheavy_Samurai_Scarecrow",
     "card_text": "1 \"Superheavy Samurai\" monster\nCannot be used as Link Material. While you have no Spells/Traps in your GY, you take no battle damage from attacks involving this card. If you have no Spells/Traps in your GY: You can discard 1 monster, then target 1 \"Superheavy Samurai\" monster in your GY; Special Summon it to your zone this card points to, in Defense Position. You can only use this effect of \"Superheavy Samurai Scarecrow\" once per turn.",
     "release_date": "2020-08-07",
     "available_set": [
-        "2021 TIN OF ANCIENT BATTLES",
-        "RISE OF THE DUELIST"
+        "RISE OF THE DUELIST",
+        "2021 TIN OF ANCIENT BATTLES"
     ],
     "related_card": [
         "Superheavy Samurai Battleball",

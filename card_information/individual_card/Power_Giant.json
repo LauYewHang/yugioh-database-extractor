@@ -1,12 +1,14 @@
 {
+    "password": 7025445,
+    "forbidden_limited_status": null,
     "name": "Power Giant",
     "filename": "Power_Giant",
     "card_text": "You can Special Summon this card (from your hand) by sending 1 Level 4 or lower monster from your hand to the Graveyard. If you do, decrease this card's Level by the Level of that monster. If this card attacks or is attacked, until the end of the Damage Step any effect damage you take becomes 0.",
     "release_date": "2010-11-16",
     "available_set": [
         "STARSTRIKE BLAST",
-        "BATTLE PACK EPIC DAWN",
-        "BATTLE PACK 2 WAR OF THE GIANTS"
+        "BATTLE PACK 2 WAR OF THE GIANTS",
+        "BATTLE PACK EPIC DAWN"
     ],
     "related_card": [],
     "attribute": "EARTH",

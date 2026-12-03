@@ -1,12 +1,14 @@
 {
+    "password": 78080961,
+    "forbidden_limited_status": null,
     "name": "SPYRAL Quik-Fix",
     "filename": "SPYRAL_Quik_Fix",
     "card_text": "If this card is Normal or Special Summoned: You can add 1 \"SPYRAL GEAR\" card from your Deck to your hand. If this card is in your GY and you control \"SPYRAL Super Agent\": You can discard 1 card; Special Summon this card, but banish it when it leaves the field.",
     "release_date": "2016-08-05",
     "available_set": [
+        "BATTLES OF LEGEND: MONSTROUS REVENGE",
         "THE DARK ILLUSION",
-        "OTS TOURNAMENT PACK 5",
-        "BATTLES OF LEGEND: MONSTROUS REVENGE"
+        "OTS TOURNAMENT PACK 5"
     ],
     "related_card": [
         "SPYRAL Double Agent",

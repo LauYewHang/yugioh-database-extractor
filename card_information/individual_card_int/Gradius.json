@@ -1,0 +1,24 @@
+{
+    "password": 10992251,
+    "forbidden_limited_status": null,
+    "name": "Gradius",
+    "filename": "Gradius",
+    "card_text": "A high-performance jet fighter with power capsules for variable attack capabilities.",
+    "release_date": 1035043200,
+    "available_set": [
+        "PHARAOH'S SERVANT",
+        "DARK BEGINNING 1",
+        "PHARAOH'S SERVANT (LC01 25th Anniversary Edition)"
+    ],
+    "related_card": [
+        5494820,
+        14291024
+    ],
+    "attribute": 11,
+    "attack": 1200,
+    "defense": 800,
+    "monster_type": 7,
+    "monster_card_type": 1,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

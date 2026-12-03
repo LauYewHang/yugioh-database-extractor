@@ -1,16 +1,18 @@
 {
+    "password": 18964575,
+    "forbidden_limited_status": null,
     "name": "Swift Scarecrow",
     "filename": "Swift_Scarecrow",
     "card_text": "When an opponent's monster declares a direct attack (Quick Effect): You can discard this card; negate the attack, then end the Battle Phase.",
     "release_date": "2010-11-16",
     "available_set": [
+        "STARTER DECK CODEBREAKER",
         "SYNCHRON EXTREME STRUCTURE DECK",
         "ASTRAL PACK ONE",
-        "STARTER DECK - LINK STRIKE -",
         "ASTRAL PACK FOUR",
         "GEARGIA RAMPAGE STRUCTURE DECK",
-        "STARSTRIKE BLAST",
-        "STARTER DECK CODEBREAKER"
+        "STARTER DECK - LINK STRIKE -",
+        "STARSTRIKE BLAST"
     ],
     "related_card": [],
     "attribute": "EARTH",

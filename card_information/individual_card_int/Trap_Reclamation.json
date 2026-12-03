@@ -1,0 +1,14 @@
+{
+    "password": 2122975,
+    "forbidden_limited_status": null,
+    "name": "Trap Reclamation",
+    "filename": "Trap_Reclamation",
+    "card_text": "Discard 1 card and chain this card to a Trap Card you activated. Whenever that Trap Card is sent to the Graveyard, return it to its owner's hand.",
+    "release_date": 1187107200,
+    "available_set": [
+        "TACTICAL EVOLUTION"
+    ],
+    "related_card": [],
+    "spell_trap_type": 2,
+    "icon": 20
+}

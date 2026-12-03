@@ -1,0 +1,41 @@
+{
+    "password": 91019775,
+    "forbidden_limited_status": null,
+    "name": "Scrap Garage",
+    "filename": "Scrap_Garage",
+    "card_text": "If a face-up Machine monster(s) you control is destroyed by battle or card effect: Target up to 3 DARK Machine monsters in your GY; Special Summon them, but their ATK/DEF become 0. You can banish this card from your GY, then target 1 Machine monster you control; destroy it. You can only use each effect of \"Scrap Garage\" once per turn.",
+    "release_date": 1749744000,
+    "available_set": [
+        "BATTLES OF LEGEND: MONSTER MAYHEM"
+    ],
+    "related_card": [
+        92361635,
+        33970665,
+        19139516,
+        51555725,
+        56746202,
+        5577649,
+        76774528,
+        28388296,
+        83135907,
+        82012319,
+        55624610,
+        97000273,
+        22539270,
+        67038874,
+        64550682,
+        59699355,
+        80529459,
+        92901944,
+        69155991,
+        74439492,
+        65503206,
+        50278554,
+        32761286,
+        47363932,
+        48445393,
+        1050684
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

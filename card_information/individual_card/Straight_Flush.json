@@ -1,12 +1,14 @@
 {
+    "password": 25173686,
+    "forbidden_limited_status": null,
     "name": "Straight Flush",
     "filename": "Straight_Flush",
     "card_text": "If your opponent controls a card in each of their Spell & Trap Zones: Destroy all cards in their Spell & Trap Zones.",
     "release_date": "2006-11-15",
     "available_set": [
-        "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "CYBERDARK IMPACT",
         "DUEL TERMINAL 2",
-        "CYBERDARK IMPACT"
+        "SPEED DUEL GX: DUEL ACADEMY BOX"
     ],
     "related_card": [],
     "spell_trap_type": "Trap",

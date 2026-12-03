@@ -1,11 +1,13 @@
 {
+    "password": 65472618,
+    "forbidden_limited_status": null,
     "name": "Dragodies, the Empowered Warrior",
     "filename": "Dragodies__the_Empowered_Warrior",
     "card_text": "If this card in its owner's Monster Zone is destroyed by your opponent's attack or card effect: You can add 1 Warrior or Spellcaster-Type monster with 2000 or less ATK from your Deck to your hand, except \"Dragodies, the Empowered Warrior\", during the End Phase of this turn.",
     "release_date": "2016-08-05",
     "available_set": [
-        "THE DARK ILLUSION",
-        "2017 MEGA-TINS MEGA PACK"
+        "2017 MEGA-TINS MEGA PACK",
+        "THE DARK ILLUSION"
     ],
     "related_card": [
         "Aether, the Evil Empowering Dragon",

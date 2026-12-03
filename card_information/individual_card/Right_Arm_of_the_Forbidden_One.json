@@ -1,22 +1,24 @@
 {
+    "password": 70903634,
+    "forbidden_limited_status": "Limited",
     "name": "Right Arm of the Forbidden One",
     "filename": "Right_Arm_of_the_Forbidden_One",
     "card_text": "A forbidden right arm sealed by magic. Whosoever breaks this seal will know infinite power.",
     "release_date": "2002-03-08",
     "available_set": [
-        "DARK LEGENDS",
         "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "YUGI'S LEGENDARY DECKS",
-        "PREMIUM GOLD: RETURN OF THE BLING",
-        "LEGENDARY DECKS II",
         "DUELIST LEAGUE 2",
-        "DARK BEGINNING 1",
+        "YUGI'S LEGENDARY DECKS",
         "LEGEND OF BLUE EYES WHITE DRAGON",
+        "LEGENDARY DECKS II",
+        "PREMIUM GOLD: RETURN OF THE BLING",
+        "DARK LEGENDS",
         "RETRO PACK",
-        "The Lost Art Promotion",
-        "LEGEND OF BLUE EYES WHITE DRAGON (LC01 25th Anniversary Edition)",
         "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
-        "BATTLES OF LEGEND: CRYSTAL REVENGE"
+        "DARK BEGINNING 1",
+        "BATTLES OF LEGEND: CRYSTAL REVENGE",
+        "The Lost Art Promotion",
+        "LEGEND OF BLUE EYES WHITE DRAGON (LC01 25th Anniversary Edition)"
     ],
     "related_card": [
         "Break the Seal",

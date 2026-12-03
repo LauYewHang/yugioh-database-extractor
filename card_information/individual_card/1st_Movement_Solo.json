@@ -1,13 +1,15 @@
 {
+    "password": 44256816,
+    "forbidden_limited_status": null,
     "name": "1st Movement Solo",
     "filename": "1st_Movement_Solo",
     "card_text": "If you control no monsters: Special Summon 1 Level 4 or lower \"Melodious\" monster from your hand or Deck. You can only activate 1 \"1st Movement Solo\" per turn. You cannot Special Summon monsters during the turn you activate this card, except \"Melodious\" monsters.",
     "release_date": "2014-11-07",
     "available_set": [
+        "THE NEW CHALLENGERS",
         "25TH ANNIVERSARY TIN: DUELING MIRRORS",
         "2015 MEGA-TINS MEGA PACK",
-        "THE NEW CHALLENGERS SUPER EDITION",
-        "THE NEW CHALLENGERS"
+        "THE NEW CHALLENGERS SUPER EDITION"
     ],
     "related_card": [
         "Aria the Melodious Diva",

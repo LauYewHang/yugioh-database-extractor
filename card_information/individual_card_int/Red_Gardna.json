@@ -1,0 +1,32 @@
+{
+    "password": 72318602,
+    "forbidden_limited_status": null,
+    "name": "Red Gardna",
+    "filename": "Red_Gardna",
+    "card_text": "During either player's turn, when your opponent activates a card or effect while you control a \"Red Dragon Archfiend\" monster: You can send this card from your hand to the Graveyard; this turn, monsters you control cannot be destroyed by your opponent's card effects.",
+    "release_date": 1470326400,
+    "available_set": [
+        "2017 MEGA-TINS MEGA PACK",
+        "THE DARK ILLUSION",
+        "DUELIST PACK - DIMENSIONAL GUARDIANS -"
+    ],
+    "related_card": [
+        39765958,
+        9753964,
+        36857073,
+        62242678,
+        70902743,
+        92936364,
+        77336644,
+        80666118,
+        87451661,
+        16172067
+    ],
+    "attribute": 14,
+    "attack": 0,
+    "defense": 2000,
+    "monster_type": 3,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

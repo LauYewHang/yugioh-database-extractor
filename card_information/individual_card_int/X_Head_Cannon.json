@@ -1,0 +1,35 @@
+{
+    "password": 62651957,
+    "forbidden_limited_status": null,
+    "name": "X-Head Cannon",
+    "filename": "X_Head_Cannon",
+    "card_text": "A monster with a mighty cannon barrel, it is able to integrate its attacks. It attacks in many ways by combining and separating with other monsters.",
+    "release_date": 1065715200,
+    "available_set": [
+        "25TH ANNIVERSARY ULTIMATE KAIBA SET",
+        "SPEED DUEL: BATTLE CITY FINALS",
+        "Speed Duel: Battle City Box",
+        "STARTER DECK KAIBA RELOADED",
+        "DARK REVELATION Volume 1",
+        "STRUCTURE DECK : SETO KAIBA",
+        "DUELIST PACK - CHAZZ PRINCETON -",
+        "MAGICIAN'S FORCE",
+        "LEGENDARY COLLECTION KAIBA MEGA PACK",
+        "DUELIST PACK - KAIBA -"
+    ],
+    "related_card": [
+        2111707,
+        95471006,
+        91998119,
+        99724761,
+        65622692,
+        64500000
+    ],
+    "attribute": 11,
+    "attack": 1800,
+    "defense": 1500,
+    "monster_type": 7,
+    "monster_card_type": 1,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

@@ -1,12 +1,14 @@
 {
+    "password": 54493213,
+    "forbidden_limited_status": null,
     "name": "Helios - The Primordial Sun",
     "filename": "Helios___The_Primordial_Sun",
     "card_text": "This card's ATK/DEF become the number of banished monsters x 100.",
     "release_date": "2006-03-14",
     "available_set": [
         "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "THE DARK EMPEROR STRUCTURE DECK",
-        "Yu-Gi-Oh! ULTIMATE MASTERS - World Championship Tournament 2006 - Bundles"
+        "Yu-Gi-Oh! ULTIMATE MASTERS - World Championship Tournament 2006 - Bundles",
+        "THE DARK EMPEROR STRUCTURE DECK"
     ],
     "related_card": [
         "Helios Duo Megistus",

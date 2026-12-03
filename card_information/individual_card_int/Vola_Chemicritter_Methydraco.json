@@ -1,0 +1,22 @@
+{
+    "password": 38026562,
+    "forbidden_limited_status": null,
+    "name": "Vola-Chemicritter Methydraco",
+    "filename": "Vola_Chemicritter_Methydraco",
+    "card_text": "2 Level 8 Gemini monsters\nWhen this card is Xyz Summoned: You can target 1 Gemini monster in your Graveyard; Special Summon it. While this card has Xyz Material, monsters your opponent controls cannot target Gemini monsters you control for attacks, also your opponent cannot target Gemini monsters you control with card effects. When a Gemini monster is Normal Summoned: You can detach 1 Xyz Material from this card; make your opponent send 1 card from their hand or field to the Graveyard (their choice).",
+    "release_date": 1478188800,
+    "available_set": [
+        "INVASION: VENGEANCE"
+    ],
+    "related_card": [
+        25669282,
+        90965652
+    ],
+    "attribute": 14,
+    "attack": 3000,
+    "defense": 3000,
+    "monster_type": 12,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 8
+}

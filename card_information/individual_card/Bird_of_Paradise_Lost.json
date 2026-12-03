@@ -1,11 +1,13 @@
 {
+    "password": 84845628,
+    "forbidden_limited_status": null,
     "name": "Bird of Paradise Lost",
     "filename": "Bird_of_Paradise_Lost",
     "card_text": "This card gains 100 ATK and DEF for each Tuner monster in your Graveyard. Once per turn: You can send 1 Tuner monster from your hand to the Graveyard, then target 1 monster your opponent controls; take control of it until the End Phase.",
     "release_date": "2015-08-07",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "CLASH OF REBELLIONS"
+        "CLASH OF REBELLIONS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [],
     "attribute": "DARK",

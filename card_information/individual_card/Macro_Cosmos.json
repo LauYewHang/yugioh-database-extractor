@@ -1,19 +1,21 @@
 {
+    "password": 30241314,
+    "forbidden_limited_status": null,
     "name": "Macro Cosmos",
     "filename": "Macro_Cosmos",
     "card_text": "When this card is activated: You can Special Summon 1 \"Helios - The Primordial Sun\" from your hand or Deck. While this card is face-up on the field, any card sent to the GY is banished instead.",
     "release_date": "2006-05-17",
     "available_set": [
-        "THE DARK EMPEROR STRUCTURE DECK",
-        "DUEL TERMINAL 6B",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "QUARTER CENTURY BONANZA",
+        "BATTLES OF LEGEND: MONSTROUS REVENGE",
         "RA YELLOW MEGA PACK",
         "The Lost Art Promotion 8",
-        "BATTLES OF LEGEND: MONSTROUS REVENGE",
+        "DUEL TERMINAL 6B",
         "DARK REVELATION Volume 4",
-        "ENEMY OF JUSTICE"
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
+        "SPEED DUEL GX: DUELISTS OF SHADOWS",
+        "ENEMY OF JUSTICE",
+        "THE DARK EMPEROR STRUCTURE DECK",
+        "QUARTER CENTURY BONANZA"
     ],
     "related_card": [
         "Chaos Distill",

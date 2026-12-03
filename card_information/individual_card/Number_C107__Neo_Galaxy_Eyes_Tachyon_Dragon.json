@@ -1,11 +1,13 @@
 {
+    "password": 68396121,
+    "forbidden_limited_status": null,
     "name": "Number C107: Neo Galaxy-Eyes Tachyon Dragon",
     "filename": "Number_C107__Neo_Galaxy_Eyes_Tachyon_Dragon",
     "card_text": "3 Level 9 monsters\nOnce per turn: You can detach 1 material from this card; until the end of this turn, negate the effects of all other face-up cards currently on the field, also your opponent cannot activate cards or effects on the field. If this card has \"Number 107: Galaxy-Eyes Tachyon Dragon\" as material, it gains this effect.\n\u25cfYou can Tribute 2 monsters; this card can make up to 3 attacks on monsters during each Battle Phase this turn.",
     "release_date": "2014-05-16",
     "available_set": [
-        "PRIMAL ORIGIN",
         "MAZE OF THE MASTER",
+        "PRIMAL ORIGIN",
         "2015 MEGA-TINS MEGA PACK",
         "Gold Series: Maximum Gold"
     ],

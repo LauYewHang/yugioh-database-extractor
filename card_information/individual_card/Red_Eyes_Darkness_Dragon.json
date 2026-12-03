@@ -1,12 +1,14 @@
 {
+    "password": 96561011,
+    "forbidden_limited_status": null,
     "name": "Red-Eyes Darkness Dragon",
     "filename": "Red_Eyes_Darkness_Dragon",
     "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by Tributing 1 \"Red-Eyes Black Dragon\". Gains 300 ATK for each Dragon monster in your GY.",
     "release_date": "2005-01-01",
     "available_set": [
+        "WORLD CHAMPIONSHIP 2010 CARD PACK",
         "LEGENDARY DUELISTS: SEASON 1",
         "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "WORLD CHAMPIONSHIP 2010 CARD PACK",
         "STRUCTURE DECK DRAGON'S ROAR",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK"
     ],

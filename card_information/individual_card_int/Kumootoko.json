@@ -1,0 +1,21 @@
+{
+    "password": 56283725,
+    "forbidden_limited_status": null,
+    "name": "Kumootoko",
+    "filename": "Kumootoko",
+    "card_text": "A massive, intelligent spider that traps enemies with webbing.",
+    "release_date": 1015516800,
+    "available_set": [
+        "LEGEND OF BLUE EYES WHITE DRAGON (LC01 25th Anniversary Edition)",
+        "SPEED DUEL STARTER DECKS: ULTIMATE PREDATORS",
+        "LEGEND OF BLUE EYES WHITE DRAGON"
+    ],
+    "related_card": [],
+    "attribute": 15,
+    "attack": 700,
+    "defense": 1400,
+    "monster_type": 10,
+    "monster_card_type": 1,
+    "level_rank_type": 1,
+    "level_rank_rating": 3
+}

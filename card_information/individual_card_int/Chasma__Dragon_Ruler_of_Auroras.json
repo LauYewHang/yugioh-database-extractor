@@ -1,0 +1,33 @@
+{
+    "password": 4965193,
+    "forbidden_limited_status": null,
+    "name": "Chasma, Dragon Ruler of Auroras",
+    "filename": "Chasma__Dragon_Ruler_of_Auroras",
+    "card_text": "2 Level 7 Dragon monsters\n(Quick Effect): You can send 1 Level 7 \"Dragon Ruler\" monster from your Deck to the GY and detach 1 material from this card; this effect becomes that sent monster's effect that discards itself to activate. If this card is destroyed by battle, or if this card in its owner's possession is destroyed by an opponent's card effect: You can Special Summon 1 Level 7 \"Dragon Ruler\" monster from your GY or banishment. You can only use each effect of \"Chasma, Dragon Ruler of Auroras\" once per turn.",
+    "release_date": 1746115200,
+    "available_set": [
+        "ALLIANCE INSIGHT"
+    ],
+    "related_card": [
+        53804307,
+        53797637,
+        67359907,
+        30350202,
+        4575541,
+        89185742,
+        94655777,
+        91020571,
+        90411554,
+        58201062,
+        27415516,
+        89399912,
+        26400609
+    ],
+    "attribute": 11,
+    "attack": 3000,
+    "defense": 1600,
+    "monster_type": 1,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 7
+}

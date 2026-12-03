@@ -1,17 +1,19 @@
 {
+    "password": 98239899,
+    "forbidden_limited_status": null,
     "name": "Blast with Chain",
     "filename": "Blast_with_Chain",
     "card_text": "Target 1 face-up monster you control; equip this card to that target. It gains 500 ATK. If this card is destroyed by card effect while equipped: Target 1 card on the field; destroy that target.",
     "release_date": "2003-06-06",
     "available_set": [
-        "LEGACY OF DARKNESS",
-        "BATTLE PACK 3 MONSTER LEAGUE",
-        "STRUCTURE DECK WARRIOR'S TRIUMPH",
-        "SPEED DUEL: STREETS OF BATTLE CITY",
-        "DARK BEGINNING 2",
+        "BATTLE PACK EPIC DAWN",
         "SPEED DUEL: BATTLE CITY FINALS",
+        "BATTLE PACK 3 MONSTER LEAGUE",
         "ONSLAUGHT OF THE FIRE KINGS STRUCTURE DECK",
-        "BATTLE PACK EPIC DAWN"
+        "DARK BEGINNING 2",
+        "LEGACY OF DARKNESS",
+        "SPEED DUEL: STREETS OF BATTLE CITY",
+        "STRUCTURE DECK WARRIOR'S TRIUMPH"
     ],
     "related_card": [],
     "spell_trap_type": "Trap",

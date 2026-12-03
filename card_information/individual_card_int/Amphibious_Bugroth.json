@@ -1,0 +1,22 @@
+{
+    "password": 40173854,
+    "forbidden_limited_status": null,
+    "name": "Amphibious Bugroth",
+    "filename": "Amphibious_Bugroth",
+    "card_text": "\"Ground Attacker Bugroth\" + \"Defender of the Sea\"",
+    "release_date": 1167062400,
+    "available_set": [
+        "Promotional Cards 2"
+    ],
+    "related_card": [
+        58314394,
+        85448931
+    ],
+    "attribute": 13,
+    "attack": 1850,
+    "defense": 1300,
+    "monster_type": 14,
+    "monster_card_type": 8,
+    "level_rank_type": 1,
+    "level_rank_rating": 5
+}

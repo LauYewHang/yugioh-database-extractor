@@ -1,13 +1,15 @@
 {
+    "password": 81383947,
+    "forbidden_limited_status": null,
     "name": "White Magician Pikeru",
     "filename": "White_Magician_Pikeru",
     "card_text": "During your Standby Phase, increase your Life Points by 400 points for each monster on your side of the field.",
     "release_date": "2004-06-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
-        "SPEED DUEL GX: MIDTERM PARADOX",
         "ANCIENT SANCTUARY",
-        "STRUCTURE DECK SPELLCASTER'S JUDGMENT"
+        "SPEED DUEL GX: MIDTERM PARADOX",
+        "STRUCTURE DECK SPELLCASTER'S JUDGMENT",
+        "DARK REVELATION Volume 2"
     ],
     "related_card": [
         "Trial of the Princesses"

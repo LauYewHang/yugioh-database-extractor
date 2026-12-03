@@ -1,11 +1,13 @@
 {
+    "password": 73956664,
+    "forbidden_limited_status": null,
     "name": "Tearlaments Reinoheart",
     "filename": "Tearlaments_Reinoheart",
     "card_text": "If this card is Normal or Special Summoned: You can send 1 \"Tearlaments\" monster from your Deck to the GY, except \"Tearlaments Reinoheart\". If this card is sent to the GY by card effect: You can Special Summon this card (but banish it when it leaves the field), and if you do, send 1 \"Tearlaments\" card from your hand to the GY. You can only use each effect of \"Tearlaments Reinoheart\" once per turn.",
     "release_date": "2022-08-05",
     "available_set": [
-        "POWER OF THE ELEMENTS",
-        "OTS TOURNAMENT PACK 21"
+        "OTS TOURNAMENT PACK 21",
+        "POWER OF THE ELEMENTS"
     ],
     "related_card": [
         "Primeval Planet Perlereino",

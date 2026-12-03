@@ -1,0 +1,22 @@
+{
+    "password": 91782219,
+    "forbidden_limited_status": null,
+    "name": "Crab Turtle",
+    "filename": "Crab_Turtle",
+    "card_text": "This monster can only be Ritual Summoned with the Ritual Spell Card, \"Turtle Oath\". You must also offer monsters whose total Level Stars equal 8 or more as a Tribute from the field or your hand.",
+    "release_date": 1032105600,
+    "available_set": [
+        "SPELL RULER",
+        "SPELL RULER (LC01 25th Anniversary Edition)"
+    ],
+    "related_card": [
+        76806714
+    ],
+    "attribute": 13,
+    "attack": 2550,
+    "defense": 2500,
+    "monster_type": 14,
+    "monster_card_type": 4,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

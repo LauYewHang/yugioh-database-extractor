@@ -1,13 +1,15 @@
 {
+    "password": 22446869,
+    "forbidden_limited_status": null,
     "name": "Mermail Abyssteus",
     "filename": "Mermail_Abyssteus",
     "card_text": "You can discard 1 other WATER monster to the GY; Special Summon this card from your hand. When Summoned this way: You can add 1 Level 4 or lower \"Mermail\" monster from your Deck to your hand. You can only use this effect of \"Mermail Abyssteus\" once per turn.",
     "release_date": "2013-01-25",
     "available_set": [
-        "SHADOWS IN VALHALLA",
-        "QUARTER CENTURY BONANZA",
+        "BATTLES OF LEGEND -LIGHT'S REVENGE-",
         "COSMO BLAZER",
-        "BATTLES OF LEGEND -LIGHT'S REVENGE-"
+        "SHADOWS IN VALHALLA",
+        "QUARTER CENTURY BONANZA"
     ],
     "related_card": [
         "Abyss-scale of Cetus",

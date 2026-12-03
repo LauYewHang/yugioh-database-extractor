@@ -1,11 +1,13 @@
 {
+    "password": 93599951,
+    "forbidden_limited_status": null,
     "name": "Dark Spirit of the Silent",
     "filename": "Dark_Spirit_of_the_Silent",
     "card_text": "Activate only when an opponent's monster declares an attack. Negate that attack, and select another face-up monster your opponent controls. That monster attacks instead. (If it is in face-up Defense Position, change it to Attack Position.)",
     "release_date": "2003-03-01",
     "available_set": [
-        "DARK BEGINNING 2",
         "LABYRINTH OF NIGHTMARE",
+        "DARK BEGINNING 2",
         "RETRO PACK 2"
     ],
     "related_card": [],

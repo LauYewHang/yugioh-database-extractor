@@ -1,17 +1,19 @@
 {
+    "password": 60643553,
+    "forbidden_limited_status": null,
     "name": "Ghost Sister & Spooky Dogwood",
     "filename": "Ghost_Sister___Spooky_Dogwood",
     "card_text": "During either turn, except the End Phase (Quick Effect): You can discard this card; apply this effect this turn. You can only use this effect of \"Ghost Sister & Spooky Dogwood\" once per turn.\n\u25cfEach time your opponent Special Summons an Effect Monster(s) during the Main Phase or Battle Phase, you gain LP equal to that monster's ATK. If you did not gain LP by this effect, your LP are halved during the End Phase.",
     "release_date": "2019-05-03",
     "available_set": [
-        "VALIANT SMASHERS",
-        "Gold Series: Maximum Gold",
         "Legendary 5D's Decks",
-        "QUARTER CENTURY BONANZA",
-        "DARK NEOSTORM",
         "Duel Devastator",
+        "2022 TIN OF THE PHARAOH'S GODS",
+        "DARK NEOSTORM",
         "The Lost Art Promotion",
-        "2022 TIN OF THE PHARAOH'S GODS"
+        "QUARTER CENTURY BONANZA",
+        "VALIANT SMASHERS",
+        "Gold Series: Maximum Gold"
     ],
     "related_card": [],
     "attribute": "WATER",

@@ -1,12 +1,14 @@
 {
+    "password": 78422252,
+    "forbidden_limited_status": null,
     "name": "XX-Saber Fulhelmknight",
     "filename": "XX_Saber_Fulhelmknight",
     "card_text": "Once while face-up on the field, when an opponent's monster declares an attack: You can target the attacking monster; negate that attack. If this card destroys an opponent's Defense Position monster by battle: You can target 1 Level 4 or lower \"X-Saber\" monster in your GY; Special Summon it.",
     "release_date": "2009-09-01",
     "available_set": [
-        "LEGENDARY MODERN DECKS 2026",
         "ANCIENT PROPHECY",
         "STAR PACK ARC-V",
+        "LEGENDARY MODERN DECKS 2026",
         "X-SABER POWER-UP"
     ],
     "related_card": [

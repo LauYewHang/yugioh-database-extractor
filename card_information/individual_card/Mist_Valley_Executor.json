@@ -1,12 +1,14 @@
 {
+    "password": 41978142,
+    "forbidden_limited_status": null,
     "name": "Mist Valley Executor",
     "filename": "Mist_Valley_Executor",
     "card_text": "If this card is Normal Summoned: Return all face-up Spells and Traps from the field to the hand.",
     "release_date": "2010-05-25",
     "available_set": [
-        "HIDDEN ARSENAL 2",
+        "DUEL TERMINAL 2",
         "HIDDEN ARSENAL CHAPTER 1",
-        "DUEL TERMINAL 2"
+        "HIDDEN ARSENAL 2"
     ],
     "related_card": [
         "Mist Condor",

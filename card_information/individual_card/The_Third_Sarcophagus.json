@@ -1,12 +1,14 @@
 {
+    "password": 78697395,
+    "forbidden_limited_status": null,
     "name": "The Third Sarcophagus",
     "filename": "The_Third_Sarcophagus",
     "card_text": "This card can only be placed on the field by the effect of \"The First Sarcophagus\".",
     "release_date": "2004-06-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
+        "ANCIENT SANCTUARY",
         "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "ANCIENT SANCTUARY"
+        "DARK REVELATION Volume 2"
     ],
     "related_card": [
         "The First Sarcophagus"

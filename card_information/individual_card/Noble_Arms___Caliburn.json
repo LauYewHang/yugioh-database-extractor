@@ -1,12 +1,14 @@
 {
+    "password": 23562407,
+    "forbidden_limited_status": null,
     "name": "Noble Arms - Caliburn",
     "filename": "Noble_Arms___Caliburn",
     "card_text": "You can only control 1 \"Noble Arms - Caliburn\". Equip only to a Warrior-Type monster. It gains 500 ATK. Once per turn: You can gain 500 LP. If this face-up card on the field is destroyed and sent to the Graveyard: You can target 1 Warrior-Type \"Noble Knight\" monster you control; equip this card to that target. You can only use this effect of \"Noble Arms - Caliburn\" once per turn.",
     "release_date": "2013-01-19",
     "available_set": [
-        "COSMO BLAZER",
-        "NOBLE KNIGHTS OF THE ROUND TABLE BOX SET",
         "COSMO BLAZER Sneak Peek",
+        "NOBLE KNIGHTS OF THE ROUND TABLE BOX SET",
+        "COSMO BLAZER",
         "BATTLE PACK 3 MONSTER LEAGUE"
     ],
     "related_card": [

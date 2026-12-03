@@ -1,13 +1,15 @@
 {
+    "password": 86569121,
+    "forbidden_limited_status": null,
     "name": "Melchid the Four-Face Beast",
     "filename": "Melchid_the_Four_Face_Beast",
     "card_text": "This monster has four different masks for four different attacks.",
     "release_date": "2003-03-01",
     "available_set": [
         "LABYRINTH OF NIGHTMARE",
-        "DARK BEGINNING 1",
         "Speed Duel: Battle City Box",
         "SPEED DUEL STARTER DECKS: TWISTED NIGHTMARES",
+        "DARK BEGINNING 1",
         "RETRO PACK 2"
     ],
     "related_card": [

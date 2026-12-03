@@ -1,0 +1,19 @@
+{
+    "password": 15471265,
+    "forbidden_limited_status": null,
+    "name": "Berserker Crush",
+    "filename": "Berserker_Crush",
+    "card_text": "Banish 1 monster from your GY, then target 1 \"Winged Kuriboh\" you control; that target's ATK/DEF become equal to the ATK/DEF of the monster that was banished, until the end of this turn.",
+    "release_date": 1257782400,
+    "available_set": [
+        "HIDDEN ARSENAL",
+        "HIDDEN ARSENAL CHAPTER 1",
+        "DUEL TERMINAL 1",
+        "ADVENT CALENDAR 2019"
+    ],
+    "related_card": [
+        57116033
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

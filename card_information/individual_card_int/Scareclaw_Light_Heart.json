@@ -1,0 +1,40 @@
+{
+    "password": 53776969,
+    "forbidden_limited_status": null,
+    "name": "Scareclaw Light-Heart",
+    "filename": "Scareclaw_Light_Heart",
+    "card_text": "1 \"Scareclaw\" monster or 1 \"Visas Starfrost\"\nFor this card's Link Summon, you can only use monsters in your Main Monster Zone as material. If this card is Link Summoned in the Extra Monster Zone: You can add 1 \"Primitive Planet Reichphobia\" from your Deck to your hand. If you control \"Visas Starfrost\": You can Special Summon this card from your GY. You can only use this effect of \"Scareclaw Light-Heart\" once per Duel.",
+    "release_date": 1659628800,
+    "available_set": [
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "POWER OF THE ELEMENTS"
+    ],
+    "related_card": [
+        58019984,
+        56063182,
+        46877100,
+        5941982,
+        83558891,
+        83488497,
+        19882096,
+        32152870,
+        7236721,
+        78534861,
+        82361809,
+        79552283,
+        41619242,
+        59120809,
+        95245571,
+        7436169,
+        821049,
+        14391625,
+        56099748
+    ],
+    "attribute": 12,
+    "attack": 500,
+    "defense": null,
+    "monster_type": 12,
+    "monster_card_type": 8194,
+    "link_rating": 1,
+    "link_arrow": 16
+}

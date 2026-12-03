@@ -1,19 +1,21 @@
 {
+    "password": 61441708,
+    "forbidden_limited_status": null,
     "name": "Sacred Phoenix of Nephthys",
     "filename": "Sacred_Phoenix_of_Nephthys",
     "card_text": "Once per turn, during your next Standby Phase after this card was destroyed by card effect and sent to the GY: Special Summon this card from the GY. If you do: Destroy all Spells and Traps on the field.",
     "release_date": "2005-03-01",
     "available_set": [
         "DUEL TERMINAL 6A",
-        "HIDDEN SUMMONERS",
+        "ONSLAUGHT OF THE FIRE KINGS STRUCTURE DECK",
+        "DARK REVELATION Volume 3",
         "ELEMENTAL ENERGY SPECIAL EDITION",
+        "HIDDEN SUMMONERS",
+        "FLAMING ETERNITY",
         "QUARTER CENTURY BONANZA",
         "STRUCTURE DECK: FIRE KINGS",
-        "DARK REVELATION Volume 3",
-        "FLAMING ETERNITY",
-        "YU-GI-OH! ADVENT CALENDAR 2018",
-        "ONSLAUGHT OF THE FIRE KINGS STRUCTURE DECK",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
+        "YU-GI-OH! ADVENT CALENDAR 2018"
     ],
     "related_card": [
         "Awakening of Nephthys",

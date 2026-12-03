@@ -1,14 +1,16 @@
 {
+    "password": 37818794,
+    "forbidden_limited_status": "Forbidden",
     "name": "Red-Eyes Dark Dragoon",
     "filename": "Red_Eyes_Dark_Dragoon",
     "card_text": "\"Dark Magician\" + \"Red-Eyes Black Dragon\" or 1 Dragon Effect Monster\nCannot be destroyed by card effects. Neither player can target this card with card effects. During your Main Phase: You can destroy 1 monster your opponent controls, and if you do, inflict damage to your opponent equal to that monster's original ATK. You can use this effect a number of times per turn up to the number of Normal Monsters used as material for this card. Once per turn, when a card or effect is activated (Quick Effect): You can discard 1 card; negate the activation, and if you do, destroy that card, and if you do that, this card gains 1000 ATK.",
     "release_date": "2020-08-28",
     "available_set": [
-        "25TH ANNIVERSARY RARITY COLLECTION 2",
+        "2022 TIN OF THE PHARAOH'S GODS",
         "2020 TIN OF LOST MEMORIES",
+        "25TH ANNIVERSARY RARITY COLLECTION 2",
         "RARITY COLLECTION 5",
-        "BROTHERS OF LEGEND",
-        "2022 TIN OF THE PHARAOH'S GODS"
+        "BROTHERS OF LEGEND"
     ],
     "related_card": [
         "Archfiend Black Skull Dragon",

@@ -1,0 +1,22 @@
+{
+    "password": 89272878,
+    "forbidden_limited_status": null,
+    "name": "Guardian of the Labyrinth",
+    "filename": "Guardian_of_the_Labyrinth",
+    "card_text": "A monster that guards the entrance to the Netherworld.",
+    "release_date": 1025020800,
+    "available_set": [
+        "METAL RAIDERS",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
+    ],
+    "related_card": [
+        51828629
+    ],
+    "attribute": 15,
+    "attack": 1000,
+    "defense": 1200,
+    "monster_type": 15,
+    "monster_card_type": 1,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

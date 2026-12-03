@@ -1,20 +1,22 @@
 {
+    "password": 2009101,
+    "forbidden_limited_status": null,
     "name": "Blackwing - Gale the Whirlwind",
     "filename": "Blackwing___Gale_the_Whirlwind",
     "card_text": "If you control a \"Blackwing\" monster other than \"Blackwing - Gale the Whirlwind\", you can Special Summon this card (from your hand). Once per turn: You can target 1 face-up monster your opponent controls; that target's ATK/DEF become half its current ATK/DEF.",
     "release_date": "2009-03-03",
     "available_set": [
-        "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "Legendary 5D's Decks",
         "Yu-Gi-Oh! Championship Prize Cards 2025",
-        "GOLD SERIES 3",
-        "QUARTER CENTURY BONANZA",
-        "PREMIUM GOLD: RETURN OF THE BLING",
+        "Legendary 5D's Decks",
         "DUELIST SAGA",
-        "ASTRAL PACK FOUR",
-        "CRIMSON CRISIS",
         "DUELIST PACK - CROW -",
-        "BATTLES OF LEGEND: CRYSTAL REVENGE"
+        "CRIMSON CRISIS",
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "GOLD SERIES 3",
+        "PREMIUM GOLD: RETURN OF THE BLING",
+        "ASTRAL PACK FOUR",
+        "BATTLES OF LEGEND: CRYSTAL REVENGE",
+        "QUARTER CENTURY BONANZA"
     ],
     "related_card": [
         "Against the Wind",

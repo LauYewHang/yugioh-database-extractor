@@ -1,12 +1,14 @@
 {
+    "password": 50282757,
+    "forbidden_limited_status": null,
     "name": "Evil HERO Infernal Sniper",
     "filename": "Evil_HERO_Infernal_Sniper",
     "card_text": "\"Elemental HERO Clayman\" + \"Elemental HERO Burstinatrix\"\nMust be Special Summoned with \"Dark Fusion\". Cannot be destroyed by Spell effects. Once per turn, during your Standby Phase: Inflict 1000 damage to your opponent. This card must be in face-up Defense Position to activate and to resolve this effect.",
     "release_date": "2008-01-26",
     "available_set": [
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "LEGENDARY DUELISTS: SEASON 3",
-        "DUELIST PACK - JADEN YUKI 3 -",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK"
+        "DUELIST PACK - JADEN YUKI 3 -"
     ],
     "related_card": [
         "Apparition",

@@ -1,12 +1,14 @@
 {
+    "password": 37209439,
+    "forbidden_limited_status": null,
     "name": "Dark Contract with Errors",
     "filename": "Dark_Contract_with_Errors",
     "card_text": "Once per turn, if you control a \"D/D\" monster: You can negate all Trap Card effects on the field (other than this card's) for the rest of this turn (even if this card leaves the field). Once per turn, during your Standby Phase: Take 1000 damage.",
     "release_date": "2015-11-06",
     "available_set": [
+        "DIMENSION OF CHAOS",
         "PENDULUM DOMINATION STRUCTURE DECK",
-        "2016 MEGA-TINS MEGA PACK",
-        "DIMENSION OF CHAOS"
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Contract Laundering",

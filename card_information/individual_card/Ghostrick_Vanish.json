@@ -1,11 +1,13 @@
 {
+    "password": 50527144,
+    "forbidden_limited_status": null,
     "name": "Ghostrick Vanish",
     "filename": "Ghostrick_Vanish",
     "card_text": "Reveal 1 \"Ghostrick\" monster in your hand; this turn, \"Ghostrick\" cards you control, and face-down Defense Position monsters you control, cannot be targeted by, or be destroyed by, card effects.",
     "release_date": "2013-11-08",
     "available_set": [
-        "2014 MEGA-TINS MEGA PACK",
-        "SHADOW SPECTERS"
+        "SHADOW SPECTERS",
+        "2014 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Ghostrick Alucard",

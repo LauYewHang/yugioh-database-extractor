@@ -1,11 +1,13 @@
 {
+    "password": 359563,
+    "forbidden_limited_status": null,
     "name": "Evilswarm Nightmare",
     "filename": "Evilswarm_Nightmare",
     "card_text": "2 Level 4 DARK monsters\nWhen your opponent Special Summons a monster(s) (except during the Damage Step): You can detach 1 material from this card; change that Special Summoned monster(s) to face-down Defense Position.",
     "release_date": "2012-09-28",
     "available_set": [
-        "LEGENDARY HERO DECKS",
         "HIDDEN ARSENAL 7 KNIGHT OF STARS",
+        "LEGENDARY HERO DECKS",
         "DUEL TERMINAL 7A"
     ],
     "related_card": [

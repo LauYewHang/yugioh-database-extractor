@@ -1,0 +1,24 @@
+{
+    "password": 50449881,
+    "forbidden_limited_status": null,
+    "name": "Shark Fortress",
+    "filename": "Shark_Fortress",
+    "card_text": "2 Level 5 monsters\nYour opponent cannot target monsters for attacks, except this one. Once per turn: You can detach 1 Xyz Material from this card, then target 1 face-up monster you control; it can make a second attack during each Battle Phase this turn.",
+    "release_date": 1368720000,
+    "available_set": [
+        "LORD OF THE TACHYON GALAXY",
+        "2014 MEGA-TINS MEGA PACK"
+    ],
+    "related_card": [
+        90315086,
+        55697723,
+        613013
+    ],
+    "attribute": 12,
+    "attack": 2400,
+    "defense": 1800,
+    "monster_type": 8,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 5
+}

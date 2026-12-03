@@ -1,0 +1,36 @@
+{
+    "password": 24434049,
+    "forbidden_limited_status": null,
+    "name": "Epurrely Plump",
+    "filename": "Epurrely_Plump",
+    "card_text": "2 Level 2 monsters\nOnce per turn: You can target up to 2 Spells/Traps in the GYs; attach them to this card as material. This is a Quick Effect if this card has \"Purrely Delicious Memory\" as material. Up to thrice per turn, when you activate a \"Purrely\" Quick-Play Spell Card (Quick Effect): You can attach that card on the field to this card as material, then you can banish 1 monster on the field until the End Phase.",
+    "release_date": 1674144000,
+    "available_set": [
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
+        "AMAZING DEFENDERS"
+    ],
+    "related_card": [
+        98049934,
+        52645235,
+        62592805,
+        51822687,
+        83827392,
+        56700100,
+        25550531,
+        55584558,
+        82105704,
+        29599813,
+        10780049,
+        21347668,
+        82983267,
+        79933029,
+        20212491
+    ],
+    "attribute": 15,
+    "attack": 200,
+    "defense": 2100,
+    "monster_type": 17,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 2
+}

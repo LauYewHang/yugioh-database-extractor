@@ -1,16 +1,18 @@
 {
+    "password": 59575539,
+    "forbidden_limited_status": null,
     "name": "Krebons",
     "filename": "Krebons",
     "card_text": "When this card is targeted for an attack: You can pay 800 LP; negate the attack.",
     "release_date": "2008-09-02",
     "available_set": [
-        "TURBO PACK BOOSTER ONE",
         "HIGH-SPEED RIDERS",
+        "BATTLE PACK EPIC DAWN",
+        "TURBO PACK BOOSTER ONE",
         "DUELIST LEAGUE 2010",
+        "THE DUELIST GENESIS",
         "QUARTER CENTURY BONANZA",
         "DUEL TERMINAL 5B",
-        "THE DUELIST GENESIS",
-        "BATTLE PACK EPIC DAWN",
         "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [],

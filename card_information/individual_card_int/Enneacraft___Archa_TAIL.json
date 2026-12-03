@@ -1,0 +1,35 @@
+{
+    "password": 81237046,
+    "forbidden_limited_status": null,
+    "name": "Enneacraft - Archa.TAIL",
+    "filename": "Enneacraft___Archa_TAIL",
+    "card_text": "After this card was flipped face-up, while it is in the Monster Zone, each time a monster(s) is sent to your opponent's GY, they take 900 damage. When your opponent activates a card or effect that would destroy a card(s) on the field (Quick Effect): You can change this face-down card to face-up Defense Position; monsters and \"Enneacraft\" Spells you control cannot be destroyed by card effects for the rest of this turn. You can reveal this card in your hand; Special Summon 1 monster from your hand in face-down Defense Position. You cannot Special Summon the turn you activate this effect, except in face-down Defense Position.",
+    "release_date": 1764864000,
+    "available_set": [
+        "Phantom Revenge"
+    ],
+    "related_card": [
+        92171126,
+        29570824,
+        55965529,
+        82359538,
+        28454232,
+        71801447,
+        54842941,
+        54020393,
+        19504025,
+        80015408,
+        17621695,
+        56187077,
+        44716748
+    ],
+    "attribute": 11,
+    "attack": 3000,
+    "defense": 2500,
+    "monster_type": 7,
+    "monster_card_type": 6146,
+    "level_rank_type": 1,
+    "level_rank_rating": 9,
+    "pendulum_effect": "Each time a monster(s) is flipped face-up, place 1 E.C. Counter on this card. At the end of the Battle Phase, if you have an \"Enneacraft\" card in your other Pendulum Zone: You can target 1 monster your opponent controls with less ATK than this card; destroy it.",
+    "pendulum_scale": 0
+}

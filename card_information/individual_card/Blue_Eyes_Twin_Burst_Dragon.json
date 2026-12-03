@@ -1,14 +1,16 @@
 {
+    "password": 2129638,
+    "forbidden_limited_status": null,
     "name": "Blue-Eyes Twin Burst Dragon",
     "filename": "Blue_Eyes_Twin_Burst_Dragon",
     "card_text": "\"Blue-Eyes White Dragon\" + \"Blue-Eyes White Dragon\"\nMust be either Fusion Summoned, or Special Summoned by sending the above monsters you control to the GY. Cannot be destroyed by battle. Can make up to 2 attacks on monsters during each Battle Phase. At the end of the Damage Step, when this card attacks an opponent's monster, but the opponent's monster was not destroyed by the battle: You can banish that opponent's monster.",
     "release_date": "2016-05-06",
     "available_set": [
-        "SHINING VICTORIES",
         "2017 MEGA-TINS MEGA PACK",
-        "LEGENDARY DUELISTS: SEASON 2",
+        "SHINING VICTORIES",
+        "STRUCTURE DECK: BLUE-EYES WHITE DESTINY",
         "LEGENDARY COLLECTION KAIBA MEGA PACK",
-        "STRUCTURE DECK: BLUE-EYES WHITE DESTINY"
+        "LEGENDARY DUELISTS: SEASON 2"
     ],
     "related_card": [
         "Beacon of White",

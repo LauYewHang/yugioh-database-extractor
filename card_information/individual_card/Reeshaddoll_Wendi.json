@@ -1,11 +1,13 @@
 {
+    "password": 51023024,
+    "forbidden_limited_status": null,
     "name": "Reeshaddoll Wendi",
     "filename": "Reeshaddoll_Wendi",
     "card_text": "FLIP: You can Special Summon 1 \"Shaddoll\" monster from your Deck in face-up or face-down Defense Position, except \"Reeshaddoll Wendi\".\nIf this card is sent to the GY by card effect: You can Special Summon 1 \"Shaddoll\" monster from your Deck in face-down Defense Position, except \"Reeshaddoll Wendi\". You can only use 1 \"Reeshaddoll Wendi\" effect per turn, and only once that turn.",
     "release_date": "2020-02-14",
     "available_set": [
-        "BATTLES OF LEGEND: GLORIOUS GALLERY",
         "2021 TIN OF ANCIENT BATTLES",
+        "BATTLES OF LEGEND: GLORIOUS GALLERY",
         "STRUCTURE DECK: SHADDOLL SHOWDOWN"
     ],
     "related_card": [

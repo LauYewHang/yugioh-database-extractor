@@ -1,14 +1,16 @@
 {
+    "password": 74586817,
+    "forbidden_limited_status": "Forbidden",
     "name": "PSY-Framelord Omega",
     "filename": "PSY_Framelord_Omega",
     "card_text": "1 Tuner + 1+ non-Tuner monsters\nOnce per turn, during the Main Phase (Quick Effect): You can banish both this face-up card from the field and 1 random card from your opponent's hand, face-up, until your next Standby Phase. Once per turn, during your opponent's Standby Phase: You can target 1 banished card; return it to the GY. If this card is in your GY: You can target 1 other card in the GY; shuffle both that card and this card from the GY into the Deck.",
     "release_date": "2015-10-02",
     "available_set": [
-        "25TH ANNIVERSARY RARITY COLLECTION 2",
-        "BATTLES OF LEGEND -LIGHT'S REVENGE-",
-        "MAXIMUM GOLD: EL DORADO",
+        "HIGH-SPEED RIDERS",
         "DUEL OVERLOAD",
-        "HIGH-SPEED RIDERS"
+        "MAXIMUM GOLD: EL DORADO",
+        "BATTLES OF LEGEND -LIGHT'S REVENGE-",
+        "25TH ANNIVERSARY RARITY COLLECTION 2"
     ],
     "related_card": [
         "PSY-Frame Accelerator",

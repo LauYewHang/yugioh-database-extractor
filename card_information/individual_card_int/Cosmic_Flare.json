@@ -1,0 +1,39 @@
+{
+    "password": 84012625,
+    "forbidden_limited_status": null,
+    "name": "Cosmic Flare",
+    "filename": "Cosmic_Flare",
+    "card_text": "Target 1 \"Stardust\" Synchro Monster you control; this turn, if that Synchro Monster you control battles an opponent's monster, shuffle that opponent's monster into the Deck at the start of the Damage Step. If a \"Stardust\" Synchro Monster you control would Tribute itself to activate its effect, you can banish this card from your GY instead.",
+    "release_date": 1490889600,
+    "available_set": [
+        "DUELIST SAGA",
+        "OTS TOURNAMENT PACK 16"
+    ],
+    "related_card": [
+        30983281,
+        36521459,
+        97792247,
+        64880894,
+        89474727,
+        "Stardust Divinity",
+        44508094,
+        76636978,
+        61257789,
+        27196937,
+        37750912,
+        13556444,
+        80244114,
+        20590784,
+        26268488,
+        83994433,
+        37799519,
+        63184227,
+        74892653,
+        35129241,
+        91262474,
+        68543408,
+        95403418
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

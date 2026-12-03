@@ -1,11 +1,13 @@
 {
+    "password": 69073023,
+    "forbidden_limited_status": null,
     "name": "Infinitrack Fortress Megaclops",
     "filename": "Infinitrack_Fortress_Megaclops",
     "card_text": "3 Xyz Monsters\nUnaffected by other monsters' effects, except those of Xyz Monsters. Cannot be destroyed by battle, except with an Xyz Monster. You can target 1 Xyz Monster in your GY and 1 card your opponent controls; Special Summon that monster from your GY, and if you do, attach that opponent's card to it as material, also for the rest of this turn, any damage your opponent takes is halved. You can only use this effect of \"Infinitrack Fortress Megaclops\" once per turn.",
     "release_date": "2019-03-22",
     "available_set": [
-        "2020 TIN OF LOST MEMORIES",
-        "THE INFINITY CHASERS"
+        "THE INFINITY CHASERS",
+        "2020 TIN OF LOST MEMORIES"
     ],
     "related_card": [
         "Heavy Forward",

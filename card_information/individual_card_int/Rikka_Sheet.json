@@ -1,0 +1,24 @@
+{
+    "password": 68941332,
+    "forbidden_limited_status": null,
+    "name": "Rikka Sheet",
+    "filename": "Rikka_Sheet",
+    "card_text": "Target 1 face-up monster your opponent controls, also, you can Tribute 1 Plant monster; players cannot activate that face-up monster's effects on the field this turn, then, if you Tributed a monster when you activated this card, take control of that monster until the End Phase, and if you do, it becomes a Plant monster until the End Phase. You can only activate 1 \"Rikka Sheet\" per turn.",
+    "release_date": 1585756800,
+    "available_set": [
+        "SECRET SLAYERS"
+    ],
+    "related_card": [
+        60880471,
+        71002019,
+        96162588,
+        69164989,
+        76869711,
+        71734607,
+        132308,
+        3828844,
+        32557233
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

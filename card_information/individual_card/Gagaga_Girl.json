@@ -1,13 +1,15 @@
 {
+    "password": 3606728,
+    "forbidden_limited_status": null,
     "name": "Gagaga Girl",
     "filename": "Gagaga_Girl",
     "card_text": "You can target 1 \"Gagaga Magician\" you control; this card's Level becomes the current Level of that monster. An Xyz Monster that was Summoned using only this card and other \"Gagaga\" monsters as material gains this effect.\n\u25cfWhen it is Xyz Summoned: You can target 1 Special Summoned monster your opponent controls; its ATK becomes 0.",
     "release_date": "2012-01-24",
     "available_set": [
-        "DUELIST'S ADVANCE",
-        "ABYSS RISING SPECIAL EDITION",
         "SUPER STARTER V FOR VICTORY",
-        "ORDER OF CHAOS"
+        "ORDER OF CHAOS",
+        "ABYSS RISING SPECIAL EDITION",
+        "DUELIST'S ADVANCE"
     ],
     "related_card": [
         "Dodododwarf Gogogoglove",

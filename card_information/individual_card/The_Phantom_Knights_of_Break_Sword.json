@@ -1,15 +1,17 @@
 {
+    "password": 62709239,
+    "forbidden_limited_status": null,
     "name": "The Phantom Knights of Break Sword",
     "filename": "The_Phantom_Knights_of_Break_Sword",
     "card_text": "2 Level 3 monsters\nOnce per turn: You can detach 1 material from this card, then target 1 card you control and 1 card your opponent controls; destroy them. If this Xyz Summoned card is destroyed: You can target 2 \"The Phantom Knights\" monsters with the same Level in your GY; Special Summon them and increase their Levels by 1, also you cannot Special Summon for the rest of this turn, except DARK monsters.",
     "release_date": "2016-02-12",
     "available_set": [
-        "25TH ANNIVERSARY RARITY COLLECTION 2",
-        "OTS TOURNAMENT PACK 18",
-        "LEGENDARY HERO DECKS",
-        "BATTLES OF LEGEND -LIGHT'S REVENGE-",
         "MAXIMUM GOLD: EL DORADO",
-        "WING RAIDERS"
+        "LEGENDARY HERO DECKS",
+        "WING RAIDERS",
+        "OTS TOURNAMENT PACK 18",
+        "BATTLES OF LEGEND -LIGHT'S REVENGE-",
+        "25TH ANNIVERSARY RARITY COLLECTION 2"
     ],
     "related_card": [
         "Dark Rebellion Xyz Dragon, Four Heavenly Dragons",

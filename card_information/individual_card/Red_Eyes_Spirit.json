@@ -1,13 +1,15 @@
 {
+    "password": 44397496,
+    "forbidden_limited_status": null,
     "name": "Red-Eyes Spirit",
     "filename": "Red_Eyes_Spirit",
     "card_text": "Target 1 \"Red-Eyes\" monster in your GY; Special Summon it.",
     "release_date": "2015-07-17",
     "available_set": [
+        "SPEED DUEL STARTER DECK: DUELISTS OF TOMORROW",
         "DRAGONS OF LEGEND: THE COMPLETE SERIES",
         "SPEED DUEL GX: DUELISTS OF SHADOWS",
         "LEGENDARY DECKS II",
-        "SPEED DUEL STARTER DECK: DUELISTS OF TOMORROW",
         "DRAGONS OF LEGEND 2"
     ],
     "related_card": [
@@ -16,7 +18,7 @@
         "Cards of the Red Stone",
         "Dark Dragon Ritual",
         "Gearfried the Red-Eyes Iron Knight",
-        "Malefic Red-Eyes Black Dragon (Updated from: Malefic Red-Eyes B. Dragon)",
+        "Malefic Red-Eyes Black Dragon",
         "Meteor Black Comet Dragon",
         "Meteor Dragon Red-Eyes Impact",
         "Paladin of Dark Dragon",

@@ -1,12 +1,14 @@
 {
+    "password": 25132288,
+    "forbidden_limited_status": null,
     "name": "Light End Dragon",
     "filename": "Light_End_Dragon",
     "card_text": "1 Tuner + 1 or more non-Tuner LIGHT monsters\nAt attack declaration, if this card battles another monster: You can have this card lose 500 ATK and DEF (permanently), and the monster this card is battling loses 1500 ATK and DEF until the End Phase.",
     "release_date": "2009-05-12",
     "available_set": [
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "RA YELLOW MEGA PACK",
-        "RAGING BATTLE",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK"
+        "RAGING BATTLE"
     ],
     "related_card": [],
     "attribute": "LIGHT",

@@ -1,19 +1,21 @@
 {
+    "password": 96363153,
+    "forbidden_limited_status": null,
     "name": "Tuning",
     "filename": "Tuning",
     "card_text": "Add 1 \"Synchron\" Tuner from your Deck to your hand, then send the top card of your Deck to the GY.",
     "release_date": "2010-11-16",
     "available_set": [
-        "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "Gold Series: Maximum Gold",
+        "QUARTER CENTURY STAMPEDE",
         "Legendary 5D's Decks",
-        "LEGENDARY DUELISTS: SEASON 3",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
         "SYNCHRON EXTREME STRUCTURE DECK",
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "LEGENDARY DUELISTS: MAGICAL HERO",
+        "LEGENDARY DUELISTS: SEASON 3",
         "SHADOW SPECTERS SPECIAL EDITION",
         "STARSTRIKE BLAST",
-        "LEGENDARY DUELISTS: MAGICAL HERO",
-        "QUARTER CENTURY STAMPEDE"
+        "Gold Series: Maximum Gold"
     ],
     "related_card": [
         "Accel Synchron",

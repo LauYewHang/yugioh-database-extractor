@@ -1,11 +1,13 @@
 {
+    "password": 15146890,
+    "forbidden_limited_status": null,
     "name": "Dragonpulse Magician",
     "filename": "Dragonpulse_Magician",
     "card_text": "This boy magician has the gift of seeing the natural lines of energy that run through the earth, which his people call the Pulse of the Dragon. His exuberance and skill put him in high regard with his mentor, the \"Dragonpit Magician\".",
     "release_date": "2015-12-04",
     "available_set": [
-        "PENDULUM EVOLUTION",
-        "MASTER OF PENDULUM STRUCTURE DECK"
+        "MASTER OF PENDULUM STRUCTURE DECK",
+        "PENDULUM EVOLUTION"
     ],
     "related_card": [
         "Acrobatic Magician",

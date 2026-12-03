@@ -1,12 +1,14 @@
 {
+    "password": 19605133,
+    "forbidden_limited_status": null,
     "name": "Naturia Ladybug",
     "filename": "Naturia_Ladybug",
     "card_text": "When you Synchro Summon a \"Naturia\" monster: You can Special Summon this card from your GY. During your Main Phase: You can Tribute this card, then target 1 \"Naturia\" monster you control; it gains 1000 ATK until the end of this turn.",
     "release_date": "2011-01-28",
     "available_set": [
-        "DUEL TERMINAL 4",
+        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH",
         "HIDDEN ARSENAL CHAPTER 1",
-        "HIDDEN ARSENAL 4 TRISHULA'S TRIUMPH"
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "Barkion's Bark",

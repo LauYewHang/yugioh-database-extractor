@@ -1,0 +1,42 @@
+{
+    "password": 86449372,
+    "forbidden_limited_status": null,
+    "name": "TA.I. Strike",
+    "filename": "TA_I__Strike",
+    "card_text": "During damage calculation, if your monster battles an opponent's monster: Your battling monster's ATK becomes that opponent's monster's ATK, during that damage calculation only, also, the controller of any monster destroyed by that battle takes damage equal to its original ATK, at the end of the Damage Step. If your \"@Ignister\" monster would be destroyed by battle, you can banish this card from your GY instead. You can only activate 1 \"TA.I. Strike\" per turn.",
+    "release_date": 1580400000,
+    "available_set": [
+        "2021 TIN OF ANCIENT BATTLES",
+        "IGNITION ASSAULT"
+    ],
+    "related_card": [
+        22933016,
+        15808381,
+        39138610,
+        30118811,
+        42429678,
+        5088741,
+        66192538,
+        74567889,
+        97383507,
+        14146794,
+        78751195,
+        88413677,
+        62111090,
+        24882256,
+        16926971,
+        82257671,
+        55762976,
+        41306080,
+        66102515,
+        61399402,
+        61168637,
+        16020923,
+        11738489,
+        37061511,
+        98506199,
+        3723262
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

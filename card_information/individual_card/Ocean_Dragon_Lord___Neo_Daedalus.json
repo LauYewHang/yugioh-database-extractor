@@ -1,11 +1,13 @@
 {
+    "password": 10485110,
+    "forbidden_limited_status": null,
     "name": "Ocean Dragon Lord - Neo-Daedalus",
     "filename": "Ocean_Dragon_Lord___Neo_Daedalus",
     "card_text": "This card cannot be Normal Summoned or Set. This card cannot be Special Summoned except by Tributing 1 \"Levia-Dragon - Daedalus\". You can send \"Umi\" you control to the Graveyard to send all cards in both players' hands and on the field to the Graveyard, except this card.",
     "release_date": "2005-05-09",
     "available_set": [
-        "WORLD CHAMPIONSHIP 2010 CARD PACK",
-        "STRUCTURE DECK FURY FROM THE DEEP"
+        "STRUCTURE DECK FURY FROM THE DEEP",
+        "WORLD CHAMPIONSHIP 2010 CARD PACK"
     ],
     "related_card": [
         "A Legendary Ocean",

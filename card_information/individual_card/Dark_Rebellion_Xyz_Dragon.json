@@ -1,17 +1,19 @@
 {
+    "password": 16195942,
+    "forbidden_limited_status": null,
     "name": "Dark Rebellion Xyz Dragon",
     "filename": "Dark_Rebellion_Xyz_Dragon",
     "card_text": "2 Level 4 monsters\nYou can detach 2 materials from this card, then target 1 face-up monster your opponent controls; its ATK becomes half its current ATK, and if it does, this card gains that lost ATK.",
     "release_date": "2014-11-07",
     "available_set": [
-        "Gold Series: Maximum Gold",
-        "LEGENDARY HERO DECKS",
         "QUARTER CENTURY STAMPEDE",
-        "STAR PACK ARC-V",
+        "WING RAIDERS",
         "2015 MEGA-TINS",
+        "STAR PACK ARC-V",
+        "LEGENDARY HERO DECKS",
         "THE NEW CHALLENGERS",
         "LEGENDARY DRAGON DECKS",
-        "WING RAIDERS"
+        "Gold Series: Maximum Gold"
     ],
     "related_card": [
         "Astraltopia",

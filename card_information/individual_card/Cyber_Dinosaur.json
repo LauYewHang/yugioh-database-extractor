@@ -1,13 +1,15 @@
 {
+    "password": 39439590,
+    "forbidden_limited_status": null,
     "name": "Cyber Dinosaur",
     "filename": "Cyber_Dinosaur",
     "card_text": "When your opponent Special Summons a monster from their hand (except during the Damage Step): You can Special Summon this card from your hand.",
     "release_date": "2010-08-31",
     "available_set": [
-        "LEGENDARY DRAGON DECKS",
+        "SHONEN JUMP Promotional Card - May 2008 -",
         "CYBER DRAGON REVOLUTION STRUCTURE DECK",
-        "COLLECTIBLE TIN 2010 WAVE 1",
-        "SHONEN JUMP Promotional Card - May 2008 -"
+        "LEGENDARY DRAGON DECKS",
+        "COLLECTIBLE TIN 2010 WAVE 1"
     ],
     "related_card": [
         "Attachment Cybern",

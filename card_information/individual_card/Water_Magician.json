@@ -1,11 +1,13 @@
 {
+    "password": 93343894,
+    "forbidden_limited_status": null,
     "name": "Water Magician",
     "filename": "Water_Magician",
     "card_text": "This monster swamps an opponent with an almost endless supply of water.",
     "release_date": "2002-10-01",
     "available_set": [
-        "TOURNAMENT PACK 2ND SEASON",
-        "OTS TOURNAMENT PACK 4"
+        "OTS TOURNAMENT PACK 4",
+        "TOURNAMENT PACK 2ND SEASON"
     ],
     "related_card": [
         "Marine Beast"

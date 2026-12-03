@@ -1,11 +1,13 @@
 {
+    "password": 47028805,
+    "forbidden_limited_status": null,
     "name": "L Magi Mergy",
     "filename": "L_Magi_Mergy",
     "card_text": "Gains ATK equal to the total Link Rating of the Link Monsters in your GY x 400. During the Main Phase, if this card is in your hand (Quick Effect): You can Tribute 1 Cyberse monster or 1 Link Monster; Special Summon this card. You can only use this effect of \"L Magi Mergy\" once per turn.",
     "release_date": "2024-10-11",
     "available_set": [
-        "RAGE OF THE ABYSS",
-        "2025 MEGA-PACK TIN"
+        "2025 MEGA-PACK TIN",
+        "RAGE OF THE ABYSS"
     ],
     "related_card": [],
     "attribute": "DARK",

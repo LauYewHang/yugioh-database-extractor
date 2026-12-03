@@ -1,0 +1,32 @@
+{
+    "password": 9910360,
+    "forbidden_limited_status": null,
+    "name": "D.3.S. Frog",
+    "filename": "D_3_S__Frog",
+    "card_text": "\"Des Frog\" + \"Des Frog\" + \"Des Frog\"\nA Fusion Summon of this card can only be conducted with the above Fusion Material Monsters. This card gains 500 ATK for each \"Treeborn Frog\" in your Graveyard.",
+    "release_date": 1140192000,
+    "available_set": [
+        "SHADOW OF INFINITY",
+        "DARK REVELATION Volume 4"
+    ],
+    "related_card": [
+        84451804,
+        46239604,
+        81278754,
+        34351849,
+        1357146,
+        20663556,
+        9126351,
+        90809975,
+        23408872,
+        12538374,
+        56052205
+    ],
+    "attribute": 13,
+    "attack": 2500,
+    "defense": 2000,
+    "monster_type": 14,
+    "monster_card_type": 10,
+    "level_rank_type": 1,
+    "level_rank_rating": 8
+}

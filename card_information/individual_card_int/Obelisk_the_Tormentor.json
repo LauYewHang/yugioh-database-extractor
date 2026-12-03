@@ -1,0 +1,43 @@
+{
+    "password": "Obelisk the Tormentor",
+    "forbidden_limited_status": null,
+    "name": "Obelisk the Tormentor",
+    "filename": "Obelisk_the_Tormentor",
+    "card_text": "Requires 3 Tributes to Normal Summon (cannot be Normal Set). This card's Normal Summon cannot be negated. When Normal Summoned, cards and effects cannot be activated. Neither player can target this card with card effects. Once per turn, during the End Phase, if this card was Special Summoned: Send it to the GY. You can Tribute 2 monsters; destroy all monsters your opponent controls. This card cannot declare an attack the turn this effect is activated.",
+    "release_date": 1309449600,
+    "available_set": [
+        "QUARTER CENTURY STAMPEDE",
+        "SHONEN JUMP Promotional Card - January 2010 -",
+        "BATTLE PACK EPIC DAWN",
+        "SPEED DUEL: BATTLE CITY FINALS",
+        "2019 GOLD SARCOPHAGUS TIN",
+        "SHONEN JUMP Scholastic Edition Promotional Card",
+        "Speed Duel: Battle City Box",
+        "QUARTER CENTURY BONANZA",
+        "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS Theatrical Distribution",
+        "BATTLE PACK 2 WAR OF THE GIANTS",
+        "25TH ANNIVERSARY ULTIMATE KAIBA SET",
+        "KING'S COURT",
+        "2016 MEGA-TINS",
+        "RARITY COLLECTION 5",
+        "LEGENDARY DECKS II",
+        "GOLD SERIES 4 PYRAMIDS EDITION",
+        "PREMIUM GOLD",
+        "EGYPTIAN GOD DECK: OBELISK THE TORMENTOR",
+        "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS MOVIE PACK SECRET EDITION Variant Cards"
+    ],
+    "related_card": [
+        79868386,
+        85758066,
+        74875003,
+        79339613,
+        85182315
+    ],
+    "attribute": 17,
+    "attack": 4000,
+    "defense": 4000,
+    "monster_type": 22,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 10
+}

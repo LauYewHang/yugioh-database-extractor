@@ -1,11 +1,13 @@
 {
+    "password": 90407382,
+    "forbidden_limited_status": null,
     "name": "The Kick Man",
     "filename": "The_Kick_Man",
     "card_text": "When this card is Special Summoned, you can equip 1 appropriate Equip Spell Card from your Graveyard to this card.",
     "release_date": "2004-06-01",
     "available_set": [
-        "DARK REVELATION Volume 2",
-        "ANCIENT SANCTUARY"
+        "ANCIENT SANCTUARY",
+        "DARK REVELATION Volume 2"
     ],
     "related_card": [],
     "attribute": "DARK",

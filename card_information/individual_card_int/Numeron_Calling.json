@@ -1,0 +1,21 @@
+{
+    "password": 77402960,
+    "forbidden_limited_status": null,
+    "name": "Numeron Calling",
+    "filename": "Numeron_Calling",
+    "card_text": "If \"Numeron Network\" is in your Field Zone and you control no monsters: Special Summon up to 4 \"Numeron Gate\" Xyz Monsters with different names from your Extra Deck, but banish them during the End Phase, also you can only Normal or Special Summon once for the rest of this turn.",
+    "release_date": 1595520000,
+    "available_set": [
+        "BATTLES OF LEGEND: ARMAGEDDON",
+        "MAXIMUM GOLD: EL DORADO"
+    ],
+    "related_card": [
+        15232745,
+        42230449,
+        78625448,
+        4019153,
+        41418852
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

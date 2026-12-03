@@ -1,11 +1,13 @@
 {
+    "password": 7913375,
+    "forbidden_limited_status": null,
     "name": "Artillery Catapult Turtle",
     "filename": "Artillery_Catapult_Turtle",
     "card_text": "You can Tribute 1 monster; Special Summon 1 \"Gaia The Fierce Knight\" monster, or 1 Level 5 Dragon monster, from your hand or Deck. You can only use this effect of \"Artillery Catapult Turtle\" once per turn.",
     "release_date": "2020-08-07",
     "available_set": [
-        "2021 TIN OF ANCIENT BATTLES",
-        "RISE OF THE DUELIST"
+        "RISE OF THE DUELIST",
+        "2021 TIN OF ANCIENT BATTLES"
     ],
     "related_card": [
         "Arisen Gaia the Fierce Knight",

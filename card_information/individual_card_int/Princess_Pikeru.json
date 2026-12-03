@@ -1,0 +1,22 @@
+{
+    "password": 75917088,
+    "forbidden_limited_status": null,
+    "name": "Princess Pikeru",
+    "filename": "Princess_Pikeru",
+    "card_text": "This card cannot be Normal Summoned or Set. This card cannot be Special Summoned except with \"Trial of the Princesses\". During your Standby Phase, gain 800 Life Points for each monster you control.",
+    "release_date": 1140192000,
+    "available_set": [
+        "SHADOW OF INFINITY",
+        "DARK REVELATION Volume 4"
+    ],
+    "related_card": [
+        72709014
+    ],
+    "attribute": 11,
+    "attack": 2000,
+    "defense": 0,
+    "monster_type": 18,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

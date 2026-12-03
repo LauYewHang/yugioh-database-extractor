@@ -1,0 +1,22 @@
+{
+    "password": 23220863,
+    "forbidden_limited_status": null,
+    "name": "Magical Cavalry of Cxulub",
+    "filename": "Magical_Cavalry_of_Cxulub",
+    "card_text": "This card is unaffected by monsters' activated effects, except Pendulum Monsters'.",
+    "release_date": 1461945600,
+    "available_set": [
+        "SHINING VICTORIES",
+        "SHINING VICTORIES Sneak Peek"
+    ],
+    "related_card": [],
+    "attribute": 15,
+    "attack": 1500,
+    "defense": 1800,
+    "monster_type": 9,
+    "monster_card_type": 4098,
+    "level_rank_type": 1,
+    "level_rank_rating": 4,
+    "pendulum_effect": "",
+    "pendulum_scale": 3
+}

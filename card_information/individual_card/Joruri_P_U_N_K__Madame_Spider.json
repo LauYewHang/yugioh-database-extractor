@@ -1,11 +1,13 @@
 {
+    "password": 82041999,
+    "forbidden_limited_status": null,
     "name": "Joruri-P.U.N.K. Madame Spider",
     "filename": "Joruri_P_U_N_K__Madame_Spider",
     "card_text": "You can pay 600 LP; add 1 \"P.U.N.K.\" Trap from your Deck to your hand. When you activate a \"P.U.N.K.\" card or effect that targets a card your opponent controls (except during the Damage Step) (Quick Effect): You can target 1 face-up monster your opponent controls; its ATK becomes halved until the end of this turn. You can only use each effect of \"Joruri-P.U.N.K. Madame Spider\" once per turn.",
     "release_date": "2022-01-28",
     "available_set": [
-        "THE GRAND CREATORS",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "THE GRAND CREATORS"
     ],
     "related_card": [
         "Gagaku-P.U.N.K. Crash Beat",

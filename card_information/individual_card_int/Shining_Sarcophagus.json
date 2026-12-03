@@ -1,0 +1,30 @@
+{
+    "password": 79791878,
+    "forbidden_limited_status": null,
+    "name": "Shining Sarcophagus",
+    "filename": "Shining_Sarcophagus",
+    "card_text": "Cannot be destroyed by monster effects. You can only use each of the following effects of \"Shining Sarcophagus\" once per turn. During your Main Phase: You can add 1 card that mentions \"Shining Sarcophagus\" from your Deck to your hand, except \"Shining Sarcophagus\". If your opponent Special Summons a monster(s) from the GY (except during the Damage Step): You can discard 1 Spell, then target 1 of those monsters; send it to the GY.",
+    "release_date": 1714060800,
+    "available_set": [
+        "LEGACY OF DESTRUCTION",
+        "MAGNIFICENT MONSTERS",
+        "2025 MEGA-PACK TIN"
+    ],
+    "related_card": [
+        53008933,
+        59016454,
+        2501624,
+        342673,
+        78679226,
+        92110878,
+        2333466,
+        38505587,
+        65726770,
+        39321065,
+        27157727,
+        32270212,
+        5786513
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

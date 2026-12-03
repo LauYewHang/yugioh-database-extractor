@@ -1,22 +1,24 @@
 {
+    "password": 6368038,
+    "forbidden_limited_status": null,
     "name": "Gaia The Fierce Knight",
     "filename": "Gaia_The_Fierce_Knight",
     "card_text": "A knight whose horse travels faster than the wind. His battle-charge is a force to be reckoned with.",
     "release_date": "2002-03-08",
     "available_set": [
-        "DARK LEGENDS",
+        "MILLENNIUM PACK",
         "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM",
-        "SPEED DUEL TOURNAMENT PACK 7",
-        "MAZE OF MUERTOS",
         "YUGI'S LEGENDARY DECKS",
-        "DARK BEGINNING 1",
-        "STARTER DECK YUGI Evolution",
-        "STARTER DECK YUGI",
         "LEGEND OF BLUE EYES WHITE DRAGON",
+        "STARTER DECK YUGI",
+        "STARTER DECK YUGI Evolution",
+        "DARK LEGENDS",
         "RETRO PACK",
+        "MAZE OF MUERTOS",
+        "DARK BEGINNING 1",
         "LEGEND OF BLUE EYES WHITE DRAGON (LC01 25th Anniversary Edition)",
         "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
-        "MILLENNIUM PACK"
+        "SPEED DUEL TOURNAMENT PACK 7"
     ],
     "related_card": [
         "Artillery Catapult Turtle",

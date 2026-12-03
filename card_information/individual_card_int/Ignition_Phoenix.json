@@ -1,0 +1,30 @@
+{
+    "password": 79555535,
+    "forbidden_limited_status": null,
+    "name": "Ignition Phoenix",
+    "filename": "Ignition_Phoenix",
+    "card_text": "All \"Igknight\" monsters on the field gain 300 ATK and DEF. Once per turn: You can target 1 \"Igknight\" card you control; destroy it, and if you do, add 1 \"Igknight\" card from your Deck to your hand.",
+    "release_date": 1438876800,
+    "available_set": [
+        "CLASH OF REBELLIONS",
+        "2016 MEGA-TINS MEGA PACK"
+    ],
+    "related_card": [
+        65872270,
+        67273917,
+        59785059,
+        61639289,
+        96802306,
+        23296404,
+        50407691,
+        24019092,
+        76751255,
+        24131534,
+        97024987,
+        93662626,
+        38848158,
+        56347375
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

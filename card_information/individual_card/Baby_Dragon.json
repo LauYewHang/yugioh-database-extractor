@@ -1,19 +1,21 @@
 {
+    "password": 88819587,
+    "forbidden_limited_status": null,
     "name": "Baby Dragon",
     "filename": "Baby_Dragon",
     "card_text": "Much more than just a child, this dragon is gifted with untapped power.",
     "release_date": "2002-06-26",
     "available_set": [
-        "DARK LEGENDS",
-        "STARTER DECK JOEY",
-        "METAL RAIDERS",
-        "SPEED DUEL: STREETS OF BATTLE CITY",
-        "LEGENDARY DECKS II",
-        "DARK BEGINNING 2",
-        "RETRO PACK",
-        "METAL RAIDERS (LC01 25th Anniversary Edition)",
         "SPEED DUEL STARTER DECK: DUELISTS OF TOMORROW",
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK"
+        "SPEED DUEL: STREETS OF BATTLE CITY",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)",
+        "METAL RAIDERS",
+        "DARK BEGINNING 2",
+        "DARK LEGENDS",
+        "RETRO PACK",
+        "STARTER DECK JOEY",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "LEGENDARY DECKS II"
     ],
     "related_card": [
         "Alligator's Sword Dragon",

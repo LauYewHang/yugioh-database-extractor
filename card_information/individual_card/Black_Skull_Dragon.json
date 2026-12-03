@@ -1,19 +1,22 @@
 {
+    "password": 11901678,
+    "forbidden_limited_status": null,
     "name": "Black Skull Dragon",
     "filename": "Black_Skull_Dragon",
     "card_text": "\"Summoned Skull\" + \"Red-Eyes Black Dragon\"\n\n(This card is always treated as an \"Archfiend\" card.)",
     "release_date": "2002-06-26",
     "available_set": [
-        "DARK LEGENDS",
-        "LEGENDARY DUELISTS: SEASON 1",
-        "METAL RAIDERS",
-        "BOOSTER PACK TIN 2002",
-        "DARK BEGINNING 1",
-        "RETRO PACK",
-        "METAL RAIDERS (LC01 25th Anniversary Edition)",
+        "MILLENNIUM PACK",
         "TOURNAMENT PACK 3RD SEASON",
+        "METAL RAIDERS",
+        "DARK LEGENDS",
+        "RETRO PACK",
+        "BOOSTER PACK TIN 2002",
+        "LEGENDARY DUELISTS: SEASON 1",
+        "GLORIOUS VICTORS",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "MILLENNIUM PACK"
+        "DARK BEGINNING 1",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
     ],
     "related_card": [
         "Archfiend Black Skull Dragon",

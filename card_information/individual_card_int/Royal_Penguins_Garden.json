@@ -1,0 +1,33 @@
+{
+    "password": 80893872,
+    "forbidden_limited_status": null,
+    "name": "Royal Penguins Garden",
+    "filename": "Royal_Penguins_Garden",
+    "card_text": "When this card is activated: You can add 1 \"Penguin\" card from your Deck to your hand, except \"Royal Penguins Garden\". Once per turn, during your Main Phase: You can decrease the Level of 1 \"Penguin\" monster in your hand or face-up field by 1 (until the end of this turn), then discard 1 card. You can only activate 1 \"Royal Penguins Garden\" per turn.",
+    "release_date": 1636041600,
+    "available_set": [
+        "BURST OF DESTINY"
+    ],
+    "related_card": [
+        48531733,
+        12975671,
+        13241004,
+        5628232,
+        79169622,
+        99581584,
+        81306586,
+        32623004,
+        91397409,
+        73640163,
+        36039163,
+        41255165,
+        93920745,
+        14761450,
+        69792699,
+        17679043,
+        76442347,
+        6836211
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

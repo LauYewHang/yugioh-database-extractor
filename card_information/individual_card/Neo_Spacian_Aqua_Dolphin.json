@@ -1,17 +1,19 @@
 {
+    "password": 17955766,
+    "forbidden_limited_status": null,
     "name": "Neo-Spacian Aqua Dolphin",
     "filename": "Neo_Spacian_Aqua_Dolphin",
     "card_text": "Once per turn: You can discard 1 card; look at your opponent's hand and choose 1 monster. If you control a monster with ATK greater than or equal to the ATK of the chosen card, destroy the chosen card, and if you do, inflict 500 damage to your opponent. Otherwise, take 500 damage.",
     "release_date": "2006-08-16",
     "available_set": [
         "BATTLES OF LEGEND: RELENTLESS REVENGE",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "LEGENDARY DUELISTS: SEASON 3",
         "SPEED DUEL GX: MIDTERM DESTRUCTION",
-        "POWER OF THE DUELIST",
         "DUELIST PACK - JADEN YUKI 2 -",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "LEGENDARY DUELISTS: MAGICAL HERO",
-        "RARITY COLLECTION 5"
+        "LEGENDARY DUELISTS: SEASON 3",
+        "RARITY COLLECTION 5",
+        "POWER OF THE DUELIST"
     ],
     "related_card": [
         "Chrysalis Dolphin",

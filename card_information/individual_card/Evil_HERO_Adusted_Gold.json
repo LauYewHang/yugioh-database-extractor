@@ -1,13 +1,15 @@
 {
+    "password": 13650422,
+    "forbidden_limited_status": null,
     "name": "Evil HERO Adusted Gold",
     "filename": "Evil_HERO_Adusted_Gold",
     "card_text": "You can discard this card; add 1 \"Dark Fusion\", or 1 card that mentions it, from your Deck to your hand, except \"Evil HERO Adusted Gold\". You can only use this effect of \"Evil HERO Adusted Gold\" once per turn. Cannot attack unless you control a Fusion Monster.",
     "release_date": "2019-09-27",
     "available_set": [
-        "LEGENDARY DUELISTS: SEASON 3",
+        "QUARTER CENTURY STAMPEDE",
         "LEGENDARY DUELISTS: IMMORTAL DESTINY",
-        "BROTHERS OF LEGEND",
-        "QUARTER CENTURY STAMPEDE"
+        "LEGENDARY DUELISTS: SEASON 3",
+        "BROTHERS OF LEGEND"
     ],
     "related_card": [
         "Apparition",

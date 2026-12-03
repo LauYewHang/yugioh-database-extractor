@@ -1,15 +1,17 @@
 {
+    "password": 66516792,
+    "forbidden_limited_status": null,
     "name": "Serpent Night Dragon",
     "filename": "Serpent_Night_Dragon",
     "card_text": "A dragon created from the soul of a wicked knight.",
     "release_date": "2002-09-16",
     "available_set": [
         "SPEED DUEL STARTER DECKS: ULTIMATE PREDATORS",
+        "SPELL RULER",
         "SPEED DUEL TOURNAMENT PACK 02",
         "TURBO PACK BOOSTER SEVEN",
-        "SPELL RULER (LC01 25th Anniversary Edition)",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "SPELL RULER"
+        "SPELL RULER (LC01 25th Anniversary Edition)"
     ],
     "related_card": [],
     "attribute": "DARK",

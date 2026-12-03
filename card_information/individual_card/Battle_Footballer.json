@@ -1,14 +1,16 @@
 {
+    "password": 48094997,
+    "forbidden_limited_status": null,
     "name": "Battle Footballer",
     "filename": "Battle_Footballer",
     "card_text": "A cyborg with high defense power. Originally it was invented for a football machine.",
     "release_date": "2003-12-01",
     "available_set": [
-        "DARK REVELATION Volume 1",
-        "DARK CRISIS (LC01 25th Anniversary Edition)",
-        "DARK CRISIS (Reprint)",
         "DARK CRISIS",
-        "5D's STARTER DECK DUELIST TOOLBOX"
+        "DARK REVELATION Volume 1",
+        "5D's STARTER DECK DUELIST TOOLBOX",
+        "DARK CRISIS (LC01 25th Anniversary Edition)",
+        "DARK CRISIS (Reprint)"
     ],
     "related_card": [],
     "attribute": "FIRE",

@@ -1,0 +1,30 @@
+{
+    "password": 84281045,
+    "forbidden_limited_status": null,
+    "name": "Vaylantz Wave - Master Phase",
+    "filename": "Vaylantz_Wave___Master_Phase",
+    "card_text": "Once per turn, if a card in the Monster Zone moves to another Monster Zone (except during the Damage Step): You can activate 1 of these effects;\n\u25cfLevel 5 or higher \"Vaylantz\" monsters you currently control gain 1200 ATK until the end of this turn.\n\u25cfSend this face-up card from the Spell & Trap Zone to the GY, then target 1 Effect Monster in your opponent's Main Monster Zone; place that opponent's monster face-up as a Continuous Spell in their Spell & Trap Zone in its same column. (If the zone is occupied, destroy the occupying card.)",
+    "release_date": 1690473600,
+    "available_set": [
+        "DUELIST NEXUS"
+    ],
+    "related_card": [
+        50687050,
+        88919365,
+        40680521,
+        41525660,
+        15130912,
+        49131917,
+        14418464,
+        13291886,
+        76075139,
+        87897777,
+        41802073,
+        60095092,
+        13179234,
+        75952542,
+        49568943
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

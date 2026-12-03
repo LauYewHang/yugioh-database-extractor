@@ -1,4 +1,6 @@
 {
+    "password": 59965151,
+    "forbidden_limited_status": null,
     "name": "Ghost Gardna",
     "filename": "Ghost_Gardna",
     "card_text": "When a face-up monster you control is selected as an attack target, you can change the target to this card. When this card is destroyed and sent to the Graveyard, 1 face-up monster your opponent controls loses 1000 ATK, until the End Phase.",
@@ -6,8 +8,8 @@
     "available_set": [
         "THE DUELIST GENESIS",
         "DUEL TERMINAL 1",
-        "DUEL TERMINAL - PREVIEW WAVE 2",
-        "DUELIST PACK - YUSEI -"
+        "DUELIST PACK - YUSEI -",
+        "DUEL TERMINAL - PREVIEW WAVE 2"
     ],
     "related_card": [],
     "attribute": "DARK",

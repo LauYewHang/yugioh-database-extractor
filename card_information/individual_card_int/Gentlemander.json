@@ -1,0 +1,23 @@
+{
+    "password": 54635862,
+    "forbidden_limited_status": null,
+    "name": "Gentlemander",
+    "filename": "Gentlemander",
+    "card_text": "When an opponent's monster declares an attack: You can Special Summon this card from your hand. Your opponent's monsters cannot attack any monsters, except this one.",
+    "release_date": 1371139200,
+    "available_set": [
+        "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2",
+        "SPEED DUEL STARTER DECKS: ULTIMATE PREDATORS",
+        "BATTLE PACK 3 MONSTER LEAGUE",
+        "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS",
+        "SUPER STARTER Power-Up Pack"
+    ],
+    "related_card": [],
+    "attribute": 11,
+    "attack": 1200,
+    "defense": 1000,
+    "monster_type": 20,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

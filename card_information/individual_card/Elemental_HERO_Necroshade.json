@@ -1,16 +1,18 @@
 {
+    "password": 89252153,
+    "forbidden_limited_status": null,
     "name": "Elemental HERO Necroshade",
     "filename": "Elemental_HERO_Necroshade",
     "card_text": "Once, while this card is in the GY, you can Normal Summon 1 Level 5 or higher \"Elemental HERO\" monster without Tributing.",
     "release_date": "2006-01-10",
     "available_set": [
-        "SPEED DUEL GX: DUEL ACADEMY BOX",
-        "HERO STRIKE STRUCTURE DECK",
-        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "RA YELLOW MEGA PACK",
+        "Yu-Gi-Oh! GX Duel Academy Bundles",
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
         "STARTER DECK JADEN YUKI",
-        "DUEL TERMINAL 4",
-        "Yu-Gi-Oh! GX Duel Academy Bundles"
+        "HERO STRIKE STRUCTURE DECK",
+        "DUEL TERMINAL 4"
     ],
     "related_card": [
         "A Hero Lives",

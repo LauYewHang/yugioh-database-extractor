@@ -1,0 +1,27 @@
+{
+    "password": 21420702,
+    "forbidden_limited_status": null,
+    "name": "Tri-Blaze Accelerator",
+    "filename": "Tri_Blaze_Accelerator",
+    "card_text": "Activate this card by sending 1 face-up \"Blaze Accelerator\" you control to the GY. During your Main Phase: You can target 1 monster your opponent controls; send 1 Pyro monster from your hand to the GY, and if you do, destroy that target, and if you do that, inflict 500 damage to your opponent. Your monsters cannot attack the turn you activate this effect.",
+    "release_date": 1179244800,
+    "available_set": [
+        "FORCE OF THE BREAKER",
+        "LEGENDARY DUELISTS: SOULBURNING VOLCANO",
+        "SPEED DUEL GX: DUEL ACADEMY BOX"
+    ],
+    "related_card": [
+        69537999,
+        52198054,
+        4059313,
+        85250352,
+        32543380,
+        46412900,
+        59805313,
+        76459806,
+        69750546,
+        68815401
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

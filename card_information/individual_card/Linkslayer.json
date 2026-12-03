@@ -1,12 +1,14 @@
 {
+    "password": 35595518,
+    "forbidden_limited_status": null,
     "name": "Linkslayer",
     "filename": "Linkslayer",
     "card_text": "If you control no monsters, you can Special Summon this card (from your hand). Once per turn: You can discard up to 2 cards, then target that many Spells/Traps on the field; destroy them.",
     "release_date": "2017-07-21",
     "available_set": [
         "STARTER DECK CODEBREAKER",
-        "STAR PACK: VRAINS",
-        "STARTER DECK - LINK STRIKE -"
+        "STARTER DECK - LINK STRIKE -",
+        "STAR PACK: VRAINS"
     ],
     "related_card": [],
     "attribute": "EARTH",

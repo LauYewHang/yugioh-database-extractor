@@ -1,11 +1,13 @@
 {
+    "password": 68477598,
+    "forbidden_limited_status": null,
     "name": "Pendulum Hole",
     "filename": "Pendulum_Hole",
     "card_text": "When a monster(s) would be Pendulum Summoned: Negate the Pendulum Summon, and if you do, shuffle that monster(s) into the Deck.",
     "release_date": "2016-08-05",
     "available_set": [
-        "THE DARK ILLUSION",
-        "2017 MEGA-TINS MEGA PACK"
+        "2017 MEGA-TINS MEGA PACK",
+        "THE DARK ILLUSION"
     ],
     "related_card": [
         "Duelist Alliance",

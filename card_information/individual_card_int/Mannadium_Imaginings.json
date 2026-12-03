@@ -1,0 +1,31 @@
+{
+    "password": 19671433,
+    "forbidden_limited_status": null,
+    "name": "Mannadium Imaginings",
+    "filename": "Mannadium_Imaginings",
+    "card_text": "Reveal 1 \"Mannadium\" monster or \"Visas Starfrost\" in your hand; draw 2 cards, then place 1 card from your hand on the bottom of the Deck. You can banish this card from your GY, then target 1 monster you control with 1500 ATK/2100 DEF; treat it as a Tuner until the end of this turn. You can only use each effect of \"Mannadium Imaginings\" once per turn.",
+    "release_date": 1683216000,
+    "available_set": [
+        "CYBERSTORM ACCESS",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
+    ],
+    "related_card": [
+        45065541,
+        71164684,
+        17272964,
+        44760562,
+        90465153,
+        18158393,
+        71277255,
+        80621253,
+        21368273,
+        58019984,
+        82460246,
+        7436169,
+        821049,
+        14391625,
+        56099748
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

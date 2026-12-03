@@ -1,14 +1,16 @@
 {
+    "password": 50078320,
+    "forbidden_limited_status": null,
     "name": "Engraver of the Mark",
     "filename": "Engraver_of_the_Mark",
     "card_text": "When your opponent activates a card or effect by declaring exactly 1 card name (Quick Effect): You can send this card from your hand to the GY; declare 1 other card name. The card name your opponent declared becomes the card name declared by this effect. Once per turn (Quick Effect): You can target 1 face-up card on the field; destroy it during the End Phase of the next turn.",
     "release_date": "2015-12-10",
     "available_set": [
-        "GENESIS IMPACT",
-        "2016 MEGA-TINS MEGA PACK",
-        "BREAKERS OF SHADOW",
         "CLASH OF REBELLIONS SPECIAL EDITION (US)",
-        "DIMENSION OF CHAOS SPECIAL EDITION (UK)"
+        "DIMENSION OF CHAOS SPECIAL EDITION (UK)",
+        "2016 MEGA-TINS MEGA PACK",
+        "GENESIS IMPACT",
+        "BREAKERS OF SHADOW"
     ],
     "related_card": [],
     "attribute": "DARK",

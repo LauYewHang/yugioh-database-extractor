@@ -1,18 +1,20 @@
 {
+    "password": 95727991,
+    "forbidden_limited_status": null,
     "name": "Catapult Turtle",
     "filename": "Catapult_Turtle",
     "card_text": "Once per turn: You can Tribute 1 monster; inflict damage to your opponent equal to half the Tributed monster's ATK on the field.",
     "release_date": "2002-06-26",
     "available_set": [
-        "DARK LEGENDS",
-        "METAL RAIDERS",
         "DUELIST LEAGUE 18",
         "YUGI'S LEGENDARY DECKS",
+        "METAL RAIDERS",
         "DARK BEGINNING 2",
-        "RETRO PACK",
-        "METAL RAIDERS (LC01 25th Anniversary Edition)",
         "DUELIST PACK - YUGI -",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
+        "DARK LEGENDS",
+        "RETRO PACK",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
     ],
     "related_card": [],
     "attribute": "WATER",

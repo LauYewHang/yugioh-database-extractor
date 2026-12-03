@@ -1,11 +1,13 @@
 {
+    "password": 56746202,
+    "forbidden_limited_status": null,
     "name": "Scrap Chimera",
     "filename": "Scrap_Chimera",
     "card_text": "Cannot be used as Synchro Material, except for the Synchro Summon of a \"Scrap\" monster, and all other materials must be \"Scrap\" monsters. When this card is Normal Summoned: You can target 1 \"Scrap\" Tuner in your GY; Special Summon that target.",
     "release_date": "2010-08-17",
     "available_set": [
-        "RARITY COLLECTION 5",
         "DUELIST REVOLUTION",
+        "RARITY COLLECTION 5",
         "MAXIMUM GOLD: EL DORADO"
     ],
     "related_card": [

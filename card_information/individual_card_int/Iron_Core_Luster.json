@@ -1,0 +1,17 @@
+{
+    "password": 34545235,
+    "forbidden_limited_status": null,
+    "name": "Iron Core Luster",
+    "filename": "Iron_Core_Luster",
+    "card_text": "Reveal 1 \"Iron Core of Koa'ki Meiru\" in your hand. Negate the activation of your opponent's Spell or Trap Card, and destroy it.",
+    "release_date": 1251734400,
+    "available_set": [
+        "ANCIENT PROPHECY"
+    ],
+    "related_card": [
+        36623431,
+        80839052
+    ],
+    "spell_trap_type": 2,
+    "icon": 21
+}

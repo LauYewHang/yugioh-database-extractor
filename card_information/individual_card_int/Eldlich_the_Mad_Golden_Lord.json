@@ -1,0 +1,33 @@
+{
+    "password": 74889525,
+    "forbidden_limited_status": null,
+    "name": "Eldlich the Mad Golden Lord",
+    "filename": "Eldlich_the_Mad_Golden_Lord",
+    "card_text": "1 \"Eldlich\" monster + 1 Level 5 or higher Zombie monster\nThis card's name becomes \"Eldlich the Golden Lord\" while on the field. Cannot be destroyed by battle or card effects. You can Tribute 1 Zombie monster, then target 1 face-up monster your opponent controls; take control of it, but it cannot attack or activate its effects this turn. You can only use this effect of \"Eldlich the Mad Golden Lord\" once per turn.",
+    "release_date": 1612454400,
+    "available_set": [
+        "BLAZING VORTEX",
+        "MAXIMUM GOLD: EL DORADO"
+    ],
+    "related_card": [
+        20590515,
+        31434645,
+        92379223,
+        95440946,
+        68829754,
+        20612097,
+        22669793,
+        94224458,
+        43143567,
+        56984514,
+        67007102,
+        93191801
+    ],
+    "attribute": 11,
+    "attack": 3800,
+    "defense": 3500,
+    "monster_type": 2,
+    "monster_card_type": 10,
+    "level_rank_type": 1,
+    "level_rank_rating": 10
+}

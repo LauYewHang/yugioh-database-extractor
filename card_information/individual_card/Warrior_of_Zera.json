@@ -1,11 +1,13 @@
 {
+    "password": 66073051,
+    "forbidden_limited_status": null,
     "name": "Warrior of Zera",
     "filename": "Warrior_of_Zera",
     "card_text": "A wandering warrior who seeks the sanctuary where he can gain the power of the Archlords. To escape the temptation of evil fiends, he fights solo day by day.",
     "release_date": "2004-06-01",
     "available_set": [
-        "STARTER DECK 2006",
         "ANCIENT SANCTUARY",
+        "STARTER DECK 2006",
         "DARK REVELATION Volume 2"
     ],
     "related_card": [

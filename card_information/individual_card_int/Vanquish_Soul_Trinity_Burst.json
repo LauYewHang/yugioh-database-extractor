@@ -1,0 +1,31 @@
+{
+    "password": 53330789,
+    "forbidden_limited_status": null,
+    "name": "Vanquish Soul Trinity Burst",
+    "filename": "Vanquish_Soul_Trinity_Burst",
+    "card_text": "Target 1 \"Vanquish Soul\" monster you control; Special Summon up to 2 \"Vanquish Soul\" monsters from your hand, with different names from each other, neither of which has the same original Attribute as the targeted monster (but negate their effects and return them to the hand during the End Phase), then you can return to the hand all cards your opponent controls that are in the same columns as the targeted monster you control and the monster(s) Special Summoned by this effect. You can only activate 1 \"Vanquish Soul Trinity Burst\" per turn.",
+    "release_date": 1685635200,
+    "available_set": [
+        "WILD SURVIVORS"
+    ],
+    "related_card": [
+        28168628,
+        54562327,
+        27345070,
+        91073013,
+        80738884,
+        29280200,
+        91951471,
+        92895501,
+        93156774,
+        9091064,
+        66401502,
+        55688914,
+        29302858,
+        77894049,
+        60883493,
+        35550352
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

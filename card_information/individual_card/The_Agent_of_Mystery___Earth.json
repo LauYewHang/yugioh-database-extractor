@@ -1,12 +1,14 @@
 {
+    "password": 91188343,
+    "forbidden_limited_status": null,
     "name": "The Agent of Mystery - Earth",
     "filename": "The_Agent_of_Mystery___Earth",
     "card_text": "When this card is Normal Summoned: You can add 1 \"The Agent\" monster from your Deck to your hand, except \"The Agent of Mystery - Earth\" or, if \"The Sanctuary in the Sky\" is on the field, you can add 1 \"Master Hyperion\" from your Deck to your hand instead.",
     "release_date": "2011-06-14",
     "available_set": [
         "LOST SANCTUARY STRUCTURE DECK",
-        "GHOSTS FROM THE PAST: THE 2ND HAUNTING",
-        "QUARTER CENTURY STAMPEDE"
+        "QUARTER CENTURY STAMPEDE",
+        "GHOSTS FROM THE PAST: THE 2ND HAUNTING"
     ],
     "related_card": [
         "Celestial Knightlord Parshath",

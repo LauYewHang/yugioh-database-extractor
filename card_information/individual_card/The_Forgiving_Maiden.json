@@ -1,11 +1,13 @@
 {
+    "password": 84080938,
+    "forbidden_limited_status": null,
     "name": "The Forgiving Maiden",
     "filename": "The_Forgiving_Maiden",
     "card_text": "Offer this face-up card as a Tribute to return to your hand 1 of your monsters destroyed as a result of battle during this turn.",
     "release_date": "2003-03-01",
     "available_set": [
-        "DARK BEGINNING 1",
-        "LABYRINTH OF NIGHTMARE"
+        "LABYRINTH OF NIGHTMARE",
+        "DARK BEGINNING 1"
     ],
     "related_card": [
         "St. Joan"

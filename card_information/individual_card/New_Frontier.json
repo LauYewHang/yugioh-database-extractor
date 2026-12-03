@@ -1,12 +1,14 @@
 {
+    "password": 56787189,
+    "forbidden_limited_status": null,
     "name": "New Frontier",
     "filename": "New_Frontier",
     "card_text": "If your opponent Special Summons a Ritual, Fusion, Synchro, Xyz, and/or Link Monster(s) (except during the Damage Step): You can activate 1 of these effects;\n\u25cfAdd 1 \"Fallen of Albaz\", or 1 monster that mentions it, from your Deck to your hand.\n\u25cfSpecial Summon 1 \"Fallen of Albaz\", or 1 monster that mentions it, from your hand.\nYou can only use each effect of \"New Frontier\" once per turn.",
     "release_date": "2023-05-05",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
         "CYBERSTORM ACCESS",
-        "RARITY COLLECTION 5"
+        "RARITY COLLECTION 5",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [
         "Alba System Dogmatikalamity",

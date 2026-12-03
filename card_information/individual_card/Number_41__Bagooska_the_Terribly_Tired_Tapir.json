@@ -1,15 +1,17 @@
 {
+    "password": 90590303,
+    "forbidden_limited_status": "Forbidden",
     "name": "Number 41: Bagooska the Terribly Tired Tapir",
     "filename": "Number_41__Bagooska_the_Terribly_Tired_Tapir",
     "card_text": "2 Level 4 monsters\nOnce per turn, during your Standby Phase, detach 1 material from this card. If you cannot, destroy it. This Attack Position card cannot be destroyed by your opponent's card effects. Your opponent cannot target this Attack Position card with card effects. While this card is in face-up Defense Position, change all face-up monsters on the field to Defense Position, also negate the activated effects of monsters that were in Defense Position when that effect was activated.",
     "release_date": "2017-10-20",
     "available_set": [
-        "LEGENDARY MODERN DECKS 2026",
-        "CIRCUIT BREAK",
+        "MAXIMUM GOLD: EL DORADO",
         "BATTLES OF LEGEND: RELENTLESS REVENGE",
+        "CIRCUIT BREAK",
+        "LEGENDARY MODERN DECKS 2026",
         "VALIANT SMASHERS",
-        "YU-GI-OH! ADVENT CALENDAR 2018",
-        "MAXIMUM GOLD: EL DORADO"
+        "YU-GI-OH! ADVENT CALENDAR 2018"
     ],
     "related_card": [
         "Abyss Shark",

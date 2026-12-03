@@ -1,0 +1,37 @@
+{
+    "password": 1487805,
+    "forbidden_limited_status": null,
+    "name": "Cosmic Slicer Zer'oll",
+    "filename": "Cosmic_Slicer_Zer_oll",
+    "card_text": "2+ Reptile monsters\nMonsters your opponent controls with A-Counters are changed to Defense Position, also neither player can activate their effects. You can only use each of the following effects of \"Cosmic Slicer Zer'oll\" once per turn. If this card is Link Summoned: You can add 1 card from your Deck to your hand that has an effect that places A-Counter(s). You can remove 2 A-Counters from anywhere on the field; immediately after this effect resolves, Normal Summon 1 Reptile monster.",
+    "release_date": 1628784000,
+    "available_set": [
+        "DAWN OF MAJESTY"
+    ],
+    "related_card": [
+        34541863,
+        64163367,
+        91231901,
+        73262676,
+        15475415,
+        62437709,
+        64160836,
+        63253763,
+        74974229,
+        25920413,
+        58066722,
+        98719226,
+        99342953,
+        2561846,
+        68319538,
+        51192573,
+        39163598
+    ],
+    "attribute": 11,
+    "attack": 2600,
+    "defense": null,
+    "monster_type": 20,
+    "monster_card_type": 8194,
+    "link_rating": 3,
+    "link_arrow": 266
+}

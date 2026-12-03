@@ -1,12 +1,14 @@
 {
+    "password": 20788863,
+    "forbidden_limited_status": null,
     "name": "Salamangreat Gift",
     "filename": "Salamangreat_Gift",
     "card_text": "You can discard 1 \"Salamangreat\" monster; send 1 \"Salamangreat\" monster from your Deck to the GY, then draw 1 card. If you control a \"Salamangreat\" Link Monster that was Link Summoned using a monster with its same name as material: You can discard 1 \"Salamangreat\" monster; draw 2 cards. You can only use 1 \"Salamangreat Gift\" effect per turn, and only once that turn.",
     "release_date": "2018-10-19",
     "available_set": [
         "2019 GOLD SARCOPHAGUS TIN MEGA PACK",
-        "SOUL FUSION",
-        "STRUCTURE DECK: SOULBURNER"
+        "STRUCTURE DECK: SOULBURNER",
+        "SOUL FUSION"
     ],
     "related_card": [
         "Burning Draw",

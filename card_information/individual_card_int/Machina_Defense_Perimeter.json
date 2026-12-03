@@ -1,0 +1,27 @@
+{
+    "password": 13247801,
+    "forbidden_limited_status": null,
+    "name": "Machina Defense Perimeter",
+    "filename": "Machina_Defense_Perimeter",
+    "card_text": "While you control a Level 7 or higher Machine monster, your opponent's monsters cannot target Level 6 or lower Machine monsters you control for attacks, also your opponent cannot target them with card effects. If a face-up Machine monster(s) you control is destroyed by battle or card effect: You can target 1 Machine monster in your GY; add it to your hand. You can only use this effect of \"Machina Defense Perimeter\" once per turn.",
+    "release_date": 1587052800,
+    "available_set": [
+        "STRUCTURE DECK: MECHANIZED MADNESS"
+    ],
+    "related_card": [
+        23469398,
+        42940404,
+        50863093,
+        51617185,
+        59741415,
+        85136114,
+        86852702,
+        54563536,
+        46033517,
+        23782705,
+        60999392,
+        45674286
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

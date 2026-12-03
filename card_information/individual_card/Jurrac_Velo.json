@@ -1,12 +1,14 @@
 {
+    "password": 59312550,
+    "forbidden_limited_status": null,
     "name": "Jurrac Velo",
     "filename": "Jurrac_Velo",
     "card_text": "When this Attack Position card you control is destroyed by battle and sent to your GY: You can Special Summon 1 \"Jurrac\" monster with 1700 or less ATK from your Deck.",
     "release_date": "2010-05-25",
     "available_set": [
-        "HIDDEN ARSENAL 2",
         "DUEL TERMINAL 2",
-        "BATTLES OF LEGEND: MONSTER MAYHEM"
+        "BATTLES OF LEGEND: MONSTER MAYHEM",
+        "HIDDEN ARSENAL 2"
     ],
     "related_card": [
         "Jurrac Aeolo",

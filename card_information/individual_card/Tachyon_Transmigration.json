@@ -1,14 +1,16 @@
 {
+    "password": 8038143,
+    "forbidden_limited_status": null,
     "name": "Tachyon Transmigration",
     "filename": "Tachyon_Transmigration",
     "card_text": "If you control a \"Galaxy-Eyes\" monster: Activate as Chain Link 2 or higher; negate the activations of your opponent's Spell/Trap Cards and monster effects activated before this card in this Chain, and if you do, shuffle the negated cards on the field into the Deck. If you control a \"Galaxy-Eyes Tachyon Dragon\" monster, you can activate this card from your hand.",
     "release_date": "2015-04-17",
     "available_set": [
-        "Gold Series: Maximum Gold",
+        "QUARTER CENTURY STAMPEDE",
         "OTS TOURNAMENT PACK 9",
         "MAZE OF THE MASTER",
         "WORLD SUPERSTARS",
-        "QUARTER CENTURY STAMPEDE"
+        "Gold Series: Maximum Gold"
     ],
     "related_card": [
         "Divine Golden Shadow Dragon Dragluxion",

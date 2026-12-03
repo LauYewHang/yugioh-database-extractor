@@ -1,11 +1,13 @@
 {
+    "password": 821049,
+    "forbidden_limited_status": null,
     "name": "Visas Amritara",
     "filename": "Visas_Amritara",
     "card_text": "1+ Tuners + 1 LIGHT monster\nThis card's name becomes \"Visas Starfrost\" while on the field. You can only use each of the following effects of \"Visas Amritara\" once per turn. If this card is Synchro Summoned: You can add 1 Spell/Trap that mentions \"Visas Starfrost\" from your Deck to your hand. During your Main Phase: You can destroy 1 monster you control, also all Synchro Monsters you control will gain 800 ATK this turn.",
     "release_date": "2023-07-28",
     "available_set": [
-        "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "DUELIST NEXUS"
+        "DUELIST NEXUS",
+        "25TH ANNIVERSARY TIN: DUELING MIRRORS"
     ],
     "related_card": [
         "A Shattered, Colorless Realm",

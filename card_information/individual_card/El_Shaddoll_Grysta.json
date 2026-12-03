@@ -1,12 +1,14 @@
 {
+    "password": 48424886,
+    "forbidden_limited_status": null,
     "name": "El Shaddoll Grysta",
     "filename": "El_Shaddoll_Grysta",
     "card_text": "1 \"Shaddoll\" monster + 1 FIRE monster\nMust first be Fusion Summoned. When your opponent would Special Summon a monster(s) while you have a \"Shaddoll\" card in your hand (Quick Effect): You can negate the Summon, and if you do, destroy that monster, then send 1 \"Shaddoll\" card from your hand to the GY. You can only use this effect of \"El Shaddoll Grysta\" once per turn. If this card is sent to the GY: You can target 1 \"Shaddoll\" Spell/Trap in your GY; add it to your hand.",
     "release_date": "2014-11-07",
     "available_set": [
+        "THE NEW CHALLENGERS",
         "2015 MEGA-TINS MEGA PACK",
-        "STRUCTURE DECK: SHADDOLL SHOWDOWN",
-        "THE NEW CHALLENGERS"
+        "STRUCTURE DECK: SHADDOLL SHOWDOWN"
     ],
     "related_card": [
         "Curse of the Shadow Prison",

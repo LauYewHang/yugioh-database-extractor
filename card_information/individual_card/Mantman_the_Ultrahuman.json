@@ -1,11 +1,13 @@
 {
+    "password": 22916418,
+    "forbidden_limited_status": null,
     "name": "Mantman the Ultrahuman",
     "filename": "Mantman_the_Ultrahuman",
     "card_text": "Cannot be Tributed, or be destroyed by battle, while face-up on the field. You can only use each of the following effects of \"Mantman the Ultrahuman\" once per turn. If your opponent controls a face-up card you own: You can Special Summon this card from your hand. During the End Phase, if this card was Normal or Special Summoned this turn: You can place this card on the bottom of the Deck, then you can return 1 face-up card on the field you own to your hand.",
     "release_date": "2024-10-11",
     "available_set": [
-        "RAGE OF THE ABYSS",
-        "2025 MEGA-PACK TIN"
+        "2025 MEGA-PACK TIN",
+        "RAGE OF THE ABYSS"
     ],
     "related_card": [],
     "attribute": "LIGHT",

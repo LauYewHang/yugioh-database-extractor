@@ -1,12 +1,14 @@
 {
+    "password": 33823832,
+    "forbidden_limited_status": null,
     "name": "Performapal Fire Mufflerlion",
     "filename": "Performapal_Fire_Mufflerlion",
     "card_text": "Once per turn, if a Pendulum Monster you control destroys an opponent's monster by battle, after damage calculation: You can make that monster you control gain 200 ATK until the end of the Battle Phase, and if you do, it can make a second attack in a row.",
     "release_date": "2015-01-16",
     "available_set": [
+        "STAR PACK ARC-V",
         "2015 MEGA-TINS MEGA PACK",
-        "SECRETS OF ETERNITY",
-        "STAR PACK ARC-V"
+        "SECRETS OF ETERNITY"
     ],
     "related_card": [
         "Bubble Barrier",

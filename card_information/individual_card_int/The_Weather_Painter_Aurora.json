@@ -1,0 +1,35 @@
+{
+    "password": 27784944,
+    "forbidden_limited_status": null,
+    "name": "The Weather Painter Aurora",
+    "filename": "The_Weather_Painter_Aurora",
+    "card_text": "When this card is Normal Summoned: You can place 1 \"The Weather\" Spell/Trap from your hand, Deck, or GY face-up in your Spell & Trap Zone. Your opponent cannot target \"The Weather\" Spells/Traps you control with card effects, also they cannot be destroyed by your opponent's card effects. Once per turn, during the Standby Phase of the turn after this card was banished from the field to activate a \"The Weather\" card's effect: You can Special Summon this banished card.",
+    "release_date": 1510848000,
+    "available_set": [
+        "SPIRIT WARRIORS"
+    ],
+    "related_card": [
+        52834429,
+        53956001,
+        18720257,
+        28806532,
+        95515518,
+        92411493,
+        54178659,
+        65017789,
+        54895237,
+        91299846,
+        74218258,
+        27561302,
+        80577258,
+        89355716,
+        16849715
+    ],
+    "attribute": 12,
+    "attack": 2200,
+    "defense": 2000,
+    "monster_type": 17,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

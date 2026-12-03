@@ -1,15 +1,17 @@
 {
+    "password": 79965360,
+    "forbidden_limited_status": null,
     "name": "Amazoness Heirloom",
     "filename": "Amazoness_Heirloom",
     "card_text": "Equip only to an \"Amazoness\" monster. The first time the equipped monster would be destroyed by battle each turn, it is not destroyed. After damage calculation, if the equipped monster attacked a monster: Destroy the attacked monster.",
     "release_date": "2010-08-17",
     "available_set": [
+        "SPEED DUEL STARTER DECK: DUELISTS OF TOMORROW",
         "DUELIST REVOLUTION",
-        "SPEED DUEL GX: DUELISTS OF SHADOWS",
-        "SPEED DUEL STARTER DECK: DUELISTS OF TOMORROW"
+        "SPEED DUEL GX: DUELISTS OF SHADOWS"
     ],
     "related_card": [
-        "Amazoness Archer (Updated from: Amazon Archer)",
+        "Amazoness Archer",
         "Amazoness Archers",
         "Amazoness Augusta",
         "Amazoness Baby Tiger",

@@ -1,11 +1,13 @@
 {
+    "password": 39138610,
+    "forbidden_limited_status": null,
     "name": "Allied Code Talker @Ignister",
     "filename": "Allied_Code_Talker__Ignister",
     "card_text": "3+ Effect Monsters\nIf this card is Link Summoned: You can Special Summon as many Cyberse monsters with 2300 ATK from your GY as possible to your zones this card points to, and if you do, this card gains 500 ATK for each, also you cannot Special Summon for the rest of this turn. When your opponent activates a card or effect (Quick Effect): You can Tribute 1 of your Link Monsters this card points to; negate the activation, and if you do, banish that card. You can only use this effect of \"Allied Code Talker @Ignister\" once per turn.",
     "release_date": "2025-05-02",
     "available_set": [
-        "ALLIANCE INSIGHT",
-        "LIMITED PACK WORLD CHAMPIONSHIP 2026"
+        "LIMITED PACK WORLD CHAMPIONSHIP 2026",
+        "ALLIANCE INSIGHT"
     ],
     "related_card": [
         "A.I. Challenge You",

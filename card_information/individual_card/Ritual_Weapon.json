@@ -1,13 +1,15 @@
 {
+    "password": 54351224,
+    "forbidden_limited_status": null,
     "name": "Ritual Weapon",
     "filename": "Ritual_Weapon",
     "card_text": "Equip only to a Level 6 or lower Ritual Monster. It gains 1500 ATK/DEF.",
     "release_date": "2004-10-01",
     "available_set": [
-        "SPEED DUEL GX: DUEL ACADEMY BOX",
-        "SOUL OF THE DUELIST",
         "DARK REVELATION Volume 3",
-        "THE SECRET FORCES"
+        "THE SECRET FORCES",
+        "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "SOUL OF THE DUELIST"
     ],
     "related_card": [
         "Aquamirror Illusion",

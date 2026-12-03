@@ -1,0 +1,16 @@
+{
+    "password": 16437822,
+    "forbidden_limited_status": null,
+    "name": "Flint Missile",
+    "filename": "Flint_Missile",
+    "card_text": "Destroy 1 monster equipped with \"Flint\". You can return this card to your Deck instead of sending it to the Graveyard after it resolves.",
+    "release_date": 1187107200,
+    "available_set": [
+        "TACTICAL EVOLUTION"
+    ],
+    "related_card": [
+        75560629
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

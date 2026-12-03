@@ -1,4 +1,6 @@
 {
+    "password": 8201910,
+    "forbidden_limited_status": null,
     "name": "Star Boy",
     "filename": "Star_Boy",
     "card_text": "As long as this card remains face-up on the field, increase the ATK of all WATER monsters by 500 points and decrease the ATK of all FIRE monsters by 400 points.",
@@ -6,8 +8,8 @@
     "available_set": [
         "METAL RAIDERS",
         "STRUCTURE DECK FURY FROM THE DEEP",
-        "METAL RAIDERS (LC01 25th Anniversary Edition)",
-        "DARK BEGINNING 2"
+        "DARK BEGINNING 2",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)"
     ],
     "related_card": [],
     "attribute": "WATER",

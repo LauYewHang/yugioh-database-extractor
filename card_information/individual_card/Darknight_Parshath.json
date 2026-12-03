@@ -1,11 +1,13 @@
 {
+    "password": 76925842,
+    "forbidden_limited_status": null,
     "name": "Darknight Parshath",
     "filename": "Darknight_Parshath",
     "card_text": "If this card destroys an opponent's monster by battle: You can banish 1 DARK monster from your Graveyard; draw 1 card. This card gains 100 ATK for each DARK monster in your Graveyard.",
     "release_date": "2008-02-13",
     "available_set": [
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
-        "PHANTOM DARKNESS"
+        "PHANTOM DARKNESS",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
     ],
     "related_card": [
         "Rebirth of Parshath",

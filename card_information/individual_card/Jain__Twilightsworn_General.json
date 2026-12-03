@@ -1,11 +1,13 @@
 {
+    "password": 84673417,
+    "forbidden_limited_status": null,
     "name": "Jain, Twilightsworn General",
     "filename": "Jain__Twilightsworn_General",
     "card_text": "Once per turn: You can banish 1 \"Lightsworn\" monster from your hand or GY, then target 1 face-up monster on the field; it loses ATK and DEF equal to the banished monster's Level x 300, until the end of this turn. Once per turn, if your other \"Lightsworn\" monster's effect is activated: Send the top 2 cards of your Deck to the GY.",
     "release_date": "2017-08-04",
     "available_set": [
-        "2018 MEGA-TINS MEGA PACK",
-        "CODE OF THE DUELIST"
+        "CODE OF THE DUELIST",
+        "2018 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Aurkus, Lightsworn Druid",

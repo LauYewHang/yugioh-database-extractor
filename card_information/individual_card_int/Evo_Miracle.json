@@ -1,0 +1,25 @@
+{
+    "password": 34026662,
+    "forbidden_limited_status": null,
+    "name": "Evo-Miracle",
+    "filename": "Evo_Miracle",
+    "card_text": "Target 1 monster that was Special Summoned by the effect of an \"Evoltile\" monster; this turn, it cannot be destroyed by battle or by card effects.",
+    "release_date": 1321286400,
+    "available_set": [
+        "PHOTON SHOCKWAVE"
+    ],
+    "related_card": [
+        56240989,
+        91903221,
+        55488859,
+        3283679,
+        13046291,
+        88095331,
+        28877602,
+        89776023,
+        20855340,
+        81873903
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

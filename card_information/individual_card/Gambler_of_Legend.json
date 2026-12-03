@@ -1,4 +1,6 @@
 {
+    "password": 2196767,
+    "forbidden_limited_status": null,
     "name": "Gambler of Legend",
     "filename": "Gambler_of_Legend",
     "card_text": "Once per turn, you can toss a coin 3 times and apply the appropriate effect:\n\u25cf3 Heads: Destroy all monsters your opponent controls.\n\u25cf2 Heads: Discard 1 random card from your opponent's hand.\n\u25cf1 Head: Destroy 1 card you control.\n\u25cf3 Tails: Discard your entire hand.",

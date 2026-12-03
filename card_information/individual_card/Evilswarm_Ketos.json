@@ -1,14 +1,16 @@
 {
+    "password": 40921545,
+    "forbidden_limited_status": null,
     "name": "Evilswarm Ketos",
     "filename": "Evilswarm_Ketos",
     "card_text": "You can Tribute this card, then target 1 Spell/Trap Card your opponent controls; destroy that target.",
     "release_date": "2012-09-28",
     "available_set": [
-        "DUEL TERMINAL 7A",
         "BATTLE PACK 2 WAR OF THE GIANTS ROUND 2",
-        "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS",
+        "BATTLE PACK 3 MONSTER LEAGUE",
         "HIDDEN ARSENAL 7 KNIGHT OF STARS",
-        "BATTLE PACK 3 MONSTER LEAGUE"
+        "BATTLE PACK 2 WAR OF THE GIANTS REINFORCEMENTS",
+        "DUEL TERMINAL 7A"
     ],
     "related_card": [
         "Evilswarm Bahamut",

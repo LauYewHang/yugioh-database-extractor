@@ -1,15 +1,17 @@
 {
+    "password": 20409757,
+    "forbidden_limited_status": null,
     "name": "Timegazer Magician",
     "filename": "Timegazer_Magician",
     "card_text": "Each turn, the first card(s) in your Pendulum Zone that would be destroyed by an opponent's card effect, is not destroyed.",
     "release_date": "2014-07-11",
     "available_set": [
-        "PENDULUM EVOLUTION",
+        "SUPER STARTER SPACE-TIME SHOWDOWN",
+        "LEGENDARY DUELISTS: MAGICAL HERO",
         "STAR PACK ARC-V",
         "MASTER OF PENDULUM STRUCTURE DECK",
-        "SUPER STARTER SPACE-TIME SHOWDOWN",
-        "STARTER DECK YUYA",
-        "LEGENDARY DUELISTS: MAGICAL HERO"
+        "PENDULUM EVOLUTION",
+        "STARTER DECK YUYA"
     ],
     "related_card": [
         "Acrobatic Magician",

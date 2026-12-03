@@ -1,12 +1,14 @@
 {
+    "password": 55982698,
+    "forbidden_limited_status": null,
     "name": "Ally of Justice Reverse Break",
     "filename": "Ally_of_Justice_Reverse_Break",
     "card_text": "If a LIGHT monster is on the field, destroy this card. At the start of the Damage Step, if this card attacks a face-down Defense Position monster: Destroy that face-down monster.",
     "release_date": "2010-05-25",
     "available_set": [
-        "HIDDEN ARSENAL 2",
+        "DUEL TERMINAL 2",
         "HIDDEN ARSENAL CHAPTER 1",
-        "DUEL TERMINAL 2"
+        "HIDDEN ARSENAL 2"
     ],
     "related_card": [
         "Ally of Justice Thunder Armor",

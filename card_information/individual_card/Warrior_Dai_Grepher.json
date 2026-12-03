@@ -1,16 +1,18 @@
 {
+    "password": 75953262,
+    "forbidden_limited_status": null,
     "name": "Warrior Dai Grepher",
     "filename": "Warrior_Dai_Grepher",
     "card_text": "The warrior who can manipulate dragons. Nobody knows his mysterious past.",
     "release_date": "2003-06-06",
     "available_set": [
-        "STARTER DECK 2006",
-        "LEGACY OF DARKNESS",
-        "SPEED DUEL: ATTACK FROM THE DEEP",
-        "STARTER DECK YUGI Evolution",
         "DEMO DECK 2015",
+        "SPEED DUEL: ATTACK FROM THE DEEP",
+        "SUPER STARTER SPACE-TIME SHOWDOWN",
+        "STARTER DECK YUGI Evolution",
         "DARK BEGINNING 2",
-        "SUPER STARTER SPACE-TIME SHOWDOWN"
+        "STARTER DECK 2006",
+        "LEGACY OF DARKNESS"
     ],
     "related_card": [
         "Ryu Senshi"

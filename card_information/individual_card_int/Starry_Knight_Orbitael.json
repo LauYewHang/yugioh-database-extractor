@@ -1,0 +1,29 @@
+{
+    "password": 44818,
+    "forbidden_limited_status": null,
+    "name": "Starry Knight Orbitael",
+    "filename": "Starry_Knight_Orbitael",
+    "card_text": "(Quick Effect): You can target 1 LIGHT monster you control; Tribute it, and if you do, Set 1 \"Starry Knight\" Spell/Trap directly from your Deck. If a face-up Level 7 LIGHT Dragon monster you control returns to the hand, while this card is in your GY (except during the Damage Step): You can Special Summon this card. You can only use each effect of \"Starry Knight Orbitael\" once per turn.",
+    "release_date": 1636041600,
+    "available_set": [
+        "BURST OF DESTINY"
+    ],
+    "related_card": [
+        21985407,
+        59228631,
+        22007085,
+        58374502,
+        85590798,
+        27036706,
+        86613346,
+        23220533,
+        58406094
+    ],
+    "attribute": 11,
+    "attack": 400,
+    "defense": 2100,
+    "monster_type": 17,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 4
+}

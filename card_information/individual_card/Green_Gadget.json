@@ -1,22 +1,24 @@
 {
+    "password": 41172955,
+    "forbidden_limited_status": null,
     "name": "Green Gadget",
     "filename": "Green_Gadget",
     "card_text": "When this card is Normal or Special Summoned: You can add 1 \"Red Gadget\" from your Deck to your hand.",
     "release_date": "2007-01-17",
     "available_set": [
         "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "STRUCTURE DECK MACHINE RE-VOLT",
-        "HOBBY LEAGUE 5",
-        "STARTER DECK YUGI RELOADED",
-        "DEMO DECK 2026",
         "YUGI'S LEGENDARY DECKS",
-        "MACHINA MAYHEM STRUCTURE DECK",
+        "HOBBY LEAGUE 5",
         "DUELIST PACK - YUGI -",
+        "STRUCTURE DECK MACHINE RE-VOLT",
         "GEARGIA RAMPAGE STRUCTURE DECK",
-        "TURBO PACK BOOSTER EIGHT",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
+        "DEMO DECK 2026",
         "DUELIST PACK - RIVALS OF THE PHARAOH -",
-        "FISTS OF THE GADGETS"
+        "FISTS OF THE GADGETS",
+        "TURBO PACK BOOSTER EIGHT",
+        "MACHINA MAYHEM STRUCTURE DECK",
+        "STARTER DECK YUGI RELOADED",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
     ],
     "related_card": [
         "Ancient Gear Gadget",

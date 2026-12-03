@@ -1,0 +1,30 @@
+{
+    "password": 33854624,
+    "forbidden_limited_status": 2,
+    "name": "Bystial Magnamhut",
+    "filename": "Bystial_Magnamhut",
+    "card_text": "You can target 1 LIGHT or DARK monster in either GY; banish it, and if you do, Special Summon this card from your hand. This is a Quick Effect if your opponent controls a monster. If this card is Special Summoned: You can activate this effect; during the End Phase of this turn, add 1 Dragon monster from your Deck or GY to your hand, except \"Bystial Magnamhut\". You can only use each effect of \"Bystial Magnamhut\" once per turn.",
+    "release_date": 1666281600,
+    "available_set": [
+        "THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)",
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "2025 MEGA-PACK TIN",
+        "DARKWING BLAST"
+    ],
+    "related_card": [
+        32756828,
+        60442460,
+        34090915,
+        60242223,
+        45675980,
+        69120785,
+        32731036
+    ],
+    "attribute": 12,
+    "attack": 2500,
+    "defense": 2000,
+    "monster_type": 1,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 6
+}

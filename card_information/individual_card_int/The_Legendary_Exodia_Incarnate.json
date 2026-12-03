@@ -1,0 +1,30 @@
+{
+    "password": 58604027,
+    "forbidden_limited_status": null,
+    "name": "The Legendary Exodia Incarnate",
+    "filename": "The_Legendary_Exodia_Incarnate",
+    "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by Tributing 1 \"Forbidden One\" monster. Gains 1000 ATK for each \"Forbidden One\" monster in your GY. Unaffected by other cards' effects. Once per turn, during your End Phase: Add 1 \"Forbidden One\" monster from your GY to your hand. When this card is destroyed by battle and sent to the GY: You can reveal any number of \"Forbidden One\" monsters in your hand, and if you do, draw 1 card for each.",
+    "release_date": 1475769600,
+    "available_set": [
+        "LEGENDARY DECKS II",
+        "BATTLES OF LEGEND: TERMINAL REVENGE"
+    ],
+    "related_card": [
+        33396948,
+        23617756,
+        7902349,
+        44519536,
+        37613663,
+        64043465,
+        402416,
+        70903634,
+        8124921
+    ],
+    "attribute": 12,
+    "attack": "?",
+    "defense": 0,
+    "monster_type": 18,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 10
+}

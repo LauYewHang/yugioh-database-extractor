@@ -1,15 +1,17 @@
 {
+    "password": 88241506,
+    "forbidden_limited_status": null,
     "name": "Maiden with Eyes of Blue",
     "filename": "Maiden_with_Eyes_of_Blue",
     "card_text": "When a card or effect is activated that targets this card (Quick Effect): You can Special Summon 1 \"Blue-Eyes White Dragon\" from your hand, Deck, or GY. When this card is targeted for an attack: You can negate the attack, and if you do, change the battle position of this card, then you can Special Summon 1 \"Blue-Eyes White Dragon\" from your hand, Deck, or GY. You can only use 1 \"Maiden with Eyes of Blue\" effect per turn, and only once that turn.",
     "release_date": "2013-09-13",
     "available_set": [
-        "DEMO PROGRESSION SET 2026",
         "SAGA OF BLUE-EYES WHITE DRAGON STRUCTURE DECK",
-        "LEGENDARY DECKS II",
-        "LEGENDARY DUELISTS: SEASON 2",
         "LEGENDARY DUELISTS: WHITE DRAGON ABYSS",
-        "LEGENDARY COLLECTION KAIBA MEGA PACK"
+        "LEGENDARY COLLECTION KAIBA MEGA PACK",
+        "DEMO PROGRESSION SET 2026",
+        "LEGENDARY DUELISTS: SEASON 2",
+        "LEGENDARY DECKS II"
     ],
     "related_card": [
         "Blue-Eyes Alternative White Dragon",

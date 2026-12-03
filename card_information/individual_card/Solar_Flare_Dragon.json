@@ -1,14 +1,16 @@
 {
+    "password": 45985838,
+    "forbidden_limited_status": null,
     "name": "Solar Flare Dragon",
     "filename": "Solar_Flare_Dragon",
     "card_text": "While you control another Pyro-Type monster, this card cannot be attacked. During each of your End Phases: Inflict 500 damage to your opponent.",
     "release_date": "2004-06-01",
     "available_set": [
+        "GOLD SERIES",
         "ANCIENT SANCTUARY",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
         "DARK REVELATION Volume 2",
         "STRUCTURE DECK BLAZE OF DESTRUCTION",
-        "GOLD SERIES"
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
     ],
     "related_card": [],
     "attribute": "FIRE",

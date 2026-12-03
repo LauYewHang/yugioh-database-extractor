@@ -1,15 +1,17 @@
 {
+    "password": 66742250,
+    "forbidden_limited_status": null,
     "name": "Curse of Anubis",
     "filename": "Curse_of_Anubis",
     "card_text": "Change all Effect Monsters on the field to Defense Position. For the rest of this turn, the original DEF of those monsters becomes 0, also their battle positions cannot be changed.",
     "release_date": "2004-06-01",
     "available_set": [
-        "ANCIENT SANCTUARY",
+        "BATTLE PACK 3 MONSTER LEAGUE",
+        "SPEED DUEL: BATTLE CITY FINALS",
         "LEGENDARY DECKS II",
         "STRUCTURE DECK DRAGON'S ROAR",
-        "SPEED DUEL: BATTLE CITY FINALS",
+        "ANCIENT SANCTUARY",
         "DARK REVELATION Volume 2",
-        "BATTLE PACK 3 MONSTER LEAGUE",
         "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [],

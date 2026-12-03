@@ -1,11 +1,13 @@
 {
+    "password": 18165869,
+    "forbidden_limited_status": null,
     "name": "Mementotlan Dark Blade",
     "filename": "Mementotlan_Dark_Blade",
     "card_text": "If this card is Normal or Special Summoned: You can discard 1 \"Memento\" card, then target 1 Spell/Trap your opponent controls; destroy it. During your Main Phase: You can destroy 1 \"Memento\" monster you control, and if you do, Special Summon 1 Level 3 or lower \"Memento\" monster from your Deck. You can only use each effect of \"Mementotlan Dark Blade\" once per turn.",
     "release_date": "2023-11-17",
     "available_set": [
-        "2025 MEGA-PACK TIN",
-        "VALIANT SMASHERS"
+        "VALIANT SMASHERS",
+        "2025 MEGA-PACK TIN"
     ],
     "related_card": [
         "Mementoal Tecuhtlica - Combined Creation",

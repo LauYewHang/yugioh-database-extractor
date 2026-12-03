@@ -1,14 +1,16 @@
 {
+    "password": 83994646,
+    "forbidden_limited_status": null,
     "name": "4-Starred Ladybug of Doom",
     "filename": "4_Starred_Ladybug_of_Doom",
     "card_text": "FLIP: Destroy all Level 4 monsters your opponent controls.",
     "release_date": "2002-10-20",
     "available_set": [
+        "DEMO DECK 2026",
         "PHARAOH'S SERVANT (LC01 25th Anniversary Edition)",
         "PHARAOH'S SERVANT",
-        "STARTER DECK YUGI RELOADED",
-        "DEMO DECK 2026",
         "DARK BEGINNING 1",
+        "STARTER DECK YUGI RELOADED",
         "RETRO PACK 2"
     ],
     "related_card": [],

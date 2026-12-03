@@ -1,0 +1,31 @@
+{
+    "password": 40155014,
+    "forbidden_limited_status": null,
+    "name": "Centur-Ion Phalanx",
+    "filename": "Centur_Ion_Phalanx",
+    "card_text": "Target 1 face-up Monster Card on the field; banish it, and if you do, during the Standby Phase of the next turn, Special Summon that banished monster to its owner's field. You can banish this card from your GY, then target 1 \"Centur-Ion\" Synchro Monster in your GY; Special Summon it, but it loses 1500 ATK. You can only use 1 \"Centur-Ion Phalanx\" effect per turn, and only once that turn.",
+    "release_date": 1700150400,
+    "available_set": [
+        "VALIANT SMASHERS",
+        "2025 MEGA-PACK TIN"
+    ],
+    "related_card": [
+        96030710,
+        71858682,
+        4160316,
+        81696879,
+        78888899,
+        97698279,
+        15982593,
+        15005145,
+        8841431,
+        42493140,
+        77543769,
+        77765207,
+        61950680,
+        41371602,
+        92907248
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

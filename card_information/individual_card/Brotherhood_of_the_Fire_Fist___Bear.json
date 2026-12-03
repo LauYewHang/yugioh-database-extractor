@@ -1,13 +1,15 @@
 {
+    "password": 6353603,
+    "forbidden_limited_status": null,
     "name": "Brotherhood of the Fire Fist - Bear",
     "filename": "Brotherhood_of_the_Fire_Fist___Bear",
     "card_text": "Once per turn, when this card inflicts battle damage to your opponent: You can Set 1 \"Fire Formation\" Spell directly from your Deck. Once per turn: You can send 1 face-up \"Fire Formation\" Spell/Trap you control to the GY, then target 1 monster on the field; destroy that target.",
     "release_date": "2013-01-25",
     "available_set": [
-        "COLLECTIBLE TIN 2013 WAVE 1",
-        "FISTS OF THE GADGETS",
         "COSMO BLAZER",
-        "QUARTER CENTURY STAMPEDE"
+        "QUARTER CENTURY STAMPEDE",
+        "FISTS OF THE GADGETS",
+        "COLLECTIBLE TIN 2013 WAVE 1"
     ],
     "related_card": [
         "Brotherhood of the Fire Fist - Boar",

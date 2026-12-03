@@ -1,12 +1,14 @@
 {
+    "password": 53539634,
+    "forbidden_limited_status": null,
     "name": "Sanwitch",
     "filename": "Sanwitch",
     "card_text": "\"Sangan\" + \"Witch of the Black Forest\"",
     "release_date": "2004-10-01",
     "available_set": [
-        "SOUL OF THE DUELIST",
+        "DARK REVELATION Volume 3",
         "GHOSTS FROM THE PAST: THE 2ND HAUNTING",
-        "DARK REVELATION Volume 3"
+        "SOUL OF THE DUELIST"
     ],
     "related_card": [
         "Sangan",

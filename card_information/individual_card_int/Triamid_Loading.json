@@ -1,0 +1,23 @@
+{
+    "password": 64576557,
+    "forbidden_limited_status": null,
+    "name": "Triamid Loading",
+    "filename": "Triamid_Loading",
+    "card_text": "If a Field Spell is placed face-up in the Field Zone: You can add 1 \"Triamid\" Spell/Trap from your Deck to your hand, except \"Triamid Loading\". If a face-up Rock monster(s) you control is destroyed by battle or an opponent's card effect: You can Special Summon 1 \"Triamid\" monster with a different name from your Deck. You can only use each effect of \"Triamid Loading\" once per turn.",
+    "release_date": 1628784000,
+    "available_set": [
+        "DAWN OF MAJESTY"
+    ],
+    "related_card": [
+        45383307,
+        69529337,
+        9989792,
+        95923441,
+        72772445,
+        32912040,
+        96100333,
+        68406755
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

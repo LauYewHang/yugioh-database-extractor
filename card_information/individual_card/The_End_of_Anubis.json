@@ -1,15 +1,17 @@
 {
+    "password": 65403020,
+    "forbidden_limited_status": null,
     "name": "The End of Anubis",
     "filename": "The_End_of_Anubis",
     "card_text": "All cards and effects that target a card(s) in the GY or that activate in the GY are negated.",
     "release_date": "2004-06-01",
     "available_set": [
-        "ANCIENT SANCTUARY",
-        "THE LOST MILLENNIUM SPECIAL EDITION",
         "SPEED DUEL: BATTLE CITY FINALS",
+        "BATTLES OF LEGEND: TERMINAL REVENGE",
+        "ANCIENT SANCTUARY",
         "DARK REVELATION Volume 2",
-        "TURBO PACK BOOSTER FOUR",
-        "BATTLES OF LEGEND: TERMINAL REVENGE"
+        "THE LOST MILLENNIUM SPECIAL EDITION",
+        "TURBO PACK BOOSTER FOUR"
     ],
     "related_card": [],
     "attribute": "DARK",

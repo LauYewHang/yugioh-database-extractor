@@ -1,12 +1,14 @@
 {
+    "password": 44689688,
+    "forbidden_limited_status": null,
     "name": "Jurrac Spinos",
     "filename": "Jurrac_Spinos",
     "card_text": "If this card destroys an opponent's monster by battle and sends it to the GY: Special Summon 1 \"Spinos Token\" (Dinosaur/FIRE/Level 1/ATK 300/DEF 0) in Attack Position to your opponent's field.",
     "release_date": "2010-09-25",
     "available_set": [
-        "DUEL TERMINAL 3",
+        "SPEED DUEL: TRIALS OF THE KINGDOM",
         "HIDDEN ARSENAL 3",
-        "SPEED DUEL: TRIALS OF THE KINGDOM"
+        "DUEL TERMINAL 3"
     ],
     "related_card": [
         "Jurrac Aeolo",

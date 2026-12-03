@@ -1,14 +1,16 @@
 {
+    "password": 85103922,
+    "forbidden_limited_status": null,
     "name": "Artifact Moralltach",
     "filename": "Artifact_Moralltach",
     "card_text": "You can Set this card from your hand to your Spell & Trap Zone as a Spell. During your opponent's turn, if this Set card in the Spell & Trap Zone is destroyed and sent to your GY: Special Summon it. If this card is Special Summoned during your opponent's turn: You can destroy 1 face-up card your opponent controls.",
     "release_date": "2014-05-16",
     "available_set": [
+        "QUARTER CENTURY STAMPEDE",
         "2015 MEGA-TINS MEGA PACK",
-        "PRIMAL ORIGIN",
         "OTS TOURNAMENT PACK 8",
-        "STRUCTURE DECK: BEWARE OF TRAPTRIX",
-        "QUARTER CENTURY STAMPEDE"
+        "PRIMAL ORIGIN",
+        "STRUCTURE DECK: BEWARE OF TRAPTRIX"
     ],
     "related_card": [
         "Artifact Achilleshield",

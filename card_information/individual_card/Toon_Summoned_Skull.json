@@ -1,20 +1,22 @@
 {
+    "password": 91842653,
+    "forbidden_limited_status": null,
     "name": "Toon Summoned Skull",
     "filename": "Toon_Summoned_Skull",
     "card_text": "(This card is always treated as an \"Archfiend\" card.)\nCannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by Tributing 1 monster, while you control \"Toon World\". Cannot attack the turn it is Special Summoned. You must pay 500 LP to declare an attack with this monster. If \"Toon World\" on the field is destroyed, destroy this card. Can attack your opponent directly, unless they control a Toon monster, in which case this card must target a Toon monster for its attacks.",
     "release_date": "2002-09-16",
     "available_set": [
-        "DARK LEGENDS",
-        "LEGENDARY DUELISTS: SEASON 1",
-        "STARTER DECK PEGASUS",
-        "DARK BEGINNING 1",
-        "SPEED DUEL STARTER DECK: DESTINY MASTERS",
-        "RETRO PACK",
-        "SPELL RULER (LC01 25th Anniversary Edition)",
-        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM",
         "SPELL RULER",
-        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
-        "SPEED DUEL STARTER DECKS: MATCH OF THE MILLENNIUM"
+        "DARK LEGENDS",
+        "RETRO PACK",
+        "LEGENDARY DUELISTS: SEASON 1",
+        "SPEED DUEL STARTER DECK: DESTINY MASTERS",
+        "STARTER DECK PEGASUS",
+        "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
+        "DARK BEGINNING 1",
+        "SPELL RULER (LC01 25th Anniversary Edition)",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK"
     ],
     "related_card": [
         "Animimicat",

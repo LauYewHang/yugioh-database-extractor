@@ -1,0 +1,29 @@
+{
+    "password": 93356623,
+    "forbidden_limited_status": null,
+    "name": "Magical Musket - Cross-Domination",
+    "filename": "Magical_Musket___Cross_Domination",
+    "card_text": "If you control a \"Magical Musket\" monster: Target 1 face-up monster on the field; until the end of this turn, change its ATK/DEF to 0, also it has its effects negated. You can only activate 1 \"Magical Musket - Cross-Domination\" per turn.",
+    "release_date": 1510848000,
+    "available_set": [
+        "SPIRIT WARRIORS"
+    ],
+    "related_card": [
+        47810543,
+        66149377,
+        20745268,
+        92534075,
+        29628180,
+        67901914,
+        30907810,
+        68024506,
+        32841045,
+        68246154,
+        5230799,
+        71791814,
+        31629407,
+        94418111
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

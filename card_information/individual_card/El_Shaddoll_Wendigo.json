@@ -1,12 +1,14 @@
 {
+    "password": 74009824,
+    "forbidden_limited_status": null,
     "name": "El Shaddoll Wendigo",
     "filename": "El_Shaddoll_Wendigo",
     "card_text": "1 \"Shaddoll\" monster + 1 WIND monster\nMust first be Fusion Summoned. (Quick Effect): You can target 1 monster you control; this turn, it cannot be destroyed by battle with an opponent's Special Summoned monster. You can only use this effect of \"El Shaddoll Wendigo\" once per turn. If this card is sent to the GY: You can target 1 \"Shaddoll\" Spell/Trap in your GY; add it to your hand.",
     "release_date": "2015-01-16",
     "available_set": [
-        "SECRETS OF ETERNITY",
-        "2015 MEGA-TINS MEGA PACK",
         "SECRETS OF ETERNITY SUPER EDITION",
+        "2015 MEGA-TINS MEGA PACK",
+        "SECRETS OF ETERNITY",
         "STRUCTURE DECK: SHADDOLL SHOWDOWN"
     ],
     "related_card": [

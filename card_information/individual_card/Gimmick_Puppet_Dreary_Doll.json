@@ -1,12 +1,14 @@
 {
+    "password": 92418590,
+    "forbidden_limited_status": null,
     "name": "Gimmick Puppet Dreary Doll",
     "filename": "Gimmick_Puppet_Dreary_Doll",
     "card_text": "If this card is in your GY: You can banish 1 other \"Gimmick Puppet\" monster from your GY; Special Summon this card. You can only use this effect of \"Gimmick Puppet Dreary Doll\" once per turn. Cannot be used as material for an Xyz Summon, except for the Xyz Summon of a \"Gimmick Puppet\" monster.",
     "release_date": "2014-03-28",
     "available_set": [
+        "LEGENDARY DUELISTS: IMMORTAL DESTINY",
         "PREMIUM GOLD",
-        "The Lost Art Promotion 9",
-        "LEGENDARY DUELISTS: IMMORTAL DESTINY"
+        "The Lost Art Promotion 9"
     ],
     "related_card": [
         "Condolence Puppet",

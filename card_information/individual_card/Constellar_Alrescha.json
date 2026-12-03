@@ -1,11 +1,13 @@
 {
+    "password": 16906241,
+    "forbidden_limited_status": null,
     "name": "Constellar Alrescha",
     "filename": "Constellar_Alrescha",
     "card_text": "When this card is Normal Summoned: You can Special Summon 1 \"Constellar\" monster from your hand in face-up Defense Position.",
     "release_date": "2013-02-01",
     "available_set": [
-        "DUEL TERMINAL 7B",
-        "HIDDEN ARSENAL 7 KNIGHT OF STARS"
+        "HIDDEN ARSENAL 7 KNIGHT OF STARS",
+        "DUEL TERMINAL 7B"
     ],
     "related_card": [
         "Constellar Acubens",

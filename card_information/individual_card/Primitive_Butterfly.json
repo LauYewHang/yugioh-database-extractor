@@ -1,11 +1,13 @@
 {
+    "password": 98154550,
+    "forbidden_limited_status": null,
     "name": "Primitive Butterfly",
     "filename": "Primitive_Butterfly",
     "card_text": "If you control no monsters, you can Special Summon this card (from your hand). Once per turn: You can increase the Levels of all Insect-Type monsters you currently control by 1.",
     "release_date": "2015-05-15",
     "available_set": [
-        "2016 MEGA-TINS MEGA PACK",
-        "CROSSED SOULS"
+        "CROSSED SOULS",
+        "2016 MEGA-TINS MEGA PACK"
     ],
     "related_card": [],
     "attribute": "WIND",

@@ -1,11 +1,13 @@
 {
+    "password": 65149697,
+    "forbidden_limited_status": null,
     "name": "R-Genex Crusher",
     "filename": "R_Genex_Crusher",
     "card_text": "When this card is Normal Summoned, you can add 1 Level 4 \"R-Genex\" monster from your Deck to your hand.",
     "release_date": "2010-09-25",
     "available_set": [
-        "DUEL TERMINAL 3",
-        "HIDDEN ARSENAL 3"
+        "HIDDEN ARSENAL 3",
+        "DUEL TERMINAL 3"
     ],
     "related_card": [
         "Arms of Genex Return Zero",

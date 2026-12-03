@@ -1,13 +1,15 @@
 {
+    "password": 24550676,
+    "forbidden_limited_status": null,
     "name": "Lunalight Leo Dancer",
     "filename": "Lunalight_Leo_Dancer",
     "card_text": "\"Lunalight Panther Dancer\" + 2 \"Lunalight\" monsters\nMust be Fusion Summoned with the above Fusion Materials. Your opponent cannot target this card with card effects, also it cannot be destroyed by your opponent's card effects. Can make a second attack during each Battle Phase. Once per turn, at the end of the Damage Step, if this card attacked a monster: You can destroy all Special Summoned monsters your opponent controls.",
     "release_date": "2016-05-06",
     "available_set": [
-        "LEGENDARY DUELISTS: SISTERS OF THE ROSE",
         "LEGENDARY ARC-V DECKS",
+        "QUARTER CENTURY STAMPEDE",
         "SHINING VICTORIES",
-        "QUARTER CENTURY STAMPEDE"
+        "LEGENDARY DUELISTS: SISTERS OF THE ROSE"
     ],
     "related_card": [
         "Luna Light Perfume",

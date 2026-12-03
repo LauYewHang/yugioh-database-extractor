@@ -1,0 +1,35 @@
+{
+    "password": 74854609,
+    "forbidden_limited_status": null,
+    "name": "Zekt Conversion",
+    "filename": "Zekt_Conversion",
+    "card_text": "When a face-up \"Inzektor\" monster you control is targeted for an attack: Target the attacking monster; equip the attack target to that attacking monster. Take control of the equipped monster while it is equipped with an \"Inzektor\" monster by this effect.",
+    "release_date": 1336406400,
+    "available_set": [
+        "GALACTIC OVERLORD"
+    ],
+    "related_card": [
+        95395761,
+        87973893,
+        21790410,
+        87047074,
+        68184115,
+        38450736,
+        44505297,
+        26211048,
+        66066482,
+        259314,
+        65844845,
+        94573223,
+        21977828,
+        52601736,
+        69207766,
+        2461031,
+        38643567,
+        97273514,
+        16550875,
+        97946536
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

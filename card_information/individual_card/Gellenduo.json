@@ -1,13 +1,15 @@
 {
+    "password": 11662742,
+    "forbidden_limited_status": null,
     "name": "Gellenduo",
     "filename": "Gellenduo",
     "card_text": "Cannot be destroyed by battle. If you take any damage: Destroy this face-up card. This card can be treated as 2 Tributes for the Tribute Summon of a LIGHT Fairy monster.",
     "release_date": "2007-02-28",
     "available_set": [
-        "DARK LEGENDS",
-        "STRIKE OF NEOS",
         "STRUCTURE DECK WAVE OF LIGHT",
-        "DUEL TERMINAL 5A"
+        "DUEL TERMINAL 5A",
+        "STRIKE OF NEOS",
+        "DARK LEGENDS"
     ],
     "related_card": [],
     "attribute": "LIGHT",

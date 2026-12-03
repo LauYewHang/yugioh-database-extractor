@@ -1,0 +1,26 @@
+{
+    "password": 35697544,
+    "forbidden_limited_status": null,
+    "name": "Fighting Flame Sword",
+    "filename": "Fighting_Flame_Sword",
+    "card_text": "Activate 1 of these effects;\n\u25cfAdd 1 card from your Deck to your hand that mentions \"Flame Swordsman\", except \"Fighting Flame Sword\".\n\u25cfWhen an attack is declared involving a FIRE Warrior monster you control: You can target 1 card on the field; destroy it.\n\u25cfWhen your opponent activates a card or effect that targets \"Flame Swordsman\", or a monster(s) that mentions it, that you control: Negate that effect.\nYou can only activate 1 \"Fighting Flame Sword\" per turn.",
+    "release_date": 1705593600,
+    "available_set": [
+        "MAZE OF MILLENNIA"
+    ],
+    "related_card": [
+        13722870,
+        94979322,
+        36319131,
+        1047075,
+        8080257,
+        45231177,
+        73714736,
+        73936388,
+        9102835,
+        37531679,
+        324483
+    ],
+    "spell_trap_type": 1,
+    "icon": 25
+}

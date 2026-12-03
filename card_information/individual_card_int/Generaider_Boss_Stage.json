@@ -1,0 +1,33 @@
+{
+    "password": 38053381,
+    "forbidden_limited_status": null,
+    "name": "Generaider Boss Stage",
+    "filename": "Generaider_Boss_Stage",
+    "card_text": "Once per turn, if a card(s) is added from the Main Deck to your opponent's hand (except during the Damage Step): You can Special Summon 1 \"Generaider\" monster from your Deck in Defense Position. If you Special Summon a \"Generaider\" monster(s) during your opponent's turn (except during the Damage Step): You can Special Summon as many \"Generaider Tokens\" (Fairy/LIGHT/Level 4/ATK 1500/DEF 1500) as possible in Attack Position, but destroy them during the End Phase (even if this card leaves the field). You can only use this effect of \"Generaider Boss Stage\" once per turn.",
+    "release_date": 1574352000,
+    "available_set": [
+        "GHOSTS FROM THE PAST: THE 2ND HAUNTING",
+        "MYSTIC FIGHTERS"
+    ],
+    "related_card": [
+        76382116,
+        40998517,
+        720147,
+        37931734,
+        1942635,
+        75448086,
+        64325438,
+        68199168,
+        75660578,
+        2665273,
+        74615388,
+        94183877,
+        13903402,
+        2881864,
+        49275969,
+        744887,
+        91749600
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

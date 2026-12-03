@@ -1,13 +1,15 @@
 {
+    "password": 24915933,
+    "forbidden_limited_status": null,
     "name": "Granguignol the Dusk Dragon",
     "filename": "Granguignol_the_Dusk_Dragon",
     "card_text": "\"Blazing Cartesia, the Virtuous\" + 1 LIGHT or DARK monster\nIf this card is Fusion Summoned: You can send 1 Level 6 or higher LIGHT or DARK monster from your Deck or Extra Deck to the GY. If a monster is Special Summoned by your opponent's activated monster effect (except during the Damage Step): You can banish this card from your field or GY; Special Summon 1 \"Dogmatika\" monster from your Deck or 1 \"Despia\" monster from your Extra Deck. You can only use each effect of \"Granguignol the Dusk Dragon\" once per turn.",
     "release_date": "2023-02-10",
     "available_set": [
+        "THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)",
         "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "PHOTON HYPERNOVA",
         "BATTLES OF LEGEND: TERMINAL REVENGE",
-        "THE CHRONICLES DECK: The Fallen & The Virtuous (All-Foil Edition)"
+        "PHOTON HYPERNOVA"
     ],
     "related_card": [
         "Ad Libitum of Despia",

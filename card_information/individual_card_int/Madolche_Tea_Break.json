@@ -1,0 +1,42 @@
+{
+    "password": 75833426,
+    "forbidden_limited_status": null,
+    "name": "Madolche Tea Break",
+    "filename": "Madolche_Tea_Break",
+    "card_text": "When a Spell/Trap Card is activated, if you have no monsters in your Graveyard: Negate the activation, and if you do, return it to the hand, then, if you control a face-up \"Madolche Puddingcess\", you can destroy 1 card your opponent controls.",
+    "release_date": 1346083200,
+    "available_set": [
+        "RETURN OF THE DUELIST"
+    ],
+    "related_card": [
+        34680482,
+        49374988,
+        48252330,
+        14001430,
+        26570480,
+        75363626,
+        89521713,
+        51650038,
+        96150936,
+        91350799,
+        12940613,
+        11868731,
+        26016357,
+        52404456,
+        12980373,
+        38745241,
+        77848740,
+        68159562,
+        74641045,
+        44311445,
+        49689480,
+        37164373,
+        71348837,
+        20343502,
+        60470713,
+        48439321,
+        23681456
+    ],
+    "spell_trap_type": 2,
+    "icon": 21
+}

@@ -1,14 +1,16 @@
 {
+    "password": 50486289,
+    "forbidden_limited_status": null,
     "name": "Amazoness War Chief",
     "filename": "Amazoness_War_Chief",
     "card_text": "If you control no monsters, or only \"Amazoness\" monsters: You can Special Summon this card from your hand. If this card is Normal or Special Summoned: You can Set 1 \"Amazoness\" Spell/Trap or 1 \"Polymerization\" directly from your Deck, also you can only attack with \"Amazoness\" monsters for the rest of this turn. You can only use each effect of \"Amazoness War Chief\" once per turn.",
     "release_date": "2022-10-21",
     "available_set": [
-        "DARKWING BLAST",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "DARKWING BLAST"
     ],
     "related_card": [
-        "Amazoness Archer (Updated from: Amazon Archer)",
+        "Amazoness Archer",
         "Amazoness Archers",
         "Amazoness Augusta",
         "Amazoness Baby Tiger",

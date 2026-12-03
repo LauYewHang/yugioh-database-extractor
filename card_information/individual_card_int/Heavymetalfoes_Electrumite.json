@@ -1,0 +1,42 @@
+{
+    "password": 24094258,
+    "forbidden_limited_status": 1,
+    "name": "Heavymetalfoes Electrumite",
+    "filename": "Heavymetalfoes_Electrumite",
+    "card_text": "2 Pendulum Monsters\nIf this card is Link Summoned: You can add 1 Pendulum Monster from your Deck to your Extra Deck face-up. Once per turn: You can target 1 other face-up card you control; destroy it, then add 1 face-up Pendulum Monster from your Extra Deck to your hand. If a card(s) in your Pendulum Zone leaves the field: Draw 1 card. You can only use this effect of \"Heavymetalfoes Electrumite\" once per turn.",
+    "release_date": 1517500800,
+    "available_set": [
+        "QUARTER CENTURY STAMPEDE",
+        "2018 MEGA-TINS MEGA PACK",
+        "EXTREME FORCE"
+    ],
+    "related_card": [
+        77693536,
+        39564736,
+        61728808,
+        81612598,
+        69711728,
+        33327029,
+        54401832,
+        73594093,
+        33256280,
+        4688231,
+        28016193,
+        7868571,
+        60473572,
+        56518311,
+        69351984,
+        46500985,
+        37491810,
+        58549532,
+        10024317,
+        18716735
+    ],
+    "attribute": 14,
+    "attack": 1800,
+    "defense": null,
+    "monster_type": 21,
+    "monster_card_type": 8194,
+    "link_rating": 2,
+    "link_arrow": 10
+}

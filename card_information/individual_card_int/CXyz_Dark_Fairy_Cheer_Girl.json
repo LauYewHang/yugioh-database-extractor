@@ -1,0 +1,35 @@
+{
+    "password": 23454876,
+    "forbidden_limited_status": null,
+    "name": "CXyz Dark Fairy Cheer Girl",
+    "filename": "CXyz_Dark_Fairy_Cheer_Girl",
+    "card_text": "3 Level 5 monsters\nWhen this card is sent from the field to the Graveyard: Draw 1 card. If this card has \"Fairy Cheer Girl\" as an Xyz Material, it gains this effect.\n\u25cfWhen this card destroys an opponent's monster by battle and remains on the field: You can detach 1 Xyz Material from this card; inflict 400 damage to your opponent for each card in your hand.",
+    "release_date": 1368720000,
+    "available_set": [
+        "LORD OF THE TACHYON GALAXY"
+    ],
+    "related_card": [
+        69852487,
+        30761649,
+        38001022,
+        35989913,
+        51960178,
+        67630394,
+        88917691,
+        87890143,
+        90315086,
+        96142517,
+        94220427,
+        47660516,
+        49082032,
+        31398842,
+        43150717
+    ],
+    "attribute": 12,
+    "attack": 2500,
+    "defense": 1900,
+    "monster_type": 17,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 5
+}

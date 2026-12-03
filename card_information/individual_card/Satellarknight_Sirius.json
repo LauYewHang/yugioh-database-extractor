@@ -1,11 +1,13 @@
 {
+    "password": 63274863,
+    "forbidden_limited_status": null,
     "name": "Satellarknight Sirius",
     "filename": "Satellarknight_Sirius",
     "card_text": "If this card is Summoned: You can target 5 \"tellarknight\" monsters in your Graveyard; shuffle all 5 into the Deck, then draw 1 card. You can only use this effect of \"Satellarknight Sirius\" once per turn.",
     "release_date": "2014-11-07",
     "available_set": [
-        "2015 MEGA-TINS MEGA PACK",
-        "THE NEW CHALLENGERS"
+        "THE NEW CHALLENGERS",
+        "2015 MEGA-TINS MEGA PACK"
     ],
     "related_card": [
         "Constellar Tellarknights",

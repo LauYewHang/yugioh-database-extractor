@@ -1,0 +1,37 @@
+{
+    "password": 34541940,
+    "forbidden_limited_status": null,
+    "name": "Artmage Finmel",
+    "filename": "Artmage_Finmel",
+    "card_text": "Your opponent cannot target Level 6 or lower \"Artmage\" monsters you control with card effects. You can only use each of the following effects of \"Artmage Finmel\" once per turn. If you control an \"Artmage\" card: You can Special Summon this card from your hand, then you can draw 1 card. During the Main Phase, if you have 3 or more different Monster Types on your field (Quick Effect): You can negate the effects of all face-up monsters your opponent currently controls, also until the end of this turn, their ATK's become halved.",
+    "release_date": 1751558400,
+    "available_set": [
+        "DUELIST'S ADVANCE"
+    ],
+    "related_card": [
+        37279096,
+        48739627,
+        27184601,
+        60946049,
+        44654994,
+        97434754,
+        37517035,
+        21720439,
+        74631897,
+        23599634,
+        17719582,
+        23829452,
+        1122030,
+        74011784,
+        53589300,
+        17473466,
+        36709484
+    ],
+    "attribute": 11,
+    "attack": 2400,
+    "defense": 1500,
+    "monster_type": 15,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 7
+}

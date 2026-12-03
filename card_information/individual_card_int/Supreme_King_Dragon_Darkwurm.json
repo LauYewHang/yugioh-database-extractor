@@ -1,0 +1,38 @@
+{
+    "password": 69610326,
+    "forbidden_limited_status": null,
+    "name": "Supreme King Dragon Darkwurm",
+    "filename": "Supreme_King_Dragon_Darkwurm",
+    "card_text": "If this card is Normal or Special Summoned: You can add 1 \"Supreme King Gate\" Pendulum Monster from your Deck to your hand. If this card is in your GY and you control no monsters: You can Special Summon this card. You can only use each effect of \"Supreme King Dragon Darkwurm\" once per turn.",
+    "release_date": 1493913600,
+    "available_set": [
+        "MAZE OF MILLENNIA",
+        "OTS TOURNAMENT PACK 23",
+        "BATTLES OF LEGEND: RELENTLESS REVENGE",
+        "MAXIMUM CRISIS"
+    ],
+    "related_card": [
+        6218704,
+        92644052,
+        70771599,
+        42160203,
+        41908872,
+        96733134,
+        22211622,
+        14513273,
+        96227613,
+        13331639,
+        48654267,
+        84869738,
+        82190203
+    ],
+    "attribute": 12,
+    "attack": 1800,
+    "defense": 1200,
+    "monster_type": 1,
+    "monster_card_type": 4098,
+    "level_rank_type": 1,
+    "level_rank_rating": 4,
+    "pendulum_effect": "Once per turn, if you control no monsters: You can place 1 \"Supreme King Gate\" Pendulum Monster from your Deck in your Pendulum Zone, also you cannot Pendulum Summon monsters for the rest of this turn, except DARK monsters.",
+    "pendulum_scale": 5
+}

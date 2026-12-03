@@ -1,12 +1,14 @@
 {
+    "password": 87259077,
+    "forbidden_limited_status": null,
     "name": "Lightning Warrior",
     "filename": "Lightning_Warrior",
     "card_text": "1 Tuner + 1 or more non-Tuner monsters\nIf this card destroys an opponent's monster by battle and sends it to the Graveyard: Inflict 300 damage to your opponent for each card in your opponent's hand.",
     "release_date": "2012-01-01",
     "available_set": [
         "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "TURBO PACK BOOSTER SEVEN",
-        "SHONEN JUMP Subscription Promotional Card - December 2010 -"
+        "SHONEN JUMP Subscription Promotional Card - December 2010 -",
+        "TURBO PACK BOOSTER SEVEN"
     ],
     "related_card": [
         "Final Cross",

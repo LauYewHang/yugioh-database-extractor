@@ -1,0 +1,35 @@
+{
+    "password": 86852702,
+    "forbidden_limited_status": null,
+    "name": "Machina Redeployment",
+    "filename": "Machina_Redeployment",
+    "card_text": "Activate 1 of these effects.\n\u25cfDiscard 1 card; add 2 \"Machina\" monsters with different names from each other from your Deck to your hand.\n\u25cfDiscard 1 \"Machina\" card; add 2 \"Machina\" cards with different names from each other from your Deck to your hand, except \"Machina Redeployment\".\nYou can only activate 1 \"Machina Redeployment\" per turn.",
+    "release_date": 1587052800,
+    "available_set": [
+        "STRUCTURE DECK: MECHANIZED MADNESS"
+    ],
+    "related_card": [
+        23469398,
+        31828916,
+        39284521,
+        87074380,
+        96384007,
+        13247801,
+        58054262,
+        5556499,
+        42940404,
+        50863093,
+        51617185,
+        69838761,
+        59741415,
+        78349103,
+        85136114,
+        54563536,
+        46033517,
+        23782705,
+        60999392,
+        45674286
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

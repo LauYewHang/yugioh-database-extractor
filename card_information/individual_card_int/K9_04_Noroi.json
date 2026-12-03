@@ -1,0 +1,33 @@
+{
+    "password": 47960073,
+    "forbidden_limited_status": 1,
+    "name": "K9-04 Noroi",
+    "filename": "K9_04_Noroi",
+    "card_text": "If your opponent has 2 or more cards in their hand, you can Normal Summon this card without Tributing. You can only use each of the following effects of \"K9-04 Noroi\" once per turn. If this card is Normal Summoned: You can Special Summon 1 non-Machine \"K9\" monster from your Deck, but you cannot Special Summon from the Extra Deck, except \"K9\" monsters, while you control that face-up monster. You can send 1 face-up \"K9\" card you control to the GY; look at your opponent's hand.",
+    "release_date": 1758816000,
+    "available_set": [
+        "DOOM OF DIMENSIONS"
+    ],
+    "related_card": [
+        80181649,
+        27420823,
+        92248362,
+        28642461,
+        55031170,
+        67515699,
+        26585784,
+        27308231,
+        31286915,
+        90303227,
+        53792930,
+        54919528,
+        91025875
+    ],
+    "attribute": 15,
+    "attack": 2200,
+    "defense": 1500,
+    "monster_type": 7,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 5
+}

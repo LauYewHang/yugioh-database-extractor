@@ -1,0 +1,39 @@
+{
+    "password": 3897065,
+    "forbidden_limited_status": null,
+    "name": "Super Vehicroid - Stealth Union",
+    "filename": "Super_Vehicroid___Stealth_Union",
+    "card_text": "\"Truckroid\" + \"Expressroid\" + \"Drillroid\" + \"Stealthroid\"\nOnce per turn: You can target 1 face-up non-Machine monster on the field; equip that target to this card. While equipped with a monster by this effect, this card can attack all monsters your opponent controls, once each. If this card attacks, its original ATK is halved. If this card attacks a Defense Position monster, inflict piercing battle damage.",
+    "release_date": 1194969600,
+    "available_set": [
+        "GLADIATOR'S ASSAULT",
+        "SPEED DUEL GX: MIDTERM PARADOX",
+        "DUEL OVERLOAD",
+        "DUELIST LEAGUE 3"
+    ],
+    "related_card": [
+        36378213,
+        73333463,
+        54702678,
+        9069157,
+        71218746,
+        70628672,
+        984114,
+        44139064,
+        71340250,
+        24311595,
+        98049038,
+        17745969,
+        97705809,
+        61538782,
+        23299957,
+        50684552
+    ],
+    "attribute": 15,
+    "attack": 3600,
+    "defense": 3000,
+    "monster_type": 7,
+    "monster_card_type": 10,
+    "level_rank_type": 1,
+    "level_rank_rating": 9
+}

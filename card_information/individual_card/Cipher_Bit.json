@@ -1,19 +1,21 @@
 {
+    "password": 99397762,
+    "forbidden_limited_status": null,
     "name": "Cipher Bit",
     "filename": "Cipher_Bit",
     "card_text": "Target 1 \"Galaxy-Eyes\" or \"Cipher\" Xyz Monster you control; attach this card to it as an Xyz Material, and if you do, the next time it would be destroyed by battle or card effect this turn, it is not destroyed.",
     "release_date": "2016-11-04",
     "available_set": [
-        "INVASION: VENGEANCE",
         "2017 MEGA-TINS MEGA PACK",
-        "DUELIST PACK - DIMENSIONAL GUARDIANS -"
+        "DUELIST PACK - DIMENSIONAL GUARDIANS -",
+        "INVASION: VENGEANCE"
     ],
     "related_card": [
         "Cipher Biplane",
         "Cipher Etranger",
         "Cipher Interference",
         "Cipher Mirror Knight",
-        "Cipher Soldier (Updated from: Kinetic Soldier)",
+        "Cipher Soldier",
         "Cipher Spectrum",
         "Cipher Twin Raptor",
         "Cipher Wing",

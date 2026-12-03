@@ -1,11 +1,13 @@
 {
+    "password": 56907986,
+    "forbidden_limited_status": null,
     "name": "Kozmo Strawman",
     "filename": "Kozmo_Strawman",
     "card_text": "During either player's turn: You can banish this card; Special Summon 1 Level 3 or higher \"Kozmo\" monster from your hand. You can only use this effect of \"Kozmo Strawman\" once per turn. Once per turn: You can pay 500 LP, then target 1 of your banished \"Kozmo\" monsters; Special Summon it, but its effects are negated, also destroy it during the End Phase.",
     "release_date": "2015-11-06",
     "available_set": [
-        "PREMIUM GOLD: INFINITE GOLD",
-        "DIMENSION OF CHAOS"
+        "DIMENSION OF CHAOS",
+        "PREMIUM GOLD: INFINITE GOLD"
     ],
     "related_card": [
         "Kozmo Dark Destroyer",

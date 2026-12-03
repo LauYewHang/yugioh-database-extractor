@@ -1,13 +1,15 @@
 {
+    "password": 64373401,
+    "forbidden_limited_status": null,
     "name": "Superheavy Samurai Trumpeter",
     "filename": "Superheavy_Samurai_Trumpeter",
     "card_text": "If you have no Spell/Trap Cards in your Graveyard, you can Special Summon this card (from your hand). After this card was Special Summoned this way, you cannot Special Summon monsters for the rest of this turn, except \"Superheavy Samurai\" monsters. If this card is Tributed for the Tribute Summon of a \"Superheavy Samurai\" monster and sent to the Graveyard, and you have no Spell/Trap Cards in your Graveyard: You can Special Summon this card.",
     "release_date": "2015-01-16",
     "available_set": [
-        "SECRETS OF ETERNITY",
+        "STAR PACK ARC-V",
         "2015 MEGA-TINS MEGA PACK",
-        "SECRETS OF ETERNITY SUPER EDITION",
-        "STAR PACK ARC-V"
+        "SECRETS OF ETERNITY",
+        "SECRETS OF ETERNITY SUPER EDITION"
     ],
     "related_card": [
         "Superheavy Samurai Battleball",

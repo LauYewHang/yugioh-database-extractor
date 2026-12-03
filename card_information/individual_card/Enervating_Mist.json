@@ -1,11 +1,13 @@
 {
+    "password": 26022485,
+    "forbidden_limited_status": null,
     "name": "Enervating Mist",
     "filename": "Enervating_Mist",
     "card_text": "Your opponent's hand size limit becomes 5.",
     "release_date": "2004-10-01",
     "available_set": [
-        "SOUL OF THE DUELIST",
-        "DARK REVELATION Volume 3"
+        "DARK REVELATION Volume 3",
+        "SOUL OF THE DUELIST"
     ],
     "related_card": [],
     "spell_trap_type": "Trap",

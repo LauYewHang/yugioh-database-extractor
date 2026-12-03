@@ -1,13 +1,15 @@
 {
+    "password": 37469904,
+    "forbidden_limited_status": null,
     "name": "Duelist Alliance",
     "filename": "Duelist_Alliance",
     "card_text": "If there is a card in the Pendulum Zone: Add 1 \"Pendulum\" Pendulum Monster or \"Pendulum\" Spell/Trap from your Deck to your hand. You can only activate 1 \"Duelist Alliance\" per turn.",
     "release_date": "2017-05-05",
     "available_set": [
-        "MAXIMUM CRISIS",
-        "LEGENDARY DRAGON DECKS",
         "BATTLES OF LEGEND: RELENTLESS REVENGE",
-        "TACTICAL MASTERS"
+        "LEGENDARY DRAGON DECKS",
+        "TACTICAL MASTERS",
+        "MAXIMUM CRISIS"
     ],
     "related_card": [
         "Amazing Pendulum",

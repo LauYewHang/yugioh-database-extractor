@@ -1,11 +1,13 @@
 {
+    "password": 28720123,
+    "forbidden_limited_status": null,
     "name": "Dinomight Powerload, the Dracoslayer",
     "filename": "Dinomight_Powerload__the_Dracoslayer",
     "card_text": "(This card is always treated as a \"Dinomist\" card.)\nIf this card is Tributed: You can add 1 face-up \"Dracoslayer\" or \"Dinomist\" Pendulum Monster from your Extra Deck to your hand, except \"Dinomight Powerload, the Dracoslayer\". You can only use this effect of \"Dinomight Powerload, the Dracoslayer\" once per turn.",
     "release_date": "2022-10-21",
     "available_set": [
-        "DARKWING BLAST",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "DARKWING BLAST"
     ],
     "related_card": [
         "Dinomic Powerload",

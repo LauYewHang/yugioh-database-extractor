@@ -1,15 +1,17 @@
 {
+    "password": 7084129,
+    "forbidden_limited_status": null,
     "name": "Magician's Rod",
     "filename": "Magician_s_Rod",
     "card_text": "When this card is Normal Summoned: You can add 1 Spell/Trap from your Deck to your hand, that mentions \"Dark Magician\". During your opponent's turn, if you activate a Spell/Trap Card or effect while this card is in your GY (except during the Damage Step): You can Tribute 1 Spellcaster monster; add this card to your hand. You can only use each effect of \"Magician's Rod\" once per turn.",
     "release_date": "2016-08-05",
     "available_set": [
-        "DEMO PROGRESSION SET 2026",
-        "THE DARK ILLUSION",
-        "LEGENDARY DUELISTS: SEASON 3",
         "2017 MEGA-TINS MEGA PACK",
-        "LEGENDARY DRAGON DECKS",
-        "LEGENDARY DUELISTS: MAGICAL HERO"
+        "THE DARK ILLUSION",
+        "LEGENDARY DUELISTS: MAGICAL HERO",
+        "LEGENDARY DUELISTS: SEASON 3",
+        "DEMO PROGRESSION SET 2026",
+        "LEGENDARY DRAGON DECKS"
     ],
     "related_card": [
         "Amulet Dragon",

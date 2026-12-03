@@ -1,0 +1,25 @@
+{
+    "password": 52684508,
+    "forbidden_limited_status": null,
+    "name": "Inferno Fire Blast",
+    "filename": "Inferno_Fire_Blast",
+    "card_text": "Target 1 \"Red-Eyes Black Dragon\" in your Monster Zone; inflict damage to your opponent equal to the original ATK of that \"Red-Eyes Black Dragon\". \"Red-Eyes Black Dragon\" cannot attack the turn you activate this card.",
+    "release_date": 1096560000,
+    "available_set": [
+        "DUEL TERMINAL - PREVIEW WAVE 2",
+        "LEGENDARY DUELISTS",
+        "DARK REVELATION Volume 3",
+        "LEGENDARY DUELISTS: SEASON 1",
+        "DUEL TERMINAL - PREVIEW WAVE 1",
+        "DRAGONS COLLIDE STRUCTURE DECK",
+        "SOUL OF THE DUELIST",
+        "DUEL TERMINAL 1",
+        "LEGENDARY DECKS II"
+    ],
+    "related_card": [
+        74677422,
+        6556909
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

@@ -1,0 +1,41 @@
+{
+    "password": 33909817,
+    "forbidden_limited_status": null,
+    "name": "Sylvan Princessprite",
+    "filename": "Sylvan_Princessprite",
+    "card_text": "2 Level 1 monsters\nYou can detach 1 Xyz Material from this card; excavate the top card of your Deck, and if it is a Spell/Trap, add it to your hand. Otherwise, send it to the GY. You can send 1 other Plant monster from your hand or face-up from your field to the GY, then target 1 \"Sylvan\" monster in your GY; Special Summon it. You can only use each effect of \"Sylvan Princessprite\" once per turn.",
+    "release_date": 1493913600,
+    "available_set": [
+        "2018 MEGA-TINS MEGA PACK",
+        "MAXIMUM CRISIS"
+    ],
+    "related_card": [
+        10406322,
+        70222318,
+        95239444,
+        11682713,
+        91650245,
+        82016179,
+        10753491,
+        21903613,
+        62434031,
+        99429730,
+        25824484,
+        99641328,
+        73136204,
+        36046926,
+        47077318,
+        63257623,
+        20579538,
+        10530913,
+        47741109,
+        49838105
+    ],
+    "attribute": 11,
+    "attack": 1800,
+    "defense": 100,
+    "monster_type": 13,
+    "monster_card_type": 34,
+    "level_rank_type": 2,
+    "level_rank_rating": 1
+}

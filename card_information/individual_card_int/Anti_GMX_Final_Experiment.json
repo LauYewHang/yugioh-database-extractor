@@ -1,0 +1,28 @@
+{
+    "password": 1463589,
+    "forbidden_limited_status": null,
+    "name": "Anti-GMX Final Experiment",
+    "filename": "Anti_GMX_Final_Experiment",
+    "card_text": "Activate only if you control a \"GMX\" monster. Once per turn, when your opponent activates a monster effect on the field (except during the Damage Step): You can excavate the top 5 cards of your Deck, then if you excavated a \"GMX\" card(s), negate that activated effect, also place all the excavated cards on the top or bottom of the Deck in any order.",
+    "release_date": 1778169600,
+    "available_set": [
+        "BLAZING DOMINION"
+    ],
+    "related_card": [
+        1595137,
+        56311997,
+        75191028,
+        82706696,
+        38984832,
+        18795635,
+        83528184,
+        56034579,
+        74378580,
+        2618725,
+        20049870,
+        39706423,
+        29927283
+    ],
+    "spell_trap_type": 2,
+    "icon": 24
+}

@@ -1,13 +1,15 @@
 {
+    "password": 35199656,
+    "forbidden_limited_status": null,
     "name": "Trickstar Lycoris",
     "filename": "Trickstar_Lycoris",
     "card_text": "(Quick Effect): You can reveal this card in your hand, then target 1 \"Trickstar\" monster you control, except \"Trickstar Lycoris\"; Special Summon this card, and if you do, return that monster to the hand. Each time a card(s) is added to your opponent's hand, inflict 200 damage to them for each.",
     "release_date": "2017-08-04",
     "available_set": [
-        "OTS TOURNAMENT PACK 9",
         "CODE OF THE DUELIST",
+        "2018 MEGA-TINS MEGA PACK",
         "STAR PACK: VRAINS",
-        "2018 MEGA-TINS MEGA PACK"
+        "OTS TOURNAMENT PACK 9"
     ],
     "related_card": [
         "Trickstar Aqua Angel",

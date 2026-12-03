@@ -1,0 +1,29 @@
+{
+    "password": 65563871,
+    "forbidden_limited_status": 2,
+    "name": "Sunvine Healer",
+    "filename": "Sunvine_Healer",
+    "card_text": "1 Plant Normal Monster\nIf a \"Sunavalon\" Link Monster you control leaves the field by card effect: Destroy this card. If this card is Special Summoned: You can target 1 \"Sunavalon\" Link Monster on the field; gain LP equal to its Link Rating x 300. When your Plant Link Monster inflicts battle damage to your opponent: You can gain 600 LP.",
+    "release_date": 1618502400,
+    "available_set": [
+        "GHOSTS FROM THE PAST"
+    ],
+    "related_card": [
+        54340229,
+        7984540,
+        39880350,
+        65285459,
+        93896655,
+        92770064,
+        44478599,
+        30013902,
+        53618293
+    ],
+    "attribute": 15,
+    "attack": 600,
+    "defense": null,
+    "monster_type": 13,
+    "monster_card_type": 8194,
+    "link_rating": 1,
+    "link_arrow": 256
+}

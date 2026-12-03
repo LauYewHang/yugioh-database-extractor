@@ -1,0 +1,33 @@
+{
+    "password": 365213,
+    "forbidden_limited_status": null,
+    "name": "Arrive in Light",
+    "filename": "Arrive_in_Light",
+    "card_text": "When this card is activated: Place 1 Level 1 Dragon monster from your hand or Deck on top of the Deck. Neither player can return \"Stardust Dragon\", or a Synchro Monster that mentions it, from the field to the Extra Deck. If a Synchro Monster(s) is Special Summoned (except during the Damage Step): You can apply 1 of these effects, but you cannot apply that same effect of \"Arrive in Light\" again this turn.\n\u25cfDraw 1 card.\n\u25cfSpecial Summon 1 Tuner from your hand.",
+    "release_date": 1628784000,
+    "available_set": [
+        "BATTLES OF LEGEND: GLORIOUS GALLERY",
+        "DAWN OF MAJESTY"
+    ],
+    "related_card": [
+        30983281,
+        20007374,
+        26387390,
+        63144961,
+        98020526,
+        7841112,
+        36521459,
+        40939228,
+        24696097,
+        44508094,
+        61257789,
+        37750912,
+        80244114,
+        37799519,
+        68543408,
+        58120309,
+        43834302
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

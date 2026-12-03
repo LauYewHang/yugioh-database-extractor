@@ -1,12 +1,14 @@
 {
+    "password": 61049315,
+    "forbidden_limited_status": "Forbidden",
     "name": "Naturia Rosewhip",
     "filename": "Naturia_Rosewhip",
     "card_text": "Your opponent can only activate 1 Spell/Trap Card each turn.",
     "release_date": "2010-05-25",
     "available_set": [
-        "HIDDEN ARSENAL 2",
+        "DUEL TERMINAL 2",
         "HIDDEN ARSENAL CHAPTER 1",
-        "DUEL TERMINAL 2"
+        "HIDDEN ARSENAL 2"
     ],
     "related_card": [
         "Barkion's Bark",

@@ -1,0 +1,31 @@
+{
+    "password": 54631665,
+    "forbidden_limited_status": null,
+    "name": "SPYRAL Resort",
+    "filename": "SPYRAL_Resort",
+    "card_text": "Your opponent cannot target other \"SPYRAL\" cards you control with card effects. Once per turn: You can add 1 \"SPYRAL\" monster from your Deck to your hand. Once per turn, during your End Phase, shuffle 1 monster from your GY into the Deck or destroy this card.",
+    "release_date": 1478188800,
+    "available_set": [
+        "QUARTER CENTURY STAMPEDE",
+        "INVASION: VENGEANCE"
+    ],
+    "related_card": [
+        88124568,
+        1322368,
+        30979619,
+        4474060,
+        73828446,
+        37433748,
+        53989821,
+        91258852,
+        27642961,
+        39373426,
+        9212051,
+        78080961,
+        35699,
+        41091257,
+        20584712
+    ],
+    "spell_trap_type": 1,
+    "icon": 22
+}

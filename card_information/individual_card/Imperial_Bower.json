@@ -1,11 +1,13 @@
 {
+    "password": 56673112,
+    "forbidden_limited_status": null,
     "name": "Imperial Bower",
     "filename": "Imperial_Bower",
     "card_text": "If you control no other monsters: You can Tribute this card; take 2 different monsters from your Deck among \"Queen's Knight\", \"King's Knight\", and/or \"Jack's Knight\", and either add to your hand or Special Summon each monster. You can only use this effect of \"Imperial Bower\" once per turn.",
     "release_date": "2021-07-09",
     "available_set": [
-        "KING'S COURT",
-        "SPEED DUEL: BATTLE CITY FINALS"
+        "SPEED DUEL: BATTLE CITY FINALS",
+        "KING'S COURT"
     ],
     "related_card": [
         "Jack's Knight",

@@ -1,0 +1,37 @@
+{
+    "password": 19544412,
+    "forbidden_limited_status": null,
+    "name": "Ring Announcer",
+    "filename": "Ring_Announcer",
+    "card_text": "(This card is always treated as a \"Battlin' Boxing\" card.)\nSpecial Summon 1 \"Battlin' Boxer\" monster from your hand, then you can destroy Spells/Traps on the field, up to the number of Xyz Monsters you control. You can only activate 1 \"Ring Announcer\" per turn.",
+    "release_date": 1705593600,
+    "available_set": [
+        "MAZE OF MILLENNIA"
+    ],
+    "related_card": [
+        86325573,
+        76589815,
+        47921178,
+        4549095,
+        5361647,
+        79867938,
+        46804536,
+        23232295,
+        83315222,
+        61679541,
+        24184846,
+        35537251,
+        32750341,
+        68144350,
+        11522479,
+        13313278,
+        19688343,
+        36916401,
+        59627393,
+        71921856,
+        85121942,
+        10300821
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

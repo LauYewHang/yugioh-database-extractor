@@ -1,12 +1,14 @@
 {
+    "password": 63899465,
+    "forbidden_limited_status": null,
     "name": "Rescue-ACE HQ",
     "filename": "Rescue_ACE_HQ",
     "card_text": "While your opponent controls a monster, all \"Rescue-ACE\" monsters you control gain 500 ATK/DEF. During your Main Phase, you can Normal Summon 1 \"Rescue-ACE\" monster, in addition to your Normal Summon/Set. (You can only gain this effect once per turn.) Once per turn: You can target 4 of your \"Rescue-ACE\" cards that are banished and/or in your GY; shuffle them into the Deck, then draw 1 card.",
     "release_date": "2023-01-20",
     "available_set": [
         "25TH ANNIVERSARY TIN: DUELING MIRRORS",
-        "AMAZING DEFENDERS",
-        "OTS TOURNAMENT PACK 21"
+        "OTS TOURNAMENT PACK 21",
+        "AMAZING DEFENDERS"
     ],
     "related_card": [
         "ALERT!",

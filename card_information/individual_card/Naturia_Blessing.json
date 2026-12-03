@@ -1,11 +1,13 @@
 {
+    "password": 34813545,
+    "forbidden_limited_status": null,
     "name": "Naturia Blessing",
     "filename": "Naturia_Blessing",
     "card_text": "Activate 1 of these effects;\n\u25cfSpecial Summon 1 \"Naturia\" monster from your hand or GY.\n\u25cfImmediately after this effect resolves, Synchro Summon 1 Synchro Monster, using monsters you control as material, including a \"Naturia\" monster.\n\u25cfFusion Summon 1 Fusion Monster from your Extra Deck, using monsters you control as material, including a \"Naturia\" monster.",
     "release_date": "2022-10-21",
     "available_set": [
-        "DARKWING BLAST",
-        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK"
+        "25TH ANNIVERSARY TIN: DUELING HEROES MEGA PACK",
+        "DARKWING BLAST"
     ],
     "related_card": [
         "Barkion's Bark",

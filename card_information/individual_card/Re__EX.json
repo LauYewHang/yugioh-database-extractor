@@ -1,11 +1,13 @@
 {
+    "password": 18000338,
+    "forbidden_limited_status": null,
     "name": "Re: EX",
     "filename": "Re__EX",
     "card_text": "If this card battles a monster in the Extra Monster Zone, it gains 800 ATK and DEF during the Damage Step only.",
     "release_date": "2017-08-04",
     "available_set": [
-        "2018 MEGA-TINS MEGA PACK",
-        "CODE OF THE DUELIST"
+        "CODE OF THE DUELIST",
+        "2018 MEGA-TINS MEGA PACK"
     ],
     "related_card": [],
     "attribute": "LIGHT",

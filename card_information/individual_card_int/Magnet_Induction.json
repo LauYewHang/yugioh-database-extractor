@@ -1,0 +1,30 @@
+{
+    "password": 54734082,
+    "forbidden_limited_status": null,
+    "name": "Magnet Induction",
+    "filename": "Magnet_Induction",
+    "card_text": "If you control a \"Magnet Warrior\" monster whose original Level is 4 or lower: Special Summon 1 Level 4 or lower \"Magnet Warrior\" monster from your Deck with a different name than the cards you control, also for the rest of this turn after this card resolves, \"Magnet Warrior\" and \"Magna Warrior\" monsters you control cannot be destroyed by battle or your opponent's card effects. You can only activate 1 \"Magnet Induction\" per turn.",
+    "release_date": 1625760000,
+    "available_set": [
+        "KING'S COURT"
+    ],
+    "related_card": [
+        42023223,
+        99785935,
+        42901635,
+        79418928,
+        39256679,
+        47247792,
+        12262393,
+        52566270,
+        15502037,
+        11549357,
+        86289475,
+        87814728,
+        51826619,
+        24431911,
+        75347539
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

@@ -1,13 +1,15 @@
 {
+    "password": 46232525,
+    "forbidden_limited_status": null,
     "name": "The Claw of Hermos",
     "filename": "The_Claw_of_Hermos",
     "card_text": "(This card is also always treated as \"Legendary Dragon Hermos\".)\nSend 1 monster from your hand or field to the GY, of the Type that is listed on a Fusion Monster that can only be Special Summoned with \"The Claw of Hermos\" (if that card is Set, reveal it), then Special Summon that Fusion Monster from your Extra Deck. You can only activate 1 \"The Claw of Hermos\" per turn.",
     "release_date": "2015-07-17",
     "available_set": [
-        "DRAGONS OF LEGEND: THE COMPLETE SERIES",
         "QUARTER CENTURY STAMPEDE",
-        "LEGENDARY DRAGON DECKS",
+        "DRAGONS OF LEGEND: THE COMPLETE SERIES",
         "DRAGONS OF LEGEND -UNLEASHED-",
+        "LEGENDARY DRAGON DECKS",
         "DRAGONS OF LEGEND 2"
     ],
     "related_card": [

@@ -1,13 +1,15 @@
 {
+    "password": 89899996,
+    "forbidden_limited_status": null,
     "name": "D - Spirit",
     "filename": "D___Spirit",
     "card_text": "Special Summon 1 Level 4 or lower \"Destiny HERO\" monster from your hand. You must not control any \"Destiny HERO\" monsters to activate and to resolve this effect.",
     "release_date": "2006-08-16",
     "available_set": [
-        "SPEED DUEL GX: DUEL ACADEMY BOX",
+        "POWER OF THE DUELIST",
         "DUELIST PACK - ASTER PHOENIX -",
         "LEGENDARY COLLECTION 2 THE DUEL ACADEMY YEARS MEGA PACK",
-        "POWER OF THE DUELIST"
+        "SPEED DUEL GX: DUEL ACADEMY BOX"
     ],
     "related_card": [
         "Destiny HERO - Blade Master",

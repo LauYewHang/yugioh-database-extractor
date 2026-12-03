@@ -1,13 +1,15 @@
 {
+    "password": 99690140,
+    "forbidden_limited_status": null,
     "name": "Gravekeeper's Vassal",
     "filename": "Gravekeeper_s_Vassal",
     "card_text": "Any battle damage this card inflicts to your opponent is treated as effect damage instead.",
     "release_date": "2003-07-18",
     "available_set": [
-        "DARK REVELATION Volume 1",
         "LEGENDARY COLLECTION 4 JOEY'S WORLD MEGA PACK",
-        "PHARAONIC GUARDIAN",
-        "SPEED DUEL STARTER DECK: DESTINY MASTERS"
+        "DARK REVELATION Volume 1",
+        "SPEED DUEL STARTER DECK: DESTINY MASTERS",
+        "PHARAONIC GUARDIAN"
     ],
     "related_card": [
         "Charm of Shabti",

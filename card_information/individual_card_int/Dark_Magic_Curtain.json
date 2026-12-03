@@ -1,0 +1,37 @@
+{
+    "password": 99789342,
+    "forbidden_limited_status": null,
+    "name": "Dark Magic Curtain",
+    "filename": "Dark_Magic_Curtain",
+    "card_text": "Pay half your LP; Special Summon 1 \"Dark Magician\" from your Deck. You cannot Summon other monsters the turn you activate this card (but you can Normal Set).",
+    "release_date": 1185379200,
+    "available_set": [
+        "YUGI'S LEGENDARY DECKS",
+        "Speed Duel: Battle City Box",
+        "SPEED DUEL TOURNAMENT PACK 4",
+        "LEGENDARY COLLECTION 3 YUGI'S WORLD MEGA PACK",
+        "STRUCTURE DECK : YUGI MUTO",
+        "LEGENDARY DRAGON DECKS",
+        "SPEED DUEL: STREETS OF BATTLE CITY",
+        "PREMIUM PACK"
+    ],
+    "related_card": [
+        54878729,
+        41735184,
+        71440209,
+        41350417,
+        46986414,
+        59400890,
+        41721210,
+        342673,
+        88570003,
+        12266229,
+        47963370,
+        35191415,
+        7084129,
+        23020408,
+        3078380
+    ],
+    "spell_trap_type": 1,
+    "icon": 20
+}

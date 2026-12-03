@@ -1,0 +1,17 @@
+{
+    "password": 3027001,
+    "forbidden_limited_status": null,
+    "name": "Fake Trap",
+    "filename": "Fake_Trap",
+    "card_text": "You can only activate this card when your opponent uses an effect of a Spell, Trap, or Effect Monster to destroy Trap Card(s) on your side of the field. Destroy this card as a substitute of those Trap Card(s) and the other Trap Card(s) are not destroyed. If a Set card(s) would have been destroyed, pick up and see the Set card(s).",
+    "release_date": 1025020800,
+    "available_set": [
+        "METAL RAIDERS",
+        "DARK BEGINNING 1",
+        "METAL RAIDERS (LC01 25th Anniversary Edition)",
+        "STARTER DECK JOEY"
+    ],
+    "related_card": [],
+    "spell_trap_type": 2,
+    "icon": 20
+}

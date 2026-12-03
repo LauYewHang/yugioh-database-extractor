@@ -1,0 +1,29 @@
+{
+    "password": 77116346,
+    "forbidden_limited_status": null,
+    "name": "Dinomist Charge",
+    "filename": "Dinomist_Charge",
+    "card_text": "When this card is activated: Add 1 \"Dinomist\" monster from your Deck to your hand. Once per turn, if a \"Dinomist\" card(s) is added from the field to your Extra Deck face-up: Add 1 of those cards to your hand. You can only activate 1 \"Dinomist Charge\" per turn.",
+    "release_date": 1452787200,
+    "available_set": [
+        "BREAKERS OF SHADOW",
+        "2016 MEGA-TINS MEGA PACK"
+    ],
+    "related_card": [
+        41128647,
+        28720123,
+        32134638,
+        368382,
+        37752990,
+        74582050,
+        38988538,
+        64973287,
+        63251695,
+        41554273,
+        5067884,
+        1580833,
+        60675348
+    ],
+    "spell_trap_type": 1,
+    "icon": 24
+}

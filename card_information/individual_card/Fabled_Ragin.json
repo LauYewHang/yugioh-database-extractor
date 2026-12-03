@@ -1,12 +1,14 @@
 {
+    "password": 47395382,
+    "forbidden_limited_status": null,
     "name": "Fabled Ragin",
     "filename": "Fabled_Ragin",
     "card_text": "1 \"Fabled\" Tuner + 1+ non-Tuner monsters\nWhen this card is Synchro Summoned: You can draw until you have 2 cards in your hand.",
     "release_date": "2010-09-25",
     "available_set": [
-        "DUEL TERMINAL 3",
+        "HIDDEN ARSENAL CHAPTER 1",
         "HIDDEN ARSENAL 3",
-        "HIDDEN ARSENAL CHAPTER 1"
+        "DUEL TERMINAL 3"
     ],
     "related_card": [
         "Fabled Andwraith",

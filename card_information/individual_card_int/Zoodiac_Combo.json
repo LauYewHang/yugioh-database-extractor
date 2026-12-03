@@ -1,0 +1,31 @@
+{
+    "password": 73881652,
+    "forbidden_limited_status": null,
+    "name": "Zoodiac Combo",
+    "filename": "Zoodiac_Combo",
+    "card_text": "Target 1 \"Zoodiac\" Xyz Monster you control; attach 1 \"Zoodiac\" monster from your Deck to that Xyz Monster as Xyz Material. During either player's turn, except the turn this card was sent to the Graveyard: You can banish this card from your Graveyard, then target 5 \"Zoodiac\" cards in your Graveyard with different names; shuffle all 5 into the Deck, then draw 1 card.",
+    "release_date": 1486656000,
+    "available_set": [
+        "2017 MEGA-TINS MEGA PACK",
+        "RAGING TEMPEST"
+    ],
+    "related_card": [
+        675319,
+        46060017,
+        74393852,
+        85115440,
+        4367330,
+        41375811,
+        48905153,
+        98918572,
+        14970113,
+        20155904,
+        4145852,
+        78872731,
+        77150143,
+        11510448,
+        31755044
+    ],
+    "spell_trap_type": 2,
+    "icon": 20
+}

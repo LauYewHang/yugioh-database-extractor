@@ -1,13 +1,15 @@
 {
+    "password": 85520851,
+    "forbidden_limited_status": null,
     "name": "Super Conductor Tyranno",
     "filename": "Super_Conductor_Tyranno",
     "card_text": "Once per turn: You can Tribute 1 monster; inflict 1000 damage to your opponent. This card cannot declare an attack the turn this effect is activated.",
     "release_date": "2006-10-20",
     "available_set": [
-        "DINOSMASHER\u2019S FURY STRUCTURE DECK",
         "WORLD CHAMPIONSHIP 2010 CARD PACK",
-        "STRUCTURE DECK DINOSAUR'S RAGE",
         "BATTLE PACK EPIC DAWN",
+        "DINOSMASHER\u2019S FURY STRUCTURE DECK",
+        "STRUCTURE DECK DINOSAUR'S RAGE",
         "BATTLE PACK 2 WAR OF THE GIANTS"
     ],
     "related_card": [],

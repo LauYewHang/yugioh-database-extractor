@@ -1,4 +1,6 @@
 {
+    "password": 56532353,
+    "forbidden_limited_status": null,
     "name": "Neo Blue-Eyes Ultimate Dragon",
     "filename": "Neo_Blue_Eyes_Ultimate_Dragon",
     "card_text": "\"Blue-Eyes White Dragon\" + \"Blue-Eyes White Dragon\" + \"Blue-Eyes White Dragon\"\nAt the end of the Damage Step, if this Fusion Summoned card attacked, and this is the only face-up card you control: You can send 1 \"Blue-Eyes\" Fusion Monster from your Extra Deck to the GY; this card can attack again in a row. You can use this effect of \"Neo Blue-Eyes Ultimate Dragon\" twice per turn. When a card or effect is activated that targets a \"Blue-Eyes\" monster(s) you control (Quick Effect): You can banish this card from your GY; negate the activation, and if you do, destroy that card.",
@@ -6,8 +8,8 @@
     "available_set": [
         "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS MOVIE PACK",
         "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS MOVIE PACK GOLD EDITION",
-        "STRUCTURE DECK: BLUE-EYES WHITE DESTINY",
-        "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS MOVIE PACK SECRET EDITION"
+        "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS MOVIE PACK SECRET EDITION",
+        "STRUCTURE DECK: BLUE-EYES WHITE DESTINY"
     ],
     "related_card": [
         "Beacon of White",

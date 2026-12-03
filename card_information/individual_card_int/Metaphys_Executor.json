@@ -1,0 +1,31 @@
+{
+    "password": 45148985,
+    "forbidden_limited_status": null,
+    "name": "Metaphys Executor",
+    "filename": "Metaphys_Executor",
+    "card_text": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by banishing 5 \"Metaphys\" cards with different names from your GY and/or face-up from your field. Cannot be destroyed, or banished, by card effects. Once per turn, if your opponent controls more cards than you do: You can target 1 of your banished \"Metaphys\" monsters; Special Summon it, but banish it during the End Phase of the next turn.",
+    "release_date": 1508428800,
+    "available_set": [
+        "CIRCUIT BREAK"
+    ],
+    "related_card": [
+        66719533,
+        89189982,
+        54199839,
+        45960523,
+        12196873,
+        52714670,
+        20720928,
+        36898537,
+        72355272,
+        19476824,
+        18743376
+    ],
+    "attribute": 11,
+    "attack": 3000,
+    "defense": 2500,
+    "monster_type": 26,
+    "monster_card_type": 2,
+    "level_rank_type": 1,
+    "level_rank_rating": 10
+}

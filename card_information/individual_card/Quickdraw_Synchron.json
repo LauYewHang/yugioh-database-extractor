@@ -1,20 +1,22 @@
 {
+    "password": 20932152,
+    "forbidden_limited_status": null,
     "name": "Quickdraw Synchron",
     "filename": "Quickdraw_Synchron",
     "card_text": "You can Special Summon this card (from your hand) by sending 1 monster from your hand to the GY. For a Synchro Summon, you can substitute this card for any 1 \"Synchron\" Tuner. Cannot be used as a Synchro Material, except for the Synchro Summon of a monster that mentions a \"Synchron\" Tuner as material.",
     "release_date": "2009-11-17",
     "available_set": [
-        "LEGENDARY COLLECTION 5D's MEGA PACK",
-        "STARDUST OVERDRIVE",
-        "DUEL TERMINAL 6B",
         "SYNCHRON EXTREME STRUCTURE DECK",
-        "QUARTER CENTURY BONANZA",
-        "LEGENDARY DUELISTS: SEASON 3",
+        "LEGENDARY COLLECTION 5D's MEGA PACK",
+        "DUEL TERMINAL 6B",
         "DUELIST PACK - YUSEI 2 -",
-        "DUELIST LEAGUE 17",
-        "LEGENDARY DUELISTS: MAGICAL HERO",
         "5D's STARTER DECK DUELIST TOOLBOX",
-        "TURBO PACK BOOSTER SIX"
+        "TURBO PACK BOOSTER SIX",
+        "LEGENDARY DUELISTS: MAGICAL HERO",
+        "LEGENDARY DUELISTS: SEASON 3",
+        "QUARTER CENTURY BONANZA",
+        "DUELIST LEAGUE 17",
+        "STARDUST OVERDRIVE"
     ],
     "related_card": [
         "Accel Synchron",

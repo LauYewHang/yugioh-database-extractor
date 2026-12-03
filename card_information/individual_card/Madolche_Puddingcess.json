@@ -1,13 +1,15 @@
 {
+    "password": 74641045,
+    "forbidden_limited_status": null,
     "name": "Madolche Puddingcess",
     "filename": "Madolche_Puddingcess",
     "card_text": "Gains 800 ATK/DEF while you have no monsters in your GY. If this card in your possession is destroyed by an opponent's card and sent to your GY: Shuffle this card into the Deck. After damage calculation, if this card battles an opponent's monster: You can target 1 card your opponent controls; destroy that target.",
     "release_date": "2012-08-28",
     "available_set": [
+        "QUARTER CENTURY STAMPEDE",
         "ASTRAL PACK SEVEN",
-        "RETURN OF THE DUELIST",
         "GHOSTS FROM THE PAST",
-        "QUARTER CENTURY STAMPEDE"
+        "RETURN OF THE DUELIST"
     ],
     "related_card": [
         "Madolche Anjelly",
