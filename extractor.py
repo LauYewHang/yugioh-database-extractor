@@ -416,7 +416,14 @@ def extract_card_password(
         yugipediaRequest = requests.get(YUGIPEDIA_API, headers = LIBRARY_HEADERS, params = yugipediaSearchParameter)
         yugipediaFetchTime = time.time()
         print(f"Fetched from Yugipedia in: ({yugipediaFetchTime - yugipediaRequestTime}, {yugipediaRequestTime}, {yugipediaFetchTime})")
-        yugipediaRequestJSON = yugipediaRequest.json()
+
+        # prevent JSONDecodeError (no JSON retrieved from the server)
+        # reference: https://stackoverflow.com/a/16575064/21952784
+        if yugipediaRequest.status_code == 200:
+            yugipediaRequestJSON = yugipediaRequest.json()
+        else:
+            print(f"Yugipedia request status error: {yugipediaRequest.status_code}\nTrying again...")
+            return extract_card_password(card_name_list = card_name_list, yugipediaSearchNameDict = yugipediaSearchNameDict)
         # we are fetching the data with the api (in this case, the wikitext) instead of fetching the raw html,
         # we are fetching a JSON response, the structure would be something like:
         # ["query"]
@@ -459,14 +466,42 @@ def extract_card_password(
             # e.g. "Soldier Gaia The Fierce Knight" and "Soldier Gaia the Fierce Knight"
             # so if the text starts with "#REDIRECT", we set the card password to -2 temporary and ask for retrack later
             if wikiText.startswith("#REDIRECT"):
-                delCardName = yugipediaSearchNameDict[key]
-                del yugipediaSearchNameDict[key]
-                # the format is: "#REDIRECT [[Soldier Gaia the Fierce Knight]]""
-                newSearchName = wikiText.split("#REDIRECT ")[1]
-                newSearchName = newSearchName[2:-2] # remove the [[ and ]]
-                yugipediaSearchNameDict[newSearchName] = delCardName
-                cardPasswordDict[yugipediaSearchNameDict[cardTitle]] = -2
-                continue
+                # however, some other trivial information may have the same name as the card name
+                # e.g. Burning Soul
+                # in which the right choice is to find ("Burning Soul (card)") instead of follow the redirected burning soul name
+                # thus, add another if to check if there exists a page with "card name (card)",
+                # if this page is missing, then we follow the redirect
+                redirectSearchParameter = dict(yugipediaSearchParameter)
+                redirectSearchParameter["titles"] = cardTitle + " (card)"
+
+                redirectRequest = requests.get(YUGIPEDIA_API, headers =LIBRARY_HEADERS, params = redirectSearchParameter)
+
+                while (redirectRequest.status_code != 200):
+                    redirectRequest = requests.get(YUGIPEDIA_API, headers =LIBRARY_HEADERS, params = redirectSearchParameter)
+                
+                redirectJSON = redirectRequest.json()
+                redirectPageId = list(redirectJSON["query"]["pages"].keys())[0]
+                redirectCardTitle = redirectJSON["query"]["pages"][redirectPageId]["title"]
+                # if not missing (the card exists with "card name (card)", dont need to follow redirect)
+                if (not "missing" in redirectJSON["query"]["pages"][redirectPageId]):
+                    wikiText = str(redirectJSON["query"]["pages"][redirectPageId]["revisions"][0]["slots"]["main"]["*"])
+                    # save the official card name
+                    fullCardName = yugipediaSearchNameDict[cardTitle]
+                    # delete the old card title key (since the search name is updated)
+                    del yugipediaSearchNameDict[cardTitle]
+                    yugipediaSearchNameDict[redirectCardTitle] = fullCardName
+                    cardTitle = redirectCardTitle
+                # else, if missing does exists (the format of "card name (card)" does not return a page)
+                # then, we follow the redirected name
+                else:
+                    delCardName = yugipediaSearchNameDict[cardTitle]
+                    del yugipediaSearchNameDict[cardTitle]
+                    # the format is: "#REDIRECT [[Soldier Gaia the Fierce Knight]]""
+                    newSearchName = wikiText.split("#REDIRECT ")[1]
+                    newSearchName = newSearchName[2:-2] # remove the [[ and ]]
+                    yugipediaSearchNameDict[newSearchName] = delCardName
+                    cardPasswordDict[yugipediaSearchNameDict[newSearchName]] = -2
+                    continue
             
             wikiTextList = wikiText.splitlines()
             # create the dictionary of "cardName" : "password"
@@ -483,7 +518,7 @@ def extract_card_password(
                         # some card password from yugipedia has extra information that is directly behind the password text,
                         # e.g. "39399168<!--This was found out by videogame password machines, where you put in a card number to get a card.-->"
                         # thus, add an extra layer to try and split the text by "<!"
-                        passwordText = text.split("<!")[0]
+                        passwordText = passwordText.split("<!")[0]
                         # some card that does not have a password (e.g. obelisk), has explicitly their password as "none"
                         # usually cards that don't have a password is a prize card and cannot be used in official duel,
                         # and thus in the yugipedia api they dont have password within their wikitext, but have limitation_text
@@ -1171,6 +1206,7 @@ def retrieve_all_cards(
         # and we have totalPage + 1 at the below
         totalPage = math.ceil(searchResults["total"] / results_per_page.value)
         retrievingCard = searchResults["current_start"]
+        logRetrievingCard = searchResults["current_start"]
         totalCard = searchResults["total"]
 
         # totalPage + 1 because range is exclusive
@@ -1201,8 +1237,9 @@ def retrieve_all_cards(
                 write_card_information(cardDictDict[key], folder_path = folder_path)
                 # log into the file to record card retrieved
                 file = open(os.path.join(folder_path, "log.txt"), mode = "a", encoding = "utf-8")
-                file.write(f"log: #{retrievingCard}\t\t\t{cardDictDict[key]['name']}\n")
+                file.write(f"log: #{logRetrievingCard}\t\t\t{cardDictDict[key]['name']}\n")
                 file.close()
+                logRetrievingCard += 1
                 print("done")
 
             response = request_search_card(page = page + 1, result_per_page = results_per_page)
